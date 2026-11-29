@@ -8,7 +8,7 @@
     "kandi",
     "abomey-calavi"
   ],
-  "collectedAt": "2026-11-19T03:33:12.833Z",
+  "collectedAt": "2026-11-29T09:08:19.270Z",
   "minimumFollowers": 5,
   "users": [
     {
@@ -18,10 +18,10 @@
       "location": "Cotonou, Benin.",
       "company": "Available for part-time roles",
       "twitterUsername": "iamjideguru",
-      "followers": 2197,
-      "totalContributions": 2400,
-      "privateContributions": 2360,
-      "publicContributions": 40
+      "followers": 2196,
+      "totalContributions": 2518,
+      "privateContributions": 2479,
+      "publicContributions": 39
     },
     {
       "login": "jojoamanie",
@@ -30,7 +30,7 @@
       "location": "Benin Edo State Nigeria",
       "company": null,
       "twitterUsername": null,
-      "followers": 1442,
+      "followers": 1448,
       "totalContributions": 2,
       "privateContributions": 0,
       "publicContributions": 2
@@ -42,10 +42,10 @@
       "location": "Benin republic",
       "company": null,
       "twitterUsername": null,
-      "followers": 944,
-      "totalContributions": 247,
+      "followers": 939,
+      "totalContributions": 246,
       "privateContributions": 147,
-      "publicContributions": 100
+      "publicContributions": 99
     },
     {
       "login": "AvineDev",
@@ -54,7 +54,7 @@
       "location": "Benin",
       "company": null,
       "twitterUsername": null,
-      "followers": 465,
+      "followers": 463,
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
@@ -66,7 +66,7 @@
       "location": "Benin 🇧🇯",
       "company": null,
       "twitterUsername": "alla_xavier",
-      "followers": 441,
+      "followers": 433,
       "totalContributions": 11,
       "privateContributions": 0,
       "publicContributions": 11
@@ -78,7 +78,7 @@
       "location": "Cotonou, Bénin",
       "company": "DataKev",
       "twitterUsername": "kevindegila",
-      "followers": 387,
+      "followers": 390,
       "totalContributions": 490,
       "privateContributions": 457,
       "publicContributions": 33
@@ -90,9 +90,9 @@
       "location": "Benin City, Nigeria",
       "company": "@MuzzLab @Harmony-Naija-DAO @campus-experts",
       "twitterUsername": "CrazyChickenDev",
-      "followers": 246,
-      "totalContributions": 466,
-      "privateContributions": 461,
+      "followers": 245,
+      "totalContributions": 673,
+      "privateContributions": 668,
       "publicContributions": 5
     },
     {
@@ -103,9 +103,9 @@
       "company": null,
       "twitterUsername": "koladev32",
       "followers": 239,
-      "totalContributions": 8330,
-      "privateContributions": 7784,
-      "publicContributions": 546
+      "totalContributions": 9561,
+      "privateContributions": 9022,
+      "publicContributions": 539
     },
     {
       "login": "NemesisX1",
@@ -115,8 +115,8 @@
       "company": "@lixalistudio @lixalistudio-oss",
       "twitterUsername": "elikemmedehou",
       "followers": 234,
-      "totalContributions": 6910,
-      "privateContributions": 6650,
+      "totalContributions": 7083,
+      "privateContributions": 6823,
       "publicContributions": 260
     },
     {
@@ -126,10 +126,10 @@
       "location": "uk mx ksa drc cog togo cuba peru  pk mali oman usa rsa rok uae mk cod macau laos iraq qatar gabon kosovo haiti benin syria chile niger yemen ghana nepal sudan kenya japan china india egypt italy spain france russia ukraine germany norway sweden finland",
       "company": "Wajahat Ali Mir Solutions",
       "twitterUsername": "mrwajahatalimir",
-      "followers": 207,
-      "totalContributions": 5746,
-      "privateContributions": 167,
-      "publicContributions": 5579
+      "followers": 210,
+      "totalContributions": 5736,
+      "privateContributions": 168,
+      "publicContributions": 5568
     },
     {
       "login": "Ephraim69",
@@ -150,10 +150,10 @@
       "location": "Abomey-Calavi, Atlantique, Bénin",
       "company": null,
       "twitterUsername": "prince0xdev",
-      "followers": 194,
-      "totalContributions": 1868,
-      "privateContributions": 1738,
-      "publicContributions": 130
+      "followers": 193,
+      "totalContributions": 2440,
+      "privateContributions": 2314,
+      "publicContributions": 126
     },
     {
       "login": "underscoDe",
@@ -162,22 +162,10 @@
       "location": "Benin-Cotonou",
       "company": "Frontend Engineering",
       "twitterUsername": "NoukpoArsene",
-      "followers": 189,
-      "totalContributions": 971,
-      "privateContributions": 919,
+      "followers": 188,
+      "totalContributions": 976,
+      "privateContributions": 924,
       "publicContributions": 52
-    },
-    {
-      "login": "COCOUVI",
-      "name": "Alexandro Cocouvi",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/175757352?s=96&u=87baf3d9a29a882c6a77031a6e3effb93a888142&v=4",
-      "location": "Benin",
-      "company": "Xandrotech",
-      "twitterUsername": "XTech26551",
-      "followers": 134,
-      "totalContributions": 560,
-      "privateContributions": 66,
-      "publicContributions": 494
     },
     {
       "login": "Tednoob17",
@@ -186,10 +174,22 @@
       "location": "Cotonou",
       "company": null,
       "twitterUsername": "Tedsig42",
-      "followers": 134,
-      "totalContributions": 3739,
-      "privateContributions": 700,
-      "publicContributions": 3039
+      "followers": 135,
+      "totalContributions": 5743,
+      "privateContributions": 3188,
+      "publicContributions": 2555
+    },
+    {
+      "login": "COCOUVI",
+      "name": "Alexandro Cocouvi",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/175757352?s=96&u=87baf3d9a29a882c6a77031a6e3effb93a888142&v=4",
+      "location": "Benin",
+      "company": "Xandrotech",
+      "twitterUsername": "XTech26551",
+      "followers": 131,
+      "totalContributions": 565,
+      "privateContributions": 97,
+      "publicContributions": 468
     },
     {
       "login": "florentak",
@@ -198,7 +198,7 @@
       "location": "Cotonou, Littoral, Benin",
       "company": null,
       "twitterUsername": null,
-      "followers": 125,
+      "followers": 118,
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
@@ -210,9 +210,9 @@
       "location": "Benin City, Nigeria",
       "company": null,
       "twitterUsername": "treasure_devops",
-      "followers": 114,
-      "totalContributions": 13370,
-      "privateContributions": 13128,
+      "followers": 117,
+      "totalContributions": 13793,
+      "privateContributions": 13551,
       "publicContributions": 242
     },
     {
@@ -222,10 +222,10 @@
       "location": "Benin",
       "company": null,
       "twitterUsername": "chafik_Hadj",
-      "followers": 113,
-      "totalContributions": 2706,
-      "privateContributions": 2691,
-      "publicContributions": 15
+      "followers": 115,
+      "totalContributions": 2723,
+      "privateContributions": 2710,
+      "publicContributions": 13
     },
     {
       "login": "VEGLOgabin",
@@ -234,9 +234,9 @@
       "location": "Benin",
       "company": null,
       "twitterUsername": null,
-      "followers": 108,
-      "totalContributions": 435,
-      "privateContributions": 420,
+      "followers": 109,
+      "totalContributions": 415,
+      "privateContributions": 400,
       "publicContributions": 15
     },
     {
@@ -250,6 +250,18 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
+    },
+    {
+      "login": "devalade",
+      "name": "Alade YESSOUFOU",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/74435372?s=96&u=f89339df45441b1852f84e5a6e703fda1cc2c9b5&v=4",
+      "location": "Cotonou,Littoral, Benin",
+      "company": null,
+      "twitterUsername": "dev_alade",
+      "followers": 97,
+      "totalContributions": 6181,
+      "privateContributions": 5326,
+      "publicContributions": 855
     },
     {
       "login": "igbins4ua",
@@ -288,18 +300,6 @@
       "publicContributions": 0
     },
     {
-      "login": "devalade",
-      "name": "Alade YESSOUFOU",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/74435372?s=96&u=f89339df45441b1852f84e5a6e703fda1cc2c9b5&v=4",
-      "location": "Cotonou,Littoral, Benin",
-      "company": null,
-      "twitterUsername": "dev_alade",
-      "followers": 94,
-      "totalContributions": 6265,
-      "privateContributions": 5429,
-      "publicContributions": 836
-    },
-    {
       "login": "ejovwogfreeman",
       "name": "Ejovwo Godbless",
       "avatarUrl": "https://avatars.githubusercontent.com/u/104441125?s=96&u=caf3856c6790be8e7487d2e59087c44f2cd7ddf1&v=4",
@@ -307,9 +307,9 @@
       "company": "GB Media",
       "twitterUsername": "ejovwogfreeman",
       "followers": 94,
-      "totalContributions": 575,
+      "totalContributions": 590,
       "privateContributions": 0,
-      "publicContributions": 575
+      "publicContributions": 590
     },
     {
       "login": "aploon",
@@ -319,21 +319,9 @@
       "company": "APWEBSTORE",
       "twitterUsername": "_aploon",
       "followers": 89,
-      "totalContributions": 2510,
-      "privateContributions": 2421,
-      "publicContributions": 89
-    },
-    {
-      "login": "nair0lf32",
-      "name": "EDEMESSI Florian",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/35136136?s=96&u=8f223af54eee04fd9bf7c0d5d5a07801aba8a540&v=4",
-      "location": "Benin, Cotonou",
-      "company": null,
-      "twitterUsername": "florianedemessi",
-      "followers": 88,
-      "totalContributions": 124,
-      "privateContributions": 65,
-      "publicContributions": 59
+      "totalContributions": 2456,
+      "privateContributions": 2365,
+      "publicContributions": 91
     },
     {
       "login": "AymarN",
@@ -342,10 +330,22 @@
       "location": "Republic of Benin",
       "company": null,
       "twitterUsername": "JeCorde",
-      "followers": 87,
+      "followers": 88,
       "totalContributions": 2,
       "privateContributions": 0,
       "publicContributions": 2
+    },
+    {
+      "login": "nair0lf32",
+      "name": "EDEMESSI Florian",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/35136136?s=96&u=8f223af54eee04fd9bf7c0d5d5a07801aba8a540&v=4",
+      "location": "Benin, Cotonou",
+      "company": null,
+      "twitterUsername": "florianedemessi",
+      "followers": 87,
+      "totalContributions": 120,
+      "privateContributions": 61,
+      "publicContributions": 59
     },
     {
       "login": "Collins222614",
@@ -372,18 +372,6 @@
       "publicContributions": 0
     },
     {
-      "login": "Oc-ean",
-      "name": "Micheal Olatunbosun",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/103682112?s=96&v=4",
-      "location": "Benin-Republic",
-      "company": "Freelance",
-      "twitterUsername": "Ocean_423",
-      "followers": 83,
-      "totalContributions": 171,
-      "privateContributions": 77,
-      "publicContributions": 94
-    },
-    {
       "login": "Okoruwasteph",
       "name": "Okoruwa Stephanie",
       "avatarUrl": "https://avatars.githubusercontent.com/u/140802708?s=96&v=4",
@@ -394,30 +382,6 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
-    },
-    {
-      "login": "warris-chitou",
-      "name": "Warris AGBANNONDE",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/183900907?s=96&u=a2c0b72511f2a34b545bf23fa6e56428bc7bf242&v=4",
-      "location": "Cotonou, Bénin",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 83,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
-      "login": "Augustino127",
-      "name": "Augustino Comlangan",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/126991891?s=96&u=ebdf25d3fc0380e09440f4d6ac4eb3b5f739bedf&v=4",
-      "location": "Benin, Cotonou",
-      "company": "Vallis Technologies",
-      "twitterUsername": "AComlangan70558",
-      "followers": 82,
-      "totalContributions": 389,
-      "privateContributions": 335,
-      "publicContributions": 54
     },
     {
       "login": "gloryfame",
@@ -432,16 +396,40 @@
       "publicContributions": 0
     },
     {
-      "login": "jackjosias",
-      "name": "Jack-Josias",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/85123055?s=96&u=ac9171265af452e88a69aba0684d89717fbbca97&v=4",
-      "location": "Cotonou, Benin",
+      "login": "Oc-ean",
+      "name": "Micheal Olatunbosun",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/103682112?s=96&v=4",
+      "location": "Benin-Republic",
+      "company": "Freelance",
+      "twitterUsername": "Ocean_423",
+      "followers": 80,
+      "totalContributions": 177,
+      "privateContributions": 77,
+      "publicContributions": 100
+    },
+    {
+      "login": "warris-chitou",
+      "name": "Warris AGBANNONDE",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/183900907?s=96&u=a2c0b72511f2a34b545bf23fa6e56428bc7bf242&v=4",
+      "location": "Cotonou, Bénin",
       "company": null,
       "twitterUsername": null,
+      "followers": 80,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
+      "login": "GeneralTradingSarl",
+      "name": "LADJOHOUNLOU Ismael",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/217506897?s=96&u=b54a678dad56543dd0cf081495bac5449efb1383&v=4",
+      "location": "Benin",
+      "company": "Freelance, Algorithmic Trading (Upwork)",
+      "twitterUsername": null,
       "followers": 79,
-      "totalContributions": 2608,
-      "privateContributions": 2062,
-      "publicContributions": 546
+      "totalContributions": 392,
+      "privateContributions": 275,
+      "publicContributions": 117
     },
     {
       "login": "salimane",
@@ -451,9 +439,9 @@
       "company": "Meltwater",
       "twitterUsername": null,
       "followers": 79,
-      "totalContributions": 2547,
-      "privateContributions": 2518,
-      "publicContributions": 29
+      "totalContributions": 2562,
+      "privateContributions": 2532,
+      "publicContributions": 30
     },
     {
       "login": "Amospikins",
@@ -463,9 +451,21 @@
       "company": "Dighub Tech Solutions",
       "twitterUsername": "amospikins",
       "followers": 76,
-      "totalContributions": 131,
+      "totalContributions": 132,
       "privateContributions": 60,
-      "publicContributions": 71
+      "publicContributions": 72
+    },
+    {
+      "login": "jackjosias",
+      "name": "Jack-Josias",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/85123055?s=96&u=ac9171265af452e88a69aba0684d89717fbbca97&v=4",
+      "location": "Cotonou, Benin",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 76,
+      "totalContributions": 3015,
+      "privateContributions": 2449,
+      "publicContributions": 566
     },
     {
       "login": "Olamelchi77",
@@ -480,16 +480,16 @@
       "publicContributions": 0
     },
     {
-      "login": "Harley755",
-      "name": "Brice GOUDALO",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/84541974?s=96&u=7b3b27b8a1ec5d4dbda34ceae87e2bd78c485097&v=4",
-      "location": "Cotonou, Bénin",
-      "company": null,
-      "twitterUsername": "bg_dev2",
-      "followers": 73,
-      "totalContributions": 403,
-      "privateContributions": 373,
-      "publicContributions": 30
+      "login": "Augustino127",
+      "name": "Augustino Comlangan",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/126991891?s=96&u=ebdf25d3fc0380e09440f4d6ac4eb3b5f739bedf&v=4",
+      "location": "Benin, Cotonou",
+      "company": "Vallis Technologies",
+      "twitterUsername": "AComlangan70558",
+      "followers": 72,
+      "totalContributions": 401,
+      "privateContributions": 347,
+      "publicContributions": 54
     },
     {
       "login": "fidele-zogbe",
@@ -499,9 +499,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 71,
-      "totalContributions": 83,
-      "privateContributions": 32,
-      "publicContributions": 51
+      "totalContributions": 85,
+      "privateContributions": 37,
+      "publicContributions": 48
+    },
+    {
+      "login": "Harley755",
+      "name": "Brice GOUDALO",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/84541974?s=96&u=7b3b27b8a1ec5d4dbda34ceae87e2bd78c485097&v=4",
+      "location": "Cotonou, Bénin",
+      "company": null,
+      "twitterUsername": "bg_dev2",
+      "followers": 71,
+      "totalContributions": 414,
+      "privateContributions": 380,
+      "publicContributions": 34
     },
     {
       "login": "awarris",
@@ -510,34 +522,10 @@
       "location": "Benin, Cotonou Ganhi",
       "company": "VIPP INTERTIS",
       "twitterUsername": "awarrisw",
-      "followers": 70,
+      "followers": 69,
       "totalContributions": 5,
       "privateContributions": 0,
       "publicContributions": 5
-    },
-    {
-      "login": "baba-mandef",
-      "name": "Abiodoun Paraïso",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/50630643?s=96&u=f3ae4aaf21fe942700a1421b88e17435499c384a&v=4",
-      "location": "Adjarra, Benin",
-      "company": "@Rezolusoft",
-      "twitterUsername": "baba_mandef",
-      "followers": 69,
-      "totalContributions": 512,
-      "privateContributions": 435,
-      "publicContributions": 77
-    },
-    {
-      "login": "romeokakpo",
-      "name": "Roméo KAKPO",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/72196829?s=96&u=c3a0f1b838e8f86ef16745e73db00c73a6f16232&v=4",
-      "location": "Benin",
-      "company": null,
-      "twitterUsername": "romskakpo",
-      "followers": 68,
-      "totalContributions": 3,
-      "privateContributions": 0,
-      "publicContributions": 3
     },
     {
       "login": "bobomartin92",
@@ -547,9 +535,21 @@
       "company": null,
       "twitterUsername": "martinbobo",
       "followers": 67,
-      "totalContributions": 19,
-      "privateContributions": 19,
+      "totalContributions": 18,
+      "privateContributions": 18,
       "publicContributions": 0
+    },
+    {
+      "login": "romeokakpo",
+      "name": "Roméo KAKPO",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/72196829?s=96&u=c3a0f1b838e8f86ef16745e73db00c73a6f16232&v=4",
+      "location": "Benin",
+      "company": null,
+      "twitterUsername": "romskakpo",
+      "followers": 67,
+      "totalContributions": 3,
+      "privateContributions": 0,
+      "publicContributions": 3
     },
     {
       "login": "TechOdysseyHQ",
@@ -558,10 +558,22 @@
       "location": "Benin, Edo State, Nigeria",
       "company": "SabiBoy Technologies",
       "twitterUsername": "DevMenor",
-      "followers": 67,
-      "totalContributions": 102,
+      "followers": 66,
+      "totalContributions": 97,
       "privateContributions": 0,
-      "publicContributions": 102
+      "publicContributions": 97
+    },
+    {
+      "login": "baba-mandef",
+      "name": "Abiodoun Paraïso",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/50630643?s=96&u=f3ae4aaf21fe942700a1421b88e17435499c384a&v=4",
+      "location": "Adjarra, Benin",
+      "company": "@Rezolusoft",
+      "twitterUsername": "baba_mandef",
+      "followers": 65,
+      "totalContributions": 498,
+      "privateContributions": 421,
+      "publicContributions": 77
     },
     {
       "login": "Abraham2024",
@@ -570,9 +582,9 @@
       "location": "Benin city, Nigeria",
       "company": "Primordial Institutes",
       "twitterUsername": null,
-      "followers": 65,
-      "totalContributions": 66,
-      "privateContributions": 66,
+      "followers": 64,
+      "totalContributions": 56,
+      "privateContributions": 56,
       "publicContributions": 0
     },
     {
@@ -588,6 +600,18 @@
       "publicContributions": 0
     },
     {
+      "login": "dehboris",
+      "name": "Boris DEHOUMON",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/8873836?s=96&v=4",
+      "location": "Cotonou, BENIN",
+      "company": "@Dcolsay",
+      "twitterUsername": "dehboris",
+      "followers": 63,
+      "totalContributions": 10,
+      "privateContributions": 2,
+      "publicContributions": 8
+    },
+    {
       "login": "Lafiasabigado",
       "name": "Abdiasdev",
       "avatarUrl": "https://avatars.githubusercontent.com/u/161619468?s=96&u=fc62f7bcc5ba83c278dd74fb9b97589bc6342fec&v=4",
@@ -595,57 +619,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 62,
-      "totalContributions": 456,
-      "privateContributions": 276,
-      "publicContributions": 180
-    },
-    {
-      "login": "okobsamoht",
-      "name": "Thomas BOKO",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/5099481?s=96&u=e370edeb437936676e83ad73303d04c7c5f1453a&v=4",
-      "location": "Cotonou, BENIN",
-      "company": null,
-      "twitterUsername": "okobsamoht",
-      "followers": 62,
-      "totalContributions": 9,
-      "privateContributions": 1,
-      "publicContributions": 8
-    },
-    {
-      "login": "dehboris",
-      "name": "Boris DEHOUMON",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/8873836?s=96&v=4",
-      "location": "Cotonou, BENIN",
-      "company": "@Dcolsay",
-      "twitterUsername": "dehboris",
-      "followers": 61,
-      "totalContributions": 39,
-      "privateContributions": 26,
-      "publicContributions": 13
-    },
-    {
-      "login": "GeneralTradingSarl",
-      "name": "LADJOHOUNLOU Ismael",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/217506897?s=96&u=b54a678dad56543dd0cf081495bac5449efb1383&v=4",
-      "location": "Benin",
-      "company": "Freelance, Algorithmic Trading (Upwork)",
-      "twitterUsername": null,
-      "followers": 61,
-      "totalContributions": 386,
-      "privateContributions": 263,
-      "publicContributions": 123
-    },
-    {
-      "login": "AdiyoFouad",
-      "name": "ODJOUOYE Adiyo Fouad",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/109107244?s=96&v=4",
-      "location": "Cotonou, Bénin",
-      "company": "ALX Company",
-      "twitterUsername": null,
-      "followers": 60,
-      "totalContributions": 149,
-      "privateContributions": 0,
-      "publicContributions": 149
+      "totalContributions": 426,
+      "privateContributions": 258,
+      "publicContributions": 168
     },
     {
       "login": "Zohade",
@@ -654,10 +630,46 @@
       "location": "Cotonou, Bénin",
       "company": null,
       "twitterUsername": null,
-      "followers": 60,
+      "followers": 62,
       "totalContributions": 1,
       "privateContributions": 0,
       "publicContributions": 1
+    },
+    {
+      "login": "okobsamoht",
+      "name": "Thomas BOKO",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/5099481?s=96&u=e370edeb437936676e83ad73303d04c7c5f1453a&v=4",
+      "location": "Cotonou, BENIN",
+      "company": null,
+      "twitterUsername": "okobsamoht",
+      "followers": 61,
+      "totalContributions": 9,
+      "privateContributions": 1,
+      "publicContributions": 8
+    },
+    {
+      "login": "Fabrice000",
+      "name": "D4rkC4rl",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/119886402?s=96&u=e6226efd3535e2098a826fb06c9450000c09e6f6&v=4",
+      "location": "Benin, Abomey-Calavi",
+      "company": null,
+      "twitterUsername": "Dark_Carl007",
+      "followers": 60,
+      "totalContributions": 52,
+      "privateContributions": 0,
+      "publicContributions": 52
+    },
+    {
+      "login": "AdiyoFouad",
+      "name": "ODJOUOYE Adiyo Fouad",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/109107244?s=96&v=4",
+      "location": "Cotonou, Bénin",
+      "company": "ALX Company",
+      "twitterUsername": null,
+      "followers": 59,
+      "totalContributions": 137,
+      "privateContributions": 0,
+      "publicContributions": 137
     },
     {
       "login": "eliotfgn",
@@ -667,21 +679,9 @@
       "company": null,
       "twitterUsername": "elishady_",
       "followers": 59,
-      "totalContributions": 4502,
-      "privateContributions": 4473,
-      "publicContributions": 29
-    },
-    {
-      "login": "Fabrice000",
-      "name": "D4rkC4rl",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/119886402?s=96&u=e6226efd3535e2098a826fb06c9450000c09e6f6&v=4",
-      "location": "Benin, Abomey-Calavi",
-      "company": null,
-      "twitterUsername": "Dark_Carl007",
-      "followers": 59,
-      "totalContributions": 45,
-      "privateContributions": 0,
-      "publicContributions": 45
+      "totalContributions": 4895,
+      "privateContributions": 4860,
+      "publicContributions": 35
     },
     {
       "login": "JeremiahID",
@@ -691,9 +691,9 @@
       "company": "ChemCrystal Consult",
       "twitterUsername": "JeremiahEfee",
       "followers": 59,
-      "totalContributions": 319,
+      "totalContributions": 316,
       "privateContributions": 83,
-      "publicContributions": 236
+      "publicContributions": 233
     },
     {
       "login": "Marcellin752",
@@ -702,9 +702,9 @@
       "location": "Cotonou, Bénin",
       "company": "Epitech Bénin",
       "twitterUsername": null,
-      "followers": 58,
-      "totalContributions": 3249,
-      "privateContributions": 2963,
+      "followers": 56,
+      "totalContributions": 3275,
+      "privateContributions": 2989,
       "publicContributions": 286
     },
     {
@@ -763,8 +763,8 @@
       "company": "@retenvo @PayintoHQ @SchPage",
       "twitterUsername": "victoryosayi",
       "followers": 50,
-      "totalContributions": 2299,
-      "privateContributions": 2284,
+      "totalContributions": 2402,
+      "privateContributions": 2387,
       "publicContributions": 15
     },
     {
@@ -775,8 +775,8 @@
       "company": "NSIA ASSURANCE BENIN",
       "twitterUsername": "lionel_sisso",
       "followers": 49,
-      "totalContributions": 9041,
-      "privateContributions": 7555,
+      "totalContributions": 9103,
+      "privateContributions": 7617,
       "publicContributions": 1486
     },
     {
@@ -787,33 +787,9 @@
       "company": "Iconlabs",
       "twitterUsername": "david15tonon",
       "followers": 49,
-      "totalContributions": 1166,
+      "totalContributions": 1165,
       "privateContributions": 838,
-      "publicContributions": 328
-    },
-    {
-      "login": "Eud15",
-      "name": "Eudoxie ABOUTA",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/88785831?s=96&u=e75bb5f3139a38ae576c23cb0129c72defbb4c79&v=4",
-      "location": "BENIN",
-      "company": "@udacity",
-      "twitterUsername": "abouta_eud40346",
-      "followers": 49,
-      "totalContributions": 47,
-      "privateContributions": 0,
-      "publicContributions": 47
-    },
-    {
-      "login": "tigamadou",
-      "name": "Amadou IBRAHIM",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/9143650?s=96&u=f98a0d14495643a7f59eb99c6c248f9e5ad4aa1a&v=4",
-      "location": "Cotonou",
-      "company": "Freelance Full-stack Developer. Available for hire.",
-      "twitterUsername": "tigamadou",
-      "followers": 49,
-      "totalContributions": 1867,
-      "privateContributions": 440,
-      "publicContributions": 1427
+      "publicContributions": 327
     },
     {
       "login": "issotina",
@@ -822,7 +798,7 @@
       "location": "Benin",
       "company": "Open SI",
       "twitterUsername": "shadai_ali",
-      "followers": 48,
+      "followers": 49,
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
@@ -834,10 +810,22 @@
       "location": "Cotonou, Benin",
       "company": null,
       "twitterUsername": "JudicaelAhyi",
-      "followers": 48,
-      "totalContributions": 4343,
-      "privateContributions": 4181,
+      "followers": 49,
+      "totalContributions": 4848,
+      "privateContributions": 4686,
       "publicContributions": 162
+    },
+    {
+      "login": "Eud15",
+      "name": "Eudoxie ABOUTA",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/88785831?s=96&u=e75bb5f3139a38ae576c23cb0129c72defbb4c79&v=4",
+      "location": "BENIN",
+      "company": "@udacity",
+      "twitterUsername": "abouta_eud40346",
+      "followers": 48,
+      "totalContributions": 47,
+      "privateContributions": 0,
+      "publicContributions": 47
     },
     {
       "login": "Pharmakarios1",
@@ -847,21 +835,33 @@
       "company": null,
       "twitterUsername": "Pharmakarios_1",
       "followers": 48,
-      "totalContributions": 147,
+      "totalContributions": 155,
       "privateContributions": 0,
-      "publicContributions": 147
+      "publicContributions": 155
     },
     {
-      "login": "Promtech1",
-      "name": "Osas Jonathan",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/80334975?s=96&u=e7b1a0c6622d16f0675ce1eb02b0e00a95ee5cc4&v=4",
-      "location": "Benin City, Nigeria",
-      "company": null,
+      "login": "tigamadou",
+      "name": "Amadou IBRAHIM",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/9143650?s=96&u=f98a0d14495643a7f59eb99c6c248f9e5ad4aa1a&v=4",
+      "location": "Cotonou",
+      "company": "Freelance Full-stack Developer. Available for hire.",
+      "twitterUsername": "tigamadou",
+      "followers": 48,
+      "totalContributions": 1863,
+      "privateContributions": 438,
+      "publicContributions": 1425
+    },
+    {
+      "login": "rosasbehoundja",
+      "name": "Rosas Behoundja",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/157871053?s=96&u=4a25eb4ab2486a4f64a39cef84dd69cf0f9c4bf6&v=4",
+      "location": "Cotonou, Bénin",
+      "company": "@uac-rrteam, @ai4innov",
       "twitterUsername": null,
-      "followers": 47,
-      "totalContributions": 195,
-      "privateContributions": 74,
-      "publicContributions": 121
+      "followers": 46,
+      "totalContributions": 701,
+      "privateContributions": 13,
+      "publicContributions": 688
     },
     {
       "login": "zenofTech",
@@ -883,9 +883,21 @@
       "company": "@HyperText22",
       "twitterUsername": "BlakvGhost",
       "followers": 45,
-      "totalContributions": 3552,
-      "privateContributions": 3378,
+      "totalContributions": 3550,
+      "privateContributions": 3376,
       "publicContributions": 174
+    },
+    {
+      "login": "Promtech1",
+      "name": "Osas Jonathan",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/80334975?s=96&u=e7b1a0c6622d16f0675ce1eb02b0e00a95ee5cc4&v=4",
+      "location": "Benin City, Nigeria",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 45,
+      "totalContributions": 197,
+      "privateContributions": 74,
+      "publicContributions": 123
     },
     {
       "login": "venkatramanrenganathan",
@@ -895,21 +907,9 @@
       "company": "IIT Hyderabad",
       "twitterUsername": "ProfessorVenki",
       "followers": 45,
-      "totalContributions": 36,
+      "totalContributions": 37,
       "privateContributions": 0,
-      "publicContributions": 36
-    },
-    {
-      "login": "AnalyticAce",
-      "name": "DOSSEH Shalom",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/114688102?s=96&u=8d142ae37dbfa590f2bfc70b08ede5f9b1c2a945&v=4",
-      "location": "Cotonou, Bénin",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 44,
-      "totalContributions": 658,
-      "privateContributions": 566,
-      "publicContributions": 92
+      "publicContributions": 37
     },
     {
       "login": "austinogiza",
@@ -919,21 +919,9 @@
       "company": null,
       "twitterUsername": "austinogiza",
       "followers": 44,
-      "totalContributions": 321,
-      "privateContributions": 302,
+      "totalContributions": 301,
+      "privateContributions": 282,
       "publicContributions": 19
-    },
-    {
-      "login": "rosasbehoundja",
-      "name": "Rosas Behoundja",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/157871053?s=96&u=4a25eb4ab2486a4f64a39cef84dd69cf0f9c4bf6&v=4",
-      "location": "Cotonou, Bénin",
-      "company": "@uac-rrteam, @ai4innov",
-      "twitterUsername": null,
-      "followers": 44,
-      "totalContributions": 711,
-      "privateContributions": 12,
-      "publicContributions": 699
     },
     {
       "login": "99ch",
@@ -942,10 +930,10 @@
       "location": "Cotonou",
       "company": "Madi Studio",
       "twitterUsername": null,
-      "followers": 42,
-      "totalContributions": 1980,
-      "privateContributions": 487,
-      "publicContributions": 1493
+      "followers": 43,
+      "totalContributions": 2010,
+      "privateContributions": 477,
+      "publicContributions": 1533
     },
     {
       "login": "abrahamkoloboe27",
@@ -954,10 +942,22 @@
       "location": "Benin",
       "company": null,
       "twitterUsername": null,
-      "followers": 42,
-      "totalContributions": 378,
+      "followers": 43,
+      "totalContributions": 367,
       "privateContributions": 35,
-      "publicContributions": 343
+      "publicContributions": 332
+    },
+    {
+      "login": "AnalyticAce",
+      "name": "DOSSEH Shalom",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/114688102?s=96&u=8d142ae37dbfa590f2bfc70b08ede5f9b1c2a945&v=4",
+      "location": "Cotonou, Bénin",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 43,
+      "totalContributions": 681,
+      "privateContributions": 579,
+      "publicContributions": 102
     },
     {
       "login": "charbossly",
@@ -967,8 +967,8 @@
       "company": null,
       "twitterUsername": "assogba_charbel",
       "followers": 42,
-      "totalContributions": 589,
-      "privateContributions": 572,
+      "totalContributions": 607,
+      "privateContributions": 590,
       "publicContributions": 17
     },
     {
@@ -979,9 +979,9 @@
       "company": null,
       "twitterUsername": "chrisroid",
       "followers": 42,
-      "totalContributions": 44,
+      "totalContributions": 45,
       "privateContributions": 0,
-      "publicContributions": 44
+      "publicContributions": 45
     },
     {
       "login": "eflexcode",
@@ -991,9 +991,9 @@
       "company": "None",
       "twitterUsername": null,
       "followers": 40,
-      "totalContributions": 200,
+      "totalContributions": 196,
       "privateContributions": 25,
-      "publicContributions": 175
+      "publicContributions": 171
     },
     {
       "login": "sethgnavo",
@@ -1003,9 +1003,21 @@
       "company": "@Chariow @ateliat",
       "twitterUsername": "SethGnavo",
       "followers": 40,
-      "totalContributions": 452,
-      "privateContributions": 452,
+      "totalContributions": 489,
+      "privateContributions": 489,
       "publicContributions": 0
+    },
+    {
+      "login": "Charlot-DEDJINOU",
+      "name": "Charlot DEDJINOU",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/110141632?s=96&u=ea0309fb95a97ff942bcf60923dcb4a147d45d9e&v=4",
+      "location": "Abomey-Calavi, Bénin",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 39,
+      "totalContributions": 1506,
+      "privateContributions": 1364,
+      "publicContributions": 142
     },
     {
       "login": "SylvestreZodyorida",
@@ -1014,7 +1026,7 @@
       "location": "Cotonou Benin",
       "company": "Devdyy",
       "twitterUsername": null,
-      "followers": 40,
+      "followers": 39,
       "totalContributions": 2,
       "privateContributions": 0,
       "publicContributions": 2
@@ -1026,46 +1038,10 @@
       "location": "Akassato, Abomey-Calavi Bénin",
       "company": "Bookshomes",
       "twitterUsername": null,
-      "followers": 39,
-      "totalContributions": 49,
+      "followers": 38,
+      "totalContributions": 48,
       "privateContributions": 0,
-      "publicContributions": 49
-    },
-    {
-      "login": "Charlot-DEDJINOU",
-      "name": "Charlot DEDJINOU",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/110141632?s=96&u=ea0309fb95a97ff942bcf60923dcb4a147d45d9e&v=4",
-      "location": "Abomey-Calavi, Bénin",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 39,
-      "totalContributions": 1505,
-      "privateContributions": 1363,
-      "publicContributions": 142
-    },
-    {
-      "login": "Ezygreat",
-      "name": "Ezekiel Essang",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/86545646?s=96&v=4",
-      "location": "Benin City",
-      "company": null,
-      "twitterUsername": "ezy_great",
-      "followers": 37,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
-      "login": "peteCoder",
-      "name": "Peter Esezobor",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/70745960?s=96&u=166cf0f5e71fa9383c97bbe390b1b7ed2d32f8ce&v=4",
-      "location": "Benin City, Nigeria.",
-      "company": "KoolTech concept",
-      "twitterUsername": "petercodercoder",
-      "followers": 37,
-      "totalContributions": 4,
-      "privateContributions": 0,
-      "publicContributions": 4
+      "publicContributions": 48
     },
     {
       "login": "Uyitech",
@@ -1074,10 +1050,34 @@
       "location": "Benin city, Nigeria",
       "company": "@Julitech-Solutions",
       "twitterUsername": null,
-      "followers": 37,
+      "followers": 38,
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
+    },
+    {
+      "login": "yamdev07",
+      "name": "Yoann yamd",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/155230968?s=96&u=8e6b7fc467f31c82027976f0735141e6cddd8c65&v=4",
+      "location": "Cotonou, Bénin",
+      "company": null,
+      "twitterUsername": "yoannyamd",
+      "followers": 38,
+      "totalContributions": 3079,
+      "privateContributions": 1468,
+      "publicContributions": 1611
+    },
+    {
+      "login": "lucidforge-dev",
+      "name": "LucidForge Africa's",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/239892604?s=96&u=69d4c3814774bb2f9474c272b2389d6d496497d5&v=4",
+      "location": "Cotonou/Bénin",
+      "company": "LucidForge Africa's",
+      "twitterUsername": null,
+      "followers": 37,
+      "totalContributions": 179,
+      "privateContributions": 0,
+      "publicContributions": 179
     },
     {
       "login": "abiotov",
@@ -1087,21 +1087,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 36,
-      "totalContributions": 2699,
-      "privateContributions": 2601,
+      "totalContributions": 2781,
+      "privateContributions": 2683,
       "publicContributions": 98
     },
     {
-      "login": "yamdev07",
-      "name": "Yoann yamd",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/155230968?s=96&u=d7f4da2d136aa27b93c7e56b2e3ad14159933020&v=4",
-      "location": "Cotonou, Bénin",
+      "login": "Ezygreat",
+      "name": "Ezekiel Essang",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/86545646?s=96&v=4",
+      "location": "Benin City",
       "company": null,
-      "twitterUsername": "yoannyamd",
+      "twitterUsername": "ezy_great",
       "followers": 36,
-      "totalContributions": 2998,
-      "privateContributions": 1424,
-      "publicContributions": 1574
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
     },
     {
       "login": "AInelo",
@@ -1111,21 +1111,21 @@
       "company": "Software Engineer",
       "twitterUsername": null,
       "followers": 35,
-      "totalContributions": 1218,
-      "privateContributions": 1189,
-      "publicContributions": 29
+      "totalContributions": 1187,
+      "privateContributions": 1159,
+      "publicContributions": 28
     },
     {
-      "login": "Georges987",
-      "name": "Digui Georges AYENI",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/75196671?s=96&u=fc066b57c1b5f40e9e190c950e0ab7b99e625153&v=4",
-      "location": "Cotonou Bénin",
-      "company": "RsyncLabs",
-      "twitterUsername": null,
+      "login": "peteCoder",
+      "name": "Peter Esezobor",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/70745960?s=96&u=166cf0f5e71fa9383c97bbe390b1b7ed2d32f8ce&v=4",
+      "location": "Benin City, Nigeria.",
+      "company": "KoolTech concept",
+      "twitterUsername": "petercodercoder",
       "followers": 35,
-      "totalContributions": 2784,
-      "privateContributions": 2584,
-      "publicContributions": 200
+      "totalContributions": 4,
+      "privateContributions": 0,
+      "publicContributions": 4
     },
     {
       "login": "v1p3r75",
@@ -1140,18 +1140,6 @@
       "publicContributions": 9
     },
     {
-      "login": "7Bhil",
-      "name": "Bhilal. Chitou",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/187159523?s=96&u=8d74ffcfa06a784a423ccaef4c2880fbe99114e0&v=4",
-      "location": "Porto-Novo, Bénin",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 34,
-      "totalContributions": 2402,
-      "privateContributions": 731,
-      "publicContributions": 1671
-    },
-    {
       "login": "adeola003",
       "name": "Abdel-Khafid kolawole Fifa SALAOU",
       "avatarUrl": "https://avatars.githubusercontent.com/u/119133987?s=96&u=6e327173214288e6efe70e621a3f89b7be210060&v=4",
@@ -1164,18 +1152,6 @@
       "publicContributions": 0
     },
     {
-      "login": "Collins-Webdev",
-      "name": "HAYA Collins",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/98746429?s=96&u=af96a1cc3292c790218fca6b26379aad2fe2ec12&v=4",
-      "location": "Cotonou, Bénin",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 34,
-      "totalContributions": 233,
-      "privateContributions": 106,
-      "publicContributions": 127
-    },
-    {
       "login": "D3R50N",
       "name": "MONSIEUR DEV 💻",
       "avatarUrl": "https://avatars.githubusercontent.com/u/67974781?s=96&u=cf17dc74a7e3e5094262481f59cdec5277691c99&v=4",
@@ -1183,9 +1159,9 @@
       "company": "Codev",
       "twitterUsername": "_maxdev",
       "followers": 34,
-      "totalContributions": 1096,
-      "privateContributions": 736,
-      "publicContributions": 360
+      "totalContributions": 1105,
+      "privateContributions": 734,
+      "publicContributions": 371
     },
     {
       "login": "ezechuka",
@@ -1200,6 +1176,30 @@
       "publicContributions": 0
     },
     {
+      "login": "Georges987",
+      "name": "Digui Georges AYENI",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/75196671?s=96&u=fc066b57c1b5f40e9e190c950e0ab7b99e625153&v=4",
+      "location": "Cotonou Bénin",
+      "company": "RsyncLabs",
+      "twitterUsername": null,
+      "followers": 34,
+      "totalContributions": 2958,
+      "privateContributions": 2760,
+      "publicContributions": 198
+    },
+    {
+      "login": "Collins-Webdev",
+      "name": "HAYA Collins",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/98746429?s=96&u=af96a1cc3292c790218fca6b26379aad2fe2ec12&v=4",
+      "location": "Cotonou, Bénin",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 33,
+      "totalContributions": 233,
+      "privateContributions": 106,
+      "publicContributions": 127
+    },
+    {
       "login": "Elozzy",
       "name": "Eloghosa Osagie",
       "avatarUrl": "https://avatars.githubusercontent.com/u/33532766?s=96&u=d5e02de4a498a1cc00851174f9ce35c5cabe5e0a&v=4",
@@ -1207,8 +1207,8 @@
       "company": null,
       "twitterUsername": "_elozzy",
       "followers": 33,
-      "totalContributions": 1819,
-      "privateContributions": 1787,
+      "totalContributions": 1889,
+      "privateContributions": 1857,
       "publicContributions": 32
     },
     {
@@ -1219,21 +1219,21 @@
       "company": null,
       "twitterUsername": "HRHounfodji",
       "followers": 33,
-      "totalContributions": 198,
-      "privateContributions": 141,
-      "publicContributions": 57
+      "totalContributions": 212,
+      "privateContributions": 161,
+      "publicContributions": 51
     },
     {
-      "login": "lucidforge-dev",
-      "name": "LucidForge Africa's",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/239892604?s=96&u=69d4c3814774bb2f9474c272b2389d6d496497d5&v=4",
-      "location": "Cotonou/Bénin",
-      "company": "LucidForge Africa's",
-      "twitterUsername": null,
+      "login": "tcisse",
+      "name": "AMIDOU Cissé",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/97899569?s=96&u=0a1d8148a06836f8c364de4694d2eca471b96111&v=4",
+      "location": "Cotonou Benin",
+      "company": "Axa-Zara",
+      "twitterUsername": "TairouT",
       "followers": 33,
-      "totalContributions": 159,
-      "privateContributions": 0,
-      "publicContributions": 159
+      "totalContributions": 5852,
+      "privateContributions": 5676,
+      "publicContributions": 176
     },
     {
       "login": "tonyedgal",
@@ -1243,45 +1243,9 @@
       "company": "@RigrAi",
       "twitterUsername": "TonyEdgal",
       "followers": 33,
-      "totalContributions": 1175,
+      "totalContributions": 1221,
       "privateContributions": 395,
-      "publicContributions": 780
-    },
-    {
-      "login": "Khaliq12345",
-      "name": "Khaliq Salawou",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/74500514?s=96&u=29a0a7958df0fc087f24a5e232e7da4afd03d0c8&v=4",
-      "location": "Cotonou",
-      "company": "https://www.upwork.com/freelancers/khaliq",
-      "twitterUsername": "KhaliqSalawou",
-      "followers": 32,
-      "totalContributions": 1547,
-      "privateContributions": 840,
-      "publicContributions": 707
-    },
-    {
-      "login": "tcisse",
-      "name": "AMIDOU Cissé",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/97899569?s=96&u=0a1d8148a06836f8c364de4694d2eca471b96111&v=4",
-      "location": "Cotonou Benin",
-      "company": "Axa-Zara",
-      "twitterUsername": "TairouT",
-      "followers": 32,
-      "totalContributions": 5381,
-      "privateContributions": 5205,
-      "publicContributions": 176
-    },
-    {
-      "login": "xxanael",
-      "name": "nxxl",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/243017154?s=96&u=4f143d26fec18ec33f1fcabce34ad5fdc1666b39&v=4",
-      "location": "Porto-Novo",
-      "company": "HECM",
-      "twitterUsername": null,
-      "followers": 32,
-      "totalContributions": 132,
-      "privateContributions": 0,
-      "publicContributions": 132
+      "publicContributions": 826
     },
     {
       "login": "Arnold-git",
@@ -1290,22 +1254,22 @@
       "location": "Benin city, Nigeria",
       "company": "https://interswitchgroup.com/",
       "twitterUsername": "i_amarnold",
-      "followers": 31,
+      "followers": 32,
       "totalContributions": 63,
       "privateContributions": 62,
       "publicContributions": 1
     },
     {
-      "login": "Delkatonne",
-      "name": "Delkatonne",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/198366227?s=96&u=7e5dffda7e9b0e3f347b884b504749ed0a4c5535&v=4",
-      "location": "Bénin, Porto-Novo",
-      "company": null,
+      "login": "xxanael",
+      "name": "nxxl",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/243017154?s=96&u=702d20e0042d6552edae0e6e57e6f17ce7d56829&v=4",
+      "location": "Porto-Novo",
+      "company": "HECM",
       "twitterUsername": null,
-      "followers": 31,
-      "totalContributions": 175,
+      "followers": 32,
+      "totalContributions": 147,
       "privateContributions": 0,
-      "publicContributions": 175
+      "publicContributions": 147
     },
     {
       "login": "ambroisehdn",
@@ -1314,10 +1278,22 @@
       "location": "Cotonou-Bénin",
       "company": "@Yieldigit",
       "twitterUsername": "ambroisehdn",
-      "followers": 30,
-      "totalContributions": 10,
+      "followers": 31,
+      "totalContributions": 9,
       "privateContributions": 1,
-      "publicContributions": 9
+      "publicContributions": 8
+    },
+    {
+      "login": "7Bhil",
+      "name": "Bhilal. Chitou",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/187159523?s=96&u=8d74ffcfa06a784a423ccaef4c2880fbe99114e0&v=4",
+      "location": "Porto-Novo, Bénin",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 30,
+      "totalContributions": 2517,
+      "privateContributions": 773,
+      "publicContributions": 1744
     },
     {
       "login": "Collinsmore",
@@ -1339,21 +1315,9 @@
       "company": "@cyclersstudio",
       "twitterUsername": "jayumaks",
       "followers": 30,
-      "totalContributions": 74,
-      "privateContributions": 10,
-      "publicContributions": 64
-    },
-    {
-      "login": "Sandrine123",
-      "name": "Sandrine Aholou",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/15789037?s=96&u=38c898253b6bfc7465d599c3b535b91837ad4566&v=4",
-      "location": "Benin",
-      "company": "barrister",
-      "twitterUsername": null,
-      "followers": 30,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
+      "totalContributions": 81,
+      "privateContributions": 30,
+      "publicContributions": 51
     },
     {
       "login": "Shek863",
@@ -1387,8 +1351,8 @@
       "company": null,
       "twitterUsername": "zinsouoliviers",
       "followers": 29,
-      "totalContributions": 5257,
-      "privateContributions": 5183,
+      "totalContributions": 5785,
+      "privateContributions": 5711,
       "publicContributions": 74
     },
     {
@@ -1399,8 +1363,8 @@
       "company": "@EpitechPromo2027",
       "twitterUsername": "OswaldFaust2",
       "followers": 29,
-      "totalContributions": 1507,
-      "privateContributions": 1249,
+      "totalContributions": 1498,
+      "privateContributions": 1240,
       "publicContributions": 258
     },
     {
@@ -1411,9 +1375,9 @@
       "company": null,
       "twitterUsername": "patzidev",
       "followers": 29,
-      "totalContributions": 1319,
-      "privateContributions": 1196,
-      "publicContributions": 123
+      "totalContributions": 1378,
+      "privateContributions": 1256,
+      "publicContributions": 122
     },
     {
       "login": "sancelisso",
@@ -1428,16 +1392,16 @@
       "publicContributions": 2
     },
     {
-      "login": "anadijoshua",
-      "name": "Anadi Joshua",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/80927501?s=96&v=4",
-      "location": "Benin, Edo State",
-      "company": null,
+      "login": "Sandrine123",
+      "name": "Sandrine Aholou",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/15789037?s=96&u=38c898253b6bfc7465d599c3b535b91837ad4566&v=4",
+      "location": "Benin",
+      "company": "barrister",
       "twitterUsername": null,
-      "followers": 28,
-      "totalContributions": 2,
+      "followers": 29,
+      "totalContributions": 0,
       "privateContributions": 0,
-      "publicContributions": 2
+      "publicContributions": 0
     },
     {
       "login": "eldomagan",
@@ -1447,8 +1411,8 @@
       "company": null,
       "twitterUsername": "EldoMagan",
       "followers": 28,
-      "totalContributions": 2251,
-      "privateContributions": 1243,
+      "totalContributions": 2563,
+      "privateContributions": 1555,
       "publicContributions": 1008
     },
     {
@@ -1471,9 +1435,21 @@
       "company": "ASIN",
       "twitterUsername": "ChrislightL",
       "followers": 28,
-      "totalContributions": 1476,
-      "privateContributions": 1433,
-      "publicContributions": 43
+      "totalContributions": 1469,
+      "privateContributions": 1437,
+      "publicContributions": 32
+    },
+    {
+      "login": "anadijoshua",
+      "name": "Anadi Joshua",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/80927501?s=96&v=4",
+      "location": "Benin, Edo State",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 27,
+      "totalContributions": 2,
+      "privateContributions": 0,
+      "publicContributions": 2
     },
     {
       "login": "BOCOVO",
@@ -1483,21 +1459,21 @@
       "company": "@BCV-TECH",
       "twitterUsername": "juste_bocovo",
       "followers": 27,
-      "totalContributions": 4507,
-      "privateContributions": 4484,
-      "publicContributions": 23
+      "totalContributions": 4532,
+      "privateContributions": 4513,
+      "publicContributions": 19
     },
     {
-      "login": "duaren",
-      "name": "Renaud AHOUANSOU",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/46758044?s=96&v=4",
-      "location": "Cotonou, Benin",
-      "company": "@wetillix @10-20TECHNOLOGIES-SARL",
-      "twitterUsername": "renaudduaren",
+      "login": "Delkatonne",
+      "name": "Delkatonne",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/198366227?s=96&u=7e5dffda7e9b0e3f347b884b504749ed0a4c5535&v=4",
+      "location": "Bénin, Porto-Novo",
+      "company": null,
+      "twitterUsername": null,
       "followers": 27,
-      "totalContributions": 0,
+      "totalContributions": 181,
       "privateContributions": 0,
-      "publicContributions": 0
+      "publicContributions": 181
     },
     {
       "login": "martinjs-dev",
@@ -1507,8 +1483,8 @@
       "company": "Néo Médias",
       "twitterUsername": null,
       "followers": 27,
-      "totalContributions": 4076,
-      "privateContributions": 4064,
+      "totalContributions": 4269,
+      "privateContributions": 4257,
       "publicContributions": 12
     },
     {
@@ -1531,8 +1507,8 @@
       "company": "@ReactMornach @Cellular-projects  @AweleJournal @Olive-Lab-Projects",
       "twitterUsername": "chithedev",
       "followers": 27,
-      "totalContributions": 761,
-      "privateContributions": 674,
+      "totalContributions": 764,
+      "privateContributions": 677,
       "publicContributions": 87
     },
     {
@@ -1543,9 +1519,9 @@
       "company": null,
       "twitterUsername": "JonathanSuru",
       "followers": 26,
-      "totalContributions": 183,
+      "totalContributions": 185,
       "privateContributions": 3,
-      "publicContributions": 180
+      "publicContributions": 182
     },
     {
       "login": "chyychyy",
@@ -1554,6 +1530,18 @@
       "location": "Benin",
       "company": "Physiotherapist @ fortune physio clinic",
       "twitterUsername": "Chyyooma",
+      "followers": 26,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
+      "login": "duaren",
+      "name": "Renaud AHOUANSOU",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/46758044?s=96&v=4",
+      "location": "Cotonou, Benin",
+      "company": "@wetillix @10-20TECHNOLOGIES-SARL",
+      "twitterUsername": "renaudduaren",
       "followers": 26,
       "totalContributions": 0,
       "privateContributions": 0,
@@ -1572,16 +1560,40 @@
       "publicContributions": 23
     },
     {
+      "login": "Raneult0708",
+      "name": "Laurent VOGNITO",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/193913343?s=96&u=df309011c9f3cfdbe926c4f9c99bb37af090bfb0&v=4",
+      "location": "Abomey-Calavi",
+      "company": "Alibora",
+      "twitterUsername": null,
+      "followers": 26,
+      "totalContributions": 219,
+      "privateContributions": 141,
+      "publicContributions": 78
+    },
+    {
+      "login": "Khaliq12345",
+      "name": "Khaliq Salawou",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/74500514?s=96&u=29a0a7958df0fc087f24a5e232e7da4afd03d0c8&v=4",
+      "location": "Cotonou",
+      "company": "https://www.upwork.com/freelancers/khaliq",
+      "twitterUsername": "KhaliqSalawou",
+      "followers": 25,
+      "totalContributions": 1480,
+      "privateContributions": 838,
+      "publicContributions": 642
+    },
+    {
       "login": "callUsti",
       "name": "USTI",
       "avatarUrl": "https://avatars.githubusercontent.com/u/116230309?s=96&u=1696c2472a38c56b58d3349d61432e7b2a44ed99&v=4",
       "location": "benin city, Ngeria",
       "company": null,
       "twitterUsername": "callUsti",
-      "followers": 25,
-      "totalContributions": 1644,
+      "followers": 24,
+      "totalContributions": 2049,
       "privateContributions": 780,
-      "publicContributions": 864
+      "publicContributions": 1269
     },
     {
       "login": "clicalmani",
@@ -1590,58 +1602,10 @@
       "location": "Cotonou, Bénin",
       "company": null,
       "twitterUsername": null,
-      "followers": 25,
-      "totalContributions": 361,
-      "privateContributions": 86,
-      "publicContributions": 275
-    },
-    {
-      "login": "fabricethilaw",
-      "name": "Fabrice Thilaw",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/13453007?s=96&u=4769987d0f76904f32c893a0f275b4e114d82637&v=4",
-      "location": "Benin",
-      "company": null,
-      "twitterUsername": "thilawfab",
-      "followers": 25,
-      "totalContributions": 3,
-      "privateContributions": 2,
-      "publicContributions": 1
-    },
-    {
-      "login": "kentinHogbonouto",
-      "name": "Hogbonouto Zinsou Kentin",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/66114703?s=96&u=084a0d40feebaadf48c83bb98454b9fa902cba54&v=4",
-      "location": "Benin",
-      "company": "Groupe Pierreval",
-      "twitterUsername": "KentinZinsou",
-      "followers": 25,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
-      "login": "Raneult0708",
-      "name": "Laurent VOGNITO",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/193913343?s=96&u=df309011c9f3cfdbe926c4f9c99bb37af090bfb0&v=4",
-      "location": "Abomey-Calavi",
-      "company": "Alibora",
-      "twitterUsername": null,
-      "followers": 25,
-      "totalContributions": 231,
-      "privateContributions": 154,
-      "publicContributions": 77
-    },
-    {
-      "login": "Ahmadxrm",
-      "name": "Ahmad Sulaiman",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/174811254?s=96&u=4bc2eb69f792bfe248cf736bfa988d8d6658a43c&v=4",
-      "location": "11, Iwenoga Street, Benin City, Edo State, Nigeria.",
-      "company": null,
-      "twitterUsername": null,
       "followers": 24,
-      "totalContributions": 18,
-      "privateContributions": 0,
-      "publicContributions": 18
+      "totalContributions": 340,
+      "privateContributions": 65,
+      "publicContributions": 275
     },
     {
       "login": "Divinity-dev",
@@ -1651,21 +1615,21 @@
       "company": "Self employed",
       "twitterUsername": null,
       "followers": 24,
-      "totalContributions": 1506,
-      "privateContributions": 114,
-      "publicContributions": 1392
+      "totalContributions": 1518,
+      "privateContributions": 97,
+      "publicContributions": 1421
     },
     {
-      "login": "doyinar",
-      "name": "Doyin Arouna",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/135316329?s=96&v=4",
-      "location": "Cotonou, Benin",
+      "login": "fabricethilaw",
+      "name": "Fabrice Thilaw",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/13453007?s=96&u=4769987d0f76904f32c893a0f275b4e114d82637&v=4",
+      "location": "Benin",
       "company": null,
-      "twitterUsername": null,
+      "twitterUsername": "thilawfab",
       "followers": 24,
-      "totalContributions": 406,
-      "privateContributions": 363,
-      "publicContributions": 43
+      "totalContributions": 3,
+      "privateContributions": 2,
+      "publicContributions": 1
     },
     {
       "login": "Florent242",
@@ -1676,8 +1640,20 @@
       "twitterUsername": null,
       "followers": 24,
       "totalContributions": 3053,
-      "privateContributions": 2723,
-      "publicContributions": 330
+      "privateContributions": 2720,
+      "publicContributions": 333
+    },
+    {
+      "login": "kentinHogbonouto",
+      "name": "Hogbonouto Zinsou Kentin",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/66114703?s=96&u=084a0d40feebaadf48c83bb98454b9fa902cba54&v=4",
+      "location": "Benin",
+      "company": "Groupe Pierreval",
+      "twitterUsername": "KentinZinsou",
+      "followers": 24,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
     },
     {
       "login": "kjcatherine",
@@ -1692,6 +1668,30 @@
       "publicContributions": 3
     },
     {
+      "login": "Alwil17",
+      "name": "Jean-Gaël",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/61506484?s=96&u=dca00e18506e17a60829e52333b12275df95f9ac&v=4",
+      "location": "uk mx ksa drc cog togo cuba peru pk mali oman usa rsa rok uae mk cod macau laos iraq qatar gabon kosovo haiti benin syria chile niger yemen ghana nepal sudan kenya japan china india egypt italy spain france russia ukraine germany norway sweden finland",
+      "company": "@Grey-Workers-Togo",
+      "twitterUsername": "fireskull_tg",
+      "followers": 23,
+      "totalContributions": 4536,
+      "privateContributions": 3825,
+      "publicContributions": 711
+    },
+    {
+      "login": "doyinar",
+      "name": "Doyin Arouna",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/135316329?s=96&v=4",
+      "location": "Cotonou, Benin",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 23,
+      "totalContributions": 436,
+      "privateContributions": 393,
+      "publicContributions": 43
+    },
+    {
       "login": "FreudArthur",
       "name": "Freud BOKOSSA",
       "avatarUrl": "https://avatars.githubusercontent.com/u/190577110?s=96&u=bc23f5e150d6f75d6dd3316f81e36d002cd6ef61&v=4",
@@ -1699,9 +1699,9 @@
       "company": "IFRI",
       "twitterUsername": null,
       "followers": 23,
-      "totalContributions": 407,
+      "totalContributions": 415,
       "privateContributions": 233,
-      "publicContributions": 174
+      "publicContributions": 182
     },
     {
       "login": "mauriac",
@@ -1723,9 +1723,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 23,
-      "totalContributions": 167,
+      "totalContributions": 166,
       "privateContributions": 0,
-      "publicContributions": 167
+      "publicContributions": 166
     },
     {
       "login": "tawaliou",
@@ -1740,28 +1740,16 @@
       "publicContributions": 63
     },
     {
-      "login": "Alwil17",
-      "name": "Jean-Gaël",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/61506484?s=96&u=dca00e18506e17a60829e52333b12275df95f9ac&v=4",
-      "location": "uk mx ksa drc cog togo cuba peru pk mali oman usa rsa rok uae mk cod macau laos iraq qatar gabon kosovo haiti benin syria chile niger yemen ghana nepal sudan kenya japan china india egypt italy spain france russia ukraine germany norway sweden finland",
-      "company": "@Grey-Workers-Togo",
-      "twitterUsername": "fireskull_tg",
-      "followers": 22,
-      "totalContributions": 3363,
-      "privateContributions": 2675,
-      "publicContributions": 688
-    },
-    {
-      "login": "kamhix",
-      "name": "Hakim Ouake",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/8557426?s=96&u=db2d881070c282d2392206e924e251121445668f&v=4",
-      "location": "Cotonou, Benin",
+      "login": "Ahmadxrm",
+      "name": "Ahmad Sulaiman",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/174811254?s=96&u=4bc2eb69f792bfe248cf736bfa988d8d6658a43c&v=4",
+      "location": "11, Iwenoga Street, Benin City, Edo State, Nigeria.",
       "company": null,
-      "twitterUsername": "hakimouakedev",
+      "twitterUsername": null,
       "followers": 22,
-      "totalContributions": 2210,
-      "privateContributions": 2210,
-      "publicContributions": 0
+      "totalContributions": 18,
+      "privateContributions": 0,
+      "publicContributions": 18
     },
     {
       "login": "CodeBreaker02",
@@ -1771,9 +1759,21 @@
       "company": "Assu",
       "twitterUsername": null,
       "followers": 21,
-      "totalContributions": 688,
-      "privateContributions": 683,
+      "totalContributions": 851,
+      "privateContributions": 846,
       "publicContributions": 5
+    },
+    {
+      "login": "kamhix",
+      "name": "Hakim Ouake",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/8557426?s=96&u=db2d881070c282d2392206e924e251121445668f&v=4",
+      "location": "Cotonou, Benin",
+      "company": null,
+      "twitterUsername": "hakimouakedev",
+      "followers": 21,
+      "totalContributions": 2175,
+      "privateContributions": 2175,
+      "publicContributions": 0
     },
     {
       "login": "OGBAMI-PRECIOUS",
@@ -1795,21 +1795,9 @@
       "company": null,
       "twitterUsername": "chaldrakus",
       "followers": 20,
-      "totalContributions": 2446,
-      "privateContributions": 2381,
+      "totalContributions": 2417,
+      "privateContributions": 2352,
       "publicContributions": 65
-    },
-    {
-      "login": "Dxryan01",
-      "name": "Dxryan",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/290366903?s=96&u=b734f18f54f4eb437eaccaff7e21210b0c984ecd&v=4",
-      "location": "Abomey-Calavi, Benin",
-      "company": "IFRI",
-      "twitterUsername": null,
-      "followers": 20,
-      "totalContributions": 422,
-      "privateContributions": 0,
-      "publicContributions": 422
     },
     {
       "login": "faridev18",
@@ -1819,8 +1807,8 @@
       "company": "Faridev",
       "twitterUsername": "farihane_z",
       "followers": 20,
-      "totalContributions": 2060,
-      "privateContributions": 1775,
+      "totalContributions": 1984,
+      "privateContributions": 1699,
       "publicContributions": 285
     },
     {
@@ -1836,6 +1824,18 @@
       "publicContributions": 16
     },
     {
+      "login": "justekc24",
+      "name": "Juste Kocou",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/175146592?s=96&u=c3b96360ba999b9b2be8df7d0817de233d0322ec&v=4",
+      "location": "Cotonou, Bénin",
+      "company": "Institut Nationale des Science Technoligies et Industrielle",
+      "twitterUsername": null,
+      "followers": 20,
+      "totalContributions": 126,
+      "privateContributions": 19,
+      "publicContributions": 107
+    },
+    {
       "login": "monlibo",
       "name": "Libert Assogba",
       "avatarUrl": "https://avatars.githubusercontent.com/u/93740228?s=96&u=b0adaec5fb27c35cd1cdc3f906f8dd76feacfbbd&v=4",
@@ -1843,8 +1843,8 @@
       "company": null,
       "twitterUsername": "libertassogba",
       "followers": 20,
-      "totalContributions": 379,
-      "privateContributions": 355,
+      "totalContributions": 377,
+      "privateContributions": 353,
       "publicContributions": 24
     },
     {
@@ -1855,8 +1855,8 @@
       "company": "ronaldodev",
       "twitterUsername": "awademeRonaldo3",
       "followers": 20,
-      "totalContributions": 8462,
-      "privateContributions": 4886,
+      "totalContributions": 8497,
+      "privateContributions": 4921,
       "publicContributions": 3576
     },
     {
@@ -1867,8 +1867,8 @@
       "company": "Software Engineer",
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 160,
-      "privateContributions": 158,
+      "totalContributions": 161,
+      "privateContributions": 159,
       "publicContributions": 2
     },
     {
@@ -1879,9 +1879,33 @@
       "company": null,
       "twitterUsername": "mehounme",
       "followers": 19,
-      "totalContributions": 258,
-      "privateContributions": 70,
-      "publicContributions": 188
+      "totalContributions": 375,
+      "privateContributions": 60,
+      "publicContributions": 315
+    },
+    {
+      "login": "arielcarmen",
+      "name": "Ariel AHOGNISSE",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/70767616?s=96&u=29f4c029a66ff87d2472b650cb20c0fe9e8d7d58&v=4",
+      "location": "Benin",
+      "company": null,
+      "twitterUsername": "arielcarmen0",
+      "followers": 19,
+      "totalContributions": 423,
+      "privateContributions": 364,
+      "publicContributions": 59
+    },
+    {
+      "login": "Arix-ALIMAGNIDOKPO",
+      "name": "ALIMAGNIDOKPO Arix",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/127417709?s=96&u=dc04927cee06e7596d1e16fe369711b92f4592ac&v=4",
+      "location": "Benin",
+      "company": "Institut de Formation et de Recherche en Informatique (IFRI)",
+      "twitterUsername": null,
+      "followers": 19,
+      "totalContributions": 631,
+      "privateContributions": 610,
+      "publicContributions": 21
     },
     {
       "login": "comwebe",
@@ -1915,9 +1939,9 @@
       "company": null,
       "twitterUsername": "osasenehizy",
       "followers": 19,
-      "totalContributions": 30,
+      "totalContributions": 51,
       "privateContributions": 0,
-      "publicContributions": 30
+      "publicContributions": 51
     },
     {
       "login": "famexfambo",
@@ -1930,30 +1954,6 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
-    },
-    {
-      "login": "GDESNOS",
-      "name": "GBADENON Desnos",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/101188946?s=96&u=3470e028e068c1cf54d1fe3abd02c698ab327b61&v=4",
-      "location": "Abomey-calavi, Benin",
-      "company": "FADESoft",
-      "twitterUsername": null,
-      "followers": 19,
-      "totalContributions": 144,
-      "privateContributions": 126,
-      "publicContributions": 18
-    },
-    {
-      "login": "justekc24",
-      "name": "Juste Kocou",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/175146592?s=96&u=c3b96360ba999b9b2be8df7d0817de233d0322ec&v=4",
-      "location": "Cotonou, Bénin",
-      "company": "Institut Nationale des Science Technoligies et Industrielle",
-      "twitterUsername": null,
-      "followers": 19,
-      "totalContributions": 128,
-      "privateContributions": 19,
-      "publicContributions": 109
     },
     {
       "login": "mikekenneth",
@@ -1975,33 +1975,9 @@
       "company": null,
       "twitterUsername": "elton27_Dev",
       "followers": 19,
-      "totalContributions": 3706,
-      "privateContributions": 3122,
-      "publicContributions": 584
-    },
-    {
-      "login": "arielcarmen",
-      "name": "Ariel AHOGNISSE",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/70767616?s=96&u=29f4c029a66ff87d2472b650cb20c0fe9e8d7d58&v=4",
-      "location": "Benin",
-      "company": null,
-      "twitterUsername": "arielcarmen0",
-      "followers": 18,
-      "totalContributions": 511,
-      "privateContributions": 418,
-      "publicContributions": 93
-    },
-    {
-      "login": "Arix-ALIMAGNIDOKPO",
-      "name": "ALIMAGNIDOKPO Arix",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/127417709?s=96&u=dc04927cee06e7596d1e16fe369711b92f4592ac&v=4",
-      "location": "Benin",
-      "company": "Institut de Formation et de Recherche en Informatique (IFRI)",
-      "twitterUsername": null,
-      "followers": 18,
-      "totalContributions": 623,
-      "privateContributions": 602,
-      "publicContributions": 21
+      "totalContributions": 3771,
+      "privateContributions": 3152,
+      "publicContributions": 619
     },
     {
       "login": "dukeyico",
@@ -2014,6 +1990,18 @@
       "totalContributions": 51,
       "privateContributions": 20,
       "publicContributions": 31
+    },
+    {
+      "login": "Dxryan01",
+      "name": "Dxryan",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/290366903?s=96&u=b734f18f54f4eb437eaccaff7e21210b0c984ecd&v=4",
+      "location": "Abomey-Calavi, Benin",
+      "company": "IFRI",
+      "twitterUsername": null,
+      "followers": 18,
+      "totalContributions": 422,
+      "privateContributions": 0,
+      "publicContributions": 422
     },
     {
       "login": "Ellana-Hub",
@@ -2052,28 +2040,16 @@
       "publicContributions": 28
     },
     {
-      "login": "hervezossou",
-      "name": "Hervé Zossou",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/144909393?s=96&u=e094dc796b894a48c99b77212feb0bdc3764f4eb&v=4",
-      "location": "Cotonou, Bénin",
-      "company": null,
-      "twitterUsername": "iamhervenz",
+      "login": "GDESNOS",
+      "name": "GBADENON Desnos",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/101188946?s=96&u=3470e028e068c1cf54d1fe3abd02c698ab327b61&v=4",
+      "location": "Abomey-calavi, Benin",
+      "company": "FADESoft",
+      "twitterUsername": null,
       "followers": 18,
-      "totalContributions": 116,
-      "privateContributions": 0,
-      "publicContributions": 116
-    },
-    {
-      "login": "julesadonsi",
-      "name": "Jules ADONSI",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/47925442?s=96&u=3c3453f4a68b265ac8a8d80a8714009fe9abed3e&v=4",
-      "location": "Benin, Cotonou",
-      "company": "Tech lead at @wetillix",
-      "twitterUsername": "jules_adonsi",
-      "followers": 18,
-      "totalContributions": 1889,
-      "privateContributions": 1878,
-      "publicContributions": 11
+      "totalContributions": 142,
+      "privateContributions": 124,
+      "publicContributions": 18
     },
     {
       "login": "KOBA2008",
@@ -2083,21 +2059,9 @@
       "company": "SCITI",
       "twitterUsername": "davidkoba825",
       "followers": 18,
-      "totalContributions": 86,
+      "totalContributions": 91,
       "privateContributions": 0,
-      "publicContributions": 86
-    },
-    {
-      "login": "octavebahoun",
-      "name": "Octave BAHOUN-HOUTOUKPE",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/204796358?s=96&u=cc9aff913953a459ce3eb7e091b22a20039534cb&v=4",
-      "location": "Benin",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 18,
-      "totalContributions": 2374,
-      "privateContributions": 0,
-      "publicContributions": 2374
+      "publicContributions": 91
     },
     {
       "login": "Simonaks",
@@ -2107,45 +2071,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 18,
-      "totalContributions": 1341,
+      "totalContributions": 1271,
       "privateContributions": 0,
-      "publicContributions": 1341
-    },
-    {
-      "login": "sitsofecode",
-      "name": "sitsofecode",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/85491828?s=96&u=b6b7f354b83195ebbba627e9ad8d07a476c8b35f&v=4",
-      "location": "Cotonou , Littoral , Benin",
-      "company": null,
-      "twitterUsername": "SSenouvo",
-      "followers": 18,
-      "totalContributions": 149,
-      "privateContributions": 63,
-      "publicContributions": 86
-    },
-    {
-      "login": "StephaneBah",
-      "name": "Stéphane AHOLOU-BAH",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/131364317?s=96&u=038f9a9d37439cb97602ccd313e965bc199760a7&v=4",
-      "location": "Benin",
-      "company": null,
-      "twitterUsername": "StephaneBa14584",
-      "followers": 18,
-      "totalContributions": 207,
-      "privateContributions": 0,
-      "publicContributions": 207
-    },
-    {
-      "login": "davidnoutehoue",
-      "name": "NOUTEHOUE David",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/101105717?s=96&u=4da63163e80e709b49cd40442c1c4fd81ffc5d96&v=4",
-      "location": "COTONOU, BENIN",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 17,
-      "totalContributions": 1,
-      "privateContributions": 0,
-      "publicContributions": 1
+      "publicContributions": 1271
     },
     {
       "login": "Eudoo",
@@ -2155,9 +2083,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 17,
-      "totalContributions": 656,
-      "privateContributions": 489,
+      "totalContributions": 667,
+      "privateContributions": 500,
       "publicContributions": 167
+    },
+    {
+      "login": "hervezossou",
+      "name": "Hervé Zossou",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/144909393?s=96&u=e094dc796b894a48c99b77212feb0bdc3764f4eb&v=4",
+      "location": "Cotonou, Bénin",
+      "company": null,
+      "twitterUsername": "iamhervenz",
+      "followers": 17,
+      "totalContributions": 116,
+      "privateContributions": 0,
+      "publicContributions": 116
     },
     {
       "login": "Iso-Doss",
@@ -2167,9 +2107,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 17,
-      "totalContributions": 1420,
-      "privateContributions": 1279,
-      "publicContributions": 141
+      "totalContributions": 1587,
+      "privateContributions": 1434,
+      "publicContributions": 153
     },
     {
       "login": "iyosayi0x",
@@ -2179,8 +2119,8 @@
       "company": null,
       "twitterUsername": "iyosayi0x",
       "followers": 17,
-      "totalContributions": 4222,
-      "privateContributions": 4180,
+      "totalContributions": 4637,
+      "privateContributions": 4595,
       "publicContributions": 42
     },
     {
@@ -2215,9 +2155,33 @@
       "company": null,
       "twitterUsername": "mrstev3n",
       "followers": 17,
-      "totalContributions": 1975,
-      "privateContributions": 1650,
-      "publicContributions": 325
+      "totalContributions": 2321,
+      "privateContributions": 1987,
+      "publicContributions": 334
+    },
+    {
+      "login": "octavebahoun",
+      "name": "Octave BAHOUN-HOUTOUKPE",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/204796358?s=96&u=cc9aff913953a459ce3eb7e091b22a20039534cb&v=4",
+      "location": "Benin",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 17,
+      "totalContributions": 2374,
+      "privateContributions": 0,
+      "publicContributions": 2374
+    },
+    {
+      "login": "oladimejiala",
+      "name": "Mike_ML/AI",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/41452971?s=96&v=4",
+      "location": "Benin Republic",
+      "company": "@amta-repo AMTECH-BJ",
+      "twitterUsername": "amtechbenin",
+      "followers": 17,
+      "totalContributions": 893,
+      "privateContributions": 9,
+      "publicContributions": 884
     },
     {
       "login": "Pavlovich4",
@@ -2227,8 +2191,8 @@
       "company": null,
       "twitterUsername": "Pavlove_b",
       "followers": 17,
-      "totalContributions": 742,
-      "privateContributions": 736,
+      "totalContributions": 739,
+      "privateContributions": 733,
       "publicContributions": 6
     },
     {
@@ -2251,9 +2215,9 @@
       "company": "PUCRS / Feevale University",
       "twitterUsername": "rodrigogoulart",
       "followers": 17,
-      "totalContributions": 193,
-      "privateContributions": 167,
-      "publicContributions": 26
+      "totalContributions": 210,
+      "privateContributions": 181,
+      "publicContributions": 29
     },
     {
       "login": "Sammy840",
@@ -2268,6 +2232,42 @@
       "publicContributions": 51
     },
     {
+      "login": "sitsofecode",
+      "name": "sitsofecode",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/85491828?s=96&u=b6b7f354b83195ebbba627e9ad8d07a476c8b35f&v=4",
+      "location": "Cotonou , Littoral , Benin",
+      "company": null,
+      "twitterUsername": "SSenouvo",
+      "followers": 17,
+      "totalContributions": 155,
+      "privateContributions": 69,
+      "publicContributions": 86
+    },
+    {
+      "login": "StephaneBah",
+      "name": "Stéphane AHOLOU-BAH",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/131364317?s=96&u=038f9a9d37439cb97602ccd313e965bc199760a7&v=4",
+      "location": "Benin",
+      "company": null,
+      "twitterUsername": "StephaneBa14584",
+      "followers": 17,
+      "totalContributions": 193,
+      "privateContributions": 0,
+      "publicContributions": 193
+    },
+    {
+      "login": "T9ner",
+      "name": "Onovae Honour",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/156539264?s=96&u=215a4b27eb374bc1ef719b2810121d192bf02a54&v=4",
+      "location": "Benin City, Edo State.",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 17,
+      "totalContributions": 1424,
+      "privateContributions": 708,
+      "publicContributions": 716
+    },
+    {
       "login": "th3f0r3ign3r",
       "name": "Ronel KPOSSOU",
       "avatarUrl": "https://avatars.githubusercontent.com/u/72734641?s=96&u=34d68083fe33d83658044fe0fa86c5034463fef4&v=4",
@@ -2275,8 +2275,8 @@
       "company": "@afrotojs",
       "twitterUsername": "th3f0r31gn3r",
       "followers": 17,
-      "totalContributions": 2403,
-      "privateContributions": 2400,
+      "totalContributions": 2626,
+      "privateContributions": 2623,
       "publicContributions": 3
     },
     {
@@ -2287,8 +2287,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 17,
-      "totalContributions": 272,
-      "privateContributions": 261,
+      "totalContributions": 204,
+      "privateContributions": 193,
       "publicContributions": 11
     },
     {
@@ -2316,16 +2316,28 @@
       "publicContributions": 8
     },
     {
+      "login": "davidnoutehoue",
+      "name": "NOUTEHOUE David",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/101105717?s=96&u=4da63163e80e709b49cd40442c1c4fd81ffc5d96&v=4",
+      "location": "COTONOU, BENIN",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 16,
+      "totalContributions": 1,
+      "privateContributions": 0,
+      "publicContributions": 1
+    },
+    {
       "login": "emma-dasilva-dev",
       "name": "Emma DA SILVA",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/232840488?s=96&u=2d97beb287aeb3e82ea796b709d67e95c95292f6&v=4",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/232840488?s=96&u=401d324422d23cd59d6fd6d6b2341b1f8d6d364b&v=4",
       "location": "cotonou, benin.",
       "company": null,
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 347,
-      "privateContributions": 297,
-      "publicContributions": 50
+      "totalContributions": 387,
+      "privateContributions": 331,
+      "publicContributions": 56
     },
     {
       "login": "inromualdo",
@@ -2335,21 +2347,21 @@
       "company": "@medic",
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 2805,
-      "privateContributions": 2749,
+      "totalContributions": 2754,
+      "privateContributions": 2698,
       "publicContributions": 56
     },
     {
-      "login": "MarcSmg",
-      "name": "DOSSA Sèdjro Marc Gaby",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/179648280?s=96&u=6b2220c54e3cc5b1624d77665d8918087e7419f2&v=4",
-      "location": "Cotonou - Benin",
-      "company": "@GemmaS-Bj",
-      "twitterUsername": null,
+      "login": "julesadonsi",
+      "name": "Jules ADONSI",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/47925442?s=96&u=3c3453f4a68b265ac8a8d80a8714009fe9abed3e&v=4",
+      "location": "Benin, Cotonou",
+      "company": "Tech lead at @wetillix",
+      "twitterUsername": "jules_adonsi",
       "followers": 16,
-      "totalContributions": 253,
-      "privateContributions": 0,
-      "publicContributions": 253
+      "totalContributions": 1864,
+      "privateContributions": 1853,
+      "publicContributions": 11
     },
     {
       "login": "Oisavictor",
@@ -2364,54 +2376,6 @@
       "publicContributions": 0
     },
     {
-      "login": "oladimejiala",
-      "name": "Mike_ML/AI",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/41452971?s=96&v=4",
-      "location": "Benin Republic",
-      "company": "@amta-repo AMTECH-BJ",
-      "twitterUsername": "amtechbenin",
-      "followers": 16,
-      "totalContributions": 893,
-      "privateContributions": 9,
-      "publicContributions": 884
-    },
-    {
-      "login": "Powellfgn17",
-      "name": "Powell F.",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/159094107?s=96&u=c531b965a14be614f120b536a3b6006676b6f90e&v=4",
-      "location": "Benin",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 16,
-      "totalContributions": 483,
-      "privateContributions": 382,
-      "publicContributions": 101
-    },
-    {
-      "login": "simeonaz",
-      "name": "Siméon Azogbonon",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/94964683?s=96&u=8430f368c053239d657376db07adce0796d1695f&v=4",
-      "location": "Cotonou, Bénin",
-      "company": null,
-      "twitterUsername": "SimeonAzogbonon",
-      "followers": 16,
-      "totalContributions": 660,
-      "privateContributions": 612,
-      "publicContributions": 48
-    },
-    {
-      "login": "T9ner",
-      "name": "Onovae Honour",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/156539264?s=96&u=215a4b27eb374bc1ef719b2810121d192bf02a54&v=4",
-      "location": "Benin City, Edo State.",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 16,
-      "totalContributions": 1471,
-      "privateContributions": 754,
-      "publicContributions": 717
-    },
-    {
       "login": "asiedu-kev",
       "name": "Kévin Yéboah ASIEDU",
       "avatarUrl": "https://avatars.githubusercontent.com/u/58175426?s=96&u=5ffac9a53f8efaaa7c526dbd93d352c62b2477d4&v=4",
@@ -2419,8 +2383,8 @@
       "company": "@djamoapp",
       "twitterUsername": "ASIEDUJosh1",
       "followers": 15,
-      "totalContributions": 3963,
-      "privateContributions": 3962,
+      "totalContributions": 4048,
+      "privateContributions": 4047,
       "publicContributions": 1
     },
     {
@@ -2436,28 +2400,16 @@
       "publicContributions": 53
     },
     {
-      "login": "fabricelifaa",
-      "name": "Fabrice Oliver FABIYI",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/50746043?s=96&u=76182736ecacf7f7e53eeec2d74d206371171af9&v=4",
-      "location": "BENIN, Cotonou",
-      "company": "FAB2DEV",
+      "login": "CorneilleZahiri",
+      "name": "Corneille GBEAGA",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/114823099?s=96&u=5a0960a27346ee41cf4235a46903b6d3ff5b8775&v=4",
+      "location": "COTONOU BENIN",
+      "company": "PERFECT-PRO SOFT",
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 209,
-      "privateContributions": 175,
-      "publicContributions": 34
-    },
-    {
-      "login": "femi-cloud",
-      "name": "Fèmi SANYA",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/197996729?s=96&u=26660c347d85ef80c3d704fa5af8122092a3e543&v=4",
-      "location": "Abomey-Calavi, Bénin",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 15,
-      "totalContributions": 235,
+      "totalContributions": 22,
       "privateContributions": 0,
-      "publicContributions": 235
+      "publicContributions": 22
     },
     {
       "login": "Goldy98",
@@ -2467,8 +2419,8 @@
       "company": "@paroi-tech",
       "twitterUsername": "goldy_the_sama",
       "followers": 15,
-      "totalContributions": 770,
-      "privateContributions": 770,
+      "totalContributions": 867,
+      "privateContributions": 867,
       "publicContributions": 0
     },
     {
@@ -2479,21 +2431,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 16939,
-      "privateContributions": 16815,
-      "publicContributions": 124
+      "totalContributions": 17006,
+      "privateContributions": 16881,
+      "publicContributions": 125
     },
     {
-      "login": "mathias-kinninkpo",
-      "name": "Mathias KINNINKPO",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/102876228?s=96&u=8a0be9996e1f7ff9bac0eeb0327e9d8296c71124&v=4",
-      "location": "Abomey-Calavi, Benin",
-      "company": null,
+      "login": "MarcSmg",
+      "name": "DOSSA Sèdjro Marc Gaby",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/179648280?s=96&u=6b2220c54e3cc5b1624d77665d8918087e7419f2&v=4",
+      "location": "Cotonou - Benin",
+      "company": "@GemmaS-Bj",
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 1224,
-      "privateContributions": 1202,
-      "publicContributions": 22
+      "totalContributions": 271,
+      "privateContributions": 0,
+      "publicContributions": 271
     },
     {
       "login": "Miss-Ayo",
@@ -2515,9 +2467,9 @@
       "company": null,
       "twitterUsername": "nazifbara",
       "followers": 15,
-      "totalContributions": 542,
+      "totalContributions": 551,
       "privateContributions": 0,
-      "publicContributions": 542
+      "publicContributions": 551
     },
     {
       "login": "Pancrasanicet",
@@ -2527,9 +2479,9 @@
       "company": null,
       "twitterUsername": "Pancrasanicet1",
       "followers": 15,
-      "totalContributions": 1155,
-      "privateContributions": 1121,
-      "publicContributions": 34
+      "totalContributions": 1217,
+      "privateContributions": 1189,
+      "publicContributions": 28
     },
     {
       "login": "ruffinh22",
@@ -2544,6 +2496,18 @@
       "publicContributions": 11
     },
     {
+      "login": "simeonaz",
+      "name": "Siméon Azogbonon",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/94964683?s=96&u=8430f368c053239d657376db07adce0796d1695f&v=4",
+      "location": "Cotonou, Bénin",
+      "company": null,
+      "twitterUsername": "SimeonAzogbonon",
+      "followers": 15,
+      "totalContributions": 653,
+      "privateContributions": 605,
+      "publicContributions": 48
+    },
+    {
       "login": "techprophet229",
       "name": "Epiphane Semassa De Xaag Sèjlo",
       "avatarUrl": "https://avatars.githubusercontent.com/u/74780422?s=96&u=d2d41d105388b85f8eada2377b94cc08f4fd7d94&v=4",
@@ -2554,18 +2518,6 @@
       "totalContributions": 96,
       "privateContributions": 88,
       "publicContributions": 8
-    },
-    {
-      "login": "willyjames",
-      "name": "James Williams",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/15802330?s=96&u=d0cd13017070cd8f826108bae5b2f0d69ff1d855&v=4",
-      "location": "Cotonou,Benin Republic",
-      "company": "James & Partners",
-      "twitterUsername": null,
-      "followers": 15,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
     },
     {
       "login": "yemikifouly",
@@ -2599,8 +2551,8 @@
       "company": "HOMINTEC",
       "twitterUsername": "AmrSodj",
       "followers": 14,
-      "totalContributions": 1244,
-      "privateContributions": 1232,
+      "totalContributions": 1283,
+      "privateContributions": 1271,
       "publicContributions": 12
     },
     {
@@ -2628,16 +2580,28 @@
       "publicContributions": 0
     },
     {
-      "login": "FACHINA",
-      "name": "Anderson FACHINA",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/86555378?s=96&u=21e51aae4d289ce43893a775c09c81ba27842f3c&v=4",
-      "location": "Benin SEME-PODJI EKPE PK10",
-      "company": "DevArtist",
-      "twitterUsername": "AndersonFachina",
+      "login": "fabricelifaa",
+      "name": "Fabrice Oliver FABIYI",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/50746043?s=96&u=76182736ecacf7f7e53eeec2d74d206371171af9&v=4",
+      "location": "BENIN, Cotonou",
+      "company": "FAB2DEV",
+      "twitterUsername": null,
       "followers": 14,
-      "totalContributions": 1240,
-      "privateContributions": 1231,
-      "publicContributions": 9
+      "totalContributions": 218,
+      "privateContributions": 184,
+      "publicContributions": 34
+    },
+    {
+      "login": "femi-cloud",
+      "name": "Fèmi SANYA",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/197996729?s=96&u=26660c347d85ef80c3d704fa5af8122092a3e543&v=4",
+      "location": "Abomey-Calavi, Bénin",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 14,
+      "totalContributions": 235,
+      "privateContributions": 0,
+      "publicContributions": 235
     },
     {
       "login": "madrojudi",
@@ -2664,6 +2628,18 @@
       "publicContributions": 3
     },
     {
+      "login": "Mariusbia1",
+      "name": "Marius B.",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/141332456?s=96&u=9b4422502670306da1cb74ac27574c3c0ebc7ca9&v=4",
+      "location": "Benin",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 14,
+      "totalContributions": 940,
+      "privateContributions": 378,
+      "publicContributions": 562
+    },
+    {
       "login": "ObafemiEuloge",
       "name": "AGNOUN Obafèmi Euloge",
       "avatarUrl": "https://avatars.githubusercontent.com/u/128822973?s=96&u=7cea0cbd9cffb29016f05a01b7549ef091207005&v=4",
@@ -2671,8 +2647,8 @@
       "company": "HIGHFIVE UNIVERSITY",
       "twitterUsername": "AgnounEuloge",
       "followers": 14,
-      "totalContributions": 811,
-      "privateContributions": 785,
+      "totalContributions": 803,
+      "privateContributions": 777,
       "publicContributions": 26
     },
     {
@@ -2688,6 +2664,18 @@
       "publicContributions": 0
     },
     {
+      "login": "willyjames",
+      "name": "James Williams",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/15802330?s=96&u=d0cd13017070cd8f826108bae5b2f0d69ff1d855&v=4",
+      "location": "Cotonou,Benin Republic",
+      "company": "James & Partners",
+      "twitterUsername": null,
+      "followers": 14,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
       "login": "xerdin442",
       "name": "'Mudiakevwe Ovwurhughen",
       "avatarUrl": "https://avatars.githubusercontent.com/u/110817844?s=96&u=fea242646a4d850e869b108674705468e4c3d894&v=4",
@@ -2695,9 +2683,21 @@
       "company": null,
       "twitterUsername": "xerdin_442",
       "followers": 14,
-      "totalContributions": 1130,
-      "privateContributions": 66,
-      "publicContributions": 1064
+      "totalContributions": 1097,
+      "privateContributions": 69,
+      "publicContributions": 1028
+    },
+    {
+      "login": "beryl-07",
+      "name": "Béryl HOUESSOU",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/112707240?s=96&u=fa5fc88d74dae88d6e569459a0ae1f11a8e3d210&v=4",
+      "location": "Cotonou, Bénin",
+      "company": null,
+      "twitterUsername": "Bryl_07",
+      "followers": 13,
+      "totalContributions": 134,
+      "privateContributions": 120,
+      "publicContributions": 14
     },
     {
       "login": "Block67",
@@ -2707,33 +2707,9 @@
       "company": null,
       "twitterUsername": "Ramane_Boda",
       "followers": 13,
-      "totalContributions": 4481,
-      "privateContributions": 4156,
-      "publicContributions": 325
-    },
-    {
-      "login": "CorneilleZahiri",
-      "name": "Corneille GBEAGA",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/114823099?s=96&u=5a0960a27346ee41cf4235a46903b6d3ff5b8775&v=4",
-      "location": "COTONOU BENIN",
-      "company": "PERFECT-PRO SOFT",
-      "twitterUsername": null,
-      "followers": 13,
-      "totalContributions": 26,
-      "privateContributions": 0,
-      "publicContributions": 26
-    },
-    {
-      "login": "daiz93",
-      "name": "Desmond KPOHIZOUN",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/33128249?s=96&u=e98fbf229bb409f60598069fb4096640c4347754&v=4",
-      "location": "COTONOU",
-      "company": "AFRICA SERVICES INTL",
-      "twitterUsername": null,
-      "followers": 13,
-      "totalContributions": 215,
-      "privateContributions": 209,
-      "publicContributions": 6
+      "totalContributions": 4555,
+      "privateContributions": 4233,
+      "publicContributions": 322
     },
     {
       "login": "deschantkn",
@@ -2743,9 +2719,9 @@
       "company": null,
       "twitterUsername": "deschantkn",
       "followers": 13,
-      "totalContributions": 15,
+      "totalContributions": 23,
       "privateContributions": 2,
-      "publicContributions": 13
+      "publicContributions": 21
     },
     {
       "login": "epoundor",
@@ -2755,21 +2731,21 @@
       "company": "OpenSi",
       "twitterUsername": "frettheone",
       "followers": 13,
-      "totalContributions": 876,
-      "privateContributions": 783,
-      "publicContributions": 93
+      "totalContributions": 881,
+      "privateContributions": 785,
+      "publicContributions": 96
     },
     {
-      "login": "fabriscorol",
-      "name": "TOHIONON R. Fabrice",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/3535496?s=96&v=4",
-      "location": "Cotonou - Bénin",
-      "company": null,
-      "twitterUsername": "fabriscorol",
+      "login": "FACHINA",
+      "name": "Anderson FACHINA",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/86555378?s=96&u=21e51aae4d289ce43893a775c09c81ba27842f3c&v=4",
+      "location": "Benin SEME-PODJI EKPE PK10",
+      "company": "DevArtist",
+      "twitterUsername": "AndersonFachina",
       "followers": 13,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
+      "totalContributions": 1442,
+      "privateContributions": 1433,
+      "publicContributions": 9
     },
     {
       "login": "ferfalam",
@@ -2784,28 +2760,16 @@
       "publicContributions": 0
     },
     {
-      "login": "jeanapotreaikou",
-      "name": "Jean Apotre AIKOU",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/72629341?s=96&u=4333a93661462c6d6dd6a6063c315d743ce72e88&v=4",
-      "location": "Cotonou/Benin",
-      "company": "Jeune Chambre Informatique et Technologique",
-      "twitterUsername": null,
-      "followers": 13,
-      "totalContributions": 65,
-      "privateContributions": 0,
-      "publicContributions": 65
-    },
-    {
-      "login": "Kaidenki",
-      "name": "Obasuyi Promise",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/156423967?s=96&u=c4b5f595ac4048cd91cd5bf463c4cd374b055e7f&v=4",
-      "location": "Benin Nigeria",
+      "login": "lenurb-123",
+      "name": "Brunel Sévérino KPOGBEME",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/200297552?s=96&v=4",
+      "location": "Abomey-Calavi",
       "company": null,
       "twitterUsername": null,
       "followers": 13,
-      "totalContributions": 92,
-      "privateContributions": 89,
-      "publicContributions": 3
+      "totalContributions": 63,
+      "privateContributions": 0,
+      "publicContributions": 63
     },
     {
       "login": "llaurelson",
@@ -2820,16 +2784,16 @@
       "publicContributions": 1
     },
     {
-      "login": "Mariusbia1",
-      "name": "Marius B.",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/141332456?s=96&u=9b4422502670306da1cb74ac27574c3c0ebc7ca9&v=4",
-      "location": "Benin",
+      "login": "mathias-kinninkpo",
+      "name": "Mathias KINNINKPO",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/102876228?s=96&u=8a0be9996e1f7ff9bac0eeb0327e9d8296c71124&v=4",
+      "location": "Abomey-Calavi, Benin",
       "company": null,
       "twitterUsername": null,
       "followers": 13,
-      "totalContributions": 450,
-      "privateContributions": 0,
-      "publicContributions": 450
+      "totalContributions": 1215,
+      "privateContributions": 1193,
+      "publicContributions": 22
     },
     {
       "login": "MrdeckA",
@@ -2851,8 +2815,8 @@
       "company": "Djamo (YC W21)",
       "twitterUsername": "nobelagossa",
       "followers": 13,
-      "totalContributions": 1436,
-      "privateContributions": 1414,
+      "totalContributions": 1532,
+      "privateContributions": 1510,
       "publicContributions": 22
     },
     {
@@ -2863,8 +2827,8 @@
       "company": "Friym",
       "twitterUsername": null,
       "followers": 13,
-      "totalContributions": 4155,
-      "privateContributions": 4145,
+      "totalContributions": 4161,
+      "privateContributions": 4151,
       "publicContributions": 10
     },
     {
@@ -2880,40 +2844,28 @@
       "publicContributions": 128
     },
     {
-      "login": "yam1er",
-      "name": "yam1er",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/97272186?s=96&u=9f64f3ef4ea8b9f1d7fe8342944ce53c6103236f&v=4",
-      "location": "Cotonou Benin",
-      "company": null,
-      "twitterUsername": "Yam1st",
-      "followers": 13,
-      "totalContributions": 15,
-      "privateContributions": 15,
-      "publicContributions": 0
-    },
-    {
-      "login": "Amaara96",
-      "name": "Okei Amarachi Alexandra",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/128879117?s=96&u=1ec7b4dde6ea4fa61e584eba68bc5f9d796e1313&v=4",
-      "location": "Benin City, Nigeria",
-      "company": null,
+      "login": "daiz93",
+      "name": "Desmond KPOHIZOUN",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/33128249?s=96&u=e98fbf229bb409f60598069fb4096640c4347754&v=4",
+      "location": "COTONOU",
+      "company": "AFRICA SERVICES INTL",
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 85,
+      "totalContributions": 215,
+      "privateContributions": 209,
+      "publicContributions": 6
+    },
+    {
+      "login": "fabriscorol",
+      "name": "TOHIONON R. Fabrice",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/3535496?s=96&v=4",
+      "location": "Cotonou - Bénin",
+      "company": null,
+      "twitterUsername": "fabriscorol",
+      "followers": 12,
+      "totalContributions": 0,
       "privateContributions": 0,
-      "publicContributions": 85
-    },
-    {
-      "login": "Appolinairee",
-      "name": "ADANDE Appolinaire",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/100274980?s=96&v=4",
-      "location": "Benin:",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 12,
-      "totalContributions": 1764,
-      "privateContributions": 1287,
-      "publicContributions": 477
+      "publicContributions": 0
     },
     {
       "login": "Ferdinaelectro1",
@@ -2923,9 +2875,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 801,
-      "privateContributions": 162,
-      "publicContributions": 639
+      "totalContributions": 812,
+      "privateContributions": 165,
+      "publicContributions": 647
     },
     {
       "login": "Godwin-AKAKPO",
@@ -2935,9 +2887,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 5259,
-      "privateContributions": 4948,
-      "publicContributions": 311
+      "totalContributions": 7304,
+      "privateContributions": 7024,
+      "publicContributions": 280
+    },
+    {
+      "login": "iabiolag",
+      "name": "Abiola",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/140084512?s=96&u=5c490bd97ff1c8d12956907e25df4c626e397bd0&v=4",
+      "location": "Lagos, Cotonou - West Africa",
+      "company": "iAbiola  Multimedia",
+      "twitterUsername": "iabiolag",
+      "followers": 12,
+      "totalContributions": 628,
+      "privateContributions": 564,
+      "publicContributions": 64
     },
     {
       "login": "ijeomamgbechi",
@@ -2964,16 +2928,28 @@
       "publicContributions": 1
     },
     {
-      "login": "lenurb-123",
-      "name": "Brunel Sévérino KPOGBEME",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/200297552?s=96&v=4",
-      "location": "Abomey-Calavi",
-      "company": null,
+      "login": "jeanapotreaikou",
+      "name": "Jean Apotre AIKOU",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/72629341?s=96&u=4333a93661462c6d6dd6a6063c315d743ce72e88&v=4",
+      "location": "Cotonou/Benin",
+      "company": "Jeune Chambre Informatique et Technologique",
       "twitterUsername": null,
       "followers": 12,
       "totalContributions": 65,
       "privateContributions": 0,
       "publicContributions": 65
+    },
+    {
+      "login": "Kaidenki",
+      "name": "Obasuyi Promise",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/156423967?s=96&u=c4b5f595ac4048cd91cd5bf463c4cd374b055e7f&v=4",
+      "location": "Benin Nigeria",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 12,
+      "totalContributions": 92,
+      "privateContributions": 89,
+      "publicContributions": 3
     },
     {
       "login": "mcjordan2002",
@@ -2988,18 +2964,6 @@
       "publicContributions": 0
     },
     {
-      "login": "spencer2k19",
-      "name": "Loïc HACHEME",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/54473252?s=96&u=598109cf528c4bd51063218412a2c0d132a69068&v=4",
-      "location": "Cotonou Bénin",
-      "company": "Arcadia Web",
-      "twitterUsername": null,
-      "followers": 12,
-      "totalContributions": 524,
-      "privateContributions": 504,
-      "publicContributions": 20
-    },
-    {
       "login": "stangandaho",
       "name": "Stanislas Mahussi Gandaho",
       "avatarUrl": "https://avatars.githubusercontent.com/u/58343945?s=96&u=0470f15baedba95aac5e4c607d957e3446bfab2b&v=4",
@@ -3007,21 +2971,45 @@
       "company": null,
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 259,
+      "totalContributions": 261,
       "privateContributions": 0,
-      "publicContributions": 259
+      "publicContributions": 261
     },
     {
-      "login": "beryl-07",
-      "name": "Béryl HOUESSOU",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/112707240?s=96&u=fa5fc88d74dae88d6e569459a0ae1f11a8e3d210&v=4",
-      "location": "Cotonou, Bénin",
+      "login": "yam1er",
+      "name": "yam1er",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/97272186?s=96&u=9f64f3ef4ea8b9f1d7fe8342944ce53c6103236f&v=4",
+      "location": "Cotonou Benin",
       "company": null,
-      "twitterUsername": "Bryl_07",
+      "twitterUsername": "Yam1st",
+      "followers": 12,
+      "totalContributions": 15,
+      "privateContributions": 15,
+      "publicContributions": 0
+    },
+    {
+      "login": "Amaara96",
+      "name": "Okei Amarachi Alexandra",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/128879117?s=96&u=1ec7b4dde6ea4fa61e584eba68bc5f9d796e1313&v=4",
+      "location": "Benin City, Nigeria",
+      "company": null,
+      "twitterUsername": null,
       "followers": 11,
-      "totalContributions": 134,
-      "privateContributions": 120,
-      "publicContributions": 14
+      "totalContributions": 85,
+      "privateContributions": 0,
+      "publicContributions": 85
+    },
+    {
+      "login": "Appolinairee",
+      "name": "ADANDE Appolinaire",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/100274980?s=96&v=4",
+      "location": "Benin:",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 11,
+      "totalContributions": 1975,
+      "privateContributions": 1469,
+      "publicContributions": 506
     },
     {
       "login": "chikuniepraise",
@@ -3067,8 +3055,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 11,
-      "totalContributions": 393,
-      "privateContributions": 372,
+      "totalContributions": 396,
+      "privateContributions": 375,
       "publicContributions": 21
     },
     {
@@ -3096,18 +3084,6 @@
       "publicContributions": 0
     },
     {
-      "login": "iabiolag",
-      "name": "Abiola",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/140084512?s=96&u=5c490bd97ff1c8d12956907e25df4c626e397bd0&v=4",
-      "location": "Lagos, Cotonou - West Africa",
-      "company": "iAbiola  Multimedia",
-      "twitterUsername": "iabiolag",
-      "followers": 11,
-      "totalContributions": 628,
-      "privateContributions": 564,
-      "publicContributions": 64
-    },
-    {
       "login": "lumberjack001",
       "name": "shem itoya",
       "avatarUrl": "https://avatars.githubusercontent.com/u/87392726?s=96&u=de0d6eeb5886966787af5089c48e008e26b0b7e6&v=4",
@@ -3115,21 +3091,9 @@
       "company": "freelance",
       "twitterUsername": "ItoyaShem",
       "followers": 11,
-      "totalContributions": 546,
-      "privateContributions": 106,
+      "totalContributions": 534,
+      "privateContributions": 94,
       "publicContributions": 440
-    },
-    {
-      "login": "meschack",
-      "name": "Godwin Meshach Goma GBEWEZOUN",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/97407319?s=96&u=5a181fbbfad9276cca22c940728f5864c1295a88&v=4",
-      "location": "Benin",
-      "company": "Bandesoft",
-      "twitterUsername": "MeschackGbz",
-      "followers": 11,
-      "totalContributions": 2333,
-      "privateContributions": 1811,
-      "publicContributions": 522
     },
     {
       "login": "monlasan",
@@ -3151,9 +3115,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 11,
-      "totalContributions": 58,
+      "totalContributions": 59,
       "privateContributions": 0,
-      "publicContributions": 58
+      "publicContributions": 59
+    },
+    {
+      "login": "pazti",
+      "name": "Paul Adamu",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/260309934?s=96&u=e9b7759db8753d3281eacffc5f5b384baae83351&v=4",
+      "location": "Benin, Nigeria",
+      "company": "ZeroTrace Intelligence",
+      "twitterUsername": null,
+      "followers": 11,
+      "totalContributions": 109,
+      "privateContributions": 0,
+      "publicContributions": 109
     },
     {
       "login": "petermission1",
@@ -3187,8 +3163,8 @@
       "company": "@Simmunome",
       "twitterUsername": null,
       "followers": 11,
-      "totalContributions": 786,
-      "privateContributions": 354,
+      "totalContributions": 787,
+      "privateContributions": 355,
       "publicContributions": 432
     },
     {
@@ -3211,9 +3187,21 @@
       "company": "Restafy",
       "twitterUsername": null,
       "followers": 11,
-      "totalContributions": 1995,
-      "privateContributions": 1738,
-      "publicContributions": 257
+      "totalContributions": 1985,
+      "privateContributions": 1731,
+      "publicContributions": 254
+    },
+    {
+      "login": "spencer2k19",
+      "name": "Loïc HACHEME",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/54473252?s=96&u=598109cf528c4bd51063218412a2c0d132a69068&v=4",
+      "location": "Cotonou Bénin",
+      "company": "Arcadia Web",
+      "twitterUsername": null,
+      "followers": 11,
+      "totalContributions": 532,
+      "privateContributions": 512,
+      "publicContributions": 20
     },
     {
       "login": "AbdoulOuadoud",
@@ -3240,30 +3228,6 @@
       "publicContributions": 0
     },
     {
-      "login": "Akotch",
-      "name": "David Akotchenoude",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/20495095?s=96&u=5ee044d498e8dfb3bb960eb2deabdc72a514e789&v=4",
-      "location": "Benin-Cotonou",
-      "company": null,
-      "twitterUsername": "akotch_dev",
-      "followers": 10,
-      "totalContributions": 31,
-      "privateContributions": 23,
-      "publicContributions": 8
-    },
-    {
-      "login": "albericayena887-cell",
-      "name": "Alberic Ayena",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/277017842?s=96&u=c092d4bbdff2caa8b77324c04f9664245c447af8&v=4",
-      "location": "Benin",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 10,
-      "totalContributions": 251,
-      "privateContributions": 170,
-      "publicContributions": 81
-    },
-    {
       "login": "barbeblanche96",
       "name": "Erick ADJE",
       "avatarUrl": "https://avatars.githubusercontent.com/u/50922402?s=96&v=4",
@@ -3271,9 +3235,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 4,
+      "totalContributions": 6,
       "privateContributions": 0,
-      "publicContributions": 4
+      "publicContributions": 6
     },
     {
       "login": "berekiao",
@@ -3283,9 +3247,9 @@
       "company": null,
       "twitterUsername": "Berekia_Obed",
       "followers": 10,
-      "totalContributions": 1463,
-      "privateContributions": 1426,
-      "publicContributions": 37
+      "totalContributions": 1480,
+      "privateContributions": 1441,
+      "publicContributions": 39
     },
     {
       "login": "Cyborg-229",
@@ -3324,18 +3288,6 @@
       "publicContributions": 0
     },
     {
-      "login": "Gabby1937",
-      "name": "Gabriel Chigozie Johnson",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/101652556?s=96&u=b904b7fbfed47bc8a386a2d9615718c7a1724734&v=4",
-      "location": "GRA Benin, Edo, Nigeria",
-      "company": "Midtown Tech Hub",
-      "twitterUsername": "GabbbyChi",
-      "followers": 10,
-      "totalContributions": 5,
-      "privateContributions": 0,
-      "publicContributions": 5
-    },
-    {
       "login": "gery-guedegbe",
       "name": "Géry GUEDEGBE",
       "avatarUrl": "https://avatars.githubusercontent.com/u/136586246?s=96&u=9e701656cceeff53179fe0edc15d1bff1b331a5a&v=4",
@@ -3343,21 +3295,9 @@
       "company": null,
       "twitterUsername": "gery_guedegbe0",
       "followers": 10,
-      "totalContributions": 134,
+      "totalContributions": 137,
       "privateContributions": 0,
-      "publicContributions": 134
-    },
-    {
-      "login": "igorloko1",
-      "name": "Kokou Loko",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/108198917?s=96&v=4",
-      "location": "Cotonou, Benin",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 10,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
+      "publicContributions": 137
     },
     {
       "login": "Ip-Tec",
@@ -3379,9 +3319,9 @@
       "company": null,
       "twitterUsername": "jordanaaccromb",
       "followers": 10,
-      "totalContributions": 20,
+      "totalContributions": 22,
       "privateContributions": 0,
-      "publicContributions": 20
+      "publicContributions": 22
     },
     {
       "login": "kcoovi",
@@ -3391,9 +3331,9 @@
       "company": "Shamiri Institute",
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 50,
+      "totalContributions": 49,
       "privateContributions": 2,
-      "publicContributions": 48
+      "publicContributions": 47
     },
     {
       "login": "kyogreultima",
@@ -3403,33 +3343,21 @@
       "company": null,
       "twitterUsername": "azizchanou",
       "followers": 10,
-      "totalContributions": 1118,
-      "privateContributions": 244,
-      "publicContributions": 874
+      "totalContributions": 1181,
+      "privateContributions": 255,
+      "publicContributions": 926
     },
     {
-      "login": "LaurinceG4N0",
-      "name": "Laurince Agani",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/234320435?s=96&u=fd89a4e8ccbc40aaa80970ac24cfad63e853fa81&v=4",
-      "location": "Cotonou",
-      "company": "Epitech Bénin",
-      "twitterUsername": null,
+      "login": "meschack",
+      "name": "Godwin Meshach Goma GBEWEZOUN",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/97407319?s=96&u=5a181fbbfad9276cca22c940728f5864c1295a88&v=4",
+      "location": "Benin",
+      "company": "Bandesoft",
+      "twitterUsername": "MeschackGbz",
       "followers": 10,
-      "totalContributions": 2352,
-      "privateContributions": 2237,
-      "publicContributions": 115
-    },
-    {
-      "login": "maxoreli",
-      "name": "Charbel TCHIAKPE",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/4845814?s=96&u=ba2c996dfd498a60b99889c29ae1d49abadaff71&v=4",
-      "location": "Benin,Cotonou",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 10,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
+      "totalContributions": 2353,
+      "privateContributions": 1836,
+      "publicContributions": 517
     },
     {
       "login": "Musecreatives",
@@ -3439,9 +3367,9 @@
       "company": "Shaddai Entreprises",
       "twitterUsername": "PaulPaulostic",
       "followers": 10,
-      "totalContributions": 814,
-      "privateContributions": 454,
-      "publicContributions": 360
+      "totalContributions": 827,
+      "privateContributions": 455,
+      "publicContributions": 372
     },
     {
       "login": "Nehm12",
@@ -3451,21 +3379,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 508,
-      "privateContributions": 383,
-      "publicContributions": 125
-    },
-    {
-      "login": "Normento",
-      "name": "Norman DONOU-SEKPE",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/94116434?s=96&u=099d8ada3daf8b48a903768d3098de7585f2b9b7&v=4",
-      "location": "Cotonou",
-      "company": "Igitale-Media",
-      "twitterUsername": null,
-      "followers": 10,
-      "totalContributions": 28,
-      "privateContributions": 0,
-      "publicContributions": 28
+      "totalContributions": 562,
+      "privateContributions": 427,
+      "publicContributions": 135
     },
     {
       "login": "OlympBlack",
@@ -3475,9 +3391,9 @@
       "company": "IFRI-DevMobile",
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 596,
+      "totalContributions": 674,
       "privateContributions": 0,
-      "publicContributions": 596
+      "publicContributions": 674
     },
     {
       "login": "omerekelly",
@@ -3492,18 +3408,6 @@
       "publicContributions": 27
     },
     {
-      "login": "pazti",
-      "name": "Paul Adamu",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/260309934?s=96&u=e9b7759db8753d3281eacffc5f5b384baae83351&v=4",
-      "location": "Benin, Nigeria",
-      "company": "ZeroTrace Intelligence",
-      "twitterUsername": null,
-      "followers": 10,
-      "totalContributions": 106,
-      "privateContributions": 0,
-      "publicContributions": 106
-    },
-    {
       "login": "PDCRL",
       "name": "PDCRL",
       "avatarUrl": "https://avatars.githubusercontent.com/u/26454417?s=96&v=4",
@@ -3516,16 +3420,16 @@
       "publicContributions": 1
     },
     {
-      "login": "rolnelh",
-      "name": "Dieudonné Houndagnon",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/118383409?s=96&u=0defc61c9101dd6fd38d72e9498655b0ae5eb203&v=4",
-      "location": "Cotonou, Bénin",
+      "login": "tohib09",
+      "name": "t0h1b",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/160588946?s=96&u=f46e7b40b19b674053ea503712c6b98a1a2db5b4&v=4",
+      "location": "Benin",
       "company": null,
-      "twitterUsername": "dieudonne_dev",
+      "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 470,
+      "totalContributions": 4,
       "privateContributions": 0,
-      "publicContributions": 470
+      "publicContributions": 4
     },
     {
       "login": "ulrichanani",
@@ -3535,8 +3439,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 97,
-      "privateContributions": 91,
+      "totalContributions": 107,
+      "privateContributions": 101,
       "publicContributions": 6
     },
     {
@@ -3547,9 +3451,9 @@
       "company": null,
       "twitterUsername": "yoannoza",
       "followers": 10,
-      "totalContributions": 3664,
-      "privateContributions": 3607,
-      "publicContributions": 57
+      "totalContributions": 3661,
+      "privateContributions": 3618,
+      "publicContributions": 43
     },
     {
       "login": "4Excel",
@@ -3576,6 +3480,30 @@
       "publicContributions": 2
     },
     {
+      "login": "Akotch",
+      "name": "David Akotchenoude",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/20495095?s=96&u=5ee044d498e8dfb3bb960eb2deabdc72a514e789&v=4",
+      "location": "Benin-Cotonou",
+      "company": null,
+      "twitterUsername": "akotch_dev",
+      "followers": 9,
+      "totalContributions": 31,
+      "privateContributions": 23,
+      "publicContributions": 8
+    },
+    {
+      "login": "albericayena887-cell",
+      "name": "Alberic Ayena",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/277017842?s=96&u=c092d4bbdff2caa8b77324c04f9664245c447af8&v=4",
+      "location": "Benin",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 9,
+      "totalContributions": 251,
+      "privateContributions": 170,
+      "publicContributions": 81
+    },
+    {
       "login": "angedj00",
       "name": "Ange Djetta",
       "avatarUrl": "https://avatars.githubusercontent.com/u/178709289?s=96&u=a3ce79d0cb095593613981411d7239523d3d6863&v=4",
@@ -3588,15 +3516,27 @@
       "publicContributions": 0
     },
     {
+      "login": "AresGn",
+      "name": "Arès GNIMAGNON",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/178406105?s=96&u=ebf065daf8ccbaa0e0a8cafcb15948758f55eff1&v=4",
+      "location": "Godomey, Benin",
+      "company": "SINDA SARL",
+      "twitterUsername": "A18140Ares",
+      "followers": 9,
+      "totalContributions": 6848,
+      "privateContributions": 6561,
+      "publicContributions": 287
+    },
+    {
       "login": "Aulerien",
-      "name": "TCHANHOUIN Amede Angel Aulerien",
+      "name": "TCHANHOUIN Aulerien",
       "avatarUrl": "https://avatars.githubusercontent.com/u/39810915?s=96&u=2245fec11ce5533c5ccb3b296b9413453ad2ea89&v=4",
       "location": "Benin, Cotonou",
       "company": null,
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 3529,
-      "privateContributions": 3520,
+      "totalContributions": 3630,
+      "privateContributions": 3621,
       "publicContributions": 9
     },
     {
@@ -3607,8 +3547,8 @@
       "company": null,
       "twitterUsername": "iamaxelsalim",
       "followers": 9,
-      "totalContributions": 7410,
-      "privateContributions": 6820,
+      "totalContributions": 7597,
+      "privateContributions": 7007,
       "publicContributions": 590
     },
     {
@@ -3619,21 +3559,9 @@
       "company": "Decagon Software engineering",
       "twitterUsername": "dikachiben",
       "followers": 9,
-      "totalContributions": 24,
-      "privateContributions": 0,
+      "totalContributions": 27,
+      "privateContributions": 3,
       "publicContributions": 24
-    },
-    {
-      "login": "cadexleader-lgtm",
-      "name": "Clarence DEV",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/264957485?s=96&u=204f45ff49f5970ae978b41552a55f05db8a9cab&v=4",
-      "location": "Cotonou Bénin",
-      "company": "GestioProAuto",
-      "twitterUsername": null,
-      "followers": 9,
-      "totalContributions": 49,
-      "privateContributions": 0,
-      "publicContributions": 49
     },
     {
       "login": "Dramani-devfullstack",
@@ -3648,6 +3576,18 @@
       "publicContributions": 0
     },
     {
+      "login": "Gabby1937",
+      "name": "Gabriel Chigozie Johnson",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/101652556?s=96&u=b904b7fbfed47bc8a386a2d9615718c7a1724734&v=4",
+      "location": "GRA Benin, Edo, Nigeria",
+      "company": "Midtown Tech Hub",
+      "twitterUsername": "GabbbyChi",
+      "followers": 9,
+      "totalContributions": 5,
+      "privateContributions": 0,
+      "publicContributions": 5
+    },
+    {
       "login": "ibmeshach",
       "name": "Ibadin Meshach",
       "avatarUrl": "https://avatars.githubusercontent.com/u/96066787?s=96&u=3e6162dea892b8dc3c4915882776d40c4f42934d&v=4",
@@ -3660,6 +3600,18 @@
       "publicContributions": 7
     },
     {
+      "login": "igorloko1",
+      "name": "Kokou Loko",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/108198917?s=96&v=4",
+      "location": "Cotonou, Benin",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 9,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
       "login": "jctog",
       "name": "Jean-Claude TOGNIBO",
       "avatarUrl": "https://avatars.githubusercontent.com/u/83035931?s=96&u=2083ce11bc3c10c2af5d63ee362612fe083cd8d9&v=4",
@@ -3667,9 +3619,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 799,
-      "privateContributions": 767,
-      "publicContributions": 32
+      "totalContributions": 830,
+      "privateContributions": 797,
+      "publicContributions": 33
     },
     {
       "login": "Kaido0427",
@@ -3708,6 +3660,18 @@
       "publicContributions": 0
     },
     {
+      "login": "LaurinceG4N0",
+      "name": "Laurince Agani",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/234320435?s=96&u=fd89a4e8ccbc40aaa80970ac24cfad63e853fa81&v=4",
+      "location": "Cotonou",
+      "company": "Epitech Bénin",
+      "twitterUsername": null,
+      "followers": 9,
+      "totalContributions": 2328,
+      "privateContributions": 2213,
+      "publicContributions": 115
+    },
+    {
       "login": "leplutonien",
       "name": "OGOULOLA Marlin Yannick",
       "avatarUrl": "https://avatars.githubusercontent.com/u/7816429?s=96&u=260e7adba1c67b838971c22af12bec82d33c13a0&v=4",
@@ -3732,6 +3696,18 @@
       "publicContributions": 41
     },
     {
+      "login": "maxoreli",
+      "name": "Charbel TCHIAKPE",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/4845814?s=96&u=ba2c996dfd498a60b99889c29ae1d49abadaff71&v=4",
+      "location": "Benin,Cotonou",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 9,
+      "totalContributions": 28,
+      "privateContributions": 0,
+      "publicContributions": 28
+    },
+    {
       "login": "mdnjohn",
       "name": "John B.",
       "avatarUrl": "https://avatars.githubusercontent.com/u/154682616?s=96&u=bdcd74aa6731d7f413501aabc0213d0fe8cbb490&v=4",
@@ -3739,8 +3715,8 @@
       "company": null,
       "twitterUsername": "mdnjohnb",
       "followers": 9,
-      "totalContributions": 2632,
-      "privateContributions": 2630,
+      "totalContributions": 2601,
+      "privateContributions": 2599,
       "publicContributions": 2
     },
     {
@@ -3754,6 +3730,18 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
+    },
+    {
+      "login": "Normento",
+      "name": "Norman DONOU-SEKPE",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/94116434?s=96&u=099d8ada3daf8b48a903768d3098de7585f2b9b7&v=4",
+      "location": "Cotonou",
+      "company": "Igitale-Media",
+      "twitterUsername": null,
+      "followers": 9,
+      "totalContributions": 28,
+      "privateContributions": 0,
+      "publicContributions": 28
     },
     {
       "login": "orace-github",
@@ -3775,9 +3763,9 @@
       "company": "@CPCKingdom",
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 847,
-      "privateContributions": 843,
-      "publicContributions": 4
+      "totalContributions": 892,
+      "privateContributions": 887,
+      "publicContributions": 5
     },
     {
       "login": "saidwede",
@@ -3787,9 +3775,9 @@
       "company": null,
       "twitterUsername": "saidwede",
       "followers": 9,
-      "totalContributions": 46,
+      "totalContributions": 43,
       "privateContributions": 0,
-      "publicContributions": 46
+      "publicContributions": 43
     },
     {
       "login": "SamirMaoude",
@@ -3811,9 +3799,9 @@
       "company": "ANYXTECH",
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 1186,
+      "totalContributions": 1184,
       "privateContributions": 1,
-      "publicContributions": 1185
+      "publicContributions": 1183
     },
     {
       "login": "Softdude47",
@@ -3823,21 +3811,9 @@
       "company": null,
       "twitterUsername": "softdude47",
       "followers": 9,
-      "totalContributions": 9,
+      "totalContributions": 10,
       "privateContributions": 0,
-      "publicContributions": 9
-    },
-    {
-      "login": "tohib09",
-      "name": "t0h1b",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/160588946?s=96&u=f46e7b40b19b674053ea503712c6b98a1a2db5b4&v=4",
-      "location": "Benin",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 9,
-      "totalContributions": 4,
-      "privateContributions": 0,
-      "publicContributions": 4
+      "publicContributions": 10
     },
     {
       "login": "Van064886",
@@ -3847,8 +3823,8 @@
       "company": "___",
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 4477,
-      "privateContributions": 4455,
+      "totalContributions": 4691,
+      "privateContributions": 4669,
       "publicContributions": 22
     },
     {
@@ -3900,6 +3876,18 @@
       "publicContributions": 0
     },
     {
+      "login": "Adebayo7878",
+      "name": "Anewar ADJIBADE",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/234269749?s=96&u=c12db9d1631a751a8fcb6a31156fa15962aa996f&v=4",
+      "location": "Cotonou",
+      "company": "Epitech",
+      "twitterUsername": null,
+      "followers": 8,
+      "totalContributions": 357,
+      "privateContributions": 320,
+      "publicContributions": 37
+    },
+    {
       "login": "agieloth",
       "name": "Agiel OTCHOUN",
       "avatarUrl": "https://avatars.githubusercontent.com/u/188214603?s=96&u=b13d62e68e2f18b4b4005f710f636c15c97d15d5&v=4",
@@ -3919,21 +3907,21 @@
       "company": "Sight-Innovation LLC",
       "twitterUsername": "ajayi_oyetomi",
       "followers": 8,
-      "totalContributions": 400,
-      "privateContributions": 356,
-      "publicContributions": 44
+      "totalContributions": 403,
+      "privateContributions": 357,
+      "publicContributions": 46
     },
     {
-      "login": "AresGn",
-      "name": "Arès GNIMAGNON",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/178406105?s=96&u=ebf065daf8ccbaa0e0a8cafcb15948758f55eff1&v=4",
-      "location": "Godomey, Benin",
-      "company": "SINDA SARL",
-      "twitterUsername": "A18140Ares",
+      "login": "cadexleader-lgtm",
+      "name": "Clarence DEV",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/264957485?s=96&u=204f45ff49f5970ae978b41552a55f05db8a9cab&v=4",
+      "location": "Cotonou Bénin",
+      "company": "GestioProAuto",
+      "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 6703,
-      "privateContributions": 6413,
-      "publicContributions": 290
+      "totalContributions": 49,
+      "privateContributions": 0,
+      "publicContributions": 49
     },
     {
       "login": "Chris-de-sypher",
@@ -3955,8 +3943,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 1840,
-      "privateContributions": 1528,
+      "totalContributions": 1837,
+      "privateContributions": 1525,
       "publicContributions": 312
     },
     {
@@ -3967,21 +3955,9 @@
       "company": "epitech Benin",
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 240,
-      "privateContributions": 227,
+      "totalContributions": 238,
+      "privateContributions": 225,
       "publicContributions": 13
-    },
-    {
-      "login": "daphneniwaju",
-      "name": "Daphné Niwaju",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/292573222?s=96&u=e90b694252779363f0e2dce2eeb60b810e57620b&v=4",
-      "location": "Benin",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 8,
-      "totalContributions": 9,
-      "privateContributions": 0,
-      "publicContributions": 9
     },
     {
       "login": "delsDin",
@@ -3991,9 +3967,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 896,
-      "privateContributions": 252,
-      "publicContributions": 644
+      "totalContributions": 1353,
+      "privateContributions": 255,
+      "publicContributions": 1098
     },
     {
       "login": "dereck22dev",
@@ -4003,9 +3979,9 @@
       "company": null,
       "twitterUsername": "amour_dahou",
       "followers": 8,
-      "totalContributions": 1122,
-      "privateContributions": 1114,
-      "publicContributions": 8
+      "totalContributions": 1089,
+      "privateContributions": 1082,
+      "publicContributions": 7
     },
     {
       "login": "EGHO-LUCKY",
@@ -4030,6 +4006,18 @@
       "totalContributions": 10,
       "privateContributions": 0,
       "publicContributions": 10
+    },
+    {
+      "login": "Faridadss7",
+      "name": "Adisso Yélognissè Babatoundé Farid",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/217585834?s=96&u=533db2bff079a7b07144c1787b0d3b4c9336f6ee&v=4",
+      "location": "Benin",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 8,
+      "totalContributions": 127,
+      "privateContributions": 0,
+      "publicContributions": 127
     },
     {
       "login": "favourcodex",
@@ -4063,8 +4051,8 @@
       "company": "Aisely",
       "twitterUsername": "gbecsen",
       "followers": 8,
-      "totalContributions": 437,
-      "privateContributions": 343,
+      "totalContributions": 431,
+      "privateContributions": 337,
       "publicContributions": 94
     },
     {
@@ -4075,8 +4063,8 @@
       "company": "Entrepreneur",
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 753,
-      "privateContributions": 720,
+      "totalContributions": 828,
+      "privateContributions": 795,
       "publicContributions": 33
     },
     {
@@ -4087,21 +4075,21 @@
       "company": null,
       "twitterUsername": "orpheesgb",
       "followers": 8,
-      "totalContributions": 13,
-      "privateContributions": 13,
+      "totalContributions": 12,
+      "privateContributions": 12,
       "publicContributions": 0
     },
     {
-      "login": "IvieReal",
-      "name": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/111003895?s=96&u=4a3304833bf47899902e1f593f2680e055051bdb&v=4",
-      "location": "Benin, Nigeria",
+      "login": "Josue-ui582",
+      "name": "Josué Jésugnon HOUNHOUI",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/133001117?s=96&u=c3bf152c2ce6b4e2f2dc49181d23002565f2a947&v=4",
+      "location": "Cotonou ( Bénin )",
       "company": null,
-      "twitterUsername": "OviaweReal",
+      "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 0,
+      "totalContributions": 843,
       "privateContributions": 0,
-      "publicContributions": 0
+      "publicContributions": 843
     },
     {
       "login": "Kimmyungetouh",
@@ -4111,9 +4099,9 @@
       "company": null,
       "twitterUsername": "EtouhMyung",
       "followers": 8,
-      "totalContributions": 33,
-      "privateContributions": 21,
-      "publicContributions": 12
+      "totalContributions": 21,
+      "privateContributions": 10,
+      "publicContributions": 11
     },
     {
       "login": "ludicfriedrich",
@@ -4123,8 +4111,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 399,
-      "privateContributions": 399,
+      "totalContributions": 462,
+      "privateContributions": 462,
       "publicContributions": 0
     },
     {
@@ -4159,9 +4147,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 413,
-      "privateContributions": 188,
-      "publicContributions": 225
+      "totalContributions": 409,
+      "privateContributions": 185,
+      "publicContributions": 224
     },
     {
       "login": "Ollarr",
@@ -4200,6 +4188,18 @@
       "publicContributions": 0
     },
     {
+      "login": "Powellfgn17",
+      "name": "Powell F.",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/159094107?s=96&u=c531b965a14be614f120b536a3b6006676b6f90e&v=4",
+      "location": "Benin",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 8,
+      "totalContributions": 478,
+      "privateContributions": 382,
+      "publicContributions": 96
+    },
+    {
       "login": "Real-Win",
       "name": "God Win  A. Real FADONOUGBO",
       "avatarUrl": "https://avatars.githubusercontent.com/u/261884160?s=96&u=cb0a0c4360bafef2cb71d384135b06c448e83e53&v=4",
@@ -4212,16 +4212,16 @@
       "publicContributions": 234
     },
     {
-      "login": "SAGBO4",
-      "name": "SAGBO MICHAEL",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/74245571?s=96&u=2a10376028ef5aa8388b7563ecee6b570c9e52ad&v=4",
-      "location": "BENIN",
+      "login": "rolnelh",
+      "name": "Dieudonné Houndagnon",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/118383409?s=96&u=0defc61c9101dd6fd38d72e9498655b0ae5eb203&v=4",
+      "location": "Cotonou, Bénin",
       "company": null,
-      "twitterUsername": null,
+      "twitterUsername": "dieudonne_dev",
       "followers": 8,
-      "totalContributions": 1607,
-      "privateContributions": 944,
-      "publicContributions": 663
+      "totalContributions": 481,
+      "privateContributions": 0,
+      "publicContributions": 481
     },
     {
       "login": "stevendaye",
@@ -4248,30 +4248,6 @@
       "publicContributions": 0
     },
     {
-      "login": "theophane05",
-      "name": "Maximilien COMLAN",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/53523971?s=96&u=f871405306ecae6ac8de69d4c1ddb254d37e1a72&v=4",
-      "location": "Cotonou, Bénin",
-      "company": "@Softwaiz",
-      "twitterUsername": "max_comlan",
-      "followers": 8,
-      "totalContributions": 1687,
-      "privateContributions": 1572,
-      "publicContributions": 115
-    },
-    {
-      "login": "theophilesoninhekpon",
-      "name": "Theophile Soninhekpon",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/39439827?s=96&u=05a84c1367abdf17fb27ce88813effdb2e67d00a&v=4",
-      "location": "Benin",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 8,
-      "totalContributions": 351,
-      "privateContributions": 346,
-      "publicContributions": 5
-    },
-    {
       "login": "Tryboy869",
       "name": "Abdoul Anzize Daouda",
       "avatarUrl": "https://avatars.githubusercontent.com/u/202674434?s=96&u=20efecc885139ff12ec5b7e628ddaa90ba52987c&v=4",
@@ -4279,9 +4255,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 2159,
-      "privateContributions": 515,
-      "publicContributions": 1644
+      "totalContributions": 2012,
+      "privateContributions": 425,
+      "publicContributions": 1587
     },
     {
       "login": "Vic-rider",
@@ -4291,9 +4267,21 @@
       "company": null,
       "twitterUsername": "tossouvincenta1",
       "followers": 8,
-      "totalContributions": 3998,
-      "privateContributions": 3987,
+      "totalContributions": 4807,
+      "privateContributions": 4796,
       "publicContributions": 11
+    },
+    {
+      "login": "walidEHM",
+      "name": "EL-HADJ MAMA Abdoul-walid",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/200882489?s=96&u=a1ae78cd6681f977f55060afc51e7076ce4fb11d&v=4",
+      "location": "Cotonou",
+      "company": "IFRI - Institut de Formation et de Recherche en Informatique Informatique",
+      "twitterUsername": null,
+      "followers": 8,
+      "totalContributions": 163,
+      "privateContributions": 65,
+      "publicContributions": 98
     },
     {
       "login": "zoulbarizi",
@@ -4315,8 +4303,8 @@
       "company": "SICOGES ByGAMS",
       "twitterUsername": "Blvck_Excelsior",
       "followers": 7,
-      "totalContributions": 4108,
-      "privateContributions": 3557,
+      "totalContributions": 4263,
+      "privateContributions": 3712,
       "publicContributions": 551
     },
     {
@@ -4327,21 +4315,9 @@
       "company": "Lorey",
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 1829,
-      "privateContributions": 1824,
-      "publicContributions": 5
-    },
-    {
-      "login": "Adebayo7878",
-      "name": "Anewar ADJIBADE",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/234269749?s=96&u=c12db9d1631a751a8fcb6a31156fa15962aa996f&v=4",
-      "location": "Cotonou",
-      "company": "Epitech",
-      "twitterUsername": null,
-      "followers": 7,
-      "totalContributions": 354,
-      "privateContributions": 317,
-      "publicContributions": 37
+      "totalContributions": 1955,
+      "privateContributions": 1947,
+      "publicContributions": 8
     },
     {
       "login": "Bellox1",
@@ -4351,9 +4327,9 @@
       "company": "BELLOX",
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 705,
+      "totalContributions": 696,
       "privateContributions": 0,
-      "publicContributions": 705
+      "publicContributions": 696
     },
     {
       "login": "besthounsa",
@@ -4375,9 +4351,9 @@
       "company": "beticonsulting",
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 17,
+      "totalContributions": 13,
       "privateContributions": 0,
-      "publicContributions": 17
+      "publicContributions": 13
     },
     {
       "login": "BinaryGhost136",
@@ -4392,6 +4368,18 @@
       "publicContributions": 17
     },
     {
+      "login": "Blooz231",
+      "name": "Blooz Angus",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/92854337?s=96&u=75c1b7e7fd1407fb9924849719f3ebf40fdf5462&v=4",
+      "location": "Benin",
+      "company": "Blooztechnology",
+      "twitterUsername": "bloozangus",
+      "followers": 7,
+      "totalContributions": 3687,
+      "privateContributions": 3653,
+      "publicContributions": 34
+    },
+    {
       "login": "Brandon22030",
       "name": "Brandon Medehou",
       "avatarUrl": "https://avatars.githubusercontent.com/u/171607574?s=96&u=27c004d71f7f91f81c96edec13824a9c5f50f4a5&v=4",
@@ -4399,9 +4387,21 @@
       "company": "BrandyBen",
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 8827,
-      "privateContributions": 8458,
+      "totalContributions": 9934,
+      "privateContributions": 9565,
       "publicContributions": 369
+    },
+    {
+      "login": "Cabrel17",
+      "name": "Cabrel GANGBE",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/170520054?s=96&u=ad2d3a9ba42b9f153b1725a4c38c1b76f98edc58&v=4",
+      "location": "Benin",
+      "company": "KPS Consulting",
+      "twitterUsername": null,
+      "followers": 7,
+      "totalContributions": 56,
+      "privateContributions": 0,
+      "publicContributions": 56
     },
     {
       "login": "Cyrus2401",
@@ -4411,21 +4411,21 @@
       "company": "Software Engineer",
       "twitterUsername": "Cyrus_Jr24",
       "followers": 7,
-      "totalContributions": 981,
-      "privateContributions": 842,
+      "totalContributions": 927,
+      "privateContributions": 788,
       "publicContributions": 139
     },
     {
-      "login": "elfred434",
-      "name": "Elfred DANGBENON",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/171586430?s=96&u=39a8b99f5e76bf9492158c2e9194b5b0b03891d7&v=4",
-      "location": "Porto-Novo, Bénin",
+      "login": "daphneniwaju",
+      "name": "Daphné Niwaju",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/292573222?s=96&u=e90b694252779363f0e2dce2eeb60b810e57620b&v=4",
+      "location": "Benin",
       "company": null,
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 687,
+      "totalContributions": 9,
       "privateContributions": 0,
-      "publicContributions": 687
+      "publicContributions": 9
     },
     {
       "login": "Faithy-dev",
@@ -4440,18 +4440,6 @@
       "publicContributions": 31
     },
     {
-      "login": "Faridadss7",
-      "name": "Adisso Yélognissè Babatoundé Farid",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/217585834?s=96&u=533db2bff079a7b07144c1787b0d3b4c9336f6ee&v=4",
-      "location": "Benin",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 7,
-      "totalContributions": 127,
-      "privateContributions": 0,
-      "publicContributions": 127
-    },
-    {
       "login": "FenosCaerys",
       "name": "OROU N'GOBI Alan Ali El Chakir",
       "avatarUrl": "https://avatars.githubusercontent.com/u/100879103?s=96&u=130d315a293b67a2dbb6c4a4873d02de8886fa76&v=4",
@@ -4459,9 +4447,9 @@
       "company": "SNOW",
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 142,
+      "totalContributions": 146,
       "privateContributions": 0,
-      "publicContributions": 142
+      "publicContributions": 146
     },
     {
       "login": "GangloUlrich",
@@ -4471,9 +4459,9 @@
       "company": "JTEK SOLUTIONS",
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 734,
-      "privateContributions": 724,
-      "publicContributions": 10
+      "totalContributions": 735,
+      "privateContributions": 723,
+      "publicContributions": 12
     },
     {
       "login": "GuerindaG",
@@ -4483,8 +4471,8 @@
       "company": "EMN Bénin",
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 211,
-      "privateContributions": 16,
+      "totalContributions": 210,
+      "privateContributions": 15,
       "publicContributions": 195
     },
     {
@@ -4495,21 +4483,9 @@
       "company": "VIPP Interstis",
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 82,
+      "totalContributions": 114,
       "privateContributions": 60,
-      "publicContributions": 22
-    },
-    {
-      "login": "Hospice-max",
-      "name": "Hospice",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/173672849?s=96&u=cfa40a3f1dd8e00bf2a4e4378f9fb8df4492d7de&v=4",
-      "location": "Cotonou",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 7,
-      "totalContributions": 140,
-      "privateContributions": 0,
-      "publicContributions": 140
+      "publicContributions": 54
     },
     {
       "login": "hugues-m972",
@@ -4524,28 +4500,16 @@
       "publicContributions": 38
     },
     {
-      "login": "Josue-ui582",
-      "name": "Josué Jésugnon HOUNHOUI",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/133001117?s=96&u=c3bf152c2ce6b4e2f2dc49181d23002565f2a947&v=4",
-      "location": "Cotonou ( Bénin )",
+      "login": "IvieReal",
+      "name": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/111003895?s=96&u=4a3304833bf47899902e1f593f2680e055051bdb&v=4",
+      "location": "Benin, Nigeria",
       "company": null,
-      "twitterUsername": null,
+      "twitterUsername": "OviaweReal",
       "followers": 7,
-      "totalContributions": 843,
+      "totalContributions": 0,
       "privateContributions": 0,
-      "publicContributions": 843
-    },
-    {
-      "login": "josuekelly-droid",
-      "name": "Kelly Josué AKPLOGAN",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/244384262?s=96&u=8b1ab34592e600e5d915de3630bca4ae52dcbf05&v=4",
-      "location": "Cotonou, Littoral, Bénin",
-      "company": "KJA Studio Labs",
-      "twitterUsername": "jxjxkelly",
-      "followers": 7,
-      "totalContributions": 854,
-      "privateContributions": 371,
-      "publicContributions": 483
+      "publicContributions": 0
     },
     {
       "login": "Jugggernault",
@@ -4603,8 +4567,8 @@
       "company": null,
       "twitterUsername": "mhgbtc",
       "followers": 7,
-      "totalContributions": 200,
-      "privateContributions": 138,
+      "totalContributions": 196,
+      "privateContributions": 134,
       "publicContributions": 62
     },
     {
@@ -4615,8 +4579,8 @@
       "company": "Atelier Mao",
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 3168,
-      "privateContributions": 2936,
+      "totalContributions": 3165,
+      "privateContributions": 2933,
       "publicContributions": 232
     },
     {
@@ -4639,9 +4603,9 @@
       "company": "Nautilus Technology",
       "twitterUsername": "bobbyorphe",
       "followers": 7,
-      "totalContributions": 248,
-      "privateContributions": 199,
-      "publicContributions": 49
+      "totalContributions": 439,
+      "privateContributions": 376,
+      "publicContributions": 63
     },
     {
       "login": "Osaze-love",
@@ -4651,9 +4615,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 29,
+      "totalContributions": 28,
       "privateContributions": 0,
-      "publicContributions": 29
+      "publicContributions": 28
     },
     {
       "login": "oticdev",
@@ -4663,8 +4627,8 @@
       "company": "@decadevs",
       "twitterUsername": "osamudiamenojo",
       "followers": 7,
-      "totalContributions": 155,
-      "privateContributions": 92,
+      "totalContributions": 162,
+      "privateContributions": 99,
       "publicContributions": 63
     },
     {
@@ -4675,8 +4639,8 @@
       "company": null,
       "twitterUsername": "afomassepinite",
       "followers": 7,
-      "totalContributions": 2492,
-      "privateContributions": 2485,
+      "totalContributions": 2502,
+      "privateContributions": 2495,
       "publicContributions": 7
     },
     {
@@ -4711,9 +4675,21 @@
       "company": "@weteko",
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 677,
-      "privateContributions": 476,
-      "publicContributions": 201
+      "totalContributions": 695,
+      "privateContributions": 502,
+      "publicContributions": 193
+    },
+    {
+      "login": "SAGBO4",
+      "name": "SAGBO MICHAEL",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/74245571?s=96&u=2a10376028ef5aa8388b7563ecee6b570c9e52ad&v=4",
+      "location": "BENIN",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 7,
+      "totalContributions": 1637,
+      "privateContributions": 974,
+      "publicContributions": 663
     },
     {
       "login": "sessihounnou",
@@ -4723,8 +4699,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 2915,
-      "privateContributions": 2835,
+      "totalContributions": 3239,
+      "privateContributions": 3159,
       "publicContributions": 80
     },
     {
@@ -4735,9 +4711,33 @@
       "company": "@oliup-io",
       "twitterUsername": "silassare",
       "followers": 7,
-      "totalContributions": 2095,
-      "privateContributions": 874,
-      "publicContributions": 1221
+      "totalContributions": 2347,
+      "privateContributions": 1060,
+      "publicContributions": 1287
+    },
+    {
+      "login": "theophane05",
+      "name": "Maximilien COMLAN",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/53523971?s=96&u=f871405306ecae6ac8de69d4c1ddb254d37e1a72&v=4",
+      "location": "Cotonou, Bénin",
+      "company": "@Softwaiz",
+      "twitterUsername": "max_comlan",
+      "followers": 7,
+      "totalContributions": 1913,
+      "privateContributions": 1679,
+      "publicContributions": 234
+    },
+    {
+      "login": "theophilesoninhekpon",
+      "name": "Theophile Soninhekpon",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/39439827?s=96&u=05a84c1367abdf17fb27ce88813effdb2e67d00a&v=4",
+      "location": "Benin",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 7,
+      "totalContributions": 342,
+      "privateContributions": 340,
+      "publicContributions": 2
     },
     {
       "login": "vadn7",
@@ -4750,18 +4750,6 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
-    },
-    {
-      "login": "walidEHM",
-      "name": "EL-HADJ MAMA Abdoul-walid",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/200882489?s=96&u=a1ae78cd6681f977f55060afc51e7076ce4fb11d&v=4",
-      "location": "Cotonou",
-      "company": "IFRI - Institut de Formation et de Recherche en Informatique Informatique",
-      "twitterUsername": null,
-      "followers": 7,
-      "totalContributions": 118,
-      "privateContributions": 23,
-      "publicContributions": 95
     },
     {
       "login": "A-M2B",
@@ -4783,9 +4771,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 120,
+      "totalContributions": 121,
       "privateContributions": 0,
-      "publicContributions": 120
+      "publicContributions": 121
     },
     {
       "login": "anicetmhounsou",
@@ -4807,8 +4795,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 678,
-      "privateContributions": 677,
+      "totalContributions": 662,
+      "privateContributions": 661,
       "publicContributions": 1
     },
     {
@@ -4831,21 +4819,9 @@
       "company": "Epitech Benin",
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 301,
-      "privateContributions": 265,
-      "publicContributions": 36
-    },
-    {
-      "login": "AzizVorrez",
-      "name": "Aziz Vorrez",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/49902172?s=96&u=cfe36f294066575678cd2623e6876d8f7302c4cb&v=4",
-      "location": "Cotonou",
-      "company": null,
-      "twitterUsername": "AzizVorrez",
-      "followers": 6,
-      "totalContributions": 1355,
-      "privateContributions": 1337,
-      "publicContributions": 18
+      "totalContributions": 312,
+      "privateContributions": 282,
+      "publicContributions": 30
     },
     {
       "login": "behemothart",
@@ -4872,30 +4848,6 @@
       "publicContributions": 0
     },
     {
-      "login": "Blooz231",
-      "name": "Blooz Angus",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/92854337?s=96&u=75c1b7e7fd1407fb9924849719f3ebf40fdf5462&v=4",
-      "location": "Benin",
-      "company": "Blooztechnology",
-      "twitterUsername": "bloozangus",
-      "followers": 6,
-      "totalContributions": 2922,
-      "privateContributions": 2888,
-      "publicContributions": 34
-    },
-    {
-      "login": "Cabrel17",
-      "name": "Cabrel GANGBE",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/170520054?s=96&u=ad2d3a9ba42b9f153b1725a4c38c1b76f98edc58&v=4",
-      "location": "Benin",
-      "company": "KPS Consulting",
-      "twitterUsername": null,
-      "followers": 6,
-      "totalContributions": 56,
-      "privateContributions": 0,
-      "publicContributions": 56
-    },
-    {
       "login": "ceopoundz",
       "name": "johnbull owenvbugie",
       "avatarUrl": "https://avatars.githubusercontent.com/u/77283006?s=96&u=bd1614407b0889c2e8752ac4d9635a8bac5fb601&v=4",
@@ -4915,9 +4867,9 @@
       "company": "KAVINA",
       "twitterUsername": "AkpoviAnselme",
       "followers": 6,
-      "totalContributions": 124,
+      "totalContributions": 106,
       "privateContributions": 0,
-      "publicContributions": 124
+      "publicContributions": 106
     },
     {
       "login": "Danielcafi",
@@ -4927,8 +4879,8 @@
       "company": "TEAMSTACK",
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 600,
-      "privateContributions": 524,
+      "totalContributions": 579,
+      "privateContributions": 503,
       "publicContributions": 76
     },
     {
@@ -4951,9 +4903,21 @@
       "company": "e-gbavou",
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 5502,
-      "privateContributions": 5379,
-      "publicContributions": 123
+      "totalContributions": 5773,
+      "privateContributions": 5649,
+      "publicContributions": 124
+    },
+    {
+      "login": "elfred434",
+      "name": "Elfred DANGBENON",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/171586430?s=96&u=39a8b99f5e76bf9492158c2e9194b5b0b03891d7&v=4",
+      "location": "Porto-Novo, Bénin",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 6,
+      "totalContributions": 719,
+      "privateContributions": 0,
+      "publicContributions": 719
     },
     {
       "login": "Emmaibe",
@@ -4963,8 +4927,8 @@
       "company": "Decagon",
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 534,
-      "privateContributions": 447,
+      "totalContributions": 536,
+      "privateContributions": 449,
       "publicContributions": 87
     },
     {
@@ -4987,8 +4951,8 @@
       "company": null,
       "twitterUsername": "FerdinandPyCode",
       "followers": 6,
-      "totalContributions": 1155,
-      "privateContributions": 1155,
+      "totalContributions": 1291,
+      "privateContributions": 1291,
       "publicContributions": 0
     },
     {
@@ -4999,9 +4963,9 @@
       "company": null,
       "twitterUsername": "AFreid53225",
       "followers": 6,
-      "totalContributions": 117,
+      "totalContributions": 118,
       "privateContributions": 0,
-      "publicContributions": 117
+      "publicContributions": 118
     },
     {
       "login": "Gafouruser",
@@ -5011,9 +4975,9 @@
       "company": "ArtCre Tech",
       "twitterUsername": "Gafour_yekini",
       "followers": 6,
-      "totalContributions": 82,
+      "totalContributions": 83,
       "privateContributions": 0,
-      "publicContributions": 82
+      "publicContributions": 83
     },
     {
       "login": "GonzaloPA23",
@@ -5023,8 +4987,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 98,
-      "privateContributions": 71,
+      "totalContributions": 101,
+      "privateContributions": 74,
       "publicContributions": 27
     },
     {
@@ -5071,9 +5035,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 308,
-      "privateContributions": 0,
-      "publicContributions": 308
+      "totalContributions": 457,
+      "privateContributions": 148,
+      "publicContributions": 309
     },
     {
       "login": "honordevop",
@@ -5083,8 +5047,8 @@
       "company": "Hilltop Global Oil and Gas Solutions Intl Ltd.",
       "twitterUsername": "honordevop",
       "followers": 6,
-      "totalContributions": 14,
-      "privateContributions": 5,
+      "totalContributions": 12,
+      "privateContributions": 3,
       "publicContributions": 9
     },
     {
@@ -5107,21 +5071,21 @@
       "company": null,
       "twitterUsername": "EliseeOrounla",
       "followers": 6,
-      "totalContributions": 397,
-      "privateContributions": 390,
+      "totalContributions": 395,
+      "privateContributions": 388,
       "publicContributions": 7
     },
     {
-      "login": "hsu-sam",
-      "name": "Samuel Hounsou",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/196054116?s=96&u=43ce0449dbb67d5a367799d77688f50c70dff518&v=4",
+      "login": "Hospice-max",
+      "name": "Hospice",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/173672849?s=96&u=cfa40a3f1dd8e00bf2a4e4378f9fb8df4492d7de&v=4",
       "location": "Cotonou",
-      "company": "CyberSpector",
+      "company": null,
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 317,
-      "privateContributions": 107,
-      "publicContributions": 210
+      "totalContributions": 152,
+      "privateContributions": 0,
+      "publicContributions": 152
     },
     {
       "login": "ITServicesSolutions",
@@ -5167,9 +5131,21 @@
       "company": null,
       "twitterUsername": "joseph_jnr1",
       "followers": 6,
-      "totalContributions": 1563,
-      "privateContributions": 1506,
-      "publicContributions": 57
+      "totalContributions": 1531,
+      "privateContributions": 1471,
+      "publicContributions": 60
+    },
+    {
+      "login": "josuekelly-droid",
+      "name": "Kelly Josué AKPLOGAN",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/244384262?s=96&u=8b1ab34592e600e5d915de3630bca4ae52dcbf05&v=4",
+      "location": "Cotonou, Littoral, Bénin",
+      "company": "KJA Studio Labs",
+      "twitterUsername": "kelly_jxjx",
+      "followers": 6,
+      "totalContributions": 875,
+      "privateContributions": 372,
+      "publicContributions": 503
     },
     {
       "login": "ka3n1x",
@@ -5184,18 +5160,6 @@
       "publicContributions": 9
     },
     {
-      "login": "KennethKpn",
-      "name": "KPANOU Kenneth",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/199973337?s=96&u=39f241301cd36c9b22500672daf5946df9fe58f7&v=4",
-      "location": "Cotonou Benin",
-      "company": "iconlabs",
-      "twitterUsername": null,
-      "followers": 6,
-      "totalContributions": 1286,
-      "privateContributions": 954,
-      "publicContributions": 332
-    },
-    {
       "login": "kevinCaris",
       "name": "Kevin ADOSSOU",
       "avatarUrl": "https://avatars.githubusercontent.com/u/111183740?s=96&v=4",
@@ -5203,9 +5167,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 50,
+      "totalContributions": 44,
       "privateContributions": 0,
-      "publicContributions": 50
+      "publicContributions": 44
     },
     {
       "login": "leprime",
@@ -5227,9 +5191,9 @@
       "company": null,
       "twitterUsername": "alges22",
       "followers": 6,
-      "totalContributions": 2067,
+      "totalContributions": 459,
       "privateContributions": 0,
-      "publicContributions": 2067
+      "publicContributions": 459
     },
     {
       "login": "Marophobia",
@@ -5239,8 +5203,8 @@
       "company": "Novaxa Technologies",
       "twitterUsername": "maroorode",
       "followers": 6,
-      "totalContributions": 990,
-      "privateContributions": 983,
+      "totalContributions": 1028,
+      "privateContributions": 1021,
       "publicContributions": 7
     },
     {
@@ -5251,9 +5215,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 126,
+      "totalContributions": 127,
       "privateContributions": 0,
-      "publicContributions": 126
+      "publicContributions": 127
     },
     {
       "login": "Nafissath",
@@ -5275,9 +5239,9 @@
       "company": "Work from home",
       "twitterUsername": "nizetech1",
       "followers": 6,
-      "totalContributions": 1152,
-      "privateContributions": 1144,
-      "publicContributions": 8
+      "totalContributions": 1134,
+      "privateContributions": 1127,
+      "publicContributions": 7
     },
     {
       "login": "nnoah29",
@@ -5287,9 +5251,9 @@
       "company": "Epitech",
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 1309,
+      "totalContributions": 1334,
       "privateContributions": 0,
-      "publicContributions": 1309
+      "publicContributions": 1334
     },
     {
       "login": "noe-joel",
@@ -5323,9 +5287,9 @@
       "company": null,
       "twitterUsername": "oraceedjo",
       "followers": 6,
-      "totalContributions": 421,
+      "totalContributions": 423,
       "privateContributions": 0,
-      "publicContributions": 421
+      "publicContributions": 423
     },
     {
       "login": "paulokoduwa",
@@ -5335,8 +5299,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 1241,
-      "privateContributions": 1228,
+      "totalContributions": 1249,
+      "privateContributions": 1236,
       "publicContributions": 13
     },
     {
@@ -5371,9 +5335,21 @@
       "company": "@EpitechCodingAcademyPromo2024",
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 3022,
-      "privateContributions": 3018,
+      "totalContributions": 3007,
+      "privateContributions": 3003,
       "publicContributions": 4
+    },
+    {
+      "login": "segaldotcode",
+      "name": "Segal G.",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/77511272?s=96&u=ac153001811fabad49418a0441f0276673aaade9&v=4",
+      "location": "Cotonou, Benin",
+      "company": null,
+      "twitterUsername": "segaldotcode",
+      "followers": 6,
+      "totalContributions": 6059,
+      "privateContributions": 5803,
+      "publicContributions": 256
     },
     {
       "login": "sergeadande",
@@ -5383,9 +5359,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 19,
+      "totalContributions": 20,
       "privateContributions": 0,
-      "publicContributions": 19
+      "publicContributions": 20
     },
     {
       "login": "Sewanou",
@@ -5398,18 +5374,6 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
-    },
-    {
-      "login": "sona-user-369",
-      "name": "Donatien Davakan",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/116222253?s=96&u=a2e75bacf0793386d88882938b64232e0bcd4829&v=4",
-      "location": "Cotonou",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 6,
-      "totalContributions": 412,
-      "privateContributions": 397,
-      "publicContributions": 15
     },
     {
       "login": "Soum360",
@@ -5431,8 +5395,8 @@
       "company": "Digital house",
       "twitterUsername": "TobiDjololo",
       "followers": 6,
-      "totalContributions": 160,
-      "privateContributions": 148,
+      "totalContributions": 187,
+      "privateContributions": 175,
       "publicContributions": 12
     },
     {
@@ -5455,9 +5419,9 @@
       "company": "ADJILAN",
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 896,
-      "privateContributions": 871,
-      "publicContributions": 25
+      "totalContributions": 874,
+      "privateContributions": 848,
+      "publicContributions": 26
     },
     {
       "login": "Wilf17",
@@ -5467,8 +5431,8 @@
       "company": "ESGC-VAK",
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 853,
-      "privateContributions": 853,
+      "totalContributions": 885,
+      "privateContributions": 885,
       "publicContributions": 0
     },
     {
@@ -5527,9 +5491,9 @@
       "company": null,
       "twitterUsername": "a_n_irwin",
       "followers": 5,
-      "totalContributions": 2,
+      "totalContributions": 4,
       "privateContributions": 0,
-      "publicContributions": 2
+      "publicContributions": 4
     },
     {
       "login": "Abdoul-wakilou",
@@ -5539,8 +5503,8 @@
       "company": "ABDEV",
       "twitterUsername": "abdev229",
       "followers": 5,
-      "totalContributions": 10450,
-      "privateContributions": 10340,
+      "totalContributions": 10486,
+      "privateContributions": 10376,
       "publicContributions": 110
     },
     {
@@ -5551,8 +5515,8 @@
       "company": null,
       "twitterUsername": "abinkanrin",
       "followers": 5,
-      "totalContributions": 1446,
-      "privateContributions": 1443,
+      "totalContributions": 1460,
+      "privateContributions": 1457,
       "publicContributions": 3
     },
     {
@@ -5566,6 +5530,18 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
+    },
+    {
+      "login": "AzizVorrez",
+      "name": "Aziz Vorrez",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/49902172?s=96&u=cfe36f294066575678cd2623e6876d8f7302c4cb&v=4",
+      "location": "Cotonou",
+      "company": null,
+      "twitterUsername": "AzizVorrez",
+      "followers": 5,
+      "totalContributions": 1352,
+      "privateContributions": 1334,
+      "publicContributions": 18
     },
     {
       "login": "Barronakn",
@@ -5604,23 +5580,23 @@
       "publicContributions": 0
     },
     {
+      "login": "carmelle-dev",
+      "name": "Carmelle Alohoumbo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/174360477?s=96&v=4",
+      "location": "Cotonou",
+      "company": "Nautilus Technology",
+      "twitterUsername": null,
+      "followers": 5,
+      "totalContributions": 167,
+      "privateContributions": 79,
+      "publicContributions": 88
+    },
+    {
       "login": "damn-good",
       "name": "Tiburce KOUMOLOU",
       "avatarUrl": "https://avatars.githubusercontent.com/u/8207712?s=96&u=eef001f2e7723cafb088578bb25b850138408f05&v=4",
       "location": "Cotonou",
       "company": "Light IT",
-      "twitterUsername": null,
-      "followers": 5,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
-      "login": "DevGBSS",
-      "name": "GBESSEMEHLAN David",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/124426009?s=96&u=355e4a3dd1b8621fa84dffac5c78557c72ba3803&v=4",
-      "location": "COTONOU",
-      "company": "EPITECH",
       "twitterUsername": null,
       "followers": 5,
       "totalContributions": 0,
@@ -5635,33 +5611,21 @@
       "company": "Liiia LABS",
       "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 6354,
-      "privateContributions": 6178,
+      "totalContributions": 6443,
+      "privateContributions": 6267,
       "publicContributions": 176
     },
     {
       "login": "fhermas22",
       "name": "Hermas Francisco",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/110462034?s=96&u=fafb3d81680c5b4d2274e1e8e1aeba21f85e93a9&v=4",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/110462034?s=96&u=d831220aebc58063081fc1a8c3c183546fa2984c&v=4",
       "location": "Abomey-Calavi, Benin",
       "company": "HERNOTIX Tech",
       "twitterUsername": "F_hermas22",
       "followers": 5,
-      "totalContributions": 1404,
-      "privateContributions": 449,
-      "publicContributions": 955
-    },
-    {
-      "login": "gems77",
-      "name": "Gémisse BOSSOU",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/143613817?s=96&u=0b7cb842b81410ad5f6b93d9f66b89625fefcb75&v=4",
-      "location": "Cotonou, LIttoral,Benin",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 5,
-      "totalContributions": 7,
-      "privateContributions": 0,
-      "publicContributions": 7
+      "totalContributions": 1399,
+      "privateContributions": 460,
+      "publicContributions": 939
     },
     {
       "login": "Gris229",
@@ -5683,21 +5647,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 660,
-      "privateContributions": 595,
+      "totalContributions": 639,
+      "privateContributions": 574,
       "publicContributions": 65
     },
     {
-      "login": "hephzaron",
-      "name": "Daramola Oluwatobi",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/30442984?s=96&u=46e5fa64f70782a7be18bc9e8ee3c27da8736b45&v=4",
-      "location": "Benin City",
-      "company": "Wazron Technologies",
-      "twitterUsername": "HorebZion",
+      "login": "hsu-sam",
+      "name": "Samuel Hounsou",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/196054116?s=96&u=43ce0449dbb67d5a367799d77688f50c70dff518&v=4",
+      "location": "Cotonou",
+      "company": "CyberSpector",
+      "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 66,
-      "privateContributions": 9,
-      "publicContributions": 57
+      "totalContributions": 366,
+      "privateContributions": 154,
+      "publicContributions": 212
     },
     {
       "login": "huberttsossou",
@@ -5743,9 +5707,21 @@
       "company": "Cyberspector",
       "twitterUsername": "jedade2000",
       "followers": 5,
-      "totalContributions": 18,
+      "totalContributions": 25,
       "privateContributions": 0,
-      "publicContributions": 18
+      "publicContributions": 25
+    },
+    {
+      "login": "KennethKpn",
+      "name": "KPANOU Kenneth",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/199973337?s=96&u=39f241301cd36c9b22500672daf5946df9fe58f7&v=4",
+      "location": "Cotonou Benin",
+      "company": "iconlabs",
+      "twitterUsername": null,
+      "followers": 5,
+      "totalContributions": 1295,
+      "privateContributions": 1060,
+      "publicContributions": 235
     },
     {
       "login": "kewezy",
@@ -5779,9 +5755,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 3,
+      "totalContributions": 4,
       "privateContributions": 0,
-      "publicContributions": 3
+      "publicContributions": 4
     },
     {
       "login": "lily1410",
@@ -5816,8 +5792,8 @@
       "twitterUsername": null,
       "followers": 5,
       "totalContributions": 1872,
-      "privateContributions": 1858,
-      "publicContributions": 14
+      "privateContributions": 1859,
+      "publicContributions": 13
     },
     {
       "login": "MHTech229",
@@ -5834,7 +5810,7 @@
     {
       "login": "MKPA877",
       "name": "Précieux",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/166913400?s=96&u=e817ef57886e1ee69a31f0af48a21fee997aac0c&v=4",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/166913400?s=96&u=a675bb18a788c52a96bb9438c0579417ff4ec7fa&v=4",
       "location": "Abomey-Calavi",
       "company": null,
       "twitterUsername": null,
@@ -5875,9 +5851,21 @@
       "company": "Benin",
       "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 3802,
-      "privateContributions": 3712,
-      "publicContributions": 90
+      "totalContributions": 4434,
+      "privateContributions": 4360,
+      "publicContributions": 74
+    },
+    {
+      "login": "Olouwatobi-heberge",
+      "name": "Amos BYLL-CATARIA",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/182453936?s=96&u=c1541d976db2bb814b309a39ff8c4a2969801e18&v=4",
+      "location": "Cotonou, Bénin",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 5,
+      "totalContributions": 22,
+      "privateContributions": 0,
+      "publicContributions": 22
     },
     {
       "login": "Paulomoragbon",
@@ -5899,9 +5887,9 @@
       "company": "Aptech Computer Education",
       "twitterUsername": "Pinkie_Jasmine",
       "followers": 5,
-      "totalContributions": 0,
+      "totalContributions": 13,
       "privateContributions": 0,
-      "publicContributions": 0
+      "publicContributions": 13
     },
     {
       "login": "Richard6141",
@@ -5911,9 +5899,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 4731,
-      "privateContributions": 3588,
-      "publicContributions": 1143
+      "totalContributions": 4830,
+      "privateContributions": 3698,
+      "publicContributions": 1132
     },
     {
       "login": "rickfaf",
@@ -5940,16 +5928,28 @@
       "publicContributions": 0
     },
     {
-      "login": "segaldotcode",
-      "name": "Segal G.",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/77511272?s=96&u=ac153001811fabad49418a0441f0276673aaade9&v=4",
-      "location": "Cotonou, Benin",
+      "login": "Serge9794",
+      "name": "Serge TOGNON",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/214135759?s=96&u=4b91f875d5c92bf46edb6210579a4c4f4b505f38&v=4",
+      "location": "cotonou",
       "company": null,
-      "twitterUsername": "segaldotcode",
+      "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 4582,
-      "privateContributions": 4326,
-      "publicContributions": 256
+      "totalContributions": 112,
+      "privateContributions": 0,
+      "publicContributions": 112
+    },
+    {
+      "login": "sona-user-369",
+      "name": "Donatien Davakan",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/116222253?s=96&u=a2e75bacf0793386d88882938b64232e0bcd4829&v=4",
+      "location": "Cotonou",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 5,
+      "totalContributions": 430,
+      "privateContributions": 415,
+      "publicContributions": 15
     },
     {
       "login": "SteveAsterAfovo",
@@ -5959,9 +5959,9 @@
       "company": "@ProGestionSoft",
       "twitterUsername": "SteveAsterAfovo",
       "followers": 5,
-      "totalContributions": 21399,
-      "privateContributions": 5691,
-      "publicContributions": 15708
+      "totalContributions": 22564,
+      "privateContributions": 6176,
+      "publicContributions": 16388
     },
     {
       "login": "sun-kpokpo",
@@ -5983,9 +5983,9 @@
       "company": "Beans",
       "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 2123,
-      "privateContributions": 2065,
-      "publicContributions": 58
+      "totalContributions": 2218,
+      "privateContributions": 2159,
+      "publicContributions": 59
     },
     {
       "login": "Ulrich229",
