@@ -1,6 +1,6 @@
 {
-  "checkpoint": 45,
-  "lastRunAt": "2026-12-04T08:59:02.900Z",
+  "checkpoint": 50,
+  "lastRunAt": "2026-12-04T18:17:11.102Z",
   "countries": {
     "afghanistan": {
       "lastCollectedAt": "2026-11-28T19:14:45.949Z"
@@ -147,7 +147,7 @@
       "lastCollectedAt": "2026-01-04T01:27:00.000Z"
     },
     "ghana": {
-      "lastCollectedAt": "2026-11-21T23:34:02.630Z"
+      "lastCollectedAt": "2026-12-04T18:17:11.102Z"
     },
     "greece": {
       "lastCollectedAt": "2026-11-21T23:34:02.630Z"
@@ -418,16 +418,13 @@
     }
   },
   "requeue": [
-    "portugal",
     "serbia",
     "singapore",
     "slovenia",
     "south korea",
     "spain",
-    "france",
     "sweden",
     "thailand",
-    "germany",
     "united arab emirates",
     "united kingdom",
     "united states",
@@ -450,6 +447,11 @@
     "denmark",
     "poland",
     "egypt",
-    "estonia"
+    "estonia",
+    "portugal",
+    "france",
+    "georgia",
+    "germany",
+    "greece"
   ]
 }
