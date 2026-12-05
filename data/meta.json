@@ -1,6 +1,6 @@
 {
-  "checkpoint": 50,
-  "lastRunAt": "2026-12-04T18:17:11.102Z",
+  "checkpoint": 55,
+  "lastRunAt": "2026-12-05T01:18:32.459Z",
   "countries": {
     "afghanistan": {
       "lastCollectedAt": "2026-11-28T19:14:45.949Z"
@@ -153,16 +153,16 @@
       "lastCollectedAt": "2026-11-21T23:34:02.630Z"
     },
     "guatemala": {
-      "lastCollectedAt": "2026-11-21T23:34:02.630Z"
+      "lastCollectedAt": "2026-12-05T01:18:32.459Z"
     },
     "honduras": {
-      "lastCollectedAt": "2026-11-21T23:34:02.630Z"
+      "lastCollectedAt": "2026-12-05T01:18:32.459Z"
     },
     "hungary": {
       "lastCollectedAt": "2026-11-28T10:49:55.250Z"
     },
     "iceland": {
-      "lastCollectedAt": "2026-11-22T03:36:56.694Z"
+      "lastCollectedAt": "2026-12-05T01:18:32.459Z"
     },
     "india": {
       "lastCollectedAt": "2026-11-22T03:36:56.694Z"
@@ -327,7 +327,7 @@
       "lastCollectedAt": "2026-11-26T15:40:24.851Z"
     },
     "serbia": {
-      "lastCollectedAt": "2026-11-16T02:25:36.436Z"
+      "lastCollectedAt": "2026-12-05T01:18:32.459Z"
     },
     "sierra leone": {
       "lastCollectedAt": "2026-11-26T15:40:24.851Z"
@@ -418,7 +418,6 @@
     }
   },
   "requeue": [
-    "serbia",
     "singapore",
     "slovenia",
     "south korea",
@@ -452,6 +451,8 @@
     "france",
     "georgia",
     "germany",
-    "greece"
+    "greece",
+    "hungary",
+    "india"
   ]
 }

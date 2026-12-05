@@ -8,8 +8,8 @@
     "reykjanesbær",
     "akureyri"
   ],
-  "collectedAt": "2026-11-22T03:19:11.512Z",
-  "minimumFollowers": 8,
+  "collectedAt": "2026-12-05T01:16:25.850Z",
+  "minimumFollowers": 7,
   "users": [
     {
       "login": "asgeirtj",
@@ -18,10 +18,10 @@
       "location": "Iceland",
       "company": null,
       "twitterUsername": null,
-      "followers": 2387,
-      "totalContributions": 26169,
-      "privateContributions": 25391,
-      "publicContributions": 778
+      "followers": 2453,
+      "totalContributions": 40532,
+      "privateContributions": 39704,
+      "publicContributions": 828
     },
     {
       "login": "imbue-bit",
@@ -30,10 +30,10 @@
       "location": "Iceland",
       "company": null,
       "twitterUsername": "imbue_byte",
-      "followers": 867,
-      "totalContributions": 452,
+      "followers": 871,
+      "totalContributions": 442,
       "privateContributions": 0,
-      "publicContributions": 452
+      "publicContributions": 442
     },
     {
       "login": "lss233",
@@ -42,7 +42,7 @@
       "location": "Iceland III",
       "company": null,
       "twitterUsername": "lss233_",
-      "followers": 827,
+      "followers": 828,
       "totalContributions": 1379,
       "privateContributions": 1379,
       "publicContributions": 0
@@ -54,7 +54,7 @@
       "location": "Iceland",
       "company": "Reykjavík University",
       "twitterUsername": null,
-      "followers": 741,
+      "followers": 740,
       "totalContributions": 24,
       "privateContributions": 0,
       "publicContributions": 24
@@ -67,9 +67,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 609,
-      "totalContributions": 1008,
-      "privateContributions": 308,
-      "publicContributions": 700
+      "totalContributions": 930,
+      "privateContributions": 317,
+      "publicContributions": 613
     },
     {
       "login": "phunterlau",
@@ -78,10 +78,10 @@
       "location": "Iceland",
       "company": null,
       "twitterUsername": null,
-      "followers": 591,
-      "totalContributions": 1014,
-      "privateContributions": 614,
-      "publicContributions": 400
+      "followers": 593,
+      "totalContributions": 1123,
+      "privateContributions": 727,
+      "publicContributions": 396
     },
     {
       "login": "koddsson",
@@ -90,10 +90,10 @@
       "location": "Iceland",
       "company": "@WorkBrew",
       "twitterUsername": null,
-      "followers": 484,
-      "totalContributions": 6592,
-      "privateContributions": 5536,
-      "publicContributions": 1056
+      "followers": 483,
+      "totalContributions": 6798,
+      "privateContributions": 5773,
+      "publicContributions": 1025
     },
     {
       "login": "birkir",
@@ -102,9 +102,9 @@
       "location": "Reykjavík, Iceland",
       "company": "@enumstudio",
       "twitterUsername": "birkirgudjonson",
-      "followers": 453,
-      "totalContributions": 6660,
-      "privateContributions": 6645,
+      "followers": 451,
+      "totalContributions": 7558,
+      "privateContributions": 7543,
       "publicContributions": 15
     },
     {
@@ -114,10 +114,10 @@
       "location": "Reykjavík, Iceland",
       "company": "@kodo-is",
       "twitterUsername": "jeremybarbet",
-      "followers": 365,
-      "totalContributions": 3170,
-      "privateContributions": 3126,
-      "publicContributions": 44
+      "followers": 364,
+      "totalContributions": 3262,
+      "privateContributions": 3229,
+      "publicContributions": 33
     },
     {
       "login": "jarmitage",
@@ -126,10 +126,10 @@
       "location": "Reykjavík, Iceland",
       "company": "Afhverju Ekki",
       "twitterUsername": "jdkarmitage",
-      "followers": 356,
-      "totalContributions": 2678,
-      "privateContributions": 2638,
-      "publicContributions": 40
+      "followers": 355,
+      "totalContributions": 4744,
+      "privateContributions": 4705,
+      "publicContributions": 39
     },
     {
       "login": "aquarhead",
@@ -139,9 +139,9 @@
       "company": "@PLAIO",
       "twitterUsername": null,
       "followers": 318,
-      "totalContributions": 192,
+      "totalContributions": 193,
       "privateContributions": 0,
-      "publicContributions": 192
+      "publicContributions": 193
     },
     {
       "login": "HaoZeke",
@@ -150,10 +150,10 @@
       "location": "University of Iceland",
       "company": "@TheochemUI, @lab-cosmo, @metatensor",
       "twitterUsername": "rg0swami",
-      "followers": 294,
-      "totalContributions": 170803,
-      "privateContributions": 121671,
-      "publicContributions": 49132
+      "followers": 297,
+      "totalContributions": 224752,
+      "privateContributions": 156767,
+      "publicContributions": 67985
     },
     {
       "login": "pagekite",
@@ -174,7 +174,7 @@
       "location": "Reykjavík and Cambridge",
       "company": null,
       "twitterUsername": null,
-      "followers": 283,
+      "followers": 282,
       "totalContributions": 4,
       "privateContributions": 2,
       "publicContributions": 2
@@ -187,9 +187,9 @@
       "company": "Egil Hansen ehf",
       "twitterUsername": null,
       "followers": 277,
-      "totalContributions": 5067,
-      "privateContributions": 2885,
-      "publicContributions": 2182
+      "totalContributions": 5191,
+      "privateContributions": 3007,
+      "publicContributions": 2184
     },
     {
       "login": "alexharri",
@@ -198,10 +198,10 @@
       "location": "Reykjavík, Iceland",
       "company": "Paper",
       "twitterUsername": null,
-      "followers": 255,
-      "totalContributions": 675,
-      "privateContributions": 478,
-      "publicContributions": 197
+      "followers": 256,
+      "totalContributions": 650,
+      "privateContributions": 471,
+      "publicContributions": 179
     },
     {
       "login": "zveinn",
@@ -211,9 +211,9 @@
       "company": "tunnels.is",
       "twitterUsername": "keyb1nd",
       "followers": 240,
-      "totalContributions": 2141,
-      "privateContributions": 1008,
-      "publicContributions": 1133
+      "totalContributions": 2480,
+      "privateContributions": 1025,
+      "publicContributions": 1455
     },
     {
       "login": "szhorvat",
@@ -223,9 +223,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 218,
-      "totalContributions": 353,
+      "totalContributions": 561,
       "privateContributions": 0,
-      "publicContributions": 353
+      "publicContributions": 561
     },
     {
       "login": "jokull",
@@ -235,9 +235,9 @@
       "company": "@trip-to-japan",
       "twitterUsername": "jokull",
       "followers": 211,
-      "totalContributions": 7095,
-      "privateContributions": 4761,
-      "publicContributions": 2334
+      "totalContributions": 7373,
+      "privateContributions": 5038,
+      "publicContributions": 2335
     },
     {
       "login": "kevien",
@@ -246,7 +246,7 @@
       "location": "iceland",
       "company": null,
       "twitterUsername": null,
-      "followers": 202,
+      "followers": 201,
       "totalContributions": 8,
       "privateContributions": 0,
       "publicContributions": 8
@@ -258,9 +258,9 @@
       "location": "Iceland",
       "company": null,
       "twitterUsername": null,
-      "followers": 199,
-      "totalContributions": 743,
-      "privateContributions": 743,
+      "followers": 196,
+      "totalContributions": 748,
+      "privateContributions": 748,
       "publicContributions": 0
     },
     {
@@ -271,8 +271,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 168,
-      "totalContributions": 5393,
-      "privateContributions": 4194,
+      "totalContributions": 5334,
+      "privateContributions": 4135,
       "publicContributions": 1199
     },
     {
@@ -283,9 +283,9 @@
       "company": "The Beanstalks Project ehf",
       "twitterUsername": null,
       "followers": 167,
-      "totalContributions": 167,
+      "totalContributions": 141,
       "privateContributions": 0,
-      "publicContributions": 167
+      "publicContributions": 141
     },
     {
       "login": "thorsteinsson",
@@ -294,7 +294,7 @@
       "location": "Iceland",
       "company": "@aranja and @hopp-mobility",
       "twitterUsername": "thorsteinsson",
-      "followers": 136,
+      "followers": 134,
       "totalContributions": 3,
       "privateContributions": 0,
       "publicContributions": 3
@@ -307,8 +307,8 @@
       "company": null,
       "twitterUsername": "fakebaldur",
       "followers": 131,
-      "totalContributions": 166,
-      "privateContributions": 166,
+      "totalContributions": 172,
+      "privateContributions": 172,
       "publicContributions": 0
     },
     {
@@ -319,9 +319,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 131,
-      "totalContributions": 674,
-      "privateContributions": 497,
-      "publicContributions": 177
+      "totalContributions": 670,
+      "privateContributions": 495,
+      "publicContributions": 175
     },
     {
       "login": "aitor",
@@ -330,22 +330,10 @@
       "location": "Bilbao - Reykjavík",
       "company": "@linkingpaths",
       "twitterUsername": "_aitor",
-      "followers": 120,
+      "followers": 119,
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
-    },
-    {
-      "login": "HermannBjorgvin",
-      "name": "Hermann Björgvin",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/5817854?s=96&u=a6ce5fdd14f4c4a0a5b3acb2586d21c8b7a5dd8f&v=4",
-      "location": "Reykjavík, Iceland",
-      "company": "JBT Marel",
-      "twitterUsername": "HermannBjorgvin",
-      "followers": 117,
-      "totalContributions": 3601,
-      "privateContributions": 0,
-      "publicContributions": 3601
     },
     {
       "login": "arnihermann",
@@ -360,6 +348,18 @@
       "publicContributions": 80
     },
     {
+      "login": "HermannBjorgvin",
+      "name": "Hermann Björgvin",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/5817854?s=96&u=a6ce5fdd14f4c4a0a5b3acb2586d21c8b7a5dd8f&v=4",
+      "location": "Reykjavík, Iceland",
+      "company": null,
+      "twitterUsername": "HermannBjorgvin",
+      "followers": 115,
+      "totalContributions": 3627,
+      "privateContributions": 0,
+      "publicContributions": 3627
+    },
+    {
       "login": "gunnargestsson",
       "name": "Gunnar Thor Gestsson",
       "avatarUrl": "https://avatars.githubusercontent.com/u/23558797?s=96&v=4",
@@ -367,9 +367,9 @@
       "company": "Kappi ehf.",
       "twitterUsername": null,
       "followers": 112,
-      "totalContributions": 7468,
-      "privateContributions": 4325,
-      "publicContributions": 3143
+      "totalContributions": 9170,
+      "privateContributions": 5306,
+      "publicContributions": 3864
     },
     {
       "login": "victor-shepardson",
@@ -378,10 +378,10 @@
       "location": "Reykjavík, Iceland",
       "company": null,
       "twitterUsername": null,
-      "followers": 109,
-      "totalContributions": 70,
+      "followers": 108,
+      "totalContributions": 66,
       "privateContributions": 0,
-      "publicContributions": 70
+      "publicContributions": 66
     },
     {
       "login": "kristjanmik",
@@ -391,8 +391,8 @@
       "company": "MGMT Ventures",
       "twitterUsername": "kristjanmik",
       "followers": 102,
-      "totalContributions": 9472,
-      "privateContributions": 9472,
+      "totalContributions": 9697,
+      "privateContributions": 9697,
       "publicContributions": 0
     },
     {
@@ -403,9 +403,9 @@
       "company": "Aranja",
       "twitterUsername": null,
       "followers": 99,
-      "totalContributions": 132,
+      "totalContributions": 141,
       "privateContributions": 0,
-      "publicContributions": 132
+      "publicContributions": 141
     },
     {
       "login": "hph",
@@ -415,8 +415,8 @@
       "company": "Self-employed",
       "twitterUsername": null,
       "followers": 94,
-      "totalContributions": 3773,
-      "privateContributions": 3703,
+      "totalContributions": 3993,
+      "privateContributions": 3923,
       "publicContributions": 70
     },
     {
@@ -426,10 +426,10 @@
       "location": "Iceland",
       "company": null,
       "twitterUsername": "naglalakk",
-      "followers": 89,
-      "totalContributions": 464,
+      "followers": 88,
+      "totalContributions": 477,
       "privateContributions": 463,
-      "publicContributions": 1
+      "publicContributions": 14
     },
     {
       "login": "stebet",
@@ -439,9 +439,9 @@
       "company": "@HaveIBeenPwned",
       "twitterUsername": "stebets",
       "followers": 88,
-      "totalContributions": 993,
-      "privateContributions": 879,
-      "publicContributions": 114
+      "totalContributions": 998,
+      "privateContributions": 882,
+      "publicContributions": 116
     },
     {
       "login": "cryptodiamond",
@@ -456,16 +456,16 @@
       "publicContributions": 0
     },
     {
-      "login": "rbjarnason",
-      "name": "Róbert Viðar Bjarnason",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/43699?s=96&u=135f8543e4491afa11988c79e301cae679325381&v=4",
-      "location": "Iceland",
-      "company": "Citizens Foundation",
-      "twitterUsername": null,
-      "followers": 82,
-      "totalContributions": 22343,
-      "privateContributions": 17961,
-      "publicContributions": 4382
+      "login": "borgar",
+      "name": "Borgar",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/21862?s=96&u=28c7c0bf1c5676c1f3a63b1e6cfabb1539b3c94a&v=4",
+      "location": "Reykjavik, Iceland",
+      "company": "GRID",
+      "twitterUsername": "borgar",
+      "followers": 81,
+      "totalContributions": 2010,
+      "privateContributions": 1302,
+      "publicContributions": 708
     },
     {
       "login": "Gamithra",
@@ -475,21 +475,21 @@
       "company": null,
       "twitterUsername": "gamithra_marga",
       "followers": 81,
-      "totalContributions": 335,
-      "privateContributions": 273,
-      "publicContributions": 62
+      "totalContributions": 315,
+      "privateContributions": 262,
+      "publicContributions": 53
     },
     {
-      "login": "borgar",
-      "name": "Borgar",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/21862?s=96&u=28c7c0bf1c5676c1f3a63b1e6cfabb1539b3c94a&v=4",
-      "location": "Reykjavik, Iceland",
-      "company": "GRID",
-      "twitterUsername": "borgar",
-      "followers": 80,
-      "totalContributions": 2010,
-      "privateContributions": 1371,
-      "publicContributions": 639
+      "login": "rbjarnason",
+      "name": "Róbert Viðar Bjarnason",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/43699?s=96&u=135f8543e4491afa11988c79e301cae679325381&v=4",
+      "location": "Iceland",
+      "company": "Citizens Foundation",
+      "twitterUsername": null,
+      "followers": 81,
+      "totalContributions": 26836,
+      "privateContributions": 19715,
+      "publicContributions": 7121
     },
     {
       "login": "flother",
@@ -499,9 +499,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 79,
-      "totalContributions": 619,
-      "privateContributions": 386,
-      "publicContributions": 233
+      "totalContributions": 636,
+      "privateContributions": 399,
+      "publicContributions": 237
     },
     {
       "login": "rthor",
@@ -516,18 +516,6 @@
       "publicContributions": 0
     },
     {
-      "login": "mg",
-      "name": "Magnús Örn Gylfason",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1972?s=96&v=4",
-      "location": "Reykjavík",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 77,
-      "totalContributions": 715,
-      "privateContributions": 500,
-      "publicContributions": 215
-    },
-    {
       "login": "arnorhs",
       "name": "arnorhs",
       "avatarUrl": "https://avatars.githubusercontent.com/u/61151?s=96&u=698415e57eac20310d2267412db1e33e1dd58471&v=4",
@@ -535,9 +523,9 @@
       "company": "Pure North Recycling",
       "twitterUsername": "arnorhs",
       "followers": 76,
-      "totalContributions": 1387,
-      "privateContributions": 1332,
-      "publicContributions": 55
+      "totalContributions": 1441,
+      "privateContributions": 1384,
+      "publicContributions": 57
     },
     {
       "login": "sverrirs",
@@ -547,9 +535,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 76,
-      "totalContributions": 6390,
-      "privateContributions": 6260,
-      "publicContributions": 130
+      "totalContributions": 6820,
+      "privateContributions": 6688,
+      "publicContributions": 132
     },
     {
       "login": "gaui",
@@ -564,6 +552,18 @@
       "publicContributions": 1
     },
     {
+      "login": "mg",
+      "name": "Magnús Örn Gylfason",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1972?s=96&v=4",
+      "location": "Reykjavík",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 75,
+      "totalContributions": 716,
+      "privateContributions": 502,
+      "publicContributions": 214
+    },
+    {
       "login": "rragnarsd",
       "name": "Regina Ragnarsdottir",
       "avatarUrl": "https://avatars.githubusercontent.com/u/44742460?s=96&u=a91c1fea67eeb4eeed78e667e46075dd09381e53&v=4",
@@ -571,9 +571,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 75,
-      "totalContributions": 1062,
-      "privateContributions": 944,
-      "publicContributions": 118
+      "totalContributions": 1063,
+      "privateContributions": 991,
+      "publicContributions": 72
     },
     {
       "login": "vthorsteinsson",
@@ -583,9 +583,9 @@
       "company": "@mideind",
       "twitterUsername": null,
       "followers": 75,
-      "totalContributions": 2405,
-      "privateContributions": 1565,
-      "publicContributions": 840
+      "totalContributions": 2509,
+      "privateContributions": 1591,
+      "publicContributions": 918
     },
     {
       "login": "fannarsh",
@@ -595,8 +595,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 69,
-      "totalContributions": 330,
-      "privateContributions": 330,
+      "totalContributions": 335,
+      "privateContributions": 335,
       "publicContributions": 0
     },
     {
@@ -607,9 +607,9 @@
       "company": "Dineout ehf",
       "twitterUsername": null,
       "followers": 69,
-      "totalContributions": 5351,
-      "privateContributions": 3666,
-      "publicContributions": 1685
+      "totalContributions": 7012,
+      "privateContributions": 4111,
+      "publicContributions": 2901
     },
     {
       "login": "kristinn",
@@ -631,9 +631,9 @@
       "company": "Júní Digital",
       "twitterUsername": "tumi_tigur",
       "followers": 69,
-      "totalContributions": 1629,
-      "privateContributions": 1458,
-      "publicContributions": 171
+      "totalContributions": 1625,
+      "privateContributions": 1462,
+      "publicContributions": 163
     },
     {
       "login": "trickvi",
@@ -643,9 +643,9 @@
       "company": "@dohop",
       "twitterUsername": "trickvi",
       "followers": 69,
-      "totalContributions": 2443,
-      "privateContributions": 2436,
-      "publicContributions": 7
+      "totalContributions": 2464,
+      "privateContributions": 2458,
+      "publicContributions": 6
     },
     {
       "login": "JonSteinn",
@@ -655,9 +655,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 68,
-      "totalContributions": 2574,
-      "privateContributions": 2574,
-      "publicContributions": 0
+      "totalContributions": 3376,
+      "privateContributions": 3370,
+      "publicContributions": 6
     },
     {
       "login": "benediktvaldez",
@@ -667,9 +667,9 @@
       "company": "@cookiehub-com",
       "twitterUsername": null,
       "followers": 67,
-      "totalContributions": 4870,
-      "privateContributions": 4484,
-      "publicContributions": 386
+      "totalContributions": 5172,
+      "privateContributions": 4719,
+      "publicContributions": 453
     },
     {
       "login": "hannespetur",
@@ -678,7 +678,7 @@
       "location": "Reykjavík, Iceland",
       "company": "@DecodeGenetics",
       "twitterUsername": null,
-      "followers": 67,
+      "followers": 66,
       "totalContributions": 6,
       "privateContributions": 0,
       "publicContributions": 6
@@ -690,9 +690,9 @@
       "location": "Reykjavík, Iceland",
       "company": null,
       "twitterUsername": null,
-      "followers": 67,
-      "totalContributions": 1074,
-      "privateContributions": 1052,
+      "followers": 66,
+      "totalContributions": 1063,
+      "privateContributions": 1041,
       "publicContributions": 22
     },
     {
@@ -703,9 +703,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 64,
-      "totalContributions": 24,
+      "totalContributions": 23,
       "privateContributions": 0,
-      "publicContributions": 24
+      "publicContributions": 23
     },
     {
       "login": "hjaltij",
@@ -715,9 +715,21 @@
       "company": "Virkill ehf",
       "twitterUsername": null,
       "followers": 62,
-      "totalContributions": 782,
-      "privateContributions": 782,
+      "totalContributions": 783,
+      "privateContributions": 783,
       "publicContributions": 0
+    },
+    {
+      "login": "0x24char36",
+      "name": "$",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/89229676?s=96&u=57ef32782d6d7064c376d3333944c4b926e2066c&v=4",
+      "location": "Iceland",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 61,
+      "totalContributions": 4,
+      "privateContributions": 0,
+      "publicContributions": 4
     },
     {
       "login": "hlysig",
@@ -739,9 +751,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 60,
-      "totalContributions": 390,
+      "totalContributions": 523,
       "privateContributions": 0,
-      "publicContributions": 390
+      "publicContributions": 523
     },
     {
       "login": "valtyr",
@@ -751,8 +763,8 @@
       "company": "Euler",
       "twitterUsername": null,
       "followers": 60,
-      "totalContributions": 995,
-      "privateContributions": 852,
+      "totalContributions": 1159,
+      "privateContributions": 1016,
       "publicContributions": 143
     },
     {
@@ -763,9 +775,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 58,
-      "totalContributions": 110,
+      "totalContributions": 107,
       "privateContributions": 0,
-      "publicContributions": 110
+      "publicContributions": 107
     },
     {
       "login": "vayan",
@@ -775,9 +787,9 @@
       "company": "@ccpgames",
       "twitterUsername": null,
       "followers": 57,
-      "totalContributions": 2350,
-      "privateContributions": 2232,
-      "publicContributions": 118
+      "totalContributions": 2385,
+      "privateContributions": 2256,
+      "publicContributions": 129
     },
     {
       "login": "davidblurton",
@@ -787,21 +799,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 56,
-      "totalContributions": 3187,
-      "privateContributions": 3139,
+      "totalContributions": 3164,
+      "privateContributions": 3116,
       "publicContributions": 48
-    },
-    {
-      "login": "hugihlynsson",
-      "name": "Hugi Hlynsson",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/4923531?s=96&u=75f140ee264116a1248ad7269139b768ee7863b5&v=4",
-      "location": "Reykjavík, Iceland",
-      "company": "@sanalabs",
-      "twitterUsername": "hugihlynsson",
-      "followers": 56,
-      "totalContributions": 903,
-      "privateContributions": 177,
-      "publicContributions": 726
     },
     {
       "login": "noahwilliamsson",
@@ -823,8 +823,8 @@
       "company": "@OncoImmunity",
       "twitterUsername": null,
       "followers": 56,
-      "totalContributions": 1454,
-      "privateContributions": 1454,
+      "totalContributions": 1478,
+      "privateContributions": 1478,
       "publicContributions": 0
     },
     {
@@ -835,9 +835,9 @@
       "company": "Icelandair",
       "twitterUsername": "gunnarthedev",
       "followers": 55,
-      "totalContributions": 5631,
-      "privateContributions": 4462,
-      "publicContributions": 1169
+      "totalContributions": 5978,
+      "privateContributions": 4799,
+      "publicContributions": 1179
     },
     {
       "login": "halldorel",
@@ -847,9 +847,21 @@
       "company": "inorganic",
       "twitterUsername": null,
       "followers": 55,
-      "totalContributions": 422,
-      "privateContributions": 421,
+      "totalContributions": 474,
+      "privateContributions": 473,
       "publicContributions": 1
+    },
+    {
+      "login": "hugihlynsson",
+      "name": "Hugi Hlynsson",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/4923531?s=96&u=75f140ee264116a1248ad7269139b768ee7863b5&v=4",
+      "location": "Reykjavík, Iceland",
+      "company": "@sanalabs",
+      "twitterUsername": "hugihlynsson",
+      "followers": 55,
+      "totalContributions": 950,
+      "privateContributions": 140,
+      "publicContributions": 810
     },
     {
       "login": "davidhalldor",
@@ -883,8 +895,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 51,
-      "totalContributions": 5647,
-      "privateContributions": 5646,
+      "totalContributions": 6001,
+      "privateContributions": 6000,
       "publicContributions": 1
     },
     {
@@ -895,9 +907,9 @@
       "company": null,
       "twitterUsername": "enordfjord",
       "followers": 51,
-      "totalContributions": 968,
-      "privateContributions": 878,
-      "publicContributions": 90
+      "totalContributions": 970,
+      "privateContributions": 875,
+      "publicContributions": 95
     },
     {
       "login": "klimeryk",
@@ -907,9 +919,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 50,
-      "totalContributions": 1277,
-      "privateContributions": 1177,
-      "publicContributions": 100
+      "totalContributions": 757,
+      "privateContributions": 645,
+      "publicContributions": 112
     },
     {
       "login": "zaahidali",
@@ -919,9 +931,9 @@
       "company": "CodingCops.com",
       "twitterUsername": null,
       "followers": 50,
-      "totalContributions": 161,
+      "totalContributions": 144,
       "privateContributions": 128,
-      "publicContributions": 33
+      "publicContributions": 16
     },
     {
       "login": "gillisig",
@@ -931,8 +943,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 49,
-      "totalContributions": 1234,
-      "privateContributions": 1233,
+      "totalContributions": 1368,
+      "privateContributions": 1367,
       "publicContributions": 1
     },
     {
@@ -943,9 +955,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 49,
-      "totalContributions": 525,
+      "totalContributions": 528,
       "privateContributions": 0,
-      "publicContributions": 525
+      "publicContributions": 528
     },
     {
       "login": "gumeo",
@@ -955,9 +967,9 @@
       "company": null,
       "twitterUsername": "gumgumeo",
       "followers": 48,
-      "totalContributions": 557,
-      "privateContributions": 508,
-      "publicContributions": 49
+      "totalContributions": 569,
+      "privateContributions": 521,
+      "publicContributions": 48
     },
     {
       "login": "joshuasamaniego",
@@ -966,9 +978,9 @@
       "location": "Reykjavík, Iceland",
       "company": "Jiko Technologies, Inc",
       "twitterUsername": "joshdavsam",
-      "followers": 47,
-      "totalContributions": 50,
-      "privateContributions": 50,
+      "followers": 48,
+      "totalContributions": 53,
+      "privateContributions": 53,
       "publicContributions": 0
     },
     {
@@ -979,9 +991,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 44,
-      "totalContributions": 290,
+      "totalContributions": 299,
       "privateContributions": 0,
-      "publicContributions": 290
+      "publicContributions": 299
     },
     {
       "login": "arnlaugsson",
@@ -991,9 +1003,9 @@
       "company": "@gangverk",
       "twitterUsername": null,
       "followers": 44,
-      "totalContributions": 3167,
-      "privateContributions": 2595,
-      "publicContributions": 572
+      "totalContributions": 3256,
+      "privateContributions": 2678,
+      "publicContributions": 578
     },
     {
       "login": "Glitch-is",
@@ -1015,9 +1027,9 @@
       "company": "deCODE Genetics",
       "twitterUsername": null,
       "followers": 44,
-      "totalContributions": 16,
+      "totalContributions": 15,
       "privateContributions": 0,
-      "publicContributions": 16
+      "publicContributions": 15
     },
     {
       "login": "maranomynet",
@@ -1027,9 +1039,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 43,
-      "totalContributions": 1224,
-      "privateContributions": 783,
-      "publicContributions": 441
+      "totalContributions": 1250,
+      "privateContributions": 818,
+      "publicContributions": 432
+    },
+    {
+      "login": "pa1n-dev",
+      "name": "pa1n",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/74207477?s=96&u=e5a9ce76f6700a5f48b3d046dff36b89bbde638f&v=4",
+      "location": "Iceland",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 43,
+      "totalContributions": 218,
+      "privateContributions": 217,
+      "publicContributions": 1
     },
     {
       "login": "snorristurluson",
@@ -1039,45 +1063,21 @@
       "company": "Unknown Worlds Entertainment",
       "twitterUsername": null,
       "followers": 43,
-      "totalContributions": 15,
-      "privateContributions": 15,
+      "totalContributions": 37,
+      "privateContributions": 37,
       "publicContributions": 0
     },
     {
-      "login": "olafurjohannsson",
-      "name": "Ólafur Aron Jóhannsson",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1675681?s=96&u=b589731a778ccfef69684165e2ee354df8129f51&v=4",
-      "location": "Reykjavík",
-      "company": "Tern Systems",
-      "twitterUsername": null,
-      "followers": 42,
-      "totalContributions": 706,
-      "privateContributions": 431,
-      "publicContributions": 275
-    },
-    {
-      "login": "pa1n-dev",
-      "name": "pa1n",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/74207477?s=96&u=e5a9ce76f6700a5f48b3d046dff36b89bbde638f&v=4",
-      "location": "Iceland",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 42,
-      "totalContributions": 203,
-      "privateContributions": 202,
-      "publicContributions": 1
-    },
-    {
-      "login": "bk",
-      "name": "Baldur Kristinsson",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/25031?s=96&v=4",
-      "location": "Iceland",
+      "login": "bgautijonsson",
+      "name": "Brynjolfur Gauti Jónsson",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/30559695?s=96&u=5a70a5e83031ef465041c678d1e57dec5f5078a2&v=4",
+      "location": "Reykjavík, Iceland",
       "company": null,
       "twitterUsername": null,
       "followers": 41,
-      "totalContributions": 162,
-      "privateContributions": 145,
-      "publicContributions": 17
+      "totalContributions": 2690,
+      "privateContributions": 0,
+      "publicContributions": 2690
     },
     {
       "login": "hodl-club",
@@ -1092,16 +1092,28 @@
       "publicContributions": 0
     },
     {
-      "login": "bgautijonsson",
-      "name": "Brynjolfur Gauti Jónsson",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/30559695?s=96&u=5a70a5e83031ef465041c678d1e57dec5f5078a2&v=4",
-      "location": "Reykjavík, Iceland",
+      "login": "olafurjohannsson",
+      "name": "Ólafur Aron Jóhannsson",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1675681?s=96&u=b589731a778ccfef69684165e2ee354df8129f51&v=4",
+      "location": "Reykjavík",
+      "company": "Tern Systems",
+      "twitterUsername": null,
+      "followers": 41,
+      "totalContributions": 1008,
+      "privateContributions": 462,
+      "publicContributions": 546
+    },
+    {
+      "login": "bk",
+      "name": "Baldur Kristinsson",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/25031?s=96&v=4",
+      "location": "Iceland",
       "company": null,
       "twitterUsername": null,
       "followers": 40,
-      "totalContributions": 2378,
-      "privateContributions": 0,
-      "publicContributions": 2378
+      "totalContributions": 164,
+      "privateContributions": 147,
+      "publicContributions": 17
     },
     {
       "login": "levu42",
@@ -1116,16 +1128,16 @@
       "publicContributions": 8
     },
     {
-      "login": "ksora94",
-      "name": "ksora",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/10296377?s=96&u=65c835236809ef40bf0f9bc2adc7c64b732f1d18&v=4",
+      "login": "DavidBachmann",
+      "name": "Davíð Bachmann",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/8494120?s=96&u=be170612de2b3dd73447039bfa9e0dfd565d3548&v=4",
       "location": "Iceland",
-      "company": "egoist club",
+      "company": "@aranja",
       "twitterUsername": null,
       "followers": 39,
-      "totalContributions": 56,
-      "privateContributions": 0,
-      "publicContributions": 56
+      "totalContributions": 12684,
+      "privateContributions": 12217,
+      "publicContributions": 467
     },
     {
       "login": "MiniGod",
@@ -1135,21 +1147,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 39,
-      "totalContributions": 392,
+      "totalContributions": 395,
       "privateContributions": 0,
-      "publicContributions": 392
-    },
-    {
-      "login": "pshomov",
-      "name": "Petar Shomov",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/123692?s=96&v=4",
-      "location": "Reykjavik, ICELAND",
-      "company": "Sweeply",
-      "twitterUsername": null,
-      "followers": 39,
-      "totalContributions": 1,
-      "privateContributions": 0,
-      "publicContributions": 1
+      "publicContributions": 395
     },
     {
       "login": "tryggvil",
@@ -1164,18 +1164,6 @@
       "publicContributions": 6
     },
     {
-      "login": "DavidBachmann",
-      "name": "Davíð Bachmann",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/8494120?s=96&u=be170612de2b3dd73447039bfa9e0dfd565d3548&v=4",
-      "location": "Iceland",
-      "company": "@aranja",
-      "twitterUsername": null,
-      "followers": 38,
-      "totalContributions": 12650,
-      "privateContributions": 12193,
-      "publicContributions": 457
-    },
-    {
       "login": "forecoggf",
       "name": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/104197952?s=96&u=388558e24140558297a57ac0fe93c1041f04c65d&v=4",
@@ -1188,6 +1176,18 @@
       "publicContributions": 0
     },
     {
+      "login": "ksora94",
+      "name": "ksora",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/10296377?s=96&u=65c835236809ef40bf0f9bc2adc7c64b732f1d18&v=4",
+      "location": "Iceland",
+      "company": "egoist club",
+      "twitterUsername": null,
+      "followers": 38,
+      "totalContributions": 56,
+      "privateContributions": 0,
+      "publicContributions": 56
+    },
+    {
       "login": "arnif",
       "name": "Arni Fannar",
       "avatarUrl": "https://avatars.githubusercontent.com/u/1312916?s=96&v=4",
@@ -1195,9 +1195,33 @@
       "company": null,
       "twitterUsername": null,
       "followers": 37,
-      "totalContributions": 3726,
-      "privateContributions": 3606,
-      "publicContributions": 120
+      "totalContributions": 3576,
+      "privateContributions": 3472,
+      "publicContributions": 104
+    },
+    {
+      "login": "pshomov",
+      "name": "Petar Shomov",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/123692?s=96&v=4",
+      "location": "Reykjavik, ICELAND",
+      "company": "Sweeply",
+      "twitterUsername": null,
+      "followers": 37,
+      "totalContributions": 1,
+      "privateContributions": 0,
+      "publicContributions": 1
+    },
+    {
+      "login": "steinnes",
+      "name": "Steinn Eldjárn Sigurðarson",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1097582?s=96&u=81ed2199c0bf799dc1e4c7195b96d7b375605194&v=4",
+      "location": "Reykjavik, Iceland",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 37,
+      "totalContributions": 6655,
+      "privateContributions": 6444,
+      "publicContributions": 211
     },
     {
       "login": "bthj",
@@ -1207,21 +1231,21 @@
       "company": "nemur.net",
       "twitterUsername": null,
       "followers": 36,
-      "totalContributions": 542,
+      "totalContributions": 518,
       "privateContributions": 16,
-      "publicContributions": 526
+      "publicContributions": 502
     },
     {
-      "login": "elinarbur",
-      "name": "kría",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/47786934?s=96&u=020a2407dd1f18869601265626881d135984a509&v=4",
-      "location": "reykjavík",
-      "company": "@Verifone-NB & @spaugur",
-      "twitterUsername": "elinarbur",
+      "login": "davidhs",
+      "name": "David",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1169839?s=96&u=32aea90f21b8e83e163ca7476c4b69dad584a1e9&v=4",
+      "location": "Reykjavík",
+      "company": null,
+      "twitterUsername": null,
       "followers": 36,
-      "totalContributions": 720,
-      "privateContributions": 560,
-      "publicContributions": 160
+      "totalContributions": 16,
+      "privateContributions": 0,
+      "publicContributions": 16
     },
     {
       "login": "Hjorvar",
@@ -1231,45 +1255,9 @@
       "company": "Fjolbrautaskólinn í Breiðholti",
       "twitterUsername": null,
       "followers": 36,
-      "totalContributions": 106,
+      "totalContributions": 105,
       "privateContributions": 0,
-      "publicContributions": 106
-    },
-    {
-      "login": "snorripall",
-      "name": "Snorri Páll",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/17032?s=96&u=a075e535ecd53a9dbaac0a0601753718bc845576&v=4",
-      "location": "Iceland",
-      "company": null,
-      "twitterUsername": "snorripall",
-      "followers": 36,
-      "totalContributions": 216,
-      "privateContributions": 185,
-      "publicContributions": 31
-    },
-    {
-      "login": "steinnes",
-      "name": "Steinn Eldjárn Sigurðarson",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1097582?s=96&u=81ed2199c0bf799dc1e4c7195b96d7b375605194&v=4",
-      "location": "Reykjavik, Iceland",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 36,
-      "totalContributions": 6320,
-      "privateContributions": 6109,
-      "publicContributions": 211
-    },
-    {
-      "login": "davidhs",
-      "name": "David",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1169839?s=96&u=32aea90f21b8e83e163ca7476c4b69dad584a1e9&v=4",
-      "location": "Reykjavík",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 35,
-      "totalContributions": 19,
-      "privateContributions": 0,
-      "publicContributions": 19
+      "publicContributions": 105
     },
     {
       "login": "dcashpeterson",
@@ -1284,16 +1272,16 @@
       "publicContributions": 544
     },
     {
-      "login": "hugithordarson",
-      "name": "Hugi Thordarson",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/147105?s=96&v=4",
-      "location": "Rekjavik, Iceland",
-      "company": "Góður kóði",
-      "twitterUsername": null,
+      "login": "elinarbur",
+      "name": "kría",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/47786934?s=96&u=020a2407dd1f18869601265626881d135984a509&v=4",
+      "location": "reykjavík",
+      "company": "@Verifone-NB & @spaugur",
+      "twitterUsername": "elinarbur",
       "followers": 35,
-      "totalContributions": 5194,
-      "privateContributions": 0,
-      "publicContributions": 5194
+      "totalContributions": 768,
+      "privateContributions": 593,
+      "publicContributions": 175
     },
     {
       "login": "marinofranz",
@@ -1303,21 +1291,33 @@
       "company": null,
       "twitterUsername": null,
       "followers": 35,
-      "totalContributions": 361,
-      "privateContributions": 200,
-      "publicContributions": 161
+      "totalContributions": 383,
+      "privateContributions": 227,
+      "publicContributions": 156
     },
     {
-      "login": "gislik",
-      "name": "Gísli Kristjánsson",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/943039?s=96&u=520c2c00aa140be65b1103af691da5e82f76784d&v=4",
-      "location": "Reykjavik, Iceland",
-      "company": "Monerium",
-      "twitterUsername": "gislik",
+      "login": "TheTrueForgetMeNotMyosotisScorpioides",
+      "name": "☆ Jane || #1 mitya main —☆",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/227676827?s=96&u=3a09714dcc6868cd4c4943e72246267ac0544382&v=4",
+      "location": "Iceland, Random discord servers, Ponytown with my friends/family heh...",
+      "company": "|☆| @twister92 @comfyyy @Zzaiko @Neptuenn @spica-a —☆",
+      "twitterUsername": null,
+      "followers": 35,
+      "totalContributions": 2,
+      "privateContributions": 0,
+      "publicContributions": 2
+    },
+    {
+      "login": "hugithordarson",
+      "name": "Hugi Thordarson",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/147105?s=96&v=4",
+      "location": "Rekjavik, Iceland",
+      "company": "Góður kóði",
+      "twitterUsername": null,
       "followers": 34,
-      "totalContributions": 116,
-      "privateContributions": 64,
-      "publicContributions": 52
+      "totalContributions": 5199,
+      "privateContributions": 0,
+      "publicContributions": 5199
     },
     {
       "login": "kris-sigur",
@@ -1327,8 +1327,8 @@
       "company": "National and University Library of Iceland",
       "twitterUsername": null,
       "followers": 34,
-      "totalContributions": 301,
-      "privateContributions": 297,
+      "totalContributions": 293,
+      "privateContributions": 289,
       "publicContributions": 4
     },
     {
@@ -1339,21 +1339,9 @@
       "company": "Genki",
       "twitterUsername": "olafurbogason",
       "followers": 34,
-      "totalContributions": 577,
+      "totalContributions": 738,
       "privateContributions": 0,
-      "publicContributions": 577
-    },
-    {
-      "login": "TheTrueForgetMeNotMyosotisScorpioides",
-      "name": "☆ Jane || —☆",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/227676827?s=96&u=9d620f0dc0b5688705d8b51a430a7d2c9b13bf35&v=4",
-      "location": "Iceland, Random discord servers, Ponytown with my friends/family heh...",
-      "company": "|☆| @twister92 @comfyyy @Zzaiko @Neptuenn @spica-a —☆",
-      "twitterUsername": null,
-      "followers": 34,
-      "totalContributions": 2,
-      "privateContributions": 0,
-      "publicContributions": 2
+      "publicContributions": 738
     },
     {
       "login": "V8ST8K",
@@ -1368,6 +1356,18 @@
       "publicContributions": 13
     },
     {
+      "login": "gislik",
+      "name": "Gísli Kristjánsson",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/943039?s=96&u=520c2c00aa140be65b1103af691da5e82f76784d&v=4",
+      "location": "Reykjavik, Iceland",
+      "company": "Monerium",
+      "twitterUsername": "gislik",
+      "followers": 33,
+      "totalContributions": 118,
+      "privateContributions": 66,
+      "publicContributions": 52
+    },
+    {
       "login": "gthb",
       "name": "Gunnlaugur Thor Briem",
       "avatarUrl": "https://avatars.githubusercontent.com/u/153580?s=96&u=cc6a0f4477f16240cc78e2396b5ec86fd318d7d5&v=4",
@@ -1375,9 +1375,9 @@
       "company": "GRID",
       "twitterUsername": null,
       "followers": 33,
-      "totalContributions": 10001,
-      "privateContributions": 9732,
-      "publicContributions": 269
+      "totalContributions": 10850,
+      "privateContributions": 10578,
+      "publicContributions": 272
     },
     {
       "login": "hjalti",
@@ -1392,6 +1392,18 @@
       "publicContributions": 50
     },
     {
+      "login": "LSafer",
+      "name": "Sulaiman Oboody",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/51034411?s=96&u=705a91e72cf328766055cc5d9a9f2e458e74ce80&v=4",
+      "location": "Iceland",
+      "company": "@cufyorg @meemercom",
+      "twitterUsername": null,
+      "followers": 33,
+      "totalContributions": 14,
+      "privateContributions": 0,
+      "publicContributions": 14
+    },
+    {
       "login": "sveinbjorng",
       "name": "Sveinbjörn Guðjohnsen",
       "avatarUrl": "https://avatars.githubusercontent.com/u/5047925?s=96&u=284895dfca50c2fba1dea36dd3435e60a3ad74e0&v=4",
@@ -1399,8 +1411,8 @@
       "company": "@SaltPay",
       "twitterUsername": null,
       "followers": 33,
-      "totalContributions": 1477,
-      "privateContributions": 1477,
+      "totalContributions": 1421,
+      "privateContributions": 1421,
       "publicContributions": 0
     },
     {
@@ -1411,8 +1423,8 @@
       "company": "Reykjavík University",
       "twitterUsername": "Oktopus_lol",
       "followers": 33,
-      "totalContributions": 840,
-      "privateContributions": 629,
+      "totalContributions": 809,
+      "privateContributions": 598,
       "publicContributions": 211
     },
     {
@@ -1435,21 +1447,9 @@
       "company": "https://aweb.ai",
       "twitterUsername": null,
       "followers": 32,
-      "totalContributions": 16941,
+      "totalContributions": 23133,
       "privateContributions": 0,
-      "publicContributions": 16941
-    },
-    {
-      "login": "LSafer",
-      "name": "Sulaiman Oboody",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/51034411?s=96&u=705a91e72cf328766055cc5d9a9f2e458e74ce80&v=4",
-      "location": "Iceland",
-      "company": "@cufyorg @meemercom",
-      "twitterUsername": null,
-      "followers": 32,
-      "totalContributions": 34,
-      "privateContributions": 0,
-      "publicContributions": 34
+      "publicContributions": 23133
     },
     {
       "login": "busla",
@@ -1459,21 +1459,33 @@
       "company": "@aproorg",
       "twitterUsername": null,
       "followers": 31,
-      "totalContributions": 6248,
-      "privateContributions": 6031,
-      "publicContributions": 217
+      "totalContributions": 6590,
+      "privateContributions": 6370,
+      "publicContributions": 220
     },
     {
-      "login": "haukurk",
-      "name": "Haukur Kristinsson",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/223343?s=96&v=4",
+      "login": "denisolid",
+      "name": "Denys Kolisnychenko",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/79978293?s=96&u=da514955a2ec913428af9d14656ab7f863e454ed&v=4",
       "location": "Iceland",
-      "company": "@Sothebys @Natusehf @KolibriDev @Codato @Hauxi",
+      "company": null,
       "twitterUsername": null,
       "followers": 31,
-      "totalContributions": 6050,
-      "privateContributions": 5961,
-      "publicContributions": 89
+      "totalContributions": 456,
+      "privateContributions": 0,
+      "publicContributions": 456
+    },
+    {
+      "login": "hanndoddi",
+      "name": "Þórarinn Bjartur Breiðfjörð",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/12688165?s=96&u=a66aa860addac35c433a1fe1bec32ba81ac0234e&v=4",
+      "location": "Iceland",
+      "company": "@FabLabIsafjordur",
+      "twitterUsername": "hanndoddi",
+      "followers": 31,
+      "totalContributions": 748,
+      "privateContributions": 532,
+      "publicContributions": 216
     },
     {
       "login": "korri123",
@@ -1483,21 +1495,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 31,
-      "totalContributions": 5468,
-      "privateContributions": 4887,
-      "publicContributions": 581
+      "totalContributions": 5462,
+      "privateContributions": 4831,
+      "publicContributions": 631
     },
     {
-      "login": "denisolid",
-      "name": "Denys Kolisnychenko",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/79978293?s=96&u=da514955a2ec913428af9d14656ab7f863e454ed&v=4",
-      "location": "Iceland",
+      "login": "Magnussmari",
+      "name": "Magnús Smári Smárason",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/130930212?s=96&u=f983e879b6a10de96d2c0fc29c94e2a65adeae73&v=4",
+      "location": "Akureyri, Iceland",
       "company": null,
       "twitterUsername": null,
-      "followers": 30,
-      "totalContributions": 456,
-      "privateContributions": 0,
-      "publicContributions": 456
+      "followers": 31,
+      "totalContributions": 18574,
+      "privateContributions": 18223,
+      "publicContributions": 351
     },
     {
       "login": "gardar",
@@ -1507,45 +1519,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 30,
-      "totalContributions": 738,
+      "totalContributions": 732,
       "privateContributions": 11,
-      "publicContributions": 727
+      "publicContributions": 721
     },
     {
-      "login": "hanndoddi",
-      "name": "Þórarinn Bjartur Breiðfjörð",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/12688165?s=96&u=a66aa860addac35c433a1fe1bec32ba81ac0234e&v=4",
+      "login": "haukurk",
+      "name": "Haukur Kristinsson",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/223343?s=96&v=4",
       "location": "Iceland",
-      "company": "@FabLabIsafjordur",
-      "twitterUsername": "hanndoddi",
-      "followers": 30,
-      "totalContributions": 711,
-      "privateContributions": 541,
-      "publicContributions": 170
-    },
-    {
-      "login": "kobayashi90",
-      "name": "Kobayashi",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/51263756?s=96&u=1817034debfe4b2fa2aaa7ab34a3837696d0586a&v=4",
-      "location": "Reykjavik, Iceland",
-      "company": "Self Employed",
+      "company": "@Sothebys @Natusehf @KolibriDev @Codato @Hauxi",
       "twitterUsername": null,
       "followers": 30,
-      "totalContributions": 497,
-      "privateContributions": 87,
-      "publicContributions": 410
-    },
-    {
-      "login": "kristjaningi",
-      "name": "Kristján Ingi",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/3003641?s=96&u=7bfeda04d524f5fcdfb489dbf97d90eb440fb1be&v=4",
-      "location": "Reykjavík, Iceland",
-      "company": null,
-      "twitterUsername": "geirsson",
-      "followers": 30,
-      "totalContributions": 2708,
-      "privateContributions": 2559,
-      "publicContributions": 149
+      "totalContributions": 6391,
+      "privateContributions": 6299,
+      "publicContributions": 92
     },
     {
       "login": "LeftistTachyon",
@@ -1555,9 +1543,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 30,
-      "totalContributions": 115,
+      "totalContributions": 120,
       "privateContributions": 0,
-      "publicContributions": 115
+      "publicContributions": 120
+    },
+    {
+      "login": "vvzvlad",
+      "name": "vvzvlad",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/3315944?s=96&u=f4045ee17f7a04371adb75cbae2a3994771ea0a7&v=4",
+      "location": "Iceland",
+      "company": null,
+      "twitterUsername": "vvzvlad",
+      "followers": 30,
+      "totalContributions": 4895,
+      "privateContributions": 0,
+      "publicContributions": 4895
     },
     {
       "login": "addi",
@@ -1572,16 +1572,28 @@
       "publicContributions": 6
     },
     {
-      "login": "Magnussmari",
-      "name": "Magnús Smári Smárason",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/130930212?s=96&u=f983e879b6a10de96d2c0fc29c94e2a65adeae73&v=4",
-      "location": "Akureyri, Iceland",
-      "company": null,
+      "login": "kobayashi90",
+      "name": "Kobayashi",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/51263756?s=96&u=1817034debfe4b2fa2aaa7ab34a3837696d0586a&v=4",
+      "location": "Reykjavik, Iceland",
+      "company": "Self Employed",
       "twitterUsername": null,
       "followers": 29,
-      "totalContributions": 18462,
-      "privateContributions": 18111,
-      "publicContributions": 351
+      "totalContributions": 495,
+      "privateContributions": 87,
+      "publicContributions": 408
+    },
+    {
+      "login": "kristjaningi",
+      "name": "Kristján Ingi",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/3003641?s=96&u=7bfeda04d524f5fcdfb489dbf97d90eb440fb1be&v=4",
+      "location": "Reykjavík, Iceland",
+      "company": null,
+      "twitterUsername": "geirsson",
+      "followers": 29,
+      "totalContributions": 3290,
+      "privateContributions": 3140,
+      "publicContributions": 150
     },
     {
       "login": "Mdan12",
@@ -1591,8 +1603,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 29,
-      "totalContributions": 33,
-      "privateContributions": 32,
+      "totalContributions": 34,
+      "privateContributions": 33,
       "publicContributions": 1
     },
     {
@@ -1603,9 +1615,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 29,
-      "totalContributions": 991,
+      "totalContributions": 1004,
       "privateContributions": 0,
-      "publicContributions": 991
+      "publicContributions": 1004
     },
     {
       "login": "tomas-edwardsson",
@@ -1639,9 +1651,21 @@
       "company": "@KainosSoftwareLtd",
       "twitterUsername": null,
       "followers": 28,
-      "totalContributions": 1083,
-      "privateContributions": 966,
-      "publicContributions": 117
+      "totalContributions": 1041,
+      "privateContributions": 931,
+      "publicContributions": 110
+    },
+    {
+      "login": "einarhjorleifsson",
+      "name": "Einar Hjorleifsson",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/948860?s=96&u=43b96c846d5d987bd8aa7324e96400247bc4d5fa&v=4",
+      "location": "Reykjavik, Iceland",
+      "company": "Marine Research Institute",
+      "twitterUsername": null,
+      "followers": 28,
+      "totalContributions": 592,
+      "privateContributions": 0,
+      "publicContributions": 592
     },
     {
       "login": "Gunni",
@@ -1651,9 +1675,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 28,
-      "totalContributions": 117,
-      "privateContributions": 3,
-      "publicContributions": 114
+      "totalContributions": 1639,
+      "privateContributions": 1531,
+      "publicContributions": 108
     },
     {
       "login": "kappinetwork",
@@ -1666,6 +1690,18 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
+    },
+    {
+      "login": "logi",
+      "name": "Logi Ragnarsson",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/217723?s=96&v=4",
+      "location": "Reykjavík and Torino",
+      "company": "Ankeri",
+      "twitterUsername": null,
+      "followers": 28,
+      "totalContributions": 20,
+      "privateContributions": 0,
+      "publicContributions": 20
     },
     {
       "login": "Siegelcpp",
@@ -1699,45 +1735,9 @@
       "company": "tttt",
       "twitterUsername": null,
       "followers": 28,
-      "totalContributions": 14,
+      "totalContributions": 13,
       "privateContributions": 0,
-      "publicContributions": 14
-    },
-    {
-      "login": "vvzvlad",
-      "name": "vvzvlad",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/3315944?s=96&u=f4045ee17f7a04371adb75cbae2a3994771ea0a7&v=4",
-      "location": "Iceland",
-      "company": null,
-      "twitterUsername": "vvzvlad",
-      "followers": 28,
-      "totalContributions": 4025,
-      "privateContributions": 0,
-      "publicContributions": 4025
-    },
-    {
-      "login": "AegirAexx",
-      "name": "Ægir Tómasson",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/32401977?s=96&u=8052d1e6177791869e85f69bf25d5f524097ea8e&v=4",
-      "location": "Iceland",
-      "company": "Origo",
-      "twitterUsername": null,
-      "followers": 27,
-      "totalContributions": 490,
-      "privateContributions": 395,
-      "publicContributions": 95
-    },
-    {
-      "login": "arnimarj",
-      "name": "Árni Már Jónsson",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/143150?s=96&u=9b4057bcb7bb3f874a206a8284289b8375c3d0da&v=4",
-      "location": "Reykjavik, Iceland",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 27,
-      "totalContributions": 6722,
-      "privateContributions": 6668,
-      "publicContributions": 54
+      "publicContributions": 13
     },
     {
       "login": "benkauffman",
@@ -1747,9 +1747,9 @@
       "company": "KrashidBuilt",
       "twitterUsername": null,
       "followers": 27,
-      "totalContributions": 21123,
-      "privateContributions": 20978,
-      "publicContributions": 145
+      "totalContributions": 22051,
+      "privateContributions": 21904,
+      "publicContributions": 147
     },
     {
       "login": "danielbsig",
@@ -1771,8 +1771,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 27,
-      "totalContributions": 1991,
-      "privateContributions": 1990,
+      "totalContributions": 2284,
+      "privateContributions": 2283,
       "publicContributions": 1
     },
     {
@@ -1795,9 +1795,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 27,
-      "totalContributions": 7644,
-      "privateContributions": 7544,
-      "publicContributions": 100
+      "totalContributions": 8535,
+      "privateContributions": 8441,
+      "publicContributions": 94
     },
     {
       "login": "solberg",
@@ -1807,8 +1807,8 @@
       "company": "@Avi-Labs",
       "twitterUsername": null,
       "followers": 27,
-      "totalContributions": 1075,
-      "privateContributions": 1075,
+      "totalContributions": 1068,
+      "privateContributions": 1068,
       "publicContributions": 0
     },
     {
@@ -1824,6 +1824,18 @@
       "publicContributions": 0
     },
     {
+      "login": "AegirAexx",
+      "name": "Ægir Tómasson",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/32401977?s=96&u=8052d1e6177791869e85f69bf25d5f524097ea8e&v=4",
+      "location": "Iceland",
+      "company": "Origo",
+      "twitterUsername": null,
+      "followers": 26,
+      "totalContributions": 534,
+      "privateContributions": 391,
+      "publicContributions": 143
+    },
+    {
       "login": "akc",
       "name": "Anders Claesson",
       "avatarUrl": "https://avatars.githubusercontent.com/u/1318982?s=96&u=e5eed0b69fcf068297adfdd95904e75443e55301&v=4",
@@ -1831,9 +1843,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 26,
-      "totalContributions": 53,
+      "totalContributions": 55,
       "privateContributions": 0,
-      "publicContributions": 53
+      "publicContributions": 55
+    },
+    {
+      "login": "arnimarj",
+      "name": "Árni Már Jónsson",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/143150?s=96&u=9b4057bcb7bb3f874a206a8284289b8375c3d0da&v=4",
+      "location": "Reykjavik, Iceland",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 26,
+      "totalContributions": 6845,
+      "privateContributions": 6805,
+      "publicContributions": 40
     },
     {
       "login": "birgire",
@@ -1846,18 +1870,6 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
-    },
-    {
-      "login": "einarhjorleifsson",
-      "name": "Einar Hjorleifsson",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/948860?s=96&u=43b96c846d5d987bd8aa7324e96400247bc4d5fa&v=4",
-      "location": "Reykjavik, Iceland",
-      "company": "Marine Research Institute",
-      "twitterUsername": null,
-      "followers": 26,
-      "totalContributions": 1800,
-      "privateContributions": 0,
-      "publicContributions": 1800
     },
     {
       "login": "eisisig",
@@ -1879,9 +1891,9 @@
       "company": "Berachain",
       "twitterUsername": null,
       "followers": 26,
-      "totalContributions": 1354,
-      "privateContributions": 1032,
-      "publicContributions": 322
+      "totalContributions": 1372,
+      "privateContributions": 1034,
+      "publicContributions": 338
     },
     {
       "login": "GuardKenzie",
@@ -1903,21 +1915,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 26,
-      "totalContributions": 3041,
-      "privateContributions": 3041,
+      "totalContributions": 3104,
+      "privateContributions": 3104,
       "publicContributions": 0
-    },
-    {
-      "login": "logi",
-      "name": "Logi Ragnarsson",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/217723?s=96&v=4",
-      "location": "Reykjavík and Torino",
-      "company": "Ankeri",
-      "twitterUsername": null,
-      "followers": 26,
-      "totalContributions": 22,
-      "privateContributions": 0,
-      "publicContributions": 22
     },
     {
       "login": "olafur164",
@@ -1951,9 +1951,9 @@
       "company": "Tempo",
       "twitterUsername": "palmithor",
       "followers": 26,
-      "totalContributions": 5013,
-      "privateContributions": 4603,
-      "publicContributions": 410
+      "totalContributions": 5116,
+      "privateContributions": 4702,
+      "publicContributions": 414
     },
     {
       "login": "snaerth",
@@ -1963,9 +1963,9 @@
       "company": "@aranja",
       "twitterUsername": null,
       "followers": 26,
-      "totalContributions": 38,
+      "totalContributions": 42,
       "privateContributions": 0,
-      "publicContributions": 38
+      "publicContributions": 42
     },
     {
       "login": "steinar",
@@ -1975,9 +1975,9 @@
       "company": "indó",
       "twitterUsername": "steinarhugi",
       "followers": 26,
-      "totalContributions": 7,
+      "totalContributions": 8,
       "privateContributions": 0,
-      "publicContributions": 7
+      "publicContributions": 8
     },
     {
       "login": "darrikonn",
@@ -1987,8 +1987,8 @@
       "company": "@ViceVersaHQ @neckcarehq",
       "twitterUsername": null,
       "followers": 25,
-      "totalContributions": 5523,
-      "privateContributions": 5510,
+      "totalContributions": 5763,
+      "privateContributions": 5750,
       "publicContributions": 13
     },
     {
@@ -1999,8 +1999,8 @@
       "company": "@Monerium",
       "twitterUsername": "einaralex",
       "followers": 25,
-      "totalContributions": 1672,
-      "privateContributions": 1449,
+      "totalContributions": 1697,
+      "privateContributions": 1474,
       "publicContributions": 223
     },
     {
@@ -2020,24 +2020,12 @@
       "name": "The Linux Ninja",
       "avatarUrl": "https://avatars.githubusercontent.com/u/115427749?s=96&u=bf421d7424baa1a78b22011408353923355ec85b&v=4",
       "location": "Iceland",
-      "company": "Advania",
+      "company": "Lunix",
       "twitterUsername": "thelinuxshow",
       "followers": 25,
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
-    },
-    {
-      "login": "roo1989",
-      "name": "Ragnar Olafsson",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/57628242?s=96&u=1301586317cd5cdb240faead71a283e6d5298d57&v=4",
-      "location": "Iceland",
-      "company": null,
-      "twitterUsername": "_roo1989",
-      "followers": 25,
-      "totalContributions": 742,
-      "privateContributions": 655,
-      "publicContributions": 87
     },
     {
       "login": "sandsower",
@@ -2047,8 +2035,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 25,
-      "totalContributions": 11344,
-      "privateContributions": 9845,
+      "totalContributions": 12673,
+      "privateContributions": 11174,
       "publicContributions": 1499
     },
     {
@@ -2071,21 +2059,9 @@
       "company": "@mainframeindustries",
       "twitterUsername": "kristjanvalur",
       "followers": 24,
-      "totalContributions": 2143,
-      "privateContributions": 120,
-      "publicContributions": 2023
-    },
-    {
-      "login": "kunwarsandesh",
-      "name": "Sandesh",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/63111343?s=96&u=f90d0f0987a5bff5cbb3f325fd59ef74361a9f88&v=4",
-      "location": "Iceland",
-      "company": "RB",
-      "twitterUsername": null,
-      "followers": 24,
-      "totalContributions": 6,
-      "privateContributions": 0,
-      "publicContributions": 6
+      "totalContributions": 2096,
+      "privateContributions": 144,
+      "publicContributions": 1952
     },
     {
       "login": "agirorn",
@@ -2095,9 +2071,9 @@
       "company": "Lucinity",
       "twitterUsername": "agirorn",
       "followers": 23,
-      "totalContributions": 479,
-      "privateContributions": 378,
-      "publicContributions": 101
+      "totalContributions": 467,
+      "privateContributions": 371,
+      "publicContributions": 96
     },
     {
       "login": "Arnarkari93",
@@ -2119,9 +2095,9 @@
       "company": "Emerald Productions, LLC",
       "twitterUsername": null,
       "followers": 23,
-      "totalContributions": 184,
+      "totalContributions": 190,
       "privateContributions": 0,
-      "publicContributions": 184
+      "publicContributions": 190
     },
     {
       "login": "daggala",
@@ -2143,9 +2119,9 @@
       "company": "@geymgengill",
       "twitterUsername": null,
       "followers": 23,
-      "totalContributions": 726,
-      "privateContributions": 85,
-      "publicContributions": 641
+      "totalContributions": 711,
+      "privateContributions": 83,
+      "publicContributions": 628
     },
     {
       "login": "Gussi",
@@ -2155,21 +2131,33 @@
       "company": "OK / @opinkerfi",
       "twitterUsername": "gussi",
       "followers": 23,
-      "totalContributions": 3621,
-      "privateContributions": 3530,
+      "totalContributions": 3665,
+      "privateContributions": 3574,
       "publicContributions": 91
     },
     {
       "login": "haframjolk",
       "name": "Reyn Alpha",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/2250637?s=96&u=7cea3cf13d77d3299d0c12f1778fd08cde83bb2f&v=4",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2250637?s=96&u=6e4d4cbb52e51a295d558397ea4bdc0f4d2d1777&v=4",
       "location": "Reykjavík, Iceland",
       "company": null,
       "twitterUsername": null,
       "followers": 23,
-      "totalContributions": 138,
+      "totalContributions": 137,
       "privateContributions": 0,
-      "publicContributions": 138
+      "publicContributions": 137
+    },
+    {
+      "login": "kunwarsandesh",
+      "name": "Sandesh",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/63111343?s=96&u=f90d0f0987a5bff5cbb3f325fd59ef74361a9f88&v=4",
+      "location": "Iceland",
+      "company": "RB",
+      "twitterUsername": null,
+      "followers": 23,
+      "totalContributions": 6,
+      "privateContributions": 0,
+      "publicContributions": 6
     },
     {
       "login": "leopoldkristjansson",
@@ -2182,6 +2170,18 @@
       "totalContributions": 4,
       "privateContributions": 0,
       "publicContributions": 4
+    },
+    {
+      "login": "roo1989",
+      "name": "Ragnar Olafsson",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/57628242?s=96&u=1301586317cd5cdb240faead71a283e6d5298d57&v=4",
+      "location": "Iceland",
+      "company": null,
+      "twitterUsername": "_roo1989",
+      "followers": 23,
+      "totalContributions": 719,
+      "privateContributions": 638,
+      "publicContributions": 81
     },
     {
       "login": "svenhjol",
@@ -2203,9 +2203,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 23,
-      "totalContributions": 11,
+      "totalContributions": 10,
       "privateContributions": 0,
-      "publicContributions": 11
+      "publicContributions": 10
+    },
+    {
+      "login": "Apakottur",
+      "name": "Yossi Rozantsev",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/54272821?s=96&u=d580b63b31de070def02a8801abe696222914849&v=4",
+      "location": "Reykjavík, Iceland",
+      "company": "Smitten",
+      "twitterUsername": null,
+      "followers": 22,
+      "totalContributions": 1155,
+      "privateContributions": 0,
+      "publicContributions": 1155
     },
     {
       "login": "arnib",
@@ -2227,33 +2239,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 22,
-      "totalContributions": 1014,
-      "privateContributions": 1006,
+      "totalContributions": 1081,
+      "privateContributions": 1073,
       "publicContributions": 8
-    },
-    {
-      "login": "bjartur",
-      "name": "Bjartur Thorlacius",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/171073?s=96&u=70583d3ea5a061baff1294b7914d8175f7f659ec&v=4",
-      "location": "Reykjavík",
-      "company": null,
-      "twitterUsername": "bjartur",
-      "followers": 22,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
-      "login": "codehugger",
-      "name": "Bjarki Gudlaugsson",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/615?s=96&u=8db2b8f3e374daa8536822c5a0d7c84b784f4df4&v=4",
-      "location": "Iceland",
-      "company": "Codehuggers ehf",
-      "twitterUsername": null,
-      "followers": 22,
-      "totalContributions": 32,
-      "privateContributions": 28,
-      "publicContributions": 4
     },
     {
       "login": "gunnihinn",
@@ -2263,9 +2251,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 22,
-      "totalContributions": 54,
+      "totalContributions": 69,
       "privateContributions": 0,
-      "publicContributions": 54
+      "publicContributions": 69
     },
     {
       "login": "HKH515",
@@ -2299,9 +2287,9 @@
       "company": null,
       "twitterUsername": "ddtrvlr2",
       "followers": 22,
-      "totalContributions": 294,
+      "totalContributions": 275,
       "privateContributions": 0,
-      "publicContributions": 294
+      "publicContributions": 275
     },
     {
       "login": "baering",
@@ -2328,6 +2316,30 @@
       "publicContributions": 10
     },
     {
+      "login": "bjartur",
+      "name": "Bjartur Thorlacius",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/171073?s=96&u=70583d3ea5a061baff1294b7914d8175f7f659ec&v=4",
+      "location": "Reykjavík",
+      "company": null,
+      "twitterUsername": "bjartur",
+      "followers": 21,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
+      "login": "codehugger",
+      "name": "Bjarki Gudlaugsson",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/615?s=96&u=8db2b8f3e374daa8536822c5a0d7c84b784f4df4&v=4",
+      "location": "Iceland",
+      "company": "Codehuggers ehf",
+      "twitterUsername": null,
+      "followers": 21,
+      "totalContributions": 30,
+      "privateContributions": 26,
+      "publicContributions": 4
+    },
+    {
       "login": "ellertsmari",
       "name": "Ellert Smári Kristbergsson",
       "avatarUrl": "https://avatars.githubusercontent.com/u/1809316?s=96&u=7123e6e2465d4b607fdbb9de0c2c9b154474c8ab&v=4",
@@ -2335,9 +2347,33 @@
       "company": "Vefskólinn",
       "twitterUsername": null,
       "followers": 21,
-      "totalContributions": 562,
+      "totalContributions": 552,
       "privateContributions": 134,
-      "publicContributions": 428
+      "publicContributions": 418
+    },
+    {
+      "login": "gzur",
+      "name": "Gissur",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1550229?s=96&u=46bcc42fb9ec82966d16009b7d4fdfe46cb5de3b&v=4",
+      "location": "Reykjavík, Iceland",
+      "company": "@VAST-Iceland",
+      "twitterUsername": null,
+      "followers": 21,
+      "totalContributions": 788,
+      "privateContributions": 772,
+      "publicContributions": 16
+    },
+    {
+      "login": "Haffi112",
+      "name": "Hafsteinn Einarsson",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/122062?s=96&v=4",
+      "location": "Reykjavík",
+      "company": null,
+      "twitterUsername": "hafsteinn",
+      "followers": 21,
+      "totalContributions": 346,
+      "privateContributions": 0,
+      "publicContributions": 346
     },
     {
       "login": "krummi",
@@ -2359,9 +2395,9 @@
       "company": "University of Iceland",
       "twitterUsername": "twinderseis",
       "followers": 21,
-      "totalContributions": 34,
+      "totalContributions": 33,
       "privateContributions": 0,
-      "publicContributions": 34
+      "publicContributions": 33
     },
     {
       "login": "tumist",
@@ -2376,18 +2412,6 @@
       "publicContributions": 0
     },
     {
-      "login": "Apakottur",
-      "name": "Yossi Rozantsev",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/54272821?s=96&u=d580b63b31de070def02a8801abe696222914849&v=4",
-      "location": "Reykjavík, Iceland",
-      "company": "Smitten",
-      "twitterUsername": null,
-      "followers": 20,
-      "totalContributions": 985,
-      "privateContributions": 0,
-      "publicContributions": 985
-    },
-    {
       "login": "atlijas",
       "name": "Atli Jasonarson",
       "avatarUrl": "https://avatars.githubusercontent.com/u/20668719?s=96&u=d82461f69262324deeff9375fbc08c2115246fd2&v=4",
@@ -2395,8 +2419,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 20,
-      "totalContributions": 255,
-      "privateContributions": 253,
+      "totalContributions": 235,
+      "privateContributions": 233,
       "publicContributions": 2
     },
     {
@@ -2407,9 +2431,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 20,
-      "totalContributions": 204,
-      "privateContributions": 204,
+      "totalContributions": 188,
+      "privateContributions": 188,
       "publicContributions": 0
+    },
+    {
+      "login": "danielsig",
+      "name": "Daniel Sig",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/4418519?s=96&u=58411c7f06b3c6f9ebd12fc8cd00d2a5904e361f&v=4",
+      "location": "Iceland",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 20,
+      "totalContributions": 678,
+      "privateContributions": 609,
+      "publicContributions": 69
     },
     {
       "login": "ddebora13",
@@ -2424,30 +2460,6 @@
       "publicContributions": 0
     },
     {
-      "login": "gzur",
-      "name": "Gissur",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1550229?s=96&u=46bcc42fb9ec82966d16009b7d4fdfe46cb5de3b&v=4",
-      "location": "Reykjavík, Iceland",
-      "company": "@VAST-Iceland",
-      "twitterUsername": null,
-      "followers": 20,
-      "totalContributions": 599,
-      "privateContributions": 583,
-      "publicContributions": 16
-    },
-    {
-      "login": "Haffi112",
-      "name": "Hafsteinn Einarsson",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/122062?s=96&v=4",
-      "location": "Reykjavík",
-      "company": null,
-      "twitterUsername": "hafsteinn",
-      "followers": 20,
-      "totalContributions": 346,
-      "privateContributions": 0,
-      "publicContributions": 346
-    },
-    {
       "login": "lsretailomni",
       "name": "LSRetail",
       "avatarUrl": "https://avatars.githubusercontent.com/u/43742403?s=96&u=8f961ee808381ca36db88bae83b5b8185eb48aa9&v=4",
@@ -2455,9 +2467,9 @@
       "company": "LS Retail ehf",
       "twitterUsername": "LSRetailChat",
       "followers": 20,
-      "totalContributions": 25,
+      "totalContributions": 23,
       "privateContributions": 0,
-      "publicContributions": 25
+      "publicContributions": 23
     },
     {
       "login": "Reynirjr",
@@ -2467,9 +2479,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 20,
-      "totalContributions": 480,
-      "privateContributions": 349,
-      "publicContributions": 131
+      "totalContributions": 549,
+      "privateContributions": 426,
+      "publicContributions": 123
     },
     {
       "login": "ro0t",
@@ -2479,8 +2491,8 @@
       "company": "@lightsnap",
       "twitterUsername": null,
       "followers": 20,
-      "totalContributions": 2507,
-      "privateContributions": 2503,
+      "totalContributions": 2574,
+      "privateContributions": 2570,
       "publicContributions": 4
     },
     {
@@ -2491,9 +2503,9 @@
       "company": "VAST Data",
       "twitterUsername": null,
       "followers": 20,
-      "totalContributions": 38,
+      "totalContributions": 39,
       "privateContributions": 0,
-      "publicContributions": 38
+      "publicContributions": 39
     },
     {
       "login": "steinzi",
@@ -2503,9 +2515,9 @@
       "company": "Advania",
       "twitterUsername": "0x535431",
       "followers": 20,
-      "totalContributions": 2180,
-      "privateContributions": 2128,
-      "publicContributions": 52
+      "totalContributions": 2225,
+      "privateContributions": 2175,
+      "publicContributions": 50
     },
     {
       "login": "adelomana",
@@ -2515,9 +2527,9 @@
       "company": "University of Iceland",
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 72,
+      "totalContributions": 69,
       "privateContributions": 0,
-      "publicContributions": 72
+      "publicContributions": 69
     },
     {
       "login": "AsdisVal",
@@ -2527,21 +2539,9 @@
       "company": "RARIK ohf.",
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 88,
+      "totalContributions": 86,
       "privateContributions": 12,
-      "publicContributions": 76
-    },
-    {
-      "login": "baldvin",
-      "name": "Baldvin Dagur Rúnarsson",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/3154829?s=96&u=beafd1faa6200af57c876ed075d86b93841c2546&v=4",
-      "location": "Akureyri, Iceland",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 19,
-      "totalContributions": 678,
-      "privateContributions": 678,
-      "publicContributions": 0
+      "publicContributions": 74
     },
     {
       "login": "BjornGunnarsson",
@@ -2551,9 +2551,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 1063,
-      "privateContributions": 1062,
-      "publicContributions": 1
+      "totalContributions": 1691,
+      "privateContributions": 1689,
+      "publicContributions": 2
     },
     {
       "login": "ereh",
@@ -2563,9 +2563,21 @@
       "company": "euler & calib.io",
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 462,
-      "privateContributions": 462,
+      "totalContributions": 535,
+      "privateContributions": 535,
       "publicContributions": 0
+    },
+    {
+      "login": "Eysteinn-Orn",
+      "name": "Eysteinn Örn Jónsson",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/54945395?s=96&u=bd005cafa5d23a6e793156727024b68489b8b23d&v=4",
+      "location": "Iceland",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 19,
+      "totalContributions": 197,
+      "privateContributions": 125,
+      "publicContributions": 72
     },
     {
       "login": "Gunnarbjo",
@@ -2592,6 +2604,30 @@
       "publicContributions": 0
     },
     {
+      "login": "richard-allen",
+      "name": "Richard Allen",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1149360?s=96&v=4",
+      "location": "Iceland",
+      "company": "Reiknistofa Bankanna",
+      "twitterUsername": null,
+      "followers": 19,
+      "totalContributions": 25,
+      "privateContributions": 0,
+      "publicContributions": 25
+    },
+    {
+      "login": "saevarom",
+      "name": "Sævar Öfjörð Magnússon",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/143557?s=96&v=4",
+      "location": "Reykjavík, Iceland",
+      "company": "Overcast ehf",
+      "twitterUsername": null,
+      "followers": 19,
+      "totalContributions": 5641,
+      "privateContributions": 5561,
+      "publicContributions": 80
+    },
+    {
       "login": "sse87",
       "name": "Sigurður Snær Eiríksson",
       "avatarUrl": "https://avatars.githubusercontent.com/u/273553?s=96&u=4b0ddd3f6da8607fd2d361f738bb382140fdb8b3&v=4",
@@ -2599,9 +2635,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 668,
-      "privateContributions": 639,
-      "publicContributions": 29
+      "totalContributions": 500,
+      "privateContributions": 470,
+      "publicContributions": 30
     },
     {
       "login": "SvanaBirgis",
@@ -2611,8 +2647,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 7,
-      "privateContributions": 7,
+      "totalContributions": 0,
+      "privateContributions": 0,
       "publicContributions": 0
     },
     {
@@ -2623,21 +2659,21 @@
       "company": "Reykjavik University",
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 64,
+      "totalContributions": 83,
       "privateContributions": 0,
-      "publicContributions": 64
+      "publicContributions": 83
     },
     {
-      "login": "danielsig",
-      "name": "Daniel Sig",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/4418519?s=96&u=58411c7f06b3c6f9ebd12fc8cd00d2a5904e361f&v=4",
-      "location": "Iceland",
+      "login": "baldvin",
+      "name": "Baldvin Dagur Rúnarsson",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/3154829?s=96&u=beafd1faa6200af57c876ed075d86b93841c2546&v=4",
+      "location": "Akureyri, Iceland",
       "company": null,
       "twitterUsername": null,
       "followers": 18,
-      "totalContributions": 693,
-      "privateContributions": 639,
-      "publicContributions": 54
+      "totalContributions": 613,
+      "privateContributions": 613,
+      "publicContributions": 0
     },
     {
       "login": "demux",
@@ -2688,18 +2724,6 @@
       "publicContributions": 0
     },
     {
-      "login": "richard-allen",
-      "name": "Richard Allen",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1149360?s=96&v=4",
-      "location": "Iceland",
-      "company": "Reiknistofa Bankanna",
-      "twitterUsername": null,
-      "followers": 18,
-      "totalContributions": 25,
-      "privateContributions": 0,
-      "publicContributions": 25
-    },
-    {
       "login": "rwxzig",
       "name": "Zig",
       "avatarUrl": "https://avatars.githubusercontent.com/u/42944941?s=96&u=299e28a748bc4c38645a2869257d474d3da4c694&v=4",
@@ -2707,21 +2731,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 18,
-      "totalContributions": 6278,
-      "privateContributions": 6271,
-      "publicContributions": 7
-    },
-    {
-      "login": "saevarom",
-      "name": "Sævar Öfjörð Magnússon",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/143557?s=96&v=4",
-      "location": "Reykjavík, Iceland",
-      "company": "Overcast ehf",
-      "twitterUsername": null,
-      "followers": 18,
-      "totalContributions": 5107,
-      "privateContributions": 5030,
-      "publicContributions": 77
+      "totalContributions": 7341,
+      "privateContributions": 7330,
+      "publicContributions": 11
     },
     {
       "login": "sigmarkarl",
@@ -2731,9 +2743,9 @@
       "company": "Sigmasoft",
       "twitterUsername": null,
       "followers": 18,
-      "totalContributions": 55,
+      "totalContributions": 57,
       "privateContributions": 0,
-      "publicContributions": 55
+      "publicContributions": 57
     },
     {
       "login": "sindrig",
@@ -2743,9 +2755,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 18,
-      "totalContributions": 3843,
-      "privateContributions": 3331,
-      "publicContributions": 512
+      "totalContributions": 4123,
+      "privateContributions": 3589,
+      "publicContributions": 534
     },
     {
       "login": "akijon",
@@ -2755,8 +2767,8 @@
       "company": "IRJA ehf",
       "twitterUsername": "akzinn",
       "followers": 17,
-      "totalContributions": 715,
-      "privateContributions": 679,
+      "totalContributions": 757,
+      "privateContributions": 721,
       "publicContributions": 36
     },
     {
@@ -2772,18 +2784,6 @@
       "publicContributions": 0
     },
     {
-      "login": "Eysteinn-Orn",
-      "name": "Eysteinn Örn Jónsson",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/54945395?s=96&u=bd005cafa5d23a6e793156727024b68489b8b23d&v=4",
-      "location": "Iceland",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 17,
-      "totalContributions": 196,
-      "privateContributions": 123,
-      "publicContributions": 73
-    },
-    {
       "login": "gudrunisabella777",
       "name": "Guðrún Ísabella Kjartansdóttir",
       "avatarUrl": "https://avatars.githubusercontent.com/u/112506218?s=96&u=edb1dc1dded4c3a1032d2c47cf702b70e549d24b&v=4",
@@ -2794,18 +2794,6 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
-    },
-    {
-      "login": "jbbjarnason",
-      "name": "Jón Bjarni",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/15651464?s=96&u=1d2e33cfdf0147ee70a0709bc8ba1284eaa8331d&v=4",
-      "location": "Reykjavík",
-      "company": "https://www.skaginn3x.com/",
-      "twitterUsername": null,
-      "followers": 17,
-      "totalContributions": 5251,
-      "privateContributions": 2943,
-      "publicContributions": 2308
     },
     {
       "login": "jondal",
@@ -2832,18 +2820,6 @@
       "publicContributions": 4
     },
     {
-      "login": "OArnarsson",
-      "name": "Orri Arnarsson",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/8282373?s=96&u=6882a6ee24a5164ee54a9113f4a53a0c897aed49&v=4",
-      "location": "Iceland",
-      "company": "@kaktus-kreatives",
-      "twitterUsername": null,
-      "followers": 17,
-      "totalContributions": 800,
-      "privateContributions": 800,
-      "publicContributions": 0
-    },
-    {
       "login": "raRaRa",
       "name": "Jón Trausti",
       "avatarUrl": "https://avatars.githubusercontent.com/u/4303914?s=96&u=0b8dc26462af2b2d806d8356d30ecbb617c8c875&v=4",
@@ -2863,9 +2839,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 17,
-      "totalContributions": 40,
+      "totalContributions": 41,
       "privateContributions": 0,
-      "publicContributions": 40
+      "publicContributions": 41
     },
     {
       "login": "tungufoss",
@@ -2875,9 +2851,9 @@
       "company": "University of Iceland",
       "twitterUsername": "tungufoss",
       "followers": 17,
-      "totalContributions": 2228,
-      "privateContributions": 583,
-      "publicContributions": 1645
+      "totalContributions": 3299,
+      "privateContributions": 620,
+      "publicContributions": 2679
     },
     {
       "login": "vaspholdings",
@@ -2887,21 +2863,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 17,
-      "totalContributions": 27,
+      "totalContributions": 29,
       "privateContributions": 0,
-      "publicContributions": 27
+      "publicContributions": 29
     },
     {
-      "login": "adslbarxatov",
-      "name": "RD AAOW Free development lab",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/20893717?s=96&u=57039486f167461e913d0a60756b2cf2cb6a28cb&v=4",
-      "location": "Reykjavík, Iceland",
-      "company": "RD AAOW Free development lab",
+      "login": "bthe",
+      "name": "Bjarki Þór Elvarsson",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/7022612?s=96&u=169ae18dc8bc34e92916ef7470d15322df761282&v=4",
+      "location": "Reykjavík",
+      "company": "@Hafro Marine and Freshwater Research Institute",
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 1179,
+      "totalContributions": 59,
       "privateContributions": 0,
-      "publicContributions": 1179
+      "publicContributions": 59
     },
     {
       "login": "daehlith",
@@ -2911,8 +2887,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 80,
-      "privateContributions": 80,
+      "totalContributions": 77,
+      "privateContributions": 77,
       "publicContributions": 0
     },
     {
@@ -2923,9 +2899,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 37,
+      "totalContributions": 38,
       "privateContributions": 0,
-      "publicContributions": 37
+      "publicContributions": 38
     },
     {
       "login": "darksc",
@@ -2938,30 +2914,6 @@
       "totalContributions": 1,
       "privateContributions": 0,
       "publicContributions": 1
-    },
-    {
-      "login": "dorijv",
-      "name": "Halldór Jens",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/42284186?s=96&u=7ce5d78456f2f9cd0168676af9176257f040c6f0&v=4",
-      "location": "Keflavík, Iceland",
-      "company": "University of Iceland",
-      "twitterUsername": null,
-      "followers": 16,
-      "totalContributions": 898,
-      "privateContributions": 874,
-      "publicContributions": 24
-    },
-    {
-      "login": "DrTobogganSlide",
-      "name": "Dr. Toboggan",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/138359622?s=96&u=5ff30d546f1298a3c200fcc799b964bc1e312949&v=4",
-      "location": "Iceland",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 16,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
     },
     {
       "login": "erlingur",
@@ -2983,9 +2935,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 1854,
-      "privateContributions": 1753,
-      "publicContributions": 101
+      "totalContributions": 1889,
+      "privateContributions": 1790,
+      "publicContributions": 99
     },
     {
       "login": "gudmundurjon",
@@ -3012,6 +2964,18 @@
       "publicContributions": 0
     },
     {
+      "login": "hrolfurgylfa",
+      "name": "Hrólfur",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/33896457?s=96&v=4",
+      "location": "Iceland",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 16,
+      "totalContributions": 74,
+      "privateContributions": 30,
+      "publicContributions": 44
+    },
+    {
       "login": "iamgoddog",
       "name": "Guðmundur Stefán Þorvaldsson",
       "avatarUrl": "https://avatars.githubusercontent.com/u/86720?s=96&u=a02ef42b02d4adc39694490527ca015dfd8220fe&v=4",
@@ -3024,6 +2988,18 @@
       "publicContributions": 24
     },
     {
+      "login": "jbbjarnason",
+      "name": "Jón Bjarni",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/15651464?s=96&u=1d2e33cfdf0147ee70a0709bc8ba1284eaa8331d&v=4",
+      "location": "Reykjavík",
+      "company": "https://www.skaginn3x.com/",
+      "twitterUsername": null,
+      "followers": 16,
+      "totalContributions": 5341,
+      "privateContributions": 3033,
+      "publicContributions": 2308
+    },
+    {
       "login": "logason",
       "name": "Sölvi Logason",
       "avatarUrl": "https://avatars.githubusercontent.com/u/3513968?s=96&u=eb5dabf2321a8fc09dcd5bfa5d77afaf6a2ecd3b&v=4",
@@ -3031,21 +3007,21 @@
       "company": "@avohq",
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 193,
+      "totalContributions": 211,
       "privateContributions": 0,
-      "publicContributions": 193
+      "publicContributions": 211
     },
     {
-      "login": "magtastic",
-      "name": "Magnús Ólafsson",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/10339838?s=96&u=4a9fb5affb03237eec1a0d9efea9126e6fbae6e9&v=4",
-      "location": "Reykjavík, Iceland",
-      "company": "Smitten",
+      "login": "OArnarsson",
+      "name": "Orri Arnarsson",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/8282373?s=96&u=6882a6ee24a5164ee54a9113f4a53a0c897aed49&v=4",
+      "location": "Iceland",
+      "company": "@kaktus-kreatives",
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 4197,
-      "privateContributions": 4149,
-      "publicContributions": 48
+      "totalContributions": 800,
+      "privateContributions": 800,
+      "publicContributions": 0
     },
     {
       "login": "reynirf",
@@ -3055,9 +3031,21 @@
       "company": "Apparatus",
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 7099,
-      "privateContributions": 7093,
-      "publicContributions": 6
+      "totalContributions": 7385,
+      "privateContributions": 7382,
+      "publicContributions": 3
+    },
+    {
+      "login": "SkateFish",
+      "name": "mikael hannes",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6824337?s=96&u=cfcf9d87e56b0cc8e7d5afd8f0c2742a24262ffa&v=4",
+      "location": "reykjavik iceland",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 16,
+      "totalContributions": 3,
+      "privateContributions": 2,
+      "publicContributions": 1
     },
     {
       "login": "svennidal",
@@ -3067,9 +3055,21 @@
       "company": "Huginn.Care",
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 81,
-      "privateContributions": 70,
-      "publicContributions": 11
+      "totalContributions": 80,
+      "privateContributions": 67,
+      "publicContributions": 13
+    },
+    {
+      "login": "thegamershollow",
+      "name": "Ethan",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/125901017?s=96&u=0f6b36905ca8de3cf086b614a650f701d2533aef&v=4",
+      "location": "Reyjavik, Iceland",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 16,
+      "totalContributions": 100,
+      "privateContributions": 0,
+      "publicContributions": 100
     },
     {
       "login": "wangyuweill",
@@ -3084,18 +3084,6 @@
       "publicContributions": 0
     },
     {
-      "login": "bthe",
-      "name": "Bjarki Þór Elvarsson",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/7022612?s=96&u=169ae18dc8bc34e92916ef7470d15322df761282&v=4",
-      "location": "Reykjavík",
-      "company": "@Hafro Marine and Freshwater Research Institute",
-      "twitterUsername": null,
-      "followers": 15,
-      "totalContributions": 54,
-      "privateContributions": 0,
-      "publicContributions": 54
-    },
-    {
       "login": "clarajegousse",
       "name": "Clara",
       "avatarUrl": "https://avatars.githubusercontent.com/u/14913745?s=96&u=698efa839f47ebb261ae2931dbc0433b3825fceb&v=4",
@@ -3106,6 +3094,30 @@
       "totalContributions": 50,
       "privateContributions": 10,
       "publicContributions": 40
+    },
+    {
+      "login": "dorijv",
+      "name": "Halldór Jens",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/42284186?s=96&u=7ce5d78456f2f9cd0168676af9176257f040c6f0&v=4",
+      "location": "Keflavík, Iceland",
+      "company": "University of Iceland",
+      "twitterUsername": null,
+      "followers": 15,
+      "totalContributions": 929,
+      "privateContributions": 905,
+      "publicContributions": 24
+    },
+    {
+      "login": "DrTobogganSlide",
+      "name": "Dr. Toboggan",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/138359622?s=96&u=5ff30d546f1298a3c200fcc799b964bc1e312949&v=4",
+      "location": "Iceland",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 15,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
     },
     {
       "login": "Holado",
@@ -3120,18 +3132,6 @@
       "publicContributions": 4
     },
     {
-      "login": "hrolfurgylfa",
-      "name": "Hrólfur",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/33896457?s=96&v=4",
-      "location": "Iceland",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 15,
-      "totalContributions": 62,
-      "privateContributions": 18,
-      "publicContributions": 44
-    },
-    {
       "login": "ingig",
       "name": "Ingi Gauti",
       "avatarUrl": "https://avatars.githubusercontent.com/u/103004?s=96&u=3beaea41e455a7cdc673d47f0aa8118ebb88ed15&v=4",
@@ -3139,9 +3139,9 @@
       "company": "Plang.is & Liminal.market",
       "twitterUsername": "ingig",
       "followers": 15,
-      "totalContributions": 756,
-      "privateContributions": 735,
-      "publicContributions": 21
+      "totalContributions": 701,
+      "privateContributions": 681,
+      "publicContributions": 20
     },
     {
       "login": "jfjonsson",
@@ -3151,8 +3151,8 @@
       "company": "@gangverk",
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 3377,
-      "privateContributions": 3370,
+      "totalContributions": 3525,
+      "privateContributions": 3518,
       "publicContributions": 7
     },
     {
@@ -3163,21 +3163,9 @@
       "company": "@Avi-Labs",
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 1958,
-      "privateContributions": 1954,
+      "totalContributions": 2034,
+      "privateContributions": 2030,
       "publicContributions": 4
-    },
-    {
-      "login": "KristinnGodfrey",
-      "name": "Kristinn Godfrey",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/20058306?s=96&u=4f9555f7f4b75cc6f23e894eb422db4679393abf&v=4",
-      "location": "Reykjavík, Iceland",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 15,
-      "totalContributions": 43,
-      "privateContributions": 43,
-      "publicContributions": 0
     },
     {
       "login": "kristoferbirgir",
@@ -3187,9 +3175,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 568,
-      "privateContributions": 524,
-      "publicContributions": 44
+      "totalContributions": 636,
+      "privateContributions": 583,
+      "publicContributions": 53
     },
     {
       "login": "maese-crom",
@@ -3199,9 +3187,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 2638,
-      "privateContributions": 2582,
-      "publicContributions": 56
+      "totalContributions": 2790,
+      "privateContributions": 2723,
+      "publicContributions": 67
+    },
+    {
+      "login": "magtastic",
+      "name": "Magnús Ólafsson",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/10339838?s=96&u=4a9fb5affb03237eec1a0d9efea9126e6fbae6e9&v=4",
+      "location": "Reykjavík, Iceland",
+      "company": "Smitten",
+      "twitterUsername": null,
+      "followers": 15,
+      "totalContributions": 4427,
+      "privateContributions": 4379,
+      "publicContributions": 48
     },
     {
       "login": "MunWolf",
@@ -3211,8 +3211,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 123,
-      "privateContributions": 122,
+      "totalContributions": 69,
+      "privateContributions": 68,
       "publicContributions": 1
     },
     {
@@ -3235,8 +3235,8 @@
       "company": "Asana",
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 2063,
-      "privateContributions": 2063,
+      "totalContributions": 2140,
+      "privateContributions": 2140,
       "publicContributions": 0
     },
     {
@@ -3247,33 +3247,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 2488,
-      "privateContributions": 2485,
+      "totalContributions": 2608,
+      "privateContributions": 2605,
       "publicContributions": 3
     },
     {
-      "login": "SkateFish",
-      "name": "mikael hannes",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6824337?s=96&u=cfcf9d87e56b0cc8e7d5afd8f0c2742a24262ffa&v=4",
-      "location": "reykjavik iceland",
+      "login": "sigurdurf",
+      "name": "Sigurður Baldvin Friðriksson",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/7071670?s=96&v=4",
+      "location": "Iceland",
       "company": null,
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 3,
-      "privateContributions": 2,
-      "publicContributions": 1
-    },
-    {
-      "login": "thegamershollow",
-      "name": "Ethan",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/125901017?s=96&u=0f6b36905ca8de3cf086b614a650f701d2533aef&v=4",
-      "location": "Reyjavik, Iceland",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 15,
-      "totalContributions": 101,
-      "privateContributions": 0,
-      "publicContributions": 101
+      "totalContributions": 1137,
+      "privateContributions": 1091,
+      "publicContributions": 46
     },
     {
       "login": "thorgeirk11",
@@ -3283,9 +3271,9 @@
       "company": "Solid Clouds",
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 2117,
-      "privateContributions": 2111,
-      "publicContributions": 6
+      "totalContributions": 2183,
+      "privateContributions": 2176,
+      "publicContributions": 7
     },
     {
       "login": "witchtrash",
@@ -3295,8 +3283,8 @@
       "company": "Asana",
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 298,
-      "privateContributions": 288,
+      "totalContributions": 258,
+      "privateContributions": 248,
       "publicContributions": 10
     },
     {
@@ -3307,9 +3295,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 873,
+      "totalContributions": 877,
       "privateContributions": 0,
-      "publicContributions": 873
+      "publicContributions": 877
     },
     {
       "login": "anarchodin",
@@ -3319,8 +3307,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 14,
-      "totalContributions": 42,
-      "privateContributions": 39,
+      "totalContributions": 43,
+      "privateContributions": 40,
       "publicContributions": 3
     },
     {
@@ -3334,18 +3322,6 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
-    },
-    {
-      "login": "cylorun",
-      "name": "cylorun",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/109686521?s=96&u=33ee98c65e3c870fb5ea43d0a3ad641147c94dcd&v=4",
-      "location": "Reykjavík, Iceland",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 14,
-      "totalContributions": 594,
-      "privateContributions": 576,
-      "publicContributions": 18
     },
     {
       "login": "dawn-stripe",
@@ -3379,8 +3355,8 @@
       "company": "Aranja",
       "twitterUsername": null,
       "followers": 14,
-      "totalContributions": 1797,
-      "privateContributions": 1796,
+      "totalContributions": 1915,
+      "privateContributions": 1914,
       "publicContributions": 1
     },
     {
@@ -3391,9 +3367,9 @@
       "company": "CCP Games",
       "twitterUsername": null,
       "followers": 14,
-      "totalContributions": 969,
-      "privateContributions": 955,
-      "publicContributions": 14
+      "totalContributions": 993,
+      "privateContributions": 949,
+      "publicContributions": 44
     },
     {
       "login": "gaurmundur",
@@ -3403,9 +3379,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 14,
-      "totalContributions": 626,
-      "privateContributions": 372,
-      "publicContributions": 254
+      "totalContributions": 982,
+      "privateContributions": 732,
+      "publicContributions": 250
     },
     {
       "login": "GunnlaugurCalvi",
@@ -3415,8 +3391,8 @@
       "company": "Ripple",
       "twitterUsername": null,
       "followers": 14,
-      "totalContributions": 1827,
-      "privateContributions": 1827,
+      "totalContributions": 1826,
+      "privateContributions": 1826,
       "publicContributions": 0
     },
     {
@@ -3439,9 +3415,21 @@
       "company": "Háskóli Íslands",
       "twitterUsername": null,
       "followers": 14,
-      "totalContributions": 295,
+      "totalContributions": 223,
       "privateContributions": 0,
-      "publicContributions": 295
+      "publicContributions": 223
+    },
+    {
+      "login": "joisig",
+      "name": "Jói Sigurðsson",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/882425?s=96&v=4",
+      "location": "Iceland",
+      "company": "CrankWheel",
+      "twitterUsername": null,
+      "followers": 14,
+      "totalContributions": 1988,
+      "privateContributions": 1947,
+      "publicContributions": 41
     },
     {
       "login": "Kakalinn",
@@ -3451,9 +3439,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 14,
-      "totalContributions": 59,
+      "totalContributions": 40,
       "privateContributions": 0,
-      "publicContributions": 59
+      "publicContributions": 40
+    },
+    {
+      "login": "KristinnGodfrey",
+      "name": "Kristinn Godfrey",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/20058306?s=96&u=4f9555f7f4b75cc6f23e894eb422db4679393abf&v=4",
+      "location": "Reykjavík, Iceland",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 14,
+      "totalContributions": 43,
+      "privateContributions": 43,
+      "publicContributions": 0
     },
     {
       "login": "maggisk",
@@ -3463,8 +3463,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 14,
-      "totalContributions": 3846,
-      "privateContributions": 3611,
+      "totalContributions": 3993,
+      "privateContributions": 3758,
       "publicContributions": 235
     },
     {
@@ -3499,8 +3499,8 @@
       "company": "Nox Medical",
       "twitterUsername": null,
       "followers": 14,
-      "totalContributions": 736,
-      "privateContributions": 733,
+      "totalContributions": 792,
+      "privateContributions": 789,
       "publicContributions": 3
     },
     {
@@ -3511,21 +3511,9 @@
       "company": "@dccuchile",
       "twitterUsername": null,
       "followers": 14,
-      "totalContributions": 146,
-      "privateContributions": 116,
+      "totalContributions": 159,
+      "privateContributions": 129,
       "publicContributions": 30
-    },
-    {
-      "login": "sigurdurf",
-      "name": "Sigurður Baldvin Friðriksson",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/7071670?s=96&v=4",
-      "location": "Iceland",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 14,
-      "totalContributions": 1098,
-      "privateContributions": 1063,
-      "publicContributions": 35
     },
     {
       "login": "Skrekkur",
@@ -3547,8 +3535,8 @@
       "company": "Lóa lóa",
       "twitterUsername": null,
       "followers": 14,
-      "totalContributions": 2350,
-      "privateContributions": 2350,
+      "totalContributions": 2288,
+      "privateContributions": 2288,
       "publicContributions": 0
     },
     {
@@ -3559,21 +3547,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 14,
-      "totalContributions": 1847,
-      "privateContributions": 1847,
+      "totalContributions": 1803,
+      "privateContributions": 1803,
       "publicContributions": 0
-    },
-    {
-      "login": "chenbo-again",
-      "name": "chenbo",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/71652651?s=96&u=b1a380f82473f57ba6b55e21ebba047975030b8c&v=4",
-      "location": "Iceland",
-      "company": "社会大学",
-      "twitterUsername": null,
-      "followers": 13,
-      "totalContributions": 2,
-      "privateContributions": 0,
-      "publicContributions": 2
     },
     {
       "login": "Chieko-Seren",
@@ -3588,6 +3564,18 @@
       "publicContributions": 0
     },
     {
+      "login": "cylorun",
+      "name": "cylorun",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/109686521?s=96&u=33ee98c65e3c870fb5ea43d0a3ad641147c94dcd&v=4",
+      "location": "Reykjavík, Iceland",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 13,
+      "totalContributions": 533,
+      "privateContributions": 513,
+      "publicContributions": 20
+    },
+    {
       "login": "geirolafs",
       "name": "Geir Ólafsson",
       "avatarUrl": "https://avatars.githubusercontent.com/u/119143656?s=96&u=d17bd76b350249200439e56dc70d6500a065d3d8&v=4",
@@ -3595,9 +3583,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 13,
-      "totalContributions": 1981,
-      "privateContributions": 1554,
-      "publicContributions": 427
+      "totalContributions": 1974,
+      "privateContributions": 1549,
+      "publicContributions": 425
     },
     {
       "login": "gthorisson",
@@ -3612,30 +3600,6 @@
       "publicContributions": 0
     },
     {
-      "login": "HjorturJ",
-      "name": "Hjörtur Jóhann Vignisson",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/34068269?s=96&u=10a4725bbd08295c41b09242e8e5ebd15fd44e7e&v=4",
-      "location": "Reykjavík, Iceland",
-      "company": "Norda",
-      "twitterUsername": null,
-      "followers": 13,
-      "totalContributions": 342,
-      "privateContributions": 156,
-      "publicContributions": 186
-    },
-    {
-      "login": "joisig",
-      "name": "Jói Sigurðsson",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/882425?s=96&v=4",
-      "location": "Iceland",
-      "company": "CrankWheel",
-      "twitterUsername": null,
-      "followers": 13,
-      "totalContributions": 1998,
-      "privateContributions": 1952,
-      "publicContributions": 46
-    },
-    {
       "login": "sor16",
       "name": "Sölvi Rögnvaldsson",
       "avatarUrl": "https://avatars.githubusercontent.com/u/10403415?s=96&u=51e13fd564d641991e6d7d9f96bb21e4550bcecf&v=4",
@@ -3643,9 +3607,9 @@
       "company": null,
       "twitterUsername": "solvirogg",
       "followers": 13,
-      "totalContributions": 7,
-      "privateContributions": 0,
-      "publicContributions": 7
+      "totalContributions": 17,
+      "privateContributions": 1,
+      "publicContributions": 16
     },
     {
       "login": "stigull",
@@ -3691,9 +3655,9 @@
       "company": "Hugsmiðjan",
       "twitterUsername": null,
       "followers": 13,
-      "totalContributions": 25,
+      "totalContributions": 23,
       "privateContributions": 0,
-      "publicContributions": 25
+      "publicContributions": 23
     },
     {
       "login": "villimagg",
@@ -3739,8 +3703,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 925,
-      "privateContributions": 912,
+      "totalContributions": 1500,
+      "privateContributions": 1487,
       "publicContributions": 13
     },
     {
@@ -3768,6 +3732,18 @@
       "publicContributions": 4
     },
     {
+      "login": "chenbo-again",
+      "name": "chenbo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/71652651?s=96&u=b1a380f82473f57ba6b55e21ebba047975030b8c&v=4",
+      "location": "Iceland",
+      "company": "社会大学",
+      "twitterUsername": null,
+      "followers": 12,
+      "totalContributions": 2,
+      "privateContributions": 0,
+      "publicContributions": 2
+    },
+    {
       "login": "darknetehf",
       "name": "Darknet",
       "avatarUrl": "https://avatars.githubusercontent.com/u/143291838?s=96&u=a86c21b07b2b8391682f511327ca85aebc71fc11&v=4",
@@ -3775,9 +3751,9 @@
       "company": "Darknet ehf",
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 73,
+      "totalContributions": 65,
       "privateContributions": 0,
-      "publicContributions": 73
+      "publicContributions": 65
     },
     {
       "login": "Dazage",
@@ -3787,8 +3763,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 262,
-      "privateContributions": 262,
+      "totalContributions": 223,
+      "privateContributions": 223,
       "publicContributions": 0
     },
     {
@@ -3799,9 +3775,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 103,
+      "totalContributions": 107,
       "privateContributions": 0,
-      "publicContributions": 103
+      "publicContributions": 107
     },
     {
       "login": "eirben",
@@ -3811,8 +3787,8 @@
       "company": "Tækniskólinn Reykjavík",
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 81,
-      "privateContributions": 39,
+      "totalContributions": 86,
+      "privateContributions": 44,
       "publicContributions": 42
     },
     {
@@ -3823,8 +3799,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 2900,
-      "privateContributions": 2898,
+      "totalContributions": 3075,
+      "privateContributions": 3073,
       "publicContributions": 2
     },
     {
@@ -3847,8 +3823,8 @@
       "company": "Landspítali",
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 68,
-      "privateContributions": 68,
+      "totalContributions": 69,
+      "privateContributions": 69,
       "publicContributions": 0
     },
     {
@@ -3859,9 +3835,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 381,
-      "privateContributions": 229,
-      "publicContributions": 152
+      "totalContributions": 415,
+      "privateContributions": 264,
+      "publicContributions": 151
     },
     {
       "login": "helvitiis",
@@ -3883,9 +3859,21 @@
       "company": "Embla Medical",
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 1066,
-      "privateContributions": 1035,
+      "totalContributions": 974,
+      "privateContributions": 943,
       "publicContributions": 31
+    },
+    {
+      "login": "HjorturJ",
+      "name": "Hjörtur Jóhann Vignisson",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/34068269?s=96&u=10a4725bbd08295c41b09242e8e5ebd15fd44e7e&v=4",
+      "location": "Reykjavík, Iceland",
+      "company": "Norda",
+      "twitterUsername": null,
+      "followers": 12,
+      "totalContributions": 340,
+      "privateContributions": 154,
+      "publicContributions": 186
     },
     {
       "login": "hlynurstef",
@@ -3895,8 +3883,8 @@
       "company": "Síminn Pay",
       "twitterUsername": "HlynurStefDev",
       "followers": 12,
-      "totalContributions": 6538,
-      "privateContributions": 6534,
+      "totalContributions": 6957,
+      "privateContributions": 6953,
       "publicContributions": 4
     },
     {
@@ -3919,8 +3907,8 @@
       "company": "Svar Tækni",
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 806,
-      "privateContributions": 806,
+      "totalContributions": 824,
+      "privateContributions": 824,
       "publicContributions": 0
     },
     {
@@ -3943,8 +3931,8 @@
       "company": "@gangverk",
       "twitterUsername": "jorundur",
       "followers": 12,
-      "totalContributions": 1865,
-      "privateContributions": 1857,
+      "totalContributions": 1739,
+      "privateContributions": 1731,
       "publicContributions": 8
     },
     {
@@ -3955,9 +3943,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 225,
+      "totalContributions": 211,
       "privateContributions": 61,
-      "publicContributions": 164
+      "publicContributions": 150
     },
     {
       "login": "laurar14",
@@ -3979,9 +3967,9 @@
       "company": "@aranja",
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 408,
+      "totalContributions": 435,
       "privateContributions": 0,
-      "publicContributions": 408
+      "publicContributions": 435
     },
     {
       "login": "mgher668",
@@ -3991,9 +3979,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 145,
+      "totalContributions": 149,
       "privateContributions": 0,
-      "publicContributions": 145
+      "publicContributions": 149
+    },
+    {
+      "login": "MRAvarvokiranshare",
+      "name": "𝐌𝐑 𝑎𝑣𝑎𝑟𝑣𝑜𝑘",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/146922434?s=96&u=80b045642b16b551ced3819a0842a3b234f867cf&v=4",
+      "location": "Iceland",
+      "company": "Keflavik International Airport",
+      "twitterUsername": null,
+      "followers": 12,
+      "totalContributions": 15,
+      "privateContributions": 0,
+      "publicContributions": 15
     },
     {
       "login": "oddsson",
@@ -4003,9 +4003,9 @@
       "company": "@KolibriDev",
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 1365,
-      "privateContributions": 423,
-      "publicContributions": 942
+      "totalContributions": 1445,
+      "privateContributions": 479,
+      "publicContributions": 966
     },
     {
       "login": "Pebble32",
@@ -4015,9 +4015,9 @@
       "company": "Dohop",
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 1835,
-      "privateContributions": 1755,
-      "publicContributions": 80
+      "totalContributions": 1812,
+      "privateContributions": 1723,
+      "publicContributions": 89
     },
     {
       "login": "PeppermintSummer",
@@ -4051,8 +4051,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 6437,
-      "privateContributions": 6174,
+      "totalContributions": 7580,
+      "privateContributions": 7317,
       "publicContributions": 263
     },
     {
@@ -4063,8 +4063,8 @@
       "company": "Tempo",
       "twitterUsername": "sindrisig",
       "followers": 12,
-      "totalContributions": 1911,
-      "privateContributions": 1904,
+      "totalContributions": 1973,
+      "privateContributions": 1966,
       "publicContributions": 7
     },
     {
@@ -4075,8 +4075,8 @@
       "company": null,
       "twitterUsername": "skaftisveins",
       "followers": 12,
-      "totalContributions": 318,
-      "privateContributions": 316,
+      "totalContributions": 392,
+      "privateContributions": 390,
       "publicContributions": 2
     },
     {
@@ -4104,18 +4104,6 @@
       "publicContributions": 84
     },
     {
-      "login": "tenpinblares",
-      "name": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/134382373?s=96&u=1eb69c3529d4f5c79ffe56492b48e0f81b38ac88&v=4",
-      "location": "Iceland",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 12,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
       "login": "vignir88",
       "name": "Vignir Jónsson",
       "avatarUrl": "https://avatars.githubusercontent.com/u/332303?s=96&u=3be43eb61ee5188ecd128c601fe584f4166cbf17&v=4",
@@ -4123,21 +4111,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 2331,
-      "privateContributions": 2331,
+      "totalContributions": 2319,
+      "privateContributions": 2319,
       "publicContributions": 0
-    },
-    {
-      "login": "WesternIcelander",
-      "name": "Sigurður Jón",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/7286178?s=96&u=39fadfa0448452d1b594104286a96cd082248302&v=4",
-      "location": "Reykjavík, Iceland",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 12,
-      "totalContributions": 1487,
-      "privateContributions": 297,
-      "publicContributions": 1190
     },
     {
       "login": "allir",
@@ -4147,9 +4123,9 @@
       "company": "@upwindsecurity",
       "twitterUsername": "allirun",
       "followers": 11,
-      "totalContributions": 1918,
-      "privateContributions": 1753,
-      "publicContributions": 165
+      "totalContributions": 1952,
+      "privateContributions": 1784,
+      "publicContributions": 168
     },
     {
       "login": "arnarpall",
@@ -4159,9 +4135,9 @@
       "company": "@upwindsecurity",
       "twitterUsername": null,
       "followers": 11,
-      "totalContributions": 2141,
-      "privateContributions": 2135,
-      "publicContributions": 6
+      "totalContributions": 2123,
+      "privateContributions": 2116,
+      "publicContributions": 7
     },
     {
       "login": "arnigunnar",
@@ -4171,8 +4147,8 @@
       "company": "@cloud-consulting-is",
       "twitterUsername": null,
       "followers": 11,
-      "totalContributions": 3746,
-      "privateContributions": 3741,
+      "totalContributions": 3783,
+      "privateContributions": 3778,
       "publicContributions": 5
     },
     {
@@ -4183,9 +4159,9 @@
       "company": "KaraConnect",
       "twitterUsername": null,
       "followers": 11,
-      "totalContributions": 96,
-      "privateContributions": 82,
-      "publicContributions": 14
+      "totalContributions": 118,
+      "privateContributions": 115,
+      "publicContributions": 3
     },
     {
       "login": "atliegils",
@@ -4207,8 +4183,8 @@
       "company": "@kodo-is",
       "twitterUsername": null,
       "followers": 11,
-      "totalContributions": 2371,
-      "privateContributions": 2371,
+      "totalContributions": 2445,
+      "privateContributions": 2445,
       "publicContributions": 0
     },
     {
@@ -4219,8 +4195,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 11,
-      "totalContributions": 1161,
-      "privateContributions": 1161,
+      "totalContributions": 1267,
+      "privateContributions": 1267,
       "publicContributions": 0
     },
     {
@@ -4231,9 +4207,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 11,
-      "totalContributions": 2378,
-      "privateContributions": 2362,
+      "totalContributions": 2799,
+      "privateContributions": 2783,
       "publicContributions": 16
+    },
+    {
+      "login": "glibgab",
+      "name": "Gabríel Snær Völuson",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/45578236?s=96&u=42972996cc25e15e9dbb14c83cdf8da9e4d3adee&v=4",
+      "location": "Akureyri, Iceland",
+      "company": "Slippurinn",
+      "twitterUsername": null,
+      "followers": 11,
+      "totalContributions": 4,
+      "privateContributions": 0,
+      "publicContributions": 4
     },
     {
       "login": "gpuhash",
@@ -4279,9 +4267,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 11,
-      "totalContributions": 630,
+      "totalContributions": 620,
       "privateContributions": 3,
-      "publicContributions": 627
+      "publicContributions": 617
     },
     {
       "login": "hallgrimurhg",
@@ -4315,9 +4303,9 @@
       "company": "Fisedush",
       "twitterUsername": null,
       "followers": 11,
-      "totalContributions": 506,
-      "privateContributions": 487,
-      "publicContributions": 19
+      "totalContributions": 505,
+      "privateContributions": 490,
+      "publicContributions": 15
     },
     {
       "login": "hjalli",
@@ -4339,8 +4327,8 @@
       "company": "Bunkhouse Games",
       "twitterUsername": null,
       "followers": 11,
-      "totalContributions": 1675,
-      "privateContributions": 1675,
+      "totalContributions": 1679,
+      "privateContributions": 1679,
       "publicContributions": 0
     },
     {
@@ -4351,9 +4339,9 @@
       "company": "Festi",
       "twitterUsername": "JohannBTweet",
       "followers": 11,
-      "totalContributions": 218,
+      "totalContributions": 191,
       "privateContributions": 0,
-      "publicContributions": 218
+      "publicContributions": 191
     },
     {
       "login": "karih",
@@ -4380,18 +4368,6 @@
       "publicContributions": 0
     },
     {
-      "login": "lvthnn",
-      "name": "Kári Hlynsson",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/63433562?s=96&u=b9050301967ea5fa4bde826b2f78e14089ede6a5&v=4",
-      "location": "Reykjavík, Iceland",
-      "company": "Imperial College London",
-      "twitterUsername": null,
-      "followers": 11,
-      "totalContributions": 541,
-      "privateContributions": 80,
-      "publicContributions": 461
-    },
-    {
       "login": "mister09",
       "name": "Ágúst Heiðar Hannesson Berg",
       "avatarUrl": "https://avatars.githubusercontent.com/u/5902304?s=96&u=f5557e6ec11395dd77e3d51622b9659e029abf3d&v=4",
@@ -4399,21 +4375,9 @@
       "company": "@corivotp",
       "twitterUsername": null,
       "followers": 11,
-      "totalContributions": 1060,
-      "privateContributions": 1056,
+      "totalContributions": 1034,
+      "privateContributions": 1030,
       "publicContributions": 4
-    },
-    {
-      "login": "MRAvarvokiranshare",
-      "name": "𝐌𝐑 𝑎𝑣𝑎𝑟𝑣𝑜𝑘",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/146922434?s=96&u=80b045642b16b551ced3819a0842a3b234f867cf&v=4",
-      "location": "Iceland",
-      "company": "Keflavik International Airport",
-      "twitterUsername": null,
-      "followers": 11,
-      "totalContributions": 15,
-      "privateContributions": 0,
-      "publicContributions": 15
     },
     {
       "login": "Nammi-namm",
@@ -4435,9 +4399,9 @@
       "company": "@Kwai",
       "twitterUsername": null,
       "followers": 11,
-      "totalContributions": 13,
+      "totalContributions": 6,
       "privateContributions": 0,
-      "publicContributions": 13
+      "publicContributions": 6
     },
     {
       "login": "siggimar92",
@@ -4459,9 +4423,21 @@
       "company": "Vakna inc",
       "twitterUsername": null,
       "followers": 11,
-      "totalContributions": 1620,
-      "privateContributions": 1614,
+      "totalContributions": 2427,
+      "privateContributions": 2421,
       "publicContributions": 6
+    },
+    {
+      "login": "tenpinblares",
+      "name": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/134382373?s=96&u=1eb69c3529d4f5c79ffe56492b48e0f81b38ac88&v=4",
+      "location": "Iceland",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 11,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
     },
     {
       "login": "thorunna",
@@ -4495,8 +4471,8 @@
       "company": "itvalcorp",
       "twitterUsername": null,
       "followers": 11,
-      "totalContributions": 1231,
-      "privateContributions": 1044,
+      "totalContributions": 1232,
+      "privateContributions": 1045,
       "publicContributions": 187
     },
     {
@@ -4507,9 +4483,21 @@
       "company": "Loaloa",
       "twitterUsername": null,
       "followers": 11,
-      "totalContributions": 17083,
-      "privateContributions": 17079,
+      "totalContributions": 18467,
+      "privateContributions": 18463,
       "publicContributions": 4
+    },
+    {
+      "login": "WesternIcelander",
+      "name": "Sigurður Jón",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/7286178?s=96&u=39fadfa0448452d1b594104286a96cd082248302&v=4",
+      "location": "Reykjavík, Iceland",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 11,
+      "totalContributions": 1844,
+      "privateContributions": 364,
+      "publicContributions": 1480
     },
     {
       "login": "ada-af",
@@ -4531,9 +4519,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 1157,
-      "privateContributions": 1132,
-      "publicContributions": 25
+      "totalContributions": 1304,
+      "privateContributions": 1280,
+      "publicContributions": 24
     },
     {
       "login": "arnireynir",
@@ -4543,9 +4531,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 1338,
-      "privateContributions": 1332,
-      "publicContributions": 6
+      "totalContributions": 1352,
+      "privateContributions": 1347,
+      "publicContributions": 5
     },
     {
       "login": "asgeir",
@@ -4555,9 +4543,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 37,
-      "privateContributions": 37,
-      "publicContributions": 0
+      "totalContributions": 279,
+      "privateContributions": 29,
+      "publicContributions": 250
     },
     {
       "login": "berkeleynerd",
@@ -4567,9 +4555,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 3135,
-      "privateContributions": 2912,
-      "publicContributions": 223
+      "totalContributions": 4874,
+      "privateContributions": 697,
+      "publicContributions": 4177
     },
     {
       "login": "bgunnarsson",
@@ -4579,21 +4567,9 @@
       "company": "@Vettvangur",
       "twitterUsername": "bgunnarssonis",
       "followers": 10,
-      "totalContributions": 15752,
-      "privateContributions": 14127,
-      "publicContributions": 1625
-    },
-    {
-      "login": "biggikalli",
-      "name": "Birgir Karl Oskarsson",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/15879719?s=96&u=0491e8d49b7eac1c0efa0c813c2fb50784a3883f&v=4",
-      "location": "Iceland",
-      "company": "EQ",
-      "twitterUsername": null,
-      "followers": 10,
-      "totalContributions": 446,
-      "privateContributions": 446,
-      "publicContributions": 0
+      "totalContributions": 16565,
+      "privateContributions": 14938,
+      "publicContributions": 1627
     },
     {
       "login": "BjarniTHG",
@@ -4603,9 +4579,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 126,
+      "totalContributions": 124,
       "privateContributions": 44,
-      "publicContributions": 82
+      "publicContributions": 80
     },
     {
       "login": "bjornj12",
@@ -4615,9 +4591,9 @@
       "company": "@avohq",
       "twitterUsername": "bjornolafur",
       "followers": 10,
-      "totalContributions": 9030,
-      "privateContributions": 8709,
-      "publicContributions": 321
+      "totalContributions": 9200,
+      "privateContributions": 8885,
+      "publicContributions": 315
     },
     {
       "login": "dannibje",
@@ -4639,9 +4615,9 @@
       "company": "Men&Mice",
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 11,
+      "totalContributions": 10,
       "privateContributions": 0,
-      "publicContributions": 11
+      "publicContributions": 10
     },
     {
       "login": "einarbirgir",
@@ -4663,8 +4639,8 @@
       "company": "@noona-hq",
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 4688,
-      "privateContributions": 4677,
+      "totalContributions": 4811,
+      "privateContributions": 4800,
       "publicContributions": 11
     },
     {
@@ -4675,9 +4651,9 @@
       "company": "TensorIA Consulting",
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 5370,
-      "privateContributions": 3998,
-      "publicContributions": 1372
+      "totalContributions": 6866,
+      "privateContributions": 5518,
+      "publicContributions": 1348
     },
     {
       "login": "fridbergsmar",
@@ -4711,21 +4687,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 2164,
-      "privateContributions": 2028,
+      "totalContributions": 2049,
+      "privateContributions": 1913,
       "publicContributions": 136
-    },
-    {
-      "login": "huanhuachengfeng",
-      "name": "nothing",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/22079070?s=96&v=4",
-      "location": "Iceland",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 10,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
     },
     {
       "login": "JakubM1999",
@@ -4735,9 +4699,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 120,
-      "privateContributions": 60,
-      "publicContributions": 60
+      "totalContributions": 127,
+      "privateContributions": 66,
+      "publicContributions": 61
     },
     {
       "login": "jberentsson",
@@ -4747,33 +4711,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 145,
-      "privateContributions": 29,
-      "publicContributions": 116
-    },
-    {
-      "login": "jonandreas",
-      "name": "Jon Andreas Gunnlaugsson",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/4488465?s=96&u=f0280da4098df5e1bb6ae38fc3c6a574fcbcf0fa&v=4",
-      "location": "Iceland",
-      "company": "Smartmedia",
-      "twitterUsername": null,
-      "followers": 10,
-      "totalContributions": 2158,
-      "privateContributions": 2135,
-      "publicContributions": 23
-    },
-    {
-      "login": "jsingason",
-      "name": "Jóhann Sveinn Ingason",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/3602836?s=96&u=3d7e1b7ee579fd8a5edecb3c338982cf82d72bd2&v=4",
-      "location": "Iceland",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 10,
-      "totalContributions": 4670,
-      "privateContributions": 4627,
-      "publicContributions": 43
+      "totalContributions": 62,
+      "privateContributions": 25,
+      "publicContributions": 37
     },
     {
       "login": "KristinFrida",
@@ -4783,8 +4723,8 @@
       "company": "Háskóli Íslands",
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 232,
-      "privateContributions": 232,
+      "totalContributions": 188,
+      "privateContributions": 188,
       "publicContributions": 0
     },
     {
@@ -4795,9 +4735,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 410,
+      "totalContributions": 418,
       "privateContributions": 0,
-      "publicContributions": 410
+      "publicContributions": 418
     },
     {
       "login": "Lozzi",
@@ -4810,6 +4750,18 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
+    },
+    {
+      "login": "mrbjarksen",
+      "name": "Bjarki Baldursson Harksen",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/62466569?s=96&u=939b4d2f12df5622bae4dc9bd98d7e1d8e91a33e&v=4",
+      "location": "Iceland",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 10,
+      "totalContributions": 225,
+      "privateContributions": 123,
+      "publicContributions": 102
     },
     {
       "login": "robotis",
@@ -4831,8 +4783,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 51,
-      "privateContributions": 49,
+      "totalContributions": 49,
+      "privateContributions": 47,
       "publicContributions": 2
     },
     {
@@ -4843,8 +4795,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 2983,
-      "privateContributions": 2983,
+      "totalContributions": 3536,
+      "privateContributions": 3536,
       "publicContributions": 0
     },
     {
@@ -4879,9 +4831,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 5,
+      "totalContributions": 2,
       "privateContributions": 0,
-      "publicContributions": 5
+      "publicContributions": 2
     },
     {
       "login": "thorri",
@@ -4903,9 +4855,9 @@
       "company": "@moodup-is",
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 908,
-      "privateContributions": 848,
-      "publicContributions": 60
+      "totalContributions": 945,
+      "privateContributions": 869,
+      "publicContributions": 76
     },
     {
       "login": "vidirr",
@@ -4927,8 +4879,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 1167,
-      "privateContributions": 1167,
+      "totalContributions": 1177,
+      "privateContributions": 1177,
       "publicContributions": 0
     },
     {
@@ -4975,8 +4927,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 535,
-      "privateContributions": 534,
+      "totalContributions": 586,
+      "privateContributions": 585,
       "publicContributions": 1
     },
     {
@@ -4987,9 +4939,9 @@
       "company": "deCODE genetics",
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 19,
-      "privateContributions": 8,
-      "publicContributions": 11
+      "totalContributions": 147,
+      "privateContributions": 140,
+      "publicContributions": 7
     },
     {
       "login": "asajulia",
@@ -5028,6 +4980,18 @@
       "publicContributions": 32
     },
     {
+      "login": "biggikalli",
+      "name": "Birgir Karl Oskarsson",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/15879719?s=96&u=0491e8d49b7eac1c0efa0c813c2fb50784a3883f&v=4",
+      "location": "Iceland",
+      "company": "EQ",
+      "twitterUsername": null,
+      "followers": 9,
+      "totalContributions": 446,
+      "privateContributions": 446,
+      "publicContributions": 0
+    },
+    {
       "login": "binx6",
       "name": "㥐",
       "avatarUrl": "https://avatars.githubusercontent.com/u/123862842?s=96&u=1f098e32d1ec16a44f39657bb0c16ffbeffa4dd3&v=4",
@@ -5035,9 +4999,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 25,
+      "totalContributions": 26,
       "privateContributions": 0,
-      "publicContributions": 25
+      "publicContributions": 26
     },
     {
       "login": "bjarki",
@@ -5047,8 +5011,8 @@
       "company": "Taktikal",
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 1,
-      "privateContributions": 0,
+      "totalContributions": 2,
+      "privateContributions": 1,
       "publicContributions": 1
     },
     {
@@ -5059,8 +5023,8 @@
       "company": "@Avi-Labs",
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 4783,
-      "privateContributions": 4783,
+      "totalContributions": 4988,
+      "privateContributions": 4988,
       "publicContributions": 0
     },
     {
@@ -5071,8 +5035,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 13,
-      "privateContributions": 13,
+      "totalContributions": 18,
+      "privateContributions": 18,
       "publicContributions": 0
     },
     {
@@ -5083,9 +5047,9 @@
       "company": "@hugsmidjan-is",
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 534,
+      "totalContributions": 553,
       "privateContributions": 0,
-      "publicContributions": 534
+      "publicContributions": 553
     },
     {
       "login": "einarj",
@@ -5107,9 +5071,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 10,
+      "totalContributions": 9,
       "privateContributions": 0,
-      "publicContributions": 10
+      "publicContributions": 9
     },
     {
       "login": "G-Thor",
@@ -5131,9 +5095,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 1590,
+      "totalContributions": 1670,
       "privateContributions": 0,
-      "publicContributions": 1590
+      "publicContributions": 1670
     },
     {
       "login": "gbit-is",
@@ -5143,21 +5107,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 49,
+      "totalContributions": 51,
       "privateContributions": 0,
-      "publicContributions": 49
-    },
-    {
-      "login": "glibgab",
-      "name": "Gabríel Snær Völuson",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/45578236?s=96&u=42972996cc25e15e9dbb14c83cdf8da9e4d3adee&v=4",
-      "location": "Akureyri, Iceland",
-      "company": "Slippurinn",
-      "twitterUsername": null,
-      "followers": 9,
-      "totalContributions": 4,
-      "privateContributions": 0,
-      "publicContributions": 4
+      "publicContributions": 51
     },
     {
       "login": "GunnarSturla",
@@ -5179,9 +5131,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 471,
-      "privateContributions": 191,
-      "publicContributions": 280
+      "totalContributions": 487,
+      "privateContributions": 200,
+      "publicContributions": 287
     },
     {
       "login": "H-zoro",
@@ -5203,9 +5155,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 4,
+      "totalContributions": 6,
       "privateContributions": 0,
-      "publicContributions": 4
+      "publicContributions": 6
     },
     {
       "login": "haukurh",
@@ -5215,9 +5167,9 @@
       "company": "Stefna ehf",
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 57,
+      "totalContributions": 55,
       "privateContributions": 0,
-      "publicContributions": 57
+      "publicContributions": 55
     },
     {
       "login": "helgimoller",
@@ -5236,6 +5188,18 @@
       "name": "Hlynur",
       "avatarUrl": "https://avatars.githubusercontent.com/u/310772?s=96&v=4",
       "location": "Reykjvík, Iceland",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 9,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
+      "login": "huanhuachengfeng",
+      "name": "nothing",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/22079070?s=96&v=4",
+      "location": "Iceland",
       "company": null,
       "twitterUsername": null,
       "followers": 9,
@@ -5275,9 +5239,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 449,
+      "totalContributions": 447,
       "privateContributions": 0,
-      "publicContributions": 449
+      "publicContributions": 447
     },
     {
       "login": "johnsondanson",
@@ -5290,6 +5254,30 @@
       "totalContributions": 12,
       "privateContributions": 0,
       "publicContributions": 12
+    },
+    {
+      "login": "jonandreas",
+      "name": "Jon Andreas Gunnlaugsson",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/4488465?s=96&u=f0280da4098df5e1bb6ae38fc3c6a574fcbcf0fa&v=4",
+      "location": "Iceland",
+      "company": "Smartmedia",
+      "twitterUsername": null,
+      "followers": 9,
+      "totalContributions": 2294,
+      "privateContributions": 2269,
+      "publicContributions": 25
+    },
+    {
+      "login": "jsingason",
+      "name": "Jóhann Sveinn Ingason",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/3602836?s=96&u=3d7e1b7ee579fd8a5edecb3c338982cf82d72bd2&v=4",
+      "location": "Iceland",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 9,
+      "totalContributions": 5624,
+      "privateContributions": 5581,
+      "publicContributions": 43
     },
     {
       "login": "kxy000",
@@ -5323,21 +5311,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 1312,
-      "privateContributions": 1265,
+      "totalContributions": 1358,
+      "privateContributions": 1311,
       "publicContributions": 47
-    },
-    {
-      "login": "mrbjarksen",
-      "name": "Bjarki Baldursson Harksen",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/62466569?s=96&u=939b4d2f12df5622bae4dc9bd98d7e1d8e91a33e&v=4",
-      "location": "Iceland",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 9,
-      "totalContributions": 219,
-      "privateContributions": 117,
-      "publicContributions": 102
     },
     {
       "login": "nossrannug",
@@ -5359,8 +5335,8 @@
       "company": "Repeat.is, Orkuskipting.is, Fjáröflun.is, Skildingur",
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 3430,
-      "privateContributions": 3429,
+      "totalContributions": 3445,
+      "privateContributions": 3444,
       "publicContributions": 1
     },
     {
@@ -5383,8 +5359,8 @@
       "company": "@myntkaup",
       "twitterUsername": "patrekurmm",
       "followers": 9,
-      "totalContributions": 1555,
-      "privateContributions": 1337,
+      "totalContributions": 1566,
+      "privateContributions": 1348,
       "publicContributions": 218
     },
     {
@@ -5412,16 +5388,16 @@
       "publicContributions": 0
     },
     {
-      "login": "reynir-gud",
-      "name": "Reynir Örn Bachmann Guðmundsson",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1998096?s=96&u=82473264ea5b5e8910cd8b916d768b5c0da0a4ff&v=4",
-      "location": "Reykjavik, Iceland",
+      "login": "shannonwho",
+      "name": "TheHu",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/9275684?s=96&u=13989999f25be3d302f253f0312753bb85cac46b&v=4",
+      "location": "Iceland",
       "company": null,
-      "twitterUsername": "reynir_bachmann",
+      "twitterUsername": "shannonwhohu",
       "followers": 9,
-      "totalContributions": 0,
+      "totalContributions": 65,
       "privateContributions": 0,
-      "publicContributions": 0
+      "publicContributions": 65
     },
     {
       "login": "signyk",
@@ -5431,9 +5407,9 @@
       "company": "University of Iceland",
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 899,
-      "privateContributions": 581,
-      "publicContributions": 318
+      "totalContributions": 976,
+      "privateContributions": 616,
+      "publicContributions": 360
     },
     {
       "login": "sindri55",
@@ -5443,21 +5419,9 @@
       "company": "www.55design.io",
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 4,
+      "totalContributions": 3,
       "privateContributions": 0,
-      "publicContributions": 4
-    },
-    {
-      "login": "sjonni1",
-      "name": "Sjonni",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/662525?s=96&v=4",
-      "location": "Iceland",
-      "company": "PaxFlow",
-      "twitterUsername": null,
-      "followers": 9,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
+      "publicContributions": 3
     },
     {
       "login": "Stimmikex",
@@ -5503,8 +5467,8 @@
       "company": "@corivotp",
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 1929,
-      "privateContributions": 1929,
+      "totalContributions": 1952,
+      "privateContributions": 1952,
       "publicContributions": 0
     },
     {
@@ -5539,8 +5503,8 @@
       "company": "BlueCat Networks",
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 335,
-      "privateContributions": 335,
+      "totalContributions": 390,
+      "privateContributions": 390,
       "publicContributions": 0
     },
     {
@@ -5551,21 +5515,9 @@
       "company": "Lucinity",
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 671,
-      "privateContributions": 664,
+      "totalContributions": 529,
+      "privateContributions": 522,
       "publicContributions": 7
-    },
-    {
-      "login": "dicki",
-      "name": "Richard Ottó O'Brien",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/223799?s=96&u=1d66306db818d20c236400ee8d7e95e84fd9939e&v=4",
-      "location": "Iceland",
-      "company": "@blikk-software",
-      "twitterUsername": "dickinn",
-      "followers": 8,
-      "totalContributions": 4524,
-      "privateContributions": 4506,
-      "publicContributions": 18
     },
     {
       "login": "eirikurorri",
@@ -5599,8 +5551,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 21,
-      "privateContributions": 21,
+      "totalContributions": 4,
+      "privateContributions": 4,
       "publicContributions": 0
     },
     {
@@ -5623,8 +5575,8 @@
       "company": "Igloo",
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 551,
-      "privateContributions": 546,
+      "totalContributions": 552,
+      "privateContributions": 547,
       "publicContributions": 5
     },
     {
@@ -5647,8 +5599,8 @@
       "company": "@gecos-lab",
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 591,
-      "privateContributions": 178,
+      "totalContributions": 592,
+      "privateContributions": 179,
       "publicContributions": 413
     },
     {
@@ -5671,8 +5623,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 4975,
-      "privateContributions": 4975,
+      "totalContributions": 4979,
+      "privateContributions": 4979,
       "publicContributions": 0
     },
     {
@@ -5707,8 +5659,8 @@
       "company": "@tempo-io",
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 5102,
-      "privateContributions": 5013,
+      "totalContributions": 5425,
+      "privateContributions": 5336,
       "publicContributions": 89
     },
     {
@@ -5719,9 +5671,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 587,
-      "privateContributions": 429,
-      "publicContributions": 158
+      "totalContributions": 577,
+      "privateContributions": 465,
+      "publicContributions": 112
     },
     {
       "login": "karlasgeir",
@@ -5731,8 +5683,8 @@
       "company": "Noona",
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 3285,
-      "privateContributions": 3285,
+      "totalContributions": 3647,
+      "privateContributions": 3647,
       "publicContributions": 0
     },
     {
@@ -5746,18 +5698,6 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
-    },
-    {
-      "login": "larusivar",
-      "name": "Larus",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/5835085?s=96&u=82bc5f440f7862fe713d9d925f49611faf861af7&v=4",
-      "location": "Reykjavík, Iceland",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 8,
-      "totalContributions": 289,
-      "privateContributions": 265,
-      "publicContributions": 24
     },
     {
       "login": "meheleventyone",
@@ -5796,18 +5736,6 @@
       "publicContributions": 0
     },
     {
-      "login": "NotKiwy",
-      "name": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/170893871?s=96&u=d0ca5ebee5b15840b3e72962c2cc5049e0c41536&v=4",
-      "location": "Iceland",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 8,
-      "totalContributions": 197,
-      "privateContributions": 0,
-      "publicContributions": 197
-    },
-    {
       "login": "padresmurfa",
       "name": "David Hermann Brandt",
       "avatarUrl": "https://avatars.githubusercontent.com/u/8068238?s=96&u=80151f51fb489498a0eef382a76e68489ccda5b5&v=4",
@@ -5815,9 +5743,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 9891,
-      "privateContributions": 9869,
-      "publicContributions": 22
+      "totalContributions": 10051,
+      "privateContributions": 10037,
+      "publicContributions": 14
+    },
+    {
+      "login": "reynir-gud",
+      "name": "Reynir Örn Bachmann Guðmundsson",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1998096?s=96&u=82473264ea5b5e8910cd8b916d768b5c0da0a4ff&v=4",
+      "location": "Reykjavik, Iceland",
+      "company": null,
+      "twitterUsername": "reynir_bachmann",
+      "followers": 8,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
     },
     {
       "login": "Salinsky",
@@ -5856,18 +5796,6 @@
       "publicContributions": 0
     },
     {
-      "login": "shannonwho",
-      "name": "TheHu",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/9275684?s=96&u=13989999f25be3d302f253f0312753bb85cac46b&v=4",
-      "location": "Iceland",
-      "company": null,
-      "twitterUsername": "shannonwhohu",
-      "followers": 8,
-      "totalContributions": 66,
-      "privateContributions": 0,
-      "publicContributions": 66
-    },
-    {
       "login": "sigurdurhaukur",
       "name": "Sigurdur Haukur Birgisson",
       "avatarUrl": "https://avatars.githubusercontent.com/u/56935611?s=96&u=3e83f0aa9134514309b02e5c2454e77369cd952e&v=4",
@@ -5875,9 +5803,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 1319,
-      "privateContributions": 836,
-      "publicContributions": 483
+      "totalContributions": 1405,
+      "privateContributions": 804,
+      "publicContributions": 601
+    },
+    {
+      "login": "sjonni1",
+      "name": "Sjonni",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/662525?s=96&v=4",
+      "location": "Iceland",
+      "company": "PaxFlow",
+      "twitterUsername": null,
+      "followers": 8,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
     },
     {
       "login": "skeggi",
@@ -5911,9 +5851,9 @@
       "company": "Sweeply",
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 4011,
-      "privateContributions": 3544,
-      "publicContributions": 467
+      "totalContributions": 4642,
+      "privateContributions": 4131,
+      "publicContributions": 511
     },
     {
       "login": "Thorrik58",
@@ -5923,8 +5863,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 1153,
-      "privateContributions": 1152,
+      "totalContributions": 1192,
+      "privateContributions": 1191,
       "publicContributions": 1
     },
     {
@@ -5935,9 +5875,21 @@
       "company": "@Lyfjastofnun @hjalparsveit",
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 495,
-      "privateContributions": 447,
+      "totalContributions": 473,
+      "privateContributions": 425,
       "publicContributions": 48
+    },
+    {
+      "login": "tobb10001",
+      "name": "Tobias Fischer",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/30701667?s=96&v=4",
+      "location": "Reykjavík",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 8,
+      "totalContributions": 61,
+      "privateContributions": 0,
+      "publicContributions": 61
     },
     {
       "login": "toti",
@@ -5952,18 +5904,6 @@
       "publicContributions": 0
     },
     {
-      "login": "TychoMagneticAnomaly-1",
-      "name": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/36802600?s=96&v=4",
-      "location": "Iceland",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 8,
-      "totalContributions": 63,
-      "privateContributions": 0,
-      "publicContributions": 63
-    },
-    {
       "login": "ValgardurRI",
       "name": "Valgarður Ragnheiðar Ívarsson",
       "avatarUrl": "https://avatars.githubusercontent.com/u/24223330?s=96&v=4",
@@ -5971,8 +5911,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 999,
-      "privateContributions": 999,
+      "totalContributions": 1079,
+      "privateContributions": 1079,
       "publicContributions": 0
     },
     {
@@ -6007,9 +5947,69 @@
       "company": "Icelandic Meteorological Office",
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 17,
+      "totalContributions": 20,
       "privateContributions": 2,
-      "publicContributions": 15
+      "publicContributions": 18
+    },
+    {
+      "login": "barabrian",
+      "name": "Brian",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/5655741?s=96&u=6f17f20780e6c7a72e3afc3f03ba0176a5687fa0&v=4",
+      "location": "Iceland",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 7,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
+      "login": "dingari",
+      "name": "Daníel Grétarsson",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/15156461?s=96&u=262f9292bf6dc8f6a5d3c535ad4c3640505cc1db&v=4",
+      "location": "Reykjavík, Iceland",
+      "company": "Genki Instruments",
+      "twitterUsername": null,
+      "followers": 7,
+      "totalContributions": 2080,
+      "privateContributions": 1983,
+      "publicContributions": 97
+    },
+    {
+      "login": "jgkps",
+      "name": "Jóhannes Geir Kristjánsson",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/30498538?s=96&u=f334b4268ea01e242c7ae7bde8da9aca93b2990f&v=4",
+      "location": "Iceland",
+      "company": null,
+      "twitterUsername": "jgkps",
+      "followers": 7,
+      "totalContributions": 2,
+      "privateContributions": 0,
+      "publicContributions": 2
+    },
+    {
+      "login": "krunarsson",
+      "name": "Kristinn Rúnarsson",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2437835?s=96&u=df45386a297c12dce9d25f4cb2f1b11bd6984dc0&v=4",
+      "location": "Reykjavík, Iceland",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 7,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
+      "login": "netscream",
+      "name": "Hlynur Hansen",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/9120360?s=96&u=f5230d640c8e54fcfc3a5081e8ec36c8819273dd&v=4",
+      "location": "Iceland",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 7,
+      "totalContributions": 19,
+      "privateContributions": 13,
+      "publicContributions": 6
     }
   ]
 }
