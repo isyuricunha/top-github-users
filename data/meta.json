@@ -1,6 +1,6 @@
 {
-  "checkpoint": 55,
-  "lastRunAt": "2026-12-05T01:18:32.459Z",
+  "checkpoint": 60,
+  "lastRunAt": "2026-12-05T09:17:07.831Z",
   "countries": {
     "afghanistan": {
       "lastCollectedAt": "2026-11-28T19:14:45.949Z"
@@ -171,10 +171,10 @@
       "lastCollectedAt": "2026-11-22T03:36:56.694Z"
     },
     "iran": {
-      "lastCollectedAt": "2026-11-22T03:36:56.694Z"
+      "lastCollectedAt": "2026-12-05T09:17:07.831Z"
     },
     "iraq": {
-      "lastCollectedAt": "2026-11-22T03:36:56.694Z"
+      "lastCollectedAt": "2026-12-05T09:17:07.831Z"
     },
     "ireland": {
       "lastCollectedAt": "2026-11-22T11:44:39.562Z"
@@ -418,7 +418,6 @@
     }
   },
   "requeue": [
-    "singapore",
     "slovenia",
     "south korea",
     "spain",
@@ -427,7 +426,6 @@
     "united arab emirates",
     "united kingdom",
     "united states",
-    "israel",
     "italy",
     "australia",
     "japan",
@@ -453,6 +451,10 @@
     "germany",
     "greece",
     "hungary",
-    "india"
+    "india",
+    "singapore",
+    "indonesia",
+    "ireland",
+    "israel"
   ]
 }
