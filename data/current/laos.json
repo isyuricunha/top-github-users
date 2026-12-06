@@ -4,7 +4,7 @@
   "cities": [
     "vientiane"
   ],
-  "collectedAt": "2026-11-22T20:02:08.268Z",
+  "collectedAt": "2026-12-06T00:12:56.152Z",
   "minimumFollowers": 0,
   "users": [
     {
@@ -14,10 +14,10 @@
       "location": "uk mx ksa drc cog togo cuba peru  pk mali oman usa rsa rok uae mk cod macau laos iraq qatar gabon kosovo haiti benin syria chile niger yemen ghana nepal sudan kenya japan china india egypt italy spain france russia ukraine germany norway sweden finland",
       "company": "Wajahat Ali Mir Solutions",
       "twitterUsername": "mrwajahatalimir",
-      "followers": 209,
-      "totalContributions": 5746,
+      "followers": 210,
+      "totalContributions": 5713,
       "privateContributions": 167,
-      "publicContributions": 5579
+      "publicContributions": 5546
     },
     {
       "login": "Xaypanya",
@@ -26,9 +26,9 @@
       "location": "Vientiane, Laos ⇄ Bangkok, Thailand",
       "company": "@sala-daeng",
       "twitterUsername": null,
-      "followers": 166,
-      "totalContributions": 6791,
-      "privateContributions": 6738,
+      "followers": 158,
+      "totalContributions": 6656,
+      "privateContributions": 6603,
       "publicContributions": 53
     },
     {
@@ -38,7 +38,7 @@
       "location": "Vientiane,Laos",
       "company": "BCEL Bank",
       "twitterUsername": null,
-      "followers": 47,
+      "followers": 46,
       "totalContributions": 27,
       "privateContributions": 0,
       "publicContributions": 27
@@ -51,9 +51,9 @@
       "company": "BitDigo.Ltd",
       "twitterUsername": "janjao_space",
       "followers": 43,
-      "totalContributions": 2714,
-      "privateContributions": 1331,
-      "publicContributions": 1383
+      "totalContributions": 2914,
+      "privateContributions": 1457,
+      "publicContributions": 1457
     },
     {
       "login": "Dan16ssd",
@@ -63,13 +63,13 @@
       "company": "MakerBox",
       "twitterUsername": null,
       "followers": 37,
-      "totalContributions": 271,
+      "totalContributions": 342,
       "privateContributions": 0,
-      "publicContributions": 271
+      "publicContributions": 342
     },
     {
-      "login": "SourceDev-Lab",
-      "name": "SourceDev-Lab",
+      "login": "XIAN-NMTH",
+      "name": "XIAN_NMTH",
       "avatarUrl": "https://avatars.githubusercontent.com/u/98262037?s=96&u=f67dc021404a6d65aaf3c45364cea11d1d641325&v=4",
       "location": "Vientiane, Lao",
       "company": null,
@@ -86,22 +86,22 @@
       "location": "ວຽງຈັນ, Laos",
       "company": null,
       "twitterUsername": null,
-      "followers": 30,
-      "totalContributions": 933,
-      "privateContributions": 914,
+      "followers": 29,
+      "totalContributions": 944,
+      "privateContributions": 925,
       "publicContributions": 19
     },
     {
       "login": "barluscuda",
       "name": "BarlusCuda",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/146638751?s=96&u=063fe0c480bfb34b87952eb20cc6b6d131039241&v=4",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/146638751?s=96&u=78e54d75558738eac8af845016385f5ad0263311&v=4",
       "location": "Laos",
       "company": null,
       "twitterUsername": null,
       "followers": 28,
-      "totalContributions": 598,
+      "totalContributions": 604,
       "privateContributions": 287,
-      "publicContributions": 311
+      "publicContributions": 317
     },
     {
       "login": "khatthaphone",
@@ -111,9 +111,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 25,
-      "totalContributions": 2779,
-      "privateContributions": 2700,
-      "publicContributions": 79
+      "totalContributions": 2859,
+      "privateContributions": 2777,
+      "publicContributions": 82
+    },
+    {
+      "login": "Alwil17",
+      "name": "Jean-Gaël",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/61506484?s=96&u=dca00e18506e17a60829e52333b12275df95f9ac&v=4",
+      "location": "uk mx ksa drc cog togo cuba peru pk mali oman usa rsa rok uae mk cod macau laos iraq qatar gabon kosovo haiti benin syria chile niger yemen ghana nepal sudan kenya japan china india egypt italy spain france russia ukraine germany norway sweden finland",
+      "company": "@Grey-Workers-Togo",
+      "twitterUsername": "fireskull_tg",
+      "followers": 24,
+      "totalContributions": 4552,
+      "privateContributions": 3840,
+      "publicContributions": 712
     },
     {
       "login": "os555",
@@ -122,7 +134,7 @@
       "location": "Laos",
       "company": "Lao IT Development Co.,Ltd",
       "twitterUsername": null,
-      "followers": 25,
+      "followers": 24,
       "totalContributions": 8,
       "privateContributions": 0,
       "publicContributions": 8
@@ -134,34 +146,10 @@
       "location": "Laos",
       "company": "PUFFADDERS",
       "twitterUsername": null,
-      "followers": 23,
-      "totalContributions": 415,
+      "followers": 22,
+      "totalContributions": 449,
       "privateContributions": 0,
-      "publicContributions": 415
-    },
-    {
-      "login": "1x000",
-      "name": "平胖kiki",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/89715290?s=96&u=5f8823cd8a26faf6769628be2aa41332b07d80f1&v=4",
-      "location": "Laos",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 22,
-      "totalContributions": 104,
-      "privateContributions": 92,
-      "publicContributions": 12
-    },
-    {
-      "login": "Alwil17",
-      "name": "Jean-Gaël",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/61506484?s=96&u=dca00e18506e17a60829e52333b12275df95f9ac&v=4",
-      "location": "uk mx ksa drc cog togo cuba peru pk mali oman usa rsa rok uae mk cod macau laos iraq qatar gabon kosovo haiti benin syria chile niger yemen ghana nepal sudan kenya japan china india egypt italy spain france russia ukraine germany norway sweden finland",
-      "company": "@Grey-Workers-Togo",
-      "twitterUsername": "fireskull_tg",
-      "followers": 22,
-      "totalContributions": 3380,
-      "privateContributions": 2692,
-      "publicContributions": 688
+      "publicContributions": 449
     },
     {
       "login": "huevangxp",
@@ -171,9 +159,9 @@
       "company": "Freelancer",
       "twitterUsername": null,
       "followers": 22,
-      "totalContributions": 31123,
-      "privateContributions": 27199,
-      "publicContributions": 3924
+      "totalContributions": 30679,
+      "privateContributions": 27300,
+      "publicContributions": 3379
     },
     {
       "login": "Tedev555",
@@ -188,16 +176,28 @@
       "publicContributions": 120
     },
     {
+      "login": "1x000",
+      "name": "平胖kiki",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/89715290?s=96&u=5f8823cd8a26faf6769628be2aa41332b07d80f1&v=4",
+      "location": "Laos",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 21,
+      "totalContributions": 128,
+      "privateContributions": 115,
+      "publicContributions": 13
+    },
+    {
       "login": "bobby-sills",
       "name": "Bobby Sills",
       "avatarUrl": "https://avatars.githubusercontent.com/u/76852105?s=96&u=1552aa7399c73aa98589f328abe6dfe083d6c926&v=4",
       "location": "Vientiane, Laos",
       "company": null,
       "twitterUsername": null,
-      "followers": 20,
-      "totalContributions": 1208,
-      "privateContributions": 177,
-      "publicContributions": 1031
+      "followers": 21,
+      "totalContributions": 1199,
+      "privateContributions": 180,
+      "publicContributions": 1019
     },
     {
       "login": "anatolian",
@@ -219,20 +219,8 @@
       "company": "Laligence",
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 561,
-      "privateContributions": 558,
-      "publicContributions": 3
-    },
-    {
-      "login": "vanglaz",
-      "name": "Somvang Laz",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/22347796?s=96&v=4",
-      "location": "Vientiane, Laos",
-      "company": null,
-      "twitterUsername": "somvanglaz",
-      "followers": 19,
-      "totalContributions": 0,
-      "privateContributions": 0,
+      "totalContributions": 578,
+      "privateContributions": 578,
       "publicContributions": 0
     },
     {
@@ -248,6 +236,18 @@
       "publicContributions": 8
     },
     {
+      "login": "vanglaz",
+      "name": "Somvang Laz",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/22347796?s=96&v=4",
+      "location": "Vientiane, Laos",
+      "company": null,
+      "twitterUsername": "somvanglaz",
+      "followers": 17,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
       "login": "chansy-khuexonglue",
       "name": "Chansy KHUEXONGLUE",
       "avatarUrl": "https://avatars.githubusercontent.com/u/50625060?s=96&u=ae77108219037092dabe90fbd6d95bcd3760bf84&v=4",
@@ -258,18 +258,6 @@
       "totalContributions": 92,
       "privateContributions": 0,
       "publicContributions": 92
-    },
-    {
-      "login": "Chanthale",
-      "name": "CHANTHALEE XAIYAKESONE",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/82854235?s=96&u=9a43686904f77763ce5b012775206ea9bd12060d&v=4",
-      "location": "Vientiane Capital, Lao PDR",
-      "company": "Quant HuB ReguTech",
-      "twitterUsername": "Chan5591",
-      "followers": 16,
-      "totalContributions": 62,
-      "privateContributions": 62,
-      "publicContributions": 0
     },
     {
       "login": "frankxayachack",
@@ -290,9 +278,9 @@
       "location": "Laos, Vientiane capital",
       "company": null,
       "twitterUsername": null,
-      "followers": 16,
-      "totalContributions": 17240,
-      "privateContributions": 17168,
+      "followers": 15,
+      "totalContributions": 13685,
+      "privateContributions": 13613,
       "publicContributions": 72
     },
     {
@@ -303,9 +291,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 50,
+      "totalContributions": 26,
       "privateContributions": 0,
-      "publicContributions": 50
+      "publicContributions": 26
     },
     {
       "login": "JarnKet",
@@ -320,6 +308,18 @@
       "publicContributions": 171
     },
     {
+      "login": "jvongxay0308",
+      "name": "Jalana Vongxay",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/88074695?s=96&u=4bd04422fe7d82f8d3895d24952aa38d71709311&v=4",
+      "location": "Vientiane Capital 01010, Laos.",
+      "company": "Lao It Dev Co., Ltd.",
+      "twitterUsername": "jvongxay0308",
+      "followers": 14,
+      "totalContributions": 64,
+      "privateContributions": 47,
+      "publicContributions": 17
+    },
+    {
       "login": "thailengthol",
       "name": "Thaileng Thol",
       "avatarUrl": "https://avatars.githubusercontent.com/u/64580685?s=96&u=90112c8d68b43c2cb68204859c2def2d1bff2213&v=4",
@@ -327,9 +327,21 @@
       "company": "Mekong River Comission (MRC)",
       "twitterUsername": null,
       "followers": 14,
-      "totalContributions": 51,
-      "privateContributions": 10,
+      "totalContributions": 48,
+      "privateContributions": 7,
       "publicContributions": 41
+    },
+    {
+      "login": "xuemoua-dev",
+      "name": "DAVID",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/70460701?s=96&u=13ce4a849b579b42cfcbd5c89b6f5d4659ec33e8&v=4",
+      "location": "Vientiane, Laos PDR",
+      "company": "Tech Sole",
+      "twitterUsername": null,
+      "followers": 14,
+      "totalContributions": 6,
+      "privateContributions": 0,
+      "publicContributions": 6
     },
     {
       "login": "anousonefs",
@@ -344,16 +356,16 @@
       "publicContributions": 8
     },
     {
-      "login": "jvongxay0308",
-      "name": "Jalana Vongxay",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/88074695?s=96&u=4bd04422fe7d82f8d3895d24952aa38d71709311&v=4",
-      "location": "Vientiane Capital 01010, Laos.",
-      "company": "Lao It Dev Co., Ltd.",
-      "twitterUsername": "jvongxay0308",
+      "login": "Chanthale",
+      "name": "CHANTHALEE XAIYAKESONE",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/82854235?s=96&u=9a43686904f77763ce5b012775206ea9bd12060d&v=4",
+      "location": "Vientiane Capital, Lao PDR",
+      "company": "Quant HuB ReguTech",
+      "twitterUsername": "Chan5591",
       "followers": 13,
-      "totalContributions": 65,
-      "privateContributions": 48,
-      "publicContributions": 17
+      "totalContributions": 62,
+      "privateContributions": 62,
+      "publicContributions": 0
     },
     {
       "login": "MANEEDAENG5168",
@@ -380,18 +392,6 @@
       "publicContributions": 4
     },
     {
-      "login": "xuemoua-dev",
-      "name": "DAVID",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/70460701?s=96&u=13ce4a849b579b42cfcbd5c89b6f5d4659ec33e8&v=4",
-      "location": "Vientiane, Laos PDR",
-      "company": "Tech Sole",
-      "twitterUsername": null,
-      "followers": 12,
-      "totalContributions": 6,
-      "privateContributions": 0,
-      "publicContributions": 6
-    },
-    {
       "login": "hiramoto",
       "name": "永田彰 (Akira NAGATA)",
       "avatarUrl": "https://avatars.githubusercontent.com/u/4223173?s=96&v=4",
@@ -399,21 +399,9 @@
       "company": "TOKYO",
       "twitterUsername": "kazaimu_",
       "followers": 11,
-      "totalContributions": 169,
+      "totalContributions": 170,
       "privateContributions": 0,
-      "publicContributions": 169
-    },
-    {
-      "login": "van0105SONE",
-      "name": "van0105SONE",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/100562151?s=96&u=223c56c75ae2a0344dae53072ef356e88cdcdba6&v=4",
-      "location": "vientiane, laos",
-      "company": "@zeabix-cloud-native",
-      "twitterUsername": null,
-      "followers": 11,
-      "totalContributions": 28,
-      "privateContributions": 0,
-      "publicContributions": 28
+      "publicContributions": 170
     },
     {
       "login": "aprathoumvanh",
@@ -447,9 +435,9 @@
       "company": "Company Officials",
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 2,
+      "totalContributions": 0,
       "privateContributions": 0,
-      "publicContributions": 2
+      "publicContributions": 0
     },
     {
       "login": "kop-san",
@@ -471,9 +459,9 @@
       "company": "1987",
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 54,
+      "totalContributions": 19,
       "privateContributions": 0,
-      "publicContributions": 54
+      "publicContributions": 19
     },
     {
       "login": "theech",
@@ -488,6 +476,18 @@
       "publicContributions": 20
     },
     {
+      "login": "van0105SONE",
+      "name": "van0105SONE",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/100562151?s=96&u=223c56c75ae2a0344dae53072ef356e88cdcdba6&v=4",
+      "location": "vientiane, laos",
+      "company": "@zeabix-cloud-native",
+      "twitterUsername": null,
+      "followers": 10,
+      "totalContributions": 24,
+      "privateContributions": 0,
+      "publicContributions": 24
+    },
+    {
       "login": "Vongsi",
       "name": "Vongsi",
       "avatarUrl": "https://avatars.githubusercontent.com/u/1546091?s=96&u=224d5cf7c7c1991ff9825e30e8059d4e625479c3&v=4",
@@ -495,9 +495,21 @@
       "company": "DAH",
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 73,
+      "totalContributions": 103,
       "privateContributions": 0,
-      "publicContributions": 73
+      "publicContributions": 103
+    },
+    {
+      "login": "Bee777",
+      "name": "Bee",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/25630823?s=96&u=8dab38a8100b0df45d865b37805cba0e9d98722a&v=4",
+      "location": "Vientiane",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 9,
+      "totalContributions": 6567,
+      "privateContributions": 6563,
+      "publicContributions": 4
     },
     {
       "login": "loma",
@@ -512,16 +524,16 @@
       "publicContributions": 0
     },
     {
-      "login": "Bee777",
-      "name": "Bee",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/25630823?s=96&u=8dab38a8100b0df45d865b37805cba0e9d98722a&v=4",
-      "location": "Vientiane",
+      "login": "Yingyony0097",
+      "name": "Saimond",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/32405885?s=96&u=156c1da7518af3ed173f2ced96f3dbfa0dc1c4b0&v=4",
+      "location": "Vientaine, Laos",
       "company": null,
-      "twitterUsername": null,
-      "followers": 8,
-      "totalContributions": 5993,
-      "privateContributions": 5989,
-      "publicContributions": 4
+      "twitterUsername": "yingyong0097",
+      "followers": 9,
+      "totalContributions": 113,
+      "privateContributions": 0,
+      "publicContributions": 113
     },
     {
       "login": "beetnk",
@@ -543,9 +555,9 @@
       "company": "AIF Group",
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 0,
+      "totalContributions": 14,
       "privateContributions": 0,
-      "publicContributions": 0
+      "publicContributions": 14
     },
     {
       "login": "eiwww",
@@ -584,16 +596,16 @@
       "publicContributions": 0
     },
     {
-      "login": "kris-lx",
-      "name": "kris",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/16919206?s=96&u=c35e391c0181938d20271cadffb51eb3d9762eaf&v=4",
-      "location": "Vientiane Laos",
-      "company": "Hmong IT Group",
+      "login": "kothsada",
+      "name": "kothsada",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/863760?s=96&u=97b37094662a6e967e4bbd56470f41277556f044&v=4",
+      "location": "Laos",
+      "company": "Not have yet",
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 26,
+      "totalContributions": 40,
       "privateContributions": 0,
-      "publicContributions": 26
+      "publicContributions": 40
     },
     {
       "login": "LethDz",
@@ -603,9 +615,9 @@
       "company": "FPT University",
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 40,
+      "totalContributions": 39,
       "privateContributions": 37,
-      "publicContributions": 3
+      "publicContributions": 2
     },
     {
       "login": "med1213",
@@ -615,9 +627,9 @@
       "company": "APB Bank",
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 528,
-      "privateContributions": 399,
-      "publicContributions": 129
+      "totalContributions": 534,
+      "privateContributions": 406,
+      "publicContributions": 128
     },
     {
       "login": "nirankoon",
@@ -656,30 +668,6 @@
       "publicContributions": 6
     },
     {
-      "login": "wungsai",
-      "name": "wungsai",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/33681920?s=96&v=4",
-      "location": "Laos",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 8,
-      "totalContributions": 11,
-      "privateContributions": 0,
-      "publicContributions": 11
-    },
-    {
-      "login": "Yingyony0097",
-      "name": "Saimond",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/32405885?s=96&u=156c1da7518af3ed173f2ced96f3dbfa0dc1c4b0&v=4",
-      "location": "Vientaine, Laos",
-      "company": null,
-      "twitterUsername": "yingyong0097",
-      "followers": 8,
-      "totalContributions": 113,
-      "privateContributions": 0,
-      "publicContributions": 113
-    },
-    {
       "login": "anoudeth",
       "name": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/345190?s=96&v=4",
@@ -711,8 +699,8 @@
       "company": "AIF Group Laos",
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 1825,
-      "privateContributions": 1805,
+      "totalContributions": 1799,
+      "privateContributions": 1779,
       "publicContributions": 20
     },
     {
@@ -735,9 +723,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 123,
+      "totalContributions": 120,
       "privateContributions": 0,
-      "publicContributions": 123
+      "publicContributions": 120
     },
     {
       "login": "Hacke4r4-alt",
@@ -788,18 +776,6 @@
       "publicContributions": 66
     },
     {
-      "login": "kothsada",
-      "name": "kothsada",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/863760?s=96&u=97b37094662a6e967e4bbd56470f41277556f044&v=4",
-      "location": "Laos",
-      "company": "Not have yet",
-      "twitterUsername": null,
-      "followers": 7,
-      "totalContributions": 39,
-      "privateContributions": 0,
-      "publicContributions": 39
-    },
-    {
       "login": "MaxSoudPouk",
       "name": "Santiphab",
       "avatarUrl": "https://avatars.githubusercontent.com/u/104512737?s=96&u=173cb59cfc434e9c6c1f7b4780025dee5e375b6e&v=4",
@@ -824,18 +800,6 @@
       "publicContributions": 0
     },
     {
-      "login": "rbeer789",
-      "name": "VTBCREATIVE",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/194602558?s=96&u=a9f8db853c2c9217137a4dab8e865cbc1537d604&v=4",
-      "location": "16w, Phonthong district Champasak province laos.",
-      "company": "VTB Technology",
-      "twitterUsername": null,
-      "followers": 7,
-      "totalContributions": 65,
-      "privateContributions": 8,
-      "publicContributions": 57
-    },
-    {
       "login": "SaiyaladPS",
       "name": "Mona",
       "avatarUrl": "https://avatars.githubusercontent.com/u/111510372?s=96&u=cada4a3eda317d6de0baa0d8e7b203a081204e08&v=4",
@@ -843,9 +807,9 @@
       "company": "BCT College for I.T Education",
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 78,
+      "totalContributions": 79,
       "privateContributions": 0,
-      "publicContributions": 78
+      "publicContributions": 79
     },
     {
       "login": "soulinmaikadua",
@@ -855,9 +819,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 687,
-      "privateContributions": 673,
-      "publicContributions": 14
+      "totalContributions": 727,
+      "privateContributions": 715,
+      "publicContributions": 12
     },
     {
       "login": "souvls",
@@ -879,9 +843,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 2871,
-      "privateContributions": 2255,
+      "totalContributions": 2888,
+      "privateContributions": 2272,
       "publicContributions": 616
+    },
+    {
+      "login": "wungsai",
+      "name": "wungsai",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/33681920?s=96&v=4",
+      "location": "Laos",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 7,
+      "totalContributions": 11,
+      "privateContributions": 0,
+      "publicContributions": 11
     },
     {
       "login": "ctechitdev",
@@ -915,8 +891,8 @@
       "company": "n/a",
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 845,
-      "privateContributions": 845,
+      "totalContributions": 880,
+      "privateContributions": 880,
       "publicContributions": 0
     },
     {
@@ -975,9 +951,9 @@
       "company": null,
       "twitterUsername": "Txam20",
       "followers": 6,
-      "totalContributions": 595,
-      "privateContributions": 378,
-      "publicContributions": 217
+      "totalContributions": 897,
+      "privateContributions": 814,
+      "publicContributions": 83
     },
     {
       "login": "kidtikone",
@@ -992,16 +968,16 @@
       "publicContributions": 0
     },
     {
-      "login": "lanuxos",
-      "name": "La",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/32545740?s=96&u=1a6a46abbc9d6ee6bd9ae533cc29c23cf7b5f347&v=4",
-      "location": "Vientiane, Laos",
-      "company": "Freelance",
+      "login": "kris-lx",
+      "name": "kris",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/16919206?s=96&u=c35e391c0181938d20271cadffb51eb3d9762eaf&v=4",
+      "location": "Vientiane Laos",
+      "company": "Hmong IT Group",
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 18,
+      "totalContributions": 26,
       "privateContributions": 0,
-      "publicContributions": 18
+      "publicContributions": 26
     },
     {
       "login": "MagicSoftDev0717",
@@ -1011,8 +987,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 361,
-      "privateContributions": 345,
+      "totalContributions": 211,
+      "privateContributions": 195,
       "publicContributions": 16
     },
     {
@@ -1055,13 +1031,25 @@
       "login": "p40pmn",
       "name": "h410kitT7",
       "avatarUrl": "https://avatars.githubusercontent.com/u/50688465?s=96&v=4",
-      "location": "Laos",
-      "company": "Lao It Development Co., Ltd.",
+      "location": "No. 196, Unit 12, Khampeangmeung Road, Phonthun Village, Xaysettha District, Vientiane Capital, Lao PDR.",
+      "company": "Krungsri Leasing Services Co., Ltd",
       "twitterUsername": null,
       "followers": 6,
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
+    },
+    {
+      "login": "phetsanh",
+      "name": "Phetsanh",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/21700971?s=96&u=9baa6562909fbd45e6963aa84caefa7d5fc36374&v=4",
+      "location": "Vientiane, LAOS",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 6,
+      "totalContributions": 4,
+      "privateContributions": 0,
+      "publicContributions": 4
     },
     {
       "login": "Pitpy",
@@ -1071,9 +1059,21 @@
       "company": "BCEL",
       "twitterUsername": "Pitpy",
       "followers": 6,
-      "totalContributions": 3953,
-      "privateContributions": 3940,
+      "totalContributions": 4026,
+      "privateContributions": 4013,
       "publicContributions": 13
+    },
+    {
+      "login": "rbeer789",
+      "name": "VTBCREATIVE",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/194602558?s=96&u=a9f8db853c2c9217137a4dab8e865cbc1537d604&v=4",
+      "location": "16w, Phonthong district Champasak province laos.",
+      "company": "VTB Technology",
+      "twitterUsername": null,
+      "followers": 6,
+      "totalContributions": 75,
+      "privateContributions": 14,
+      "publicContributions": 61
     },
     {
       "login": "samuel173824",
@@ -1107,9 +1107,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 42,
+      "totalContributions": 39,
       "privateContributions": 0,
-      "publicContributions": 42
+      "publicContributions": 39
     },
     {
       "login": "tanveertnk11",
@@ -1119,8 +1119,8 @@
       "company": "Open to work",
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 595,
-      "privateContributions": 559,
+      "totalContributions": 491,
+      "privateContributions": 455,
       "publicContributions": 36
     },
     {
@@ -1131,9 +1131,9 @@
       "company": "Phenomenal Studio",
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 88,
+      "totalContributions": 89,
       "privateContributions": 0,
-      "publicContributions": 88
+      "publicContributions": 89
     },
     {
       "login": "VickyYang22",
@@ -1203,8 +1203,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 41,
-      "privateContributions": 14,
+      "totalContributions": 47,
+      "privateContributions": 20,
       "publicContributions": 27
     },
     {
@@ -1215,9 +1215,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 9,
+      "totalContributions": 8,
       "privateContributions": 0,
-      "publicContributions": 9
+      "publicContributions": 8
     },
     {
       "login": "ComradePashka",
@@ -1263,9 +1263,9 @@
       "company": "APB bank",
       "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 727,
-      "privateContributions": 703,
-      "publicContributions": 24
+      "totalContributions": 669,
+      "privateContributions": 655,
+      "publicContributions": 14
     },
     {
       "login": "kingphet",
@@ -1278,6 +1278,18 @@
       "totalContributions": 11,
       "privateContributions": 0,
       "publicContributions": 11
+    },
+    {
+      "login": "lanuxos",
+      "name": "La",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/32545740?s=96&u=1a6a46abbc9d6ee6bd9ae533cc29c23cf7b5f347&v=4",
+      "location": "Vientiane, Laos",
+      "company": "Freelance",
+      "twitterUsername": null,
+      "followers": 5,
+      "totalContributions": 18,
+      "privateContributions": 0,
+      "publicContributions": 18
     },
     {
       "login": "laodc",
@@ -1299,9 +1311,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 11,
+      "totalContributions": 0,
       "privateContributions": 0,
-      "publicContributions": 11
+      "publicContributions": 0
     },
     {
       "login": "nokieng17",
@@ -1316,18 +1328,6 @@
       "publicContributions": 0
     },
     {
-      "login": "phetsanh",
-      "name": "Phetsanh",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/21700971?s=96&u=9baa6562909fbd45e6963aa84caefa7d5fc36374&v=4",
-      "location": "Vientiane, LAOS",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 5,
-      "totalContributions": 4,
-      "privateContributions": 0,
-      "publicContributions": 4
-    },
-    {
       "login": "philaphonh",
       "name": "Philaphonh Inthavongsa",
       "avatarUrl": "https://avatars.githubusercontent.com/u/26305310?s=96&u=5c9fed05bcdef6d2184b7db03ec4dc43625c7e52&v=4",
@@ -1335,8 +1335,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 1639,
-      "privateContributions": 1635,
+      "totalContributions": 1678,
+      "privateContributions": 1674,
       "publicContributions": 4
     },
     {
@@ -1347,8 +1347,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 402,
-      "privateContributions": 400,
+      "totalContributions": 393,
+      "privateContributions": 391,
       "publicContributions": 2
     },
     {
@@ -1412,18 +1412,6 @@
       "publicContributions": 11
     },
     {
-      "login": "Souliyaketkhamphin",
-      "name": "Souliya",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/52439430?s=96&u=048eb438b190041be3c1df4ee701e38131804a75&v=4",
-      "location": "Vientain, Laos",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 5,
-      "totalContributions": 32,
-      "privateContributions": 0,
-      "publicContributions": 32
-    },
-    {
       "login": "thaypanyasak",
       "name": "Thay19",
       "avatarUrl": "https://avatars.githubusercontent.com/u/59501651?s=96&u=1d4d8b58a2e1bf3df397348a64710862bd09e6be&v=4",
@@ -1443,9 +1431,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 61,
+      "totalContributions": 53,
       "privateContributions": 0,
-      "publicContributions": 61
+      "publicContributions": 53
     },
     {
       "login": "tibeemts",
@@ -1455,9 +1443,9 @@
       "company": "Multimedia & Technology Solutions",
       "twitterUsername": "mtslao",
       "followers": 5,
-      "totalContributions": 4488,
-      "privateContributions": 4475,
-      "publicContributions": 13
+      "totalContributions": 4793,
+      "privateContributions": 4656,
+      "publicContributions": 137
     },
     {
       "login": "vilasone455",
@@ -1467,9 +1455,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 2789,
-      "privateContributions": 2754,
-      "publicContributions": 35
+      "totalContributions": 2949,
+      "privateContributions": 2928,
+      "publicContributions": 21
     },
     {
       "login": "02059200079",
@@ -1503,9 +1491,9 @@
       "company": "AIF Group",
       "twitterUsername": null,
       "followers": 4,
-      "totalContributions": 77,
+      "totalContributions": 79,
       "privateContributions": 0,
-      "publicContributions": 77
+      "publicContributions": 79
     },
     {
       "login": "angieLatdavone",
@@ -1539,8 +1527,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 4,
-      "totalContributions": 2156,
-      "privateContributions": 2071,
+      "totalContributions": 2157,
+      "privateContributions": 2072,
       "publicContributions": 85
     },
     {
@@ -1587,9 +1575,9 @@
       "company": "hal tech",
       "twitterUsername": null,
       "followers": 4,
-      "totalContributions": 116,
+      "totalContributions": 118,
       "privateContributions": 0,
-      "publicContributions": 116
+      "publicContributions": 118
     },
     {
       "login": "Black13313",
@@ -1599,8 +1587,8 @@
       "company": "Wenova Co., LTD ( CTO )",
       "twitterUsername": null,
       "followers": 4,
-      "totalContributions": 5016,
-      "privateContributions": 5002,
+      "totalContributions": 5304,
+      "privateContributions": 5290,
       "publicContributions": 14
     },
     {
@@ -1707,8 +1695,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 4,
-      "totalContributions": 741,
-      "privateContributions": 732,
+      "totalContributions": 1852,
+      "privateContributions": 1843,
       "publicContributions": 9
     },
     {
@@ -1815,9 +1803,9 @@
       "company": "Arnfar Technology Co., Ltd @arnfar.com",
       "twitterUsername": null,
       "followers": 4,
-      "totalContributions": 84,
+      "totalContributions": 91,
       "privateContributions": 0,
-      "publicContributions": 84
+      "publicContributions": 91
     },
     {
       "login": "longlongneck",
@@ -1887,9 +1875,9 @@
       "company": "Ryobi Lao Co., Ltd",
       "twitterUsername": "took_xayyavong",
       "followers": 4,
-      "totalContributions": 94,
+      "totalContributions": 93,
       "privateContributions": 70,
-      "publicContributions": 24
+      "publicContributions": 23
     },
     {
       "login": "mitsamay",
@@ -1923,8 +1911,8 @@
       "company": "Lao Telecomunication",
       "twitterUsername": null,
       "followers": 4,
-      "totalContributions": 315,
-      "privateContributions": 313,
+      "totalContributions": 306,
+      "privateContributions": 304,
       "publicContributions": 2
     },
     {
@@ -2036,6 +2024,18 @@
       "publicContributions": 0
     },
     {
+      "login": "SipVoidmnt",
+      "name": "ASIP KKT",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/356913595?s=96&u=468ef524893cf23ee3ccc279bd28b7583b0d94f7&v=4",
+      "location": "Vientiane Capital, Laos",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 4,
+      "totalContributions": 1,
+      "privateContributions": 0,
+      "publicContributions": 1
+    },
+    {
       "login": "SISOUKRAJ",
       "name": "S'Souk SISOUKRAJ",
       "avatarUrl": "https://avatars.githubusercontent.com/u/61768811?s=96&u=7273d457d3a482fa59efb215b62a6b449aae61a4&v=4",
@@ -2079,9 +2079,21 @@
       "company": "Wayha Technology",
       "twitterUsername": null,
       "followers": 4,
-      "totalContributions": 84,
+      "totalContributions": 1035,
+      "privateContributions": 141,
+      "publicContributions": 894
+    },
+    {
+      "login": "Souliyaketkhamphin",
+      "name": "Souliya",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/52439430?s=96&u=048eb438b190041be3c1df4ee701e38131804a75&v=4",
+      "location": "Vientain, Laos",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 4,
+      "totalContributions": 32,
       "privateContributions": 0,
-      "publicContributions": 84
+      "publicContributions": 32
     },
     {
       "login": "Stylezaa",
@@ -2115,8 +2127,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 4,
-      "totalContributions": 2747,
-      "privateContributions": 2747,
+      "totalContributions": 2890,
+      "privateContributions": 2890,
       "publicContributions": 0
     },
     {
@@ -2223,9 +2235,21 @@
       "company": "AIF group",
       "twitterUsername": null,
       "followers": 3,
-      "totalContributions": 62,
-      "privateContributions": 62,
+      "totalContributions": 69,
+      "privateContributions": 69,
       "publicContributions": 0
+    },
+    {
+      "login": "Chemeindefer",
+      "name": "Batuhan Delice",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/70323751?s=96&v=4",
+      "location": "Vientiane",
+      "company": "SEGA Software",
+      "twitterUsername": null,
+      "followers": 3,
+      "totalContributions": 2018,
+      "privateContributions": 2004,
+      "publicContributions": 14
     },
     {
       "login": "chiro3676",
@@ -2271,8 +2295,8 @@
       "company": "Nam Theun 1 Power Company",
       "twitterUsername": null,
       "followers": 3,
-      "totalContributions": 30,
-      "privateContributions": 18,
+      "totalContributions": 29,
+      "privateContributions": 17,
       "publicContributions": 12
     },
     {
@@ -2295,8 +2319,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 3,
-      "totalContributions": 533,
-      "privateContributions": 529,
+      "totalContributions": 752,
+      "privateContributions": 748,
       "publicContributions": 4
     },
     {
@@ -2331,8 +2355,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 3,
-      "totalContributions": 1608,
-      "privateContributions": 1166,
+      "totalContributions": 1987,
+      "privateContributions": 1545,
       "publicContributions": 442
     },
     {
@@ -2343,9 +2367,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 3,
-      "totalContributions": 53,
+      "totalContributions": 60,
       "privateContributions": 0,
-      "publicContributions": 53
+      "publicContributions": 60
     },
     {
       "login": "JackPrisa13",
@@ -2355,9 +2379,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 3,
-      "totalContributions": 20,
+      "totalContributions": 14,
       "privateContributions": 0,
-      "publicContributions": 20
+      "publicContributions": 14
     },
     {
       "login": "jafongvue",
@@ -2403,9 +2427,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 3,
-      "totalContributions": 0,
+      "totalContributions": 2,
       "privateContributions": 0,
-      "publicContributions": 0
+      "publicContributions": 2
     },
     {
       "login": "Jonear7",
@@ -2427,9 +2451,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 3,
-      "totalContributions": 4,
+      "totalContributions": 5,
       "privateContributions": 0,
-      "publicContributions": 4
+      "publicContributions": 5
     },
     {
       "login": "Khammunh",
@@ -2487,9 +2511,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 3,
-      "totalContributions": 255,
+      "totalContributions": 240,
       "privateContributions": 0,
-      "publicContributions": 255
+      "publicContributions": 240
     },
     {
       "login": "kula4556",
@@ -2499,9 +2523,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 3,
-      "totalContributions": 44,
+      "totalContributions": 40,
       "privateContributions": 0,
-      "publicContributions": 44
+      "publicContributions": 40
     },
     {
       "login": "LaosPaklay",
@@ -2535,9 +2559,9 @@
       "company": "Lohn Xongmixay",
       "twitterUsername": null,
       "followers": 3,
-      "totalContributions": 76,
+      "totalContributions": 71,
       "privateContributions": 0,
-      "publicContributions": 76
+      "publicContributions": 71
     },
     {
       "login": "Manophab-L",
@@ -2571,9 +2595,9 @@
       "company": "Freelance",
       "twitterUsername": "MaxonTorres",
       "followers": 3,
-      "totalContributions": 383,
+      "totalContributions": 372,
       "privateContributions": 0,
-      "publicContributions": 383
+      "publicContributions": 372
     },
     {
       "login": "MCOffice",
@@ -2631,9 +2655,9 @@
       "company": "@Thinkei",
       "twitterUsername": null,
       "followers": 3,
-      "totalContributions": 1876,
-      "privateContributions": 1864,
-      "publicContributions": 12
+      "totalContributions": 1869,
+      "privateContributions": 1867,
+      "publicContributions": 2
     },
     {
       "login": "noyphouthid",
@@ -2643,9 +2667,9 @@
       "company": "CodeJarp-ໂຄ໊ດຈ໊າບ",
       "twitterUsername": null,
       "followers": 3,
-      "totalContributions": 121,
+      "totalContributions": 141,
       "privateContributions": 0,
-      "publicContributions": 121
+      "publicContributions": 141
     },
     {
       "login": "okihiro1219",
@@ -2739,8 +2763,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 3,
-      "totalContributions": 1628,
-      "privateContributions": 1598,
+      "totalContributions": 1883,
+      "privateContributions": 1853,
       "publicContributions": 30
     },
     {
@@ -2763,8 +2787,8 @@
       "company": "N/a",
       "twitterUsername": null,
       "followers": 3,
-      "totalContributions": 250,
-      "privateContributions": 226,
+      "totalContributions": 269,
+      "privateContributions": 245,
       "publicContributions": 24
     },
     {
@@ -2847,9 +2871,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 3,
-      "totalContributions": 483,
-      "privateContributions": 456,
-      "publicContributions": 27
+      "totalContributions": 508,
+      "privateContributions": 471,
+      "publicContributions": 37
     },
     {
       "login": "sodarocker",
@@ -2991,9 +3015,9 @@
       "company": "No Have Company Yet",
       "twitterUsername": null,
       "followers": 3,
-      "totalContributions": 5,
+      "totalContributions": 3,
       "privateContributions": 0,
-      "publicContributions": 5
+      "publicContributions": 3
     },
     {
       "login": "TKXDev",
@@ -3003,8 +3027,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 3,
-      "totalContributions": 1638,
-      "privateContributions": 1638,
+      "totalContributions": 1011,
+      "privateContributions": 1011,
       "publicContributions": 0
     },
     {
@@ -3015,9 +3039,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 3,
-      "totalContributions": 27,
+      "totalContributions": 30,
       "privateContributions": 0,
-      "publicContributions": 27
+      "publicContributions": 30
     },
     {
       "login": "vrushabhranpariya",
@@ -3111,9 +3135,9 @@
       "company": "AppZap",
       "twitterUsername": null,
       "followers": 2,
-      "totalContributions": 109,
+      "totalContributions": 104,
       "privateContributions": 101,
-      "publicContributions": 8
+      "publicContributions": 3
     },
     {
       "login": "Aftical",
@@ -3123,9 +3147,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 2,
-      "totalContributions": 70,
+      "totalContributions": 69,
       "privateContributions": 0,
-      "publicContributions": 70
+      "publicContributions": 69
     },
     {
       "login": "ajaydelfin57-web",
@@ -3219,9 +3243,9 @@
       "company": "partTime",
       "twitterUsername": null,
       "followers": 2,
-      "totalContributions": 92,
+      "totalContributions": 24,
       "privateContributions": 0,
-      "publicContributions": 92
+      "publicContributions": 24
     },
     {
       "login": "BounlaiyGame01",
@@ -3231,9 +3255,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 2,
-      "totalContributions": 18,
+      "totalContributions": 20,
       "privateContributions": 0,
-      "publicContributions": 18
+      "publicContributions": 20
     },
     {
       "login": "BOXAYYASONE",
@@ -3267,9 +3291,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 2,
-      "totalContributions": 49,
+      "totalContributions": 56,
       "privateContributions": 0,
-      "publicContributions": 49
+      "publicContributions": 56
     },
     {
       "login": "clary369",
@@ -3281,18 +3305,6 @@
       "followers": 2,
       "totalContributions": 6,
       "privateContributions": 0,
-      "publicContributions": 6
-    },
-    {
-      "login": "CRYPTO1500",
-      "name": "PATO XIONG MS",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/236747736?s=96&v=4",
-      "location": "Laos",
-      "company": "02097687484",
-      "twitterUsername": null,
-      "followers": 2,
-      "totalContributions": 8,
-      "privateContributions": 2,
       "publicContributions": 6
     },
     {
@@ -3351,9 +3363,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 2,
-      "totalContributions": 68,
+      "totalContributions": 59,
       "privateContributions": 0,
-      "publicContributions": 68
+      "publicContributions": 59
     },
     {
       "login": "hapnewyear2017",
@@ -3387,9 +3399,9 @@
       "company": "iwebxstudio",
       "twitterUsername": null,
       "followers": 2,
-      "totalContributions": 10,
+      "totalContributions": 11,
       "privateContributions": 0,
-      "publicContributions": 10
+      "publicContributions": 11
     },
     {
       "login": "JackyDev111",
@@ -3435,9 +3447,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 2,
-      "totalContributions": 5,
+      "totalContributions": 4,
       "privateContributions": 0,
-      "publicContributions": 5
+      "publicContributions": 4
     },
     {
       "login": "joxaysavanh",
@@ -3495,9 +3507,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 2,
-      "totalContributions": 12,
+      "totalContributions": 6,
       "privateContributions": 0,
-      "publicContributions": 12
+      "publicContributions": 6
     },
     {
       "login": "KingPizzaeria",
@@ -3543,9 +3555,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 2,
-      "totalContributions": 43,
+      "totalContributions": 12,
       "privateContributions": 0,
-      "publicContributions": 43
+      "publicContributions": 12
     },
     {
       "login": "lemthong",
@@ -3639,9 +3651,9 @@
       "company": "Twomeals Ventures Individual Enterprise",
       "twitterUsername": null,
       "followers": 2,
-      "totalContributions": 183,
+      "totalContributions": 57,
       "privateContributions": 0,
-      "publicContributions": 183
+      "publicContributions": 57
     },
     {
       "login": "Meenoy-Dev",
@@ -3675,9 +3687,9 @@
       "company": "The Memory Studio",
       "twitterUsername": null,
       "followers": 2,
-      "totalContributions": 200,
+      "totalContributions": 207,
       "privateContributions": 0,
-      "publicContributions": 200
+      "publicContributions": 207
     },
     {
       "login": "mrlongyang",
@@ -3879,9 +3891,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 2,
-      "totalContributions": 476,
-      "privateContributions": 318,
-      "publicContributions": 158
+      "totalContributions": 510,
+      "privateContributions": 353,
+      "publicContributions": 157
     },
     {
       "login": "s3623402",
@@ -3894,18 +3906,6 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
-    },
-    {
-      "login": "SipVoidmnt",
-      "name": "ASIP KKT",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/356913595?s=96&u=468ef524893cf23ee3ccc279bd28b7583b0d94f7&v=4",
-      "location": "Vientiane Capital, Laos",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 2,
-      "totalContributions": 1,
-      "privateContributions": 0,
-      "publicContributions": 1
     },
     {
       "login": "sithiphoneP",
@@ -3987,9 +3987,9 @@
       "company": "Telbiz",
       "twitterUsername": null,
       "followers": 2,
-      "totalContributions": 360,
+      "totalContributions": 461,
       "privateContributions": 61,
-      "publicContributions": 299
+      "publicContributions": 400
     },
     {
       "login": "Tawom",
@@ -3999,9 +3999,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 2,
-      "totalContributions": 87,
+      "totalContributions": 122,
       "privateContributions": 0,
-      "publicContributions": 87
+      "publicContributions": 122
     },
     {
       "login": "TotoPhandolack",
@@ -4011,9 +4011,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 2,
-      "totalContributions": 1083,
-      "privateContributions": 1063,
-      "publicContributions": 20
+      "totalContributions": 1070,
+      "privateContributions": 1037,
+      "publicContributions": 33
     },
     {
       "login": "tou8xiong",
@@ -4023,9 +4023,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 2,
-      "totalContributions": 182,
+      "totalContributions": 195,
       "privateContributions": 0,
-      "publicContributions": 182
+      "publicContributions": 195
     },
     {
       "login": "Ttaotnk",
@@ -4071,9 +4071,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 2,
-      "totalContributions": 62,
+      "totalContributions": 70,
       "privateContributions": 0,
-      "publicContributions": 62
+      "publicContributions": 70
     },
     {
       "login": "xone-sps",
@@ -4083,9 +4083,9 @@
       "company": "Hal Tech",
       "twitterUsername": null,
       "followers": 2,
-      "totalContributions": 93,
+      "totalContributions": 80,
       "privateContributions": 0,
-      "publicContributions": 93
+      "publicContributions": 80
     },
     {
       "login": "ypadmin",
@@ -4239,8 +4239,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 1,
-      "totalContributions": 118,
-      "privateContributions": 117,
+      "totalContributions": 127,
+      "privateContributions": 126,
       "publicContributions": 1
     },
     {
@@ -4251,9 +4251,9 @@
       "company": "Central Sign Laos",
       "twitterUsername": null,
       "followers": 1,
-      "totalContributions": 769,
-      "privateContributions": 769,
-      "publicContributions": 0
+      "totalContributions": 834,
+      "privateContributions": 833,
+      "publicContributions": 1
     },
     {
       "login": "Boualy",
@@ -4844,6 +4844,18 @@
       "publicContributions": 0
     },
     {
+      "login": "pheangphxnwili445-code",
+      "name": "Broken",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/278324709?s=96&v=4",
+      "location": "Laos",
+      "company": "Laos",
+      "twitterUsername": null,
+      "followers": 1,
+      "totalContributions": 1,
+      "privateContributions": 0,
+      "publicContributions": 1
+    },
+    {
       "login": "PHIWVILAISOUK",
       "name": "PHIWVILAISOUK",
       "avatarUrl": "https://avatars.githubusercontent.com/u/146110557?s=96&v=4",
@@ -5118,6 +5130,18 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
+    },
+    {
+      "login": "SourceDev-Lab",
+      "name": "SourceDev-Lab",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/360948909?s=96&v=4",
+      "location": "Vientiane, Lao",
+      "company": null,
+      "twitterUsername": "XianExsensai",
+      "followers": 1,
+      "totalContributions": 1,
+      "privateContributions": 0,
+      "publicContributions": 1
     },
     {
       "login": "SudokuTeam",
@@ -5485,18 +5509,6 @@
       "avatarUrl": "https://avatars.githubusercontent.com/u/10086244?s=96&v=4",
       "location": "Vientiane Capital, Laos P.D.R.",
       "company": "Insmai Creative Communication",
-      "twitterUsername": null,
-      "followers": 0,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
-      "login": "berelaos",
-      "name": "berelaos",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/124185991?s=96&v=4",
-      "location": "Nadung,Laos",
-      "company": "Nadung13",
       "twitterUsername": null,
       "followers": 0,
       "totalContributions": 0,
@@ -5903,18 +5915,6 @@
       "login": "SilichanhTechForge",
       "name": "Jack SP",
       "avatarUrl": "https://avatars.githubusercontent.com/u/165264750?s=96&u=786ca82296efe992c9f09a8ab8682957c507a8e8&v=4",
-      "location": "Laos",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 0,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
-      "login": "skeooudone",
-      "name": "Keooudone Siripanyo",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/219217222?s=96&v=4",
       "location": "Laos",
       "company": null,
       "twitterUsername": null,
