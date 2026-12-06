@@ -8,7 +8,7 @@
     "ipoh",
     "johor-bahru"
   ],
-  "collectedAt": "2026-11-29T17:54:42.526Z",
+  "collectedAt": "2026-12-06T07:46:08.044Z",
   "minimumFollowers": 46,
   "users": [
     {
@@ -18,9 +18,9 @@
       "location": "Malaysia / Singapore / Japan / US",
       "company": "R² Consulting",
       "twitterUsername": null,
-      "followers": 2613,
-      "totalContributions": 7437,
-      "privateContributions": 6881,
+      "followers": 2598,
+      "totalContributions": 7309,
+      "privateContributions": 6753,
       "publicContributions": 556
     },
     {
@@ -31,9 +31,9 @@
       "company": null,
       "twitterUsername": "huseinzol05",
       "followers": 1905,
-      "totalContributions": 700,
+      "totalContributions": 697,
       "privateContributions": 0,
-      "publicContributions": 700
+      "publicContributions": 697
     },
     {
       "login": "crynobone",
@@ -42,10 +42,10 @@
       "location": "Malaysia",
       "company": "@laravel",
       "twitterUsername": "crynobone",
-      "followers": 1789,
-      "totalContributions": 2235,
-      "privateContributions": 544,
-      "publicContributions": 1691
+      "followers": 1794,
+      "totalContributions": 2336,
+      "privateContributions": 538,
+      "publicContributions": 1798
     },
     {
       "login": "rc-chuah",
@@ -54,10 +54,10 @@
       "location": "Shah Alam, Selangor, Malaysia",
       "company": "@RaynerSec @Design-Enginnering @Krypto-Hashers-Community @mmo-org-my @rayner-iot-solutions",
       "twitterUsername": "rc_chuah",
-      "followers": 1777,
-      "totalContributions": 1142,
+      "followers": 1776,
+      "totalContributions": 1140,
       "privateContributions": 0,
-      "publicContributions": 1142
+      "publicContributions": 1140
     },
     {
       "login": "bluwy",
@@ -66,10 +66,22 @@
       "location": "Kuching, Sarawak, Malaysia",
       "company": null,
       "twitterUsername": "bluwyoo",
-      "followers": 1673,
-      "totalContributions": 1830,
-      "privateContributions": 90,
-      "publicContributions": 1740
+      "followers": 1671,
+      "totalContributions": 1816,
+      "privateContributions": 87,
+      "publicContributions": 1729
+    },
+    {
+      "login": "shuvonsec",
+      "name": "Md Shariar Shanaz Shuvon",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/83355567?s=96&u=da7105cafa023777374e4a4d04ea3a678eef6ada&v=4",
+      "location": "Malaysia",
+      "company": "AwareXone",
+      "twitterUsername": "shuvonsecc",
+      "followers": 1636,
+      "totalContributions": 280939,
+      "privateContributions": 280227,
+      "publicContributions": 712
     },
     {
       "login": "katiehuangx",
@@ -90,9 +102,9 @@
       "location": "Kuala Lumpur, Malaysia",
       "company": "https://www.igsb.com.my",
       "twitterUsername": null,
-      "followers": 1564,
-      "totalContributions": 253,
-      "privateContributions": 253,
+      "followers": 1565,
+      "totalContributions": 259,
+      "privateContributions": 259,
       "publicContributions": 0
     },
     {
@@ -103,9 +115,9 @@
       "company": "Universiti Teknologi Malaysia",
       "twitterUsername": null,
       "followers": 1371,
-      "totalContributions": 1687,
+      "totalContributions": 1680,
       "privateContributions": 0,
-      "publicContributions": 1687
+      "publicContributions": 1680
     },
     {
       "login": "zernonia",
@@ -114,10 +126,10 @@
       "location": "Malaysia",
       "company": "Troop Travel",
       "twitterUsername": "zernonia",
-      "followers": 957,
-      "totalContributions": 2665,
-      "privateContributions": 1445,
-      "publicContributions": 1220
+      "followers": 959,
+      "totalContributions": 2832,
+      "privateContributions": 1522,
+      "publicContributions": 1310
     },
     {
       "login": "mahmudahsan",
@@ -127,8 +139,8 @@
       "company": "WhatsGood LLC",
       "twitterUsername": "mahmudahsan",
       "followers": 877,
-      "totalContributions": 5123,
-      "privateContributions": 5107,
+      "totalContributions": 5206,
+      "privateContributions": 5190,
       "publicContributions": 16
     },
     {
@@ -138,10 +150,22 @@
       "location": "Kuala Lumpur, Malaysia",
       "company": "@medkadsdnbhd...@saniklab",
       "twitterUsername": "sanikkenway",
-      "followers": 843,
-      "totalContributions": 1404,
-      "privateContributions": 1402,
-      "publicContributions": 2
+      "followers": 847,
+      "totalContributions": 1395,
+      "privateContributions": 1394,
+      "publicContributions": 1
+    },
+    {
+      "login": "bittensorrider",
+      "name": "William Wei Ming",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/280573057?s=96&u=af4dace8d3efd1bb4a21bbaf036fc635747b2aea&v=4",
+      "location": "Selangor, Malaysia",
+      "company": null,
+      "twitterUsername": "bittensorrider",
+      "followers": 801,
+      "totalContributions": 1547,
+      "privateContributions": 1214,
+      "publicContributions": 333
     },
     {
       "login": "limxuan",
@@ -151,21 +175,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 744,
-      "totalContributions": 813,
-      "privateContributions": 394,
-      "publicContributions": 419
-    },
-    {
-      "login": "bittensorrider",
-      "name": "William Wei Ming",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/280573057?s=96&u=af4dace8d3efd1bb4a21bbaf036fc635747b2aea&v=4",
-      "location": "Selangor, Malaysia",
-      "company": null,
-      "twitterUsername": "bittensorrider",
-      "followers": 726,
-      "totalContributions": 1529,
-      "privateContributions": 1199,
-      "publicContributions": 330
+      "totalContributions": 807,
+      "privateContributions": 390,
+      "publicContributions": 417
     },
     {
       "login": "MoH-Malaysia",
@@ -175,9 +187,9 @@
       "company": null,
       "twitterUsername": "KKMPutrajaya",
       "followers": 699,
-      "totalContributions": 1948,
+      "totalContributions": 1906,
       "privateContributions": 0,
-      "publicContributions": 1948
+      "publicContributions": 1906
     },
     {
       "login": "barzin144",
@@ -198,7 +210,7 @@
       "location": "Malaysia",
       "company": null,
       "twitterUsername": null,
-      "followers": 511,
+      "followers": 510,
       "totalContributions": 1,
       "privateContributions": 0,
       "publicContributions": 1
@@ -211,21 +223,9 @@
       "company": "Universiti Utara Malaysia",
       "twitterUsername": null,
       "followers": 504,
-      "totalContributions": 590,
-      "privateContributions": 548,
-      "publicContributions": 42
-    },
-    {
-      "login": "shuvonsec",
-      "name": "Md Shariar Shanaz Shuvon",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/83355567?s=96&u=da7105cafa023777374e4a4d04ea3a678eef6ada&v=4",
-      "location": "Malaysia",
-      "company": "AwareXone",
-      "twitterUsername": "shuvonsecc",
-      "followers": 491,
-      "totalContributions": 285226,
-      "privateContributions": 284515,
-      "publicContributions": 711
+      "totalContributions": 564,
+      "privateContributions": 533,
+      "publicContributions": 31
     },
     {
       "login": "ahmadhanis",
@@ -235,9 +235,9 @@
       "company": "UUM",
       "twitterUsername": null,
       "followers": 487,
-      "totalContributions": 88,
+      "totalContributions": 78,
       "privateContributions": 0,
-      "publicContributions": 88
+      "publicContributions": 78
     },
     {
       "login": "JasonKhew96",
@@ -247,9 +247,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 480,
-      "totalContributions": 1330,
-      "privateContributions": 1008,
-      "publicContributions": 322
+      "totalContributions": 1362,
+      "privateContributions": 1036,
+      "publicContributions": 326
     },
     {
       "login": "syarief02",
@@ -258,10 +258,10 @@
       "location": "Malaysia",
       "company": "National Pharmaceutical Regulatory Agency",
       "twitterUsername": "syariefazman",
-      "followers": 471,
-      "totalContributions": 11311,
-      "privateContributions": 3264,
-      "publicContributions": 8047
+      "followers": 475,
+      "totalContributions": 11250,
+      "privateContributions": 3251,
+      "publicContributions": 7999
     },
     {
       "login": "Zeyad-Azima",
@@ -270,10 +270,10 @@
       "location": "Malaysia",
       "company": null,
       "twitterUsername": "AzimaZeyad",
-      "followers": 450,
-      "totalContributions": 156,
+      "followers": 451,
+      "totalContributions": 155,
       "privateContributions": 71,
-      "publicContributions": 85
+      "publicContributions": 84
     },
     {
       "login": "RamadhanAmizudin",
@@ -283,8 +283,8 @@
       "company": null,
       "twitterUsername": "rempahrz",
       "followers": 406,
-      "totalContributions": 2880,
-      "privateContributions": 2868,
+      "totalContributions": 2879,
+      "privateContributions": 2867,
       "publicContributions": 12
     },
     {
@@ -294,10 +294,10 @@
       "location": "Malaysia",
       "company": null,
       "twitterUsername": "farhanhelmycode",
-      "followers": 382,
-      "totalContributions": 3937,
-      "privateContributions": 3739,
-      "publicContributions": 198
+      "followers": 384,
+      "totalContributions": 4117,
+      "privateContributions": 3911,
+      "publicContributions": 206
     },
     {
       "login": "dennislamcv1",
@@ -306,10 +306,10 @@
       "location": "Malaysia",
       "company": null,
       "twitterUsername": null,
-      "followers": 380,
-      "totalContributions": 732,
+      "followers": 378,
+      "totalContributions": 722,
       "privateContributions": 0,
-      "publicContributions": 732
+      "publicContributions": 722
     },
     {
       "login": "kels-git",
@@ -318,7 +318,7 @@
       "location": "Malaysia",
       "company": null,
       "twitterUsername": null,
-      "followers": 307,
+      "followers": 308,
       "totalContributions": 20,
       "privateContributions": 19,
       "publicContributions": 1
@@ -331,9 +331,33 @@
       "company": "NeuralEngine AI",
       "twitterUsername": "dicksonneoh7",
       "followers": 295,
-      "totalContributions": 5643,
-      "privateContributions": 5186,
-      "publicContributions": 457
+      "totalContributions": 5983,
+      "privateContributions": 5486,
+      "publicContributions": 497
+    },
+    {
+      "login": "jzbz",
+      "name": "Jonathan Zeppettini",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/4731927?s=96&u=cd251126b799998bfa74160cb398e3ba20b03d2c&v=4",
+      "location": "Singapore / Kuala Lumpur",
+      "company": "@decred",
+      "twitterUsername": "jz_bz",
+      "followers": 263,
+      "totalContributions": 2310,
+      "privateContributions": 0,
+      "publicContributions": 2310
+    },
+    {
+      "login": "ziic0rr",
+      "name": "hijo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/256926105?s=96&u=5545a1adb97994ec5fc97a9cd915e29fde5c2a5a&v=4",
+      "location": "Malaysia, Sarawak",
+      "company": "ceo of myclassmates ship (carnation x slight)",
+      "twitterUsername": null,
+      "followers": 261,
+      "totalContributions": 130,
+      "privateContributions": 0,
+      "publicContributions": 130
     },
     {
       "login": "data-gov-my",
@@ -342,10 +366,10 @@
       "location": "Putrajaya, Malaysia",
       "company": null,
       "twitterUsername": null,
-      "followers": 260,
-      "totalContributions": 8431,
+      "followers": 259,
+      "totalContributions": 8443,
       "privateContributions": 0,
-      "publicContributions": 8431
+      "publicContributions": 8443
     },
     {
       "login": "HafiziRuslan",
@@ -354,22 +378,10 @@
       "location": "Malaysia",
       "company": "@MHRTechMY",
       "twitterUsername": "HafiziRuslan",
-      "followers": 259,
-      "totalContributions": 3446,
-      "privateContributions": 1825,
-      "publicContributions": 1621
-    },
-    {
-      "login": "ziic0rr",
-      "name": "hijo",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/256926105?s=96&u=ce7d5a1c10ca05b2a7b7a67a67ca2fdd999ea4c6&v=4",
-      "location": "Malaysia, Sarawak",
-      "company": "ceo of buttbutt (carnation x slight shipper)",
-      "twitterUsername": null,
-      "followers": 256,
-      "totalContributions": 106,
-      "privateContributions": 0,
-      "publicContributions": 106
+      "followers": 258,
+      "totalContributions": 3533,
+      "privateContributions": 1899,
+      "publicContributions": 1634
     },
     {
       "login": "afrieirham",
@@ -378,9 +390,9 @@
       "location": "Kuala Lumpur",
       "company": "@CHIPAsia",
       "twitterUsername": "afrieirham_",
-      "followers": 253,
-      "totalContributions": 1503,
-      "privateContributions": 850,
+      "followers": 252,
+      "totalContributions": 1613,
+      "privateContributions": 960,
       "publicContributions": 653
     },
     {
@@ -390,10 +402,10 @@
       "location": "Kuala Lumpur, MY",
       "company": "@supertoys-io",
       "twitterUsername": null,
-      "followers": 250,
-      "totalContributions": 470,
-      "privateContributions": 423,
-      "publicContributions": 47
+      "followers": 251,
+      "totalContributions": 433,
+      "privateContributions": 392,
+      "publicContributions": 41
     },
     {
       "login": "mfrashad",
@@ -403,9 +415,9 @@
       "company": "Cleve",
       "twitterUsername": "mfathyrashad",
       "followers": 250,
-      "totalContributions": 1591,
-      "privateContributions": 1056,
-      "publicContributions": 535
+      "totalContributions": 1594,
+      "privateContributions": 1057,
+      "publicContributions": 537
     },
     {
       "login": "irisyann",
@@ -415,8 +427,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 249,
-      "totalContributions": 1376,
-      "privateContributions": 1252,
+      "totalContributions": 1381,
+      "privateContributions": 1257,
       "publicContributions": 124
     },
     {
@@ -427,8 +439,8 @@
       "company": "@DeepAGI",
       "twitterUsername": null,
       "followers": 247,
-      "totalContributions": 132,
-      "privateContributions": 132,
+      "totalContributions": 137,
+      "privateContributions": 137,
       "publicContributions": 0
     },
     {
@@ -439,9 +451,9 @@
       "company": "Freelance",
       "twitterUsername": null,
       "followers": 242,
-      "totalContributions": 2,
+      "totalContributions": 6,
       "privateContributions": 0,
-      "publicContributions": 2
+      "publicContributions": 6
     },
     {
       "login": "m-s-abeer",
@@ -499,21 +511,9 @@
       "company": "@MonstaStudios",
       "twitterUsername": "aditia_ap",
       "followers": 228,
-      "totalContributions": 436,
-      "privateContributions": 357,
-      "publicContributions": 79
-    },
-    {
-      "login": "AnuarRazii",
-      "name": "Human In The Loop",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/182597573?s=96&u=e2a6916cf785c69c6282b30fc7b1faa5ed5fc28c&v=4",
-      "location": "Malaysia",
-      "company": "@Ardoop-Technologies",
-      "twitterUsername": null,
-      "followers": 227,
-      "totalContributions": 184,
-      "privateContributions": 0,
-      "publicContributions": 184
+      "totalContributions": 428,
+      "privateContributions": 348,
+      "publicContributions": 80
     },
     {
       "login": "Kiyoraka",
@@ -522,10 +522,10 @@
       "location": "Malaysia",
       "company": null,
       "twitterUsername": null,
-      "followers": 227,
-      "totalContributions": 33291,
-      "privateContributions": 30771,
-      "publicContributions": 2520
+      "followers": 228,
+      "totalContributions": 33160,
+      "privateContributions": 30514,
+      "publicContributions": 2646
     },
     {
       "login": "emomeni",
@@ -546,10 +546,22 @@
       "location": "Malaysia, Singapore",
       "company": null,
       "twitterUsername": null,
-      "followers": 225,
-      "totalContributions": 4171,
-      "privateContributions": 3572,
-      "publicContributions": 599
+      "followers": 224,
+      "totalContributions": 4298,
+      "privateContributions": 3661,
+      "publicContributions": 637
+    },
+    {
+      "login": "AnuarRazii",
+      "name": "Human In The Loop",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/182597573?s=96&u=e2a6916cf785c69c6282b30fc7b1faa5ed5fc28c&v=4",
+      "location": "Malaysia",
+      "company": "@Ardoop-Technologies",
+      "twitterUsername": null,
+      "followers": 222,
+      "totalContributions": 184,
+      "privateContributions": 0,
+      "publicContributions": 184
     },
     {
       "login": "slapperwan",
@@ -571,8 +583,8 @@
       "company": null,
       "twitterUsername": "syamilmj",
       "followers": 221,
-      "totalContributions": 4160,
-      "privateContributions": 4147,
+      "totalContributions": 4210,
+      "privateContributions": 4197,
       "publicContributions": 13
     },
     {
@@ -600,6 +612,18 @@
       "publicContributions": 1
     },
     {
+      "login": "amirahnasihah",
+      "name": "Amirah Nasihah",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/89834315?s=96&u=11d0957bd72e4c780f172a76349cbf6bead44f93&v=4",
+      "location": "Malaysia",
+      "company": "@doktahoo",
+      "twitterUsername": "amrhnshh",
+      "followers": 216,
+      "totalContributions": 3395,
+      "privateContributions": 2740,
+      "publicContributions": 655
+    },
+    {
       "login": "dosm-malaysia",
       "name": "Department of Statistics Malaysia",
       "avatarUrl": "https://avatars.githubusercontent.com/u/105629152?s=96&u=f8cb76981a6a7b2ea6696111a92cf6dd4797b1f7&v=4",
@@ -612,18 +636,6 @@
       "publicContributions": 11
     },
     {
-      "login": "amirahnasihah",
-      "name": "Amirah Nasihah",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/89834315?s=96&u=11d0957bd72e4c780f172a76349cbf6bead44f93&v=4",
-      "location": "Malaysia",
-      "company": "@doktahoo",
-      "twitterUsername": "amrhnshh",
-      "followers": 214,
-      "totalContributions": 3155,
-      "privateContributions": 2497,
-      "publicContributions": 658
-    },
-    {
       "login": "kidino",
       "name": "Iszuddin Ismail",
       "avatarUrl": "https://avatars.githubusercontent.com/u/1450433?s=96&v=4",
@@ -631,9 +643,9 @@
       "company": "Taming Tech Sdn Bhd",
       "twitterUsername": null,
       "followers": 212,
-      "totalContributions": 879,
-      "privateContributions": 821,
-      "publicContributions": 58
+      "totalContributions": 989,
+      "privateContributions": 932,
+      "publicContributions": 57
     },
     {
       "login": "hecongqing",
@@ -666,10 +678,10 @@
       "location": "Subang Jaya, Selangor, Malaysia",
       "company": "Red Ant Technology Sdn Bhd",
       "twitterUsername": "afzafri",
-      "followers": 202,
-      "totalContributions": 294,
+      "followers": 201,
+      "totalContributions": 297,
       "privateContributions": 18,
-      "publicContributions": 276
+      "publicContributions": 279
     },
     {
       "login": "Y-T-G",
@@ -678,10 +690,10 @@
       "location": "Malaysia",
       "company": "@ultralytics",
       "twitterUsername": null,
-      "followers": 201,
-      "totalContributions": 1795,
-      "privateContributions": 1137,
-      "publicContributions": 658
+      "followers": 200,
+      "totalContributions": 1785,
+      "privateContributions": 1131,
+      "publicContributions": 654
     },
     {
       "login": "teohhanhui",
@@ -691,9 +703,9 @@
       "company": null,
       "twitterUsername": "teohhanhui",
       "followers": 199,
-      "totalContributions": 105,
+      "totalContributions": 104,
       "privateContributions": 55,
-      "publicContributions": 50
+      "publicContributions": 49
     },
     {
       "login": "amsryq",
@@ -702,9 +714,9 @@
       "location": "Malaysia",
       "company": "Universiti Teknologi MARA",
       "twitterUsername": "amsryq",
-      "followers": 185,
-      "totalContributions": 355,
-      "privateContributions": 184,
+      "followers": 186,
+      "totalContributions": 370,
+      "privateContributions": 199,
       "publicContributions": 171
     },
     {
@@ -715,9 +727,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 185,
-      "totalContributions": 2331,
-      "privateContributions": 2288,
-      "publicContributions": 43
+      "totalContributions": 2247,
+      "privateContributions": 2209,
+      "publicContributions": 38
     },
     {
       "login": "mkhairi",
@@ -727,9 +739,9 @@
       "company": "@tekno-labs",
       "twitterUsername": "khairi.ad6",
       "followers": 185,
-      "totalContributions": 10568,
-      "privateContributions": 9590,
-      "publicContributions": 978
+      "totalContributions": 10950,
+      "privateContributions": 9958,
+      "publicContributions": 992
     },
     {
       "login": "ihatezlp",
@@ -751,8 +763,8 @@
       "company": null,
       "twitterUsername": "SLeong123",
       "followers": 177,
-      "totalContributions": 283,
-      "privateContributions": 185,
+      "totalContributions": 236,
+      "privateContributions": 138,
       "publicContributions": 98
     },
     {
@@ -768,6 +780,18 @@
       "publicContributions": 6
     },
     {
+      "login": "Darkguyaiman",
+      "name": "Mohamed Aiman",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/204969660?s=96&u=0b24ba27c777c314ded6c840d12e17bcfbe7e1f4&v=4",
+      "location": "Petaling Jaya, Selangor Malaysia",
+      "company": "Working for Myself",
+      "twitterUsername": "thedarkguyaiman",
+      "followers": 175,
+      "totalContributions": 6659,
+      "privateContributions": 6427,
+      "publicContributions": 232
+    },
+    {
       "login": "samtarmizi",
       "name": "TARMIZI SANUSI",
       "avatarUrl": "https://avatars.githubusercontent.com/u/48077864?s=96&u=4afd7a58494a9f1eca5f123f6f0391d0ed5a4293&v=4",
@@ -775,21 +799,9 @@
       "company": "Tarsoft",
       "twitterUsername": "sxmtarmizi",
       "followers": 175,
-      "totalContributions": 946,
-      "privateContributions": 857,
+      "totalContributions": 936,
+      "privateContributions": 847,
       "publicContributions": 89
-    },
-    {
-      "login": "Darkguyaiman",
-      "name": "Mohamed Aiman",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/204969660?s=96&u=0b24ba27c777c314ded6c840d12e17bcfbe7e1f4&v=4",
-      "location": "Petaling Jaya, Selangor Malaysia",
-      "company": "Working for Myself",
-      "twitterUsername": "thedarkguyaiman",
-      "followers": 174,
-      "totalContributions": 6467,
-      "privateContributions": 6235,
-      "publicContributions": 232
     },
     {
       "login": "fahidattique55",
@@ -810,9 +822,9 @@
       "location": "Singapore/Malaysia/Vietnam",
       "company": "Postcognito",
       "twitterUsername": null,
-      "followers": 170,
-      "totalContributions": 365,
-      "privateContributions": 351,
+      "followers": 171,
+      "totalContributions": 366,
+      "privateContributions": 352,
       "publicContributions": 14
     },
     {
@@ -823,9 +835,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 169,
-      "totalContributions": 44,
+      "totalContributions": 42,
       "privateContributions": 0,
-      "publicContributions": 44
+      "publicContributions": 42
     },
     {
       "login": "faizalrozihan",
@@ -846,9 +858,9 @@
       "location": "Malaysia",
       "company": null,
       "twitterUsername": null,
-      "followers": 167,
-      "totalContributions": 5154,
-      "privateContributions": 5139,
+      "followers": 168,
+      "totalContributions": 5294,
+      "privateContributions": 5279,
       "publicContributions": 15
     },
     {
@@ -858,22 +870,10 @@
       "location": "xb1, kdoj ,skudai, johor bahru, Malaysia",
       "company": null,
       "twitterUsername": null,
-      "followers": 167,
+      "followers": 166,
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
-    },
-    {
-      "login": "ansyeow",
-      "name": "Andrew NS Yeow",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/721561?s=96&u=6d750a266742454739116840704cb730e40ea90a&v=4",
-      "location": "PJ, Selangor, Malaysia",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 166,
-      "totalContributions": 28,
-      "privateContributions": 0,
-      "publicContributions": 28
     },
     {
       "login": "pickfire",
@@ -883,9 +883,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 166,
-      "totalContributions": 150,
+      "totalContributions": 148,
       "privateContributions": 0,
-      "publicContributions": 150
+      "publicContributions": 148
+    },
+    {
+      "login": "ansyeow",
+      "name": "Andrew NS Yeow",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/721561?s=96&u=6d750a266742454739116840704cb730e40ea90a&v=4",
+      "location": "PJ, Selangor, Malaysia",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 164,
+      "totalContributions": 28,
+      "privateContributions": 0,
+      "publicContributions": 28
     },
     {
       "login": "cchitsiang",
@@ -895,8 +907,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 164,
-      "totalContributions": 6685,
-      "privateContributions": 6355,
+      "totalContributions": 6675,
+      "privateContributions": 6345,
       "publicContributions": 330
     },
     {
@@ -907,8 +919,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 164,
-      "totalContributions": 1822,
-      "privateContributions": 1521,
+      "totalContributions": 1603,
+      "privateContributions": 1302,
       "publicContributions": 301
     },
     {
@@ -919,21 +931,9 @@
       "company": "DürrDentalSE",
       "twitterUsername": null,
       "followers": 163,
-      "totalContributions": 1054,
-      "privateContributions": 770,
+      "totalContributions": 1043,
+      "privateContributions": 759,
       "publicContributions": 284
-    },
-    {
-      "login": "szeyu",
-      "name": "Sze Yu Sim",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/34510821?s=96&u=61cc7996e963f6e9d478704ec563acad2e8a39cc&v=4",
-      "location": "Kuala Lumpur",
-      "company": "Universiti Malaya",
-      "twitterUsername": null,
-      "followers": 163,
-      "totalContributions": 2865,
-      "privateContributions": 2699,
-      "publicContributions": 166
     },
     {
       "login": "Poojith-Obeysekara",
@@ -948,16 +948,16 @@
       "publicContributions": 0
     },
     {
-      "login": "sdil",
-      "name": "Mohamad Fadhil",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/461537?s=96&u=f238e1d87dde720c5df0e6cd6f7ebb30b4fdcca5&v=4",
-      "location": "Kuala Lumpur, Malaysia",
-      "company": null,
-      "twitterUsername": "sdil",
+      "login": "szeyu",
+      "name": "Sze Yu Sim",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/34510821?s=96&u=61cc7996e963f6e9d478704ec563acad2e8a39cc&v=4",
+      "location": "Kuala Lumpur",
+      "company": "Universiti Malaya",
+      "twitterUsername": null,
       "followers": 162,
-      "totalContributions": 124,
-      "privateContributions": 83,
-      "publicContributions": 41
+      "totalContributions": 2840,
+      "privateContributions": 2690,
+      "publicContributions": 150
     },
     {
       "login": "kuanhoong",
@@ -979,9 +979,21 @@
       "company": "The Lair",
       "twitterUsername": "sandokanCat",
       "followers": 161,
-      "totalContributions": 653,
+      "totalContributions": 648,
       "privateContributions": 1,
-      "publicContributions": 652
+      "publicContributions": 647
+    },
+    {
+      "login": "sdil",
+      "name": "Mohamad Fadhil",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/461537?s=96&u=f238e1d87dde720c5df0e6cd6f7ebb30b4fdcca5&v=4",
+      "location": "Kuala Lumpur, Malaysia",
+      "company": null,
+      "twitterUsername": "sdil",
+      "followers": 161,
+      "totalContributions": 116,
+      "privateContributions": 75,
+      "publicContributions": 41
     },
     {
       "login": "InspectorGadget",
@@ -1044,18 +1056,6 @@
       "publicContributions": 0
     },
     {
-      "login": "NightFurySL2001",
-      "name": "NFSL2001",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/33471049?s=96&u=8195eb275ecb56d95c1ad94e79f15dc41cd82d09&v=4",
-      "location": "Malaysia",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 156,
-      "totalContributions": 150,
-      "privateContributions": 0,
-      "publicContributions": 150
-    },
-    {
       "login": "iqfareez",
       "name": "Fareez Iqmal",
       "avatarUrl": "https://avatars.githubusercontent.com/u/60868965?s=96&u=3915311ebaa70ac87c848dabdab04149c2db4ba2&v=4",
@@ -1063,9 +1063,21 @@
       "company": null,
       "twitterUsername": "iqfareez",
       "followers": 155,
-      "totalContributions": 1239,
-      "privateContributions": 146,
-      "publicContributions": 1093
+      "totalContributions": 1234,
+      "privateContributions": 150,
+      "publicContributions": 1084
+    },
+    {
+      "login": "NightFurySL2001",
+      "name": "NFSL2001",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/33471049?s=96&u=8195eb275ecb56d95c1ad94e79f15dc41cd82d09&v=4",
+      "location": "Malaysia",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 155,
+      "totalContributions": 149,
+      "privateContributions": 0,
+      "publicContributions": 149
     },
     {
       "login": "LinThitHtwe",
@@ -1074,10 +1086,10 @@
       "location": "Nilai, Malaysia",
       "company": null,
       "twitterUsername": null,
-      "followers": 155,
-      "totalContributions": 1481,
-      "privateContributions": 1380,
-      "publicContributions": 101
+      "followers": 154,
+      "totalContributions": 1417,
+      "privateContributions": 1332,
+      "publicContributions": 85
     },
     {
       "login": "mdsohelmia",
@@ -1086,22 +1098,10 @@
       "location": "Kuala Lumpur,Malaysia",
       "company": "Tenbyte SDN BHD",
       "twitterUsername": "sohelcse1999",
-      "followers": 155,
-      "totalContributions": 2172,
-      "privateContributions": 2000,
-      "publicContributions": 172
-    },
-    {
-      "login": "MOHAMMEDFAHD",
-      "name": "Mohammed Fahd Abrah",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/93455327?s=96&u=c538c0deaa278f71e1c10666424021200d8e2244&v=4",
-      "location": "Malaysia",
-      "company": "freeCodeCamp.org",
-      "twitterUsername": "programmingoce",
       "followers": 154,
-      "totalContributions": 1709,
-      "privateContributions": 104,
-      "publicContributions": 1605
+      "totalContributions": 2104,
+      "privateContributions": 1935,
+      "publicContributions": 169
     },
     {
       "login": "zulfajuniadi",
@@ -1111,8 +1111,8 @@
       "company": "Pahang Go Sdn Bhd",
       "twitterUsername": "zuljzul",
       "followers": 154,
-      "totalContributions": 1087,
-      "privateContributions": 1009,
+      "totalContributions": 1089,
+      "privateContributions": 1011,
       "publicContributions": 78
     },
     {
@@ -1123,9 +1123,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 153,
-      "totalContributions": 1259,
-      "privateContributions": 1237,
+      "totalContributions": 1367,
+      "privateContributions": 1345,
       "publicContributions": 22
+    },
+    {
+      "login": "MOHAMMEDFAHD",
+      "name": "Mohammed Fahd Abrah",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/93455327?s=96&u=c538c0deaa278f71e1c10666424021200d8e2244&v=4",
+      "location": "Malaysia",
+      "company": "freeCodeCamp.org",
+      "twitterUsername": "programmingoce",
+      "followers": 153,
+      "totalContributions": 1691,
+      "privateContributions": 104,
+      "publicContributions": 1587
     },
     {
       "login": "zulfahmi93",
@@ -1135,8 +1147,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 153,
-      "totalContributions": 570,
-      "privateContributions": 305,
+      "totalContributions": 563,
+      "privateContributions": 298,
       "publicContributions": 265
     },
     {
@@ -1183,8 +1195,8 @@
       "company": "PayNet",
       "twitterUsername": null,
       "followers": 148,
-      "totalContributions": 556,
-      "privateContributions": 554,
+      "totalContributions": 559,
+      "privateContributions": 557,
       "publicContributions": 2
     },
     {
@@ -1200,16 +1212,16 @@
       "publicContributions": 0
     },
     {
-      "login": "yllvar",
-      "name": "yllvar",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/73235926?s=96&u=14caaf66806a27e216c434700eeb242e6f13a440&v=4",
+      "login": "ridhwanrazaliwork",
+      "name": "Ridhwan Razali",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/87357966?s=96&u=5092049a5324f52943ac359a8607dbb302a27a48&v=4",
       "location": "Kuala Lumpur",
-      "company": "Decentralised",
+      "company": null,
       "twitterUsername": null,
       "followers": 145,
-      "totalContributions": 497,
-      "privateContributions": 0,
-      "publicContributions": 497
+      "totalContributions": 262,
+      "privateContributions": 28,
+      "publicContributions": 234
     },
     {
       "login": "faizmokh",
@@ -1218,22 +1230,22 @@
       "location": "Malaysia",
       "company": null,
       "twitterUsername": null,
-      "followers": 144,
-      "totalContributions": 57,
-      "privateContributions": 16,
-      "publicContributions": 41
+      "followers": 143,
+      "totalContributions": 56,
+      "privateContributions": 14,
+      "publicContributions": 42
     },
     {
-      "login": "ridhwanrazaliwork",
-      "name": "Ridhwan Razali",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/87357966?s=96&u=5092049a5324f52943ac359a8607dbb302a27a48&v=4",
+      "login": "yllvar",
+      "name": "yllvar",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/73235926?s=96&u=14caaf66806a27e216c434700eeb242e6f13a440&v=4",
       "location": "Kuala Lumpur",
-      "company": null,
+      "company": "Decentralised",
       "twitterUsername": null,
-      "followers": 144,
-      "totalContributions": 250,
-      "privateContributions": 28,
-      "publicContributions": 222
+      "followers": 143,
+      "totalContributions": 462,
+      "privateContributions": 0,
+      "publicContributions": 462
     },
     {
       "login": "JapiKredi",
@@ -1243,8 +1255,8 @@
       "company": "Apple Inc",
       "twitterUsername": null,
       "followers": 142,
-      "totalContributions": 609,
-      "privateContributions": 586,
+      "totalContributions": 1128,
+      "privateContributions": 1105,
       "publicContributions": 23
     },
     {
@@ -1254,10 +1266,22 @@
       "location": "Kuala Lumpur, Malaysia",
       "company": "Gato GraphQL",
       "twitterUsername": "losoviz",
-      "followers": 141,
-      "totalContributions": 28708,
-      "privateContributions": 14330,
-      "publicContributions": 14378
+      "followers": 140,
+      "totalContributions": 28071,
+      "privateContributions": 14065,
+      "publicContributions": 14006
+    },
+    {
+      "login": "MuhammadLuqman-99",
+      "name": "Muhammad Luqman",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/92778267?s=96&u=e2ce289ecf549c6406aeaaa1be6ea5248c19e38c&v=4",
+      "location": "Malaysia",
+      "company": "@TheRedBricks",
+      "twitterUsername": null,
+      "followers": 140,
+      "totalContributions": 19815,
+      "privateContributions": 19213,
+      "publicContributions": 602
     },
     {
       "login": "rexlow",
@@ -1267,8 +1291,8 @@
       "company": "@RevenueMonster",
       "twitterUsername": "rexlow0823",
       "followers": 140,
-      "totalContributions": 700,
-      "privateContributions": 666,
+      "totalContributions": 692,
+      "privateContributions": 658,
       "publicContributions": 34
     },
     {
@@ -1303,8 +1327,8 @@
       "company": "HeryIT",
       "twitterUsername": null,
       "followers": 139,
-      "totalContributions": 457,
-      "privateContributions": 451,
+      "totalContributions": 444,
+      "privateContributions": 438,
       "publicContributions": 6
     },
     {
@@ -1332,6 +1356,18 @@
       "publicContributions": 0
     },
     {
+      "login": "zishaan1911",
+      "name": "Zishaan Ahmed",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/180066371?s=96&u=8d1c00d4cd3db90082ec8aa1dcb5b59759bf8586&v=4",
+      "location": "Malaysia",
+      "company": "Seventh Axis",
+      "twitterUsername": null,
+      "followers": 139,
+      "totalContributions": 6743,
+      "privateContributions": 3594,
+      "publicContributions": 3149
+    },
+    {
       "login": "zulh-civo",
       "name": "Zulh",
       "avatarUrl": "https://avatars.githubusercontent.com/u/75463191?s=96&u=28a4db4050ff91109673d8171a2acf4eecfcdaa6&v=4",
@@ -1351,9 +1387,9 @@
       "company": null,
       "twitterUsername": "Thevesh",
       "followers": 137,
-      "totalContributions": 1013,
-      "privateContributions": 838,
-      "publicContributions": 175
+      "totalContributions": 1040,
+      "privateContributions": 884,
+      "publicContributions": 156
     },
     {
       "login": "tmlee",
@@ -1404,6 +1440,18 @@
       "publicContributions": 24
     },
     {
+      "login": "pendakwahteknologi",
+      "name": "Pendakwah Teknologi",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/84135786?s=96&u=9d3c1a6f805ba3bed316ef91bec5e86fb26f4588&v=4",
+      "location": "Malaysia",
+      "company": "Pendakwah Teknologi",
+      "twitterUsername": "PendakwahTekno",
+      "followers": 134,
+      "totalContributions": 103,
+      "privateContributions": 0,
+      "publicContributions": 103
+    },
+    {
       "login": "qir4ni",
       "name": "Awis",
       "avatarUrl": "https://avatars.githubusercontent.com/u/31045106?s=96&u=f5710a8a72b153508b674c43c535ae5210e207d5&v=4",
@@ -1411,9 +1459,9 @@
       "company": "CHIP In Sdn Bhd",
       "twitterUsername": "qir4ni",
       "followers": 134,
-      "totalContributions": 759,
-      "privateContributions": 748,
-      "publicContributions": 11
+      "totalContributions": 776,
+      "privateContributions": 764,
+      "publicContributions": 12
     },
     {
       "login": "shahrilhamzan",
@@ -1423,21 +1471,9 @@
       "company": "work at Dominant Studio",
       "twitterUsername": null,
       "followers": 134,
-      "totalContributions": 505,
-      "privateContributions": 504,
+      "totalContributions": 480,
+      "privateContributions": 479,
       "publicContributions": 1
-    },
-    {
-      "login": "pendakwahteknologi",
-      "name": "Pendakwah Teknologi",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/84135786?s=96&u=9d3c1a6f805ba3bed316ef91bec5e86fb26f4588&v=4",
-      "location": "Malaysia",
-      "company": "Pendakwah Teknologi",
-      "twitterUsername": "PendakwahTekno",
-      "followers": 133,
-      "totalContributions": 103,
-      "privateContributions": 0,
-      "publicContributions": 103
     },
     {
       "login": "rocketscream",
@@ -1464,18 +1500,6 @@
       "publicContributions": 0
     },
     {
-      "login": "macvsrpro",
-      "name": "Shravan",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/86844356?s=96&v=4",
-      "location": "Kuala Lumpur, Malaysia",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 131,
-      "totalContributions": 64,
-      "privateContributions": 40,
-      "publicContributions": 24
-    },
-    {
       "login": "shiburagi",
       "name": "Muhammad Norzariman Razari",
       "avatarUrl": "https://avatars.githubusercontent.com/u/15533887?s=96&u=c16224feb806a42c942624a9442e0ef86f0d0670&v=4",
@@ -1483,21 +1507,9 @@
       "company": "@Xendit",
       "twitterUsername": null,
       "followers": 131,
-      "totalContributions": 532,
-      "privateContributions": 429,
-      "publicContributions": 103
-    },
-    {
-      "login": "zishaan1911",
-      "name": "Zishaan Ahmed",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/180066371?s=96&u=8d1c00d4cd3db90082ec8aa1dcb5b59759bf8586&v=4",
-      "location": "Malaysia",
-      "company": "Seventh Axis",
-      "twitterUsername": null,
-      "followers": 131,
-      "totalContributions": 5900,
-      "privateContributions": 3478,
-      "publicContributions": 2422
+      "totalContributions": 533,
+      "privateContributions": 428,
+      "publicContributions": 105
     },
     {
       "login": "Capcon-Asia",
@@ -1512,16 +1524,16 @@
       "publicContributions": 0
     },
     {
-      "login": "farhan-syah",
-      "name": "Farhan Syah",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/45132618?s=96&u=fa25a7a0205c3908494b1a5c5ff276f13c498174&v=4",
-      "location": "Malaysia",
+      "login": "macvsrpro",
+      "name": "Shravan",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/86844356?s=96&v=4",
+      "location": "Kuala Lumpur, Malaysia",
       "company": null,
-      "twitterUsername": "farhansyah90",
-      "followers": 129,
-      "totalContributions": 14271,
-      "privateContributions": 1773,
-      "publicContributions": 12498
+      "twitterUsername": null,
+      "followers": 130,
+      "totalContributions": 64,
+      "privateContributions": 40,
+      "publicContributions": 24
     },
     {
       "login": "ahmyi",
@@ -1531,9 +1543,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 128,
-      "totalContributions": 334,
-      "privateContributions": 323,
+      "totalContributions": 335,
+      "privateContributions": 324,
       "publicContributions": 11
+    },
+    {
+      "login": "farhan-syah",
+      "name": "Farhan Syah",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/45132618?s=96&u=fa25a7a0205c3908494b1a5c5ff276f13c498174&v=4",
+      "location": "Malaysia",
+      "company": null,
+      "twitterUsername": "farhansyah90",
+      "followers": 128,
+      "totalContributions": 15086,
+      "privateContributions": 1779,
+      "publicContributions": 13307
     },
     {
       "login": "Leonardoleo",
@@ -1543,8 +1567,20 @@
       "company": "@thcollective",
       "twitterUsername": "moleonext",
       "followers": 128,
-      "totalContributions": 472,
-      "privateContributions": 472,
+      "totalContributions": 476,
+      "privateContributions": 476,
+      "publicContributions": 0
+    },
+    {
+      "login": "emafazillah",
+      "name": "Ema Fazillah Abu Bakar",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/8803451?s=96&u=115a766302c904471d152b9bf9f0cb1733b610d5&v=4",
+      "location": "Malaysia",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 127,
+      "totalContributions": 0,
+      "privateContributions": 0,
       "publicContributions": 0
     },
     {
@@ -1555,9 +1591,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 127,
-      "totalContributions": 373,
+      "totalContributions": 441,
       "privateContributions": 0,
-      "publicContributions": 373
+      "publicContributions": 441
     },
     {
       "login": "zypeh",
@@ -1572,28 +1608,16 @@
       "publicContributions": 245
     },
     {
-      "login": "flanfly",
-      "name": "Kai Michaelis",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/5614769?s=96&u=ffeadf6ec3cc08947c251a8cb9f4bdcbd76e0efa&v=4",
+      "login": "kimmohito",
+      "name": "Kim Mohito",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/61388555?s=96&u=8b4d8a4e468e70713c12866962727b448c8033ac&v=4",
       "location": "Kuala Lumpur, Malaysia",
-      "company": "@open-source-firmware, @das-labor",
-      "twitterUsername": null,
+      "company": "@RojakCube",
+      "twitterUsername": "kimmohito",
       "followers": 126,
-      "totalContributions": 682,
-      "privateContributions": 204,
-      "publicContributions": 478
-    },
-    {
-      "login": "rhidoyhasanmahmud",
-      "name": "Hasan Mahmud Rhidoy",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/21336974?s=96&u=0963d97ddd3f42ae091984ea6fdb9745df25332a&v=4",
-      "location": "Malaysia",
-      "company": "@moneylion",
-      "twitterUsername": "RhidoyMahmud",
-      "followers": 126,
-      "totalContributions": 522,
-      "privateContributions": 102,
-      "publicContributions": 420
+      "totalContributions": 290,
+      "privateContributions": 169,
+      "publicContributions": 121
     },
     {
       "login": "aizatto",
@@ -1608,18 +1632,6 @@
       "publicContributions": 100
     },
     {
-      "login": "kimmohito",
-      "name": "Kim Mohito",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/61388555?s=96&u=8b4d8a4e468e70713c12866962727b448c8033ac&v=4",
-      "location": "Kuala Lumpur, Malaysia",
-      "company": "@RojakCube",
-      "twitterUsername": "kimmohito",
-      "followers": 125,
-      "totalContributions": 290,
-      "privateContributions": 169,
-      "publicContributions": 121
-    },
-    {
       "login": "maercaestro",
       "name": "Abu Huzaifah Bin Haji Bidin",
       "avatarUrl": "https://avatars.githubusercontent.com/u/129637227?s=96&u=51bcfe991ce7164a7f032a33d32dee7905cbc973&v=4",
@@ -1627,33 +1639,33 @@
       "company": null,
       "twitterUsername": null,
       "followers": 125,
-      "totalContributions": 228,
+      "totalContributions": 211,
       "privateContributions": 0,
-      "publicContributions": 228
+      "publicContributions": 211
     },
     {
-      "login": "amree",
-      "name": "Amree Zaid",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/424392?s=96&u=17c395a4cc4e90cc514858a691247fc261531da8&v=4",
+      "login": "rhidoyhasanmahmud",
+      "name": "Hasan Mahmud Rhidoy",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/21336974?s=96&u=0963d97ddd3f42ae091984ea6fdb9745df25332a&v=4",
       "location": "Malaysia",
-      "company": null,
-      "twitterUsername": "AmreeZaid",
-      "followers": 124,
-      "totalContributions": 6990,
-      "privateContributions": 6649,
-      "publicContributions": 341
+      "company": "@moneylion",
+      "twitterUsername": "RhidoyMahmud",
+      "followers": 125,
+      "totalContributions": 522,
+      "privateContributions": 102,
+      "publicContributions": 420
     },
     {
-      "login": "emafazillah",
-      "name": "Ema Fazillah Abu Bakar",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/8803451?s=96&u=115a766302c904471d152b9bf9f0cb1733b610d5&v=4",
-      "location": "Malaysia",
-      "company": null,
+      "login": "flanfly",
+      "name": "Kai Michaelis",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/5614769?s=96&u=ffeadf6ec3cc08947c251a8cb9f4bdcbd76e0efa&v=4",
+      "location": "Kuala Lumpur, Malaysia",
+      "company": "@open-source-firmware, @das-labor",
       "twitterUsername": null,
       "followers": 124,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
+      "totalContributions": 694,
+      "privateContributions": 217,
+      "publicContributions": 477
     },
     {
       "login": "kitloong",
@@ -1668,6 +1680,30 @@
       "publicContributions": 23
     },
     {
+      "login": "amree",
+      "name": "Amree Zaid",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/424392?s=96&u=17c395a4cc4e90cc514858a691247fc261531da8&v=4",
+      "location": "Malaysia",
+      "company": null,
+      "twitterUsername": "AmreeZaid",
+      "followers": 123,
+      "totalContributions": 7034,
+      "privateContributions": 6691,
+      "publicContributions": 343
+    },
+    {
+      "login": "khursani8",
+      "name": "Sani",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/5404903?s=96&u=c2e45e2d303543072dc46cfd9639126e5187ee49&v=4",
+      "location": "Kuala Lumpur",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 123,
+      "totalContributions": 924,
+      "privateContributions": 884,
+      "publicContributions": 40
+    },
+    {
       "login": "wongjiahau",
       "name": "WJH",
       "avatarUrl": "https://avatars.githubusercontent.com/u/23183656?s=96&u=a6dd109b186df1304acd2fb4b0f29c16dbe64ac8&v=4",
@@ -1675,9 +1711,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 123,
-      "totalContributions": 4848,
-      "privateContributions": 2139,
-      "publicContributions": 2709
+      "totalContributions": 5014,
+      "privateContributions": 2138,
+      "publicContributions": 2876
     },
     {
       "login": "0xN1",
@@ -1687,8 +1723,8 @@
       "company": "N1-LAB",
       "twitterUsername": "0xNeroOne",
       "followers": 122,
-      "totalContributions": 85,
-      "privateContributions": 75,
+      "totalContributions": 75,
+      "privateContributions": 65,
       "publicContributions": 10
     },
     {
@@ -1710,34 +1746,10 @@
       "location": "Kuala Lumpur, Malaysia",
       "company": "@Unique-Computing-LLC",
       "twitterUsername": null,
-      "followers": 122,
-      "totalContributions": 652,
-      "privateContributions": 226,
+      "followers": 121,
+      "totalContributions": 651,
+      "privateContributions": 225,
       "publicContributions": 426
-    },
-    {
-      "login": "khursani8",
-      "name": "Sani",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/5404903?s=96&u=c2e45e2d303543072dc46cfd9639126e5187ee49&v=4",
-      "location": "Kuala Lumpur",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 122,
-      "totalContributions": 924,
-      "privateContributions": 885,
-      "publicContributions": 39
-    },
-    {
-      "login": "MuhammadLuqman-99",
-      "name": "Muhammad Luqman",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/92778267?s=96&u=e2ce289ecf549c6406aeaaa1be6ea5248c19e38c&v=4",
-      "location": "Malaysia",
-      "company": "@TheRedBricks",
-      "twitterUsername": null,
-      "followers": 120,
-      "totalContributions": 18000,
-      "privateContributions": 17392,
-      "publicContributions": 608
     },
     {
       "login": "nekoprog",
@@ -1747,9 +1759,9 @@
       "company": "@fytz-my",
       "twitterUsername": null,
       "followers": 120,
-      "totalContributions": 153,
+      "totalContributions": 148,
       "privateContributions": 0,
-      "publicContributions": 153
+      "publicContributions": 148
     },
     {
       "login": "anonoz",
@@ -1771,9 +1783,9 @@
       "company": "IIUM",
       "twitterUsername": "darwishathibi",
       "followers": 119,
-      "totalContributions": 1706,
-      "privateContributions": 1656,
-      "publicContributions": 50
+      "totalContributions": 1692,
+      "privateContributions": 1644,
+      "publicContributions": 48
     },
     {
       "login": "faisalfs10x",
@@ -1782,34 +1794,10 @@
       "location": "Malaysia",
       "company": "GitHub",
       "twitterUsername": "faisalfs10x",
-      "followers": 119,
-      "totalContributions": 121,
+      "followers": 118,
+      "totalContributions": 122,
       "privateContributions": 82,
-      "publicContributions": 39
-    },
-    {
-      "login": "AqFad2811",
-      "name": "AqFad",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/85995579?s=96&u=c1d31642771603bfa5af1a8bdbc119dc1f259c72&v=4",
-      "location": "Malaysia",
-      "company": null,
-      "twitterUsername": "AqFad2811",
-      "followers": 118,
-      "totalContributions": 4150,
-      "privateContributions": 0,
-      "publicContributions": 4150
-    },
-    {
-      "login": "fathulfahmy",
-      "name": "Fathul Fahmy",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/100550389?s=96&u=0455337ff993feef3ddad747270fe78fa586205c&v=4",
-      "location": "Malaysia",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 118,
-      "totalContributions": 24,
-      "privateContributions": 0,
-      "publicContributions": 24
+      "publicContributions": 40
     },
     {
       "login": "josepcurto",
@@ -1819,9 +1807,45 @@
       "company": "AthenaCore",
       "twitterUsername": "josepcurto",
       "followers": 118,
-      "totalContributions": 103,
+      "totalContributions": 100,
       "privateContributions": 0,
-      "publicContributions": 103
+      "publicContributions": 100
+    },
+    {
+      "login": "AqFad2811",
+      "name": "AqFad",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/85995579?s=96&u=c1d31642771603bfa5af1a8bdbc119dc1f259c72&v=4",
+      "location": "Malaysia",
+      "company": null,
+      "twitterUsername": "AqFad2811",
+      "followers": 117,
+      "totalContributions": 4179,
+      "privateContributions": 0,
+      "publicContributions": 4179
+    },
+    {
+      "login": "fathulfahmy",
+      "name": "Fathul Fahmy",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/100550389?s=96&u=0455337ff993feef3ddad747270fe78fa586205c&v=4",
+      "location": "Malaysia",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 117,
+      "totalContributions": 24,
+      "privateContributions": 0,
+      "publicContributions": 24
+    },
+    {
+      "login": "Hazqeel09",
+      "name": "Hazqeel Afyq",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/33782405?s=96&u=f756af58d163dca93aafe0063d8eccee4b43316e&v=4",
+      "location": "Malaysia",
+      "company": "Ellzaf",
+      "twitterUsername": null,
+      "followers": 117,
+      "totalContributions": 10154,
+      "privateContributions": 9450,
+      "publicContributions": 704
     },
     {
       "login": "nafiez",
@@ -1843,9 +1867,21 @@
       "company": null,
       "twitterUsername": "nrmnqdds",
       "followers": 117,
-      "totalContributions": 286,
+      "totalContributions": 284,
       "privateContributions": 179,
-      "publicContributions": 107
+      "publicContributions": 105
+    },
+    {
+      "login": "afiqiqmal",
+      "name": "Hafiq",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/9051312?s=96&u=884c8e1728f653eb7401e6dffbd44ad872ad1062&v=4",
+      "location": "Malaysia",
+      "company": null,
+      "twitterUsername": "hafiqdotcom",
+      "followers": 116,
+      "totalContributions": 7021,
+      "privateContributions": 6858,
+      "publicContributions": 163
     },
     {
       "login": "Gajeee",
@@ -1855,8 +1891,8 @@
       "company": "UNITEN",
       "twitterUsername": null,
       "followers": 116,
-      "totalContributions": 710,
-      "privateContributions": 345,
+      "totalContributions": 715,
+      "privateContributions": 350,
       "publicContributions": 365
     },
     {
@@ -1867,9 +1903,9 @@
       "company": "@fluffyes",
       "twitterUsername": "soulchildpls",
       "followers": 115,
-      "totalContributions": 1675,
-      "privateContributions": 1646,
-      "publicContributions": 29
+      "totalContributions": 1706,
+      "privateContributions": 1680,
+      "publicContributions": 26
     },
     {
       "login": "melvinchia3636",
@@ -1878,22 +1914,10 @@
       "location": "Johor, Malaysia",
       "company": null,
       "twitterUsername": null,
-      "followers": 115,
-      "totalContributions": 8517,
-      "privateContributions": 940,
-      "publicContributions": 7577
-    },
-    {
-      "login": "afiqiqmal",
-      "name": "Hafiq",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/9051312?s=96&u=884c8e1728f653eb7401e6dffbd44ad872ad1062&v=4",
-      "location": "Malaysia",
-      "company": null,
-      "twitterUsername": "hafiqdotcom",
       "followers": 114,
-      "totalContributions": 6999,
-      "privateContributions": 6849,
-      "publicContributions": 150
+      "totalContributions": 8888,
+      "privateContributions": 979,
+      "publicContributions": 7909
     },
     {
       "login": "emotionless",
@@ -1902,22 +1926,10 @@
       "location": "Kuala Lumpur, Malaysia",
       "company": null,
       "twitterUsername": null,
-      "followers": 114,
-      "totalContributions": 762,
-      "privateContributions": 2,
-      "publicContributions": 760
-    },
-    {
-      "login": "Hazqeel09",
-      "name": "Hazqeel Afyq",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/33782405?s=96&u=f756af58d163dca93aafe0063d8eccee4b43316e&v=4",
-      "location": "Malaysia",
-      "company": "Ellzaf",
-      "twitterUsername": null,
       "followers": 113,
-      "totalContributions": 9557,
-      "privateContributions": 9287,
-      "publicContributions": 270
+      "totalContributions": 767,
+      "privateContributions": 2,
+      "publicContributions": 765
     },
     {
       "login": "jawish",
@@ -1927,9 +1939,21 @@
       "company": "LottieFiles",
       "twitterUsername": null,
       "followers": 113,
-      "totalContributions": 5465,
-      "privateContributions": 5354,
+      "totalContributions": 5488,
+      "privateContributions": 5377,
       "publicContributions": 111
+    },
+    {
+      "login": "jeroenvisxa",
+      "name": "Aminuddin H.",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/325259942?s=96&u=bb511f9f530468c59c70d208932a3dc1419c5ad4&v=4",
+      "location": "Kuala Lumpur, Malaysia",
+      "company": "MoEngage",
+      "twitterUsername": null,
+      "followers": 113,
+      "totalContributions": 143,
+      "privateContributions": 0,
+      "publicContributions": 143
     },
     {
       "login": "lbthomsen",
@@ -1939,9 +1963,9 @@
       "company": "Netcom Partner Sdn. Bhd.",
       "twitterUsername": "lbthomsen",
       "followers": 113,
-      "totalContributions": 602,
+      "totalContributions": 663,
       "privateContributions": 0,
-      "publicContributions": 602
+      "publicContributions": 663
     },
     {
       "login": "wzul",
@@ -1951,9 +1975,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 113,
-      "totalContributions": 10323,
-      "privateContributions": 8004,
-      "publicContributions": 2319
+      "totalContributions": 12255,
+      "privateContributions": 8254,
+      "publicContributions": 4001
+    },
+    {
+      "login": "bheatleyyy",
+      "name": "Sugakesshaa",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/83747297?s=96&v=4",
+      "location": "Malaysia",
+      "company": "@PixelOS-AOSP",
+      "twitterUsername": null,
+      "followers": 112,
+      "totalContributions": 198,
+      "privateContributions": 17,
+      "publicContributions": 181
     },
     {
       "login": "boonsuen",
@@ -1975,21 +2011,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 112,
-      "totalContributions": 2367,
-      "privateContributions": 2069,
-      "publicContributions": 298
-    },
-    {
-      "login": "jeroenvisxa",
-      "name": "Aminuddin H.",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/325259942?s=96&u=bb511f9f530468c59c70d208932a3dc1419c5ad4&v=4",
-      "location": "Kuala Lumpur, Malaysia",
-      "company": "MoEngage",
-      "twitterUsername": null,
-      "followers": 112,
-      "totalContributions": 143,
-      "privateContributions": 0,
-      "publicContributions": 143
+      "totalContributions": 3537,
+      "privateContributions": 3023,
+      "publicContributions": 514
     },
     {
       "login": "tarmiziAdam2005",
@@ -2004,16 +2028,28 @@
       "publicContributions": 0
     },
     {
-      "login": "bheatleyyy",
-      "name": "Sugakesshaa",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/83747297?s=96&v=4",
+      "login": "aamiradeeb",
+      "name": "aamiradeeb",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/52403140?s=96&u=1127ec14d11ed8d5a9c7bcf78c9175ff96cd9cea&v=4",
       "location": "Malaysia",
-      "company": "@PixelOS-AOSP",
+      "company": "Universiti Utara Malaysia",
       "twitterUsername": null,
       "followers": 111,
-      "totalContributions": 202,
-      "privateContributions": 16,
-      "publicContributions": 186
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
+      "login": "DreamerChaserHAH",
+      "name": "Victor Mak",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/109950820?s=96&u=cb9d9784b06114b9455c4c351b7056ed2ac81c65&v=4",
+      "location": "Kuala Lumpur",
+      "company": "Asia Pacific University",
+      "twitterUsername": "victorevolves",
+      "followers": 111,
+      "totalContributions": 901,
+      "privateContributions": 845,
+      "publicContributions": 56
     },
     {
       "login": "irshu355",
@@ -2028,18 +2064,6 @@
       "publicContributions": 0
     },
     {
-      "login": "kagesenshi",
-      "name": "Izhar Firdaus",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/480984?s=96&u=29fe1669e61ead470f21ce074bf755ff3d69e926&v=4",
-      "location": "Malaysia",
-      "company": "@koslab",
-      "twitterUsername": null,
-      "followers": 111,
-      "totalContributions": 1186,
-      "privateContributions": 103,
-      "publicContributions": 1083
-    },
-    {
       "login": "aukgit",
       "name": "MD ALIM UL KARIM",
       "avatarUrl": "https://avatars.githubusercontent.com/u/4561204?s=96&u=ab2d0946fb0bc21ca7cfc72fcfc8c73f216c696c&v=4",
@@ -2052,16 +2076,28 @@
       "publicContributions": 3
     },
     {
-      "login": "DreamerChaserHAH",
-      "name": "Victor Mak",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/109950820?s=96&u=cb9d9784b06114b9455c4c351b7056ed2ac81c65&v=4",
-      "location": "Kuala Lumpur",
-      "company": "Asia Pacific University",
-      "twitterUsername": "victorevolves",
+      "login": "kagesenshi",
+      "name": "Izhar Firdaus",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/480984?s=96&u=29fe1669e61ead470f21ce074bf755ff3d69e926&v=4",
+      "location": "Malaysia",
+      "company": "@koslab",
+      "twitterUsername": null,
       "followers": 110,
-      "totalContributions": 850,
-      "privateContributions": 794,
-      "publicContributions": 56
+      "totalContributions": 1281,
+      "privateContributions": 103,
+      "publicContributions": 1178
+    },
+    {
+      "login": "Xavier-IV",
+      "name": "Zafranudin Zafrin",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/14009259?s=96&u=8b721fa4d748de8c3a792b678fea7dfee5279d86&v=4",
+      "location": "Malaysia",
+      "company": "IU Internationale Hochschule",
+      "twitterUsername": "MohdZafranudin",
+      "followers": 110,
+      "totalContributions": 5199,
+      "privateContributions": 4938,
+      "publicContributions": 261
     },
     {
       "login": "eteubert",
@@ -2070,10 +2106,10 @@
       "location": "Malaysia",
       "company": null,
       "twitterUsername": null,
-      "followers": 110,
-      "totalContributions": 2052,
-      "privateContributions": 1794,
-      "publicContributions": 258
+      "followers": 109,
+      "totalContributions": 2138,
+      "privateContributions": 1877,
+      "publicContributions": 261
     },
     {
       "login": "superoo7",
@@ -2083,45 +2119,33 @@
       "company": "@Chromindscan",
       "twitterUsername": "jlwhoo7",
       "followers": 109,
-      "totalContributions": 378,
-      "privateContributions": 344,
+      "totalContributions": 371,
+      "privateContributions": 337,
       "publicContributions": 34
     },
     {
-      "login": "Xavier-IV",
-      "name": "Zafranudin Zafrin",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/14009259?s=96&u=8b721fa4d748de8c3a792b678fea7dfee5279d86&v=4",
+      "login": "fadhlirahim",
+      "name": "Fadhli Rahim",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/4056?s=96&u=5814273acbeb7f3866f8b1492dbb0eaf7cafc6d5&v=4",
       "location": "Malaysia",
-      "company": "IU Internationale Hochschule",
-      "twitterUsername": "MohdZafranudin",
-      "followers": 109,
-      "totalContributions": 5189,
-      "privateContributions": 4920,
-      "publicContributions": 269
-    },
-    {
-      "login": "aamiradeeb",
-      "name": "aamiradeeb",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/52403140?s=96&u=1127ec14d11ed8d5a9c7bcf78c9175ff96cd9cea&v=4",
-      "location": "Malaysia",
-      "company": "Universiti Utara Malaysia",
-      "twitterUsername": null,
-      "followers": 108,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
-      "login": "nashmuhandes",
-      "name": "Nash Muhandes",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/4926156?s=96&v=4",
-      "location": "Kuala Lumpur, Malaysia",
       "company": null,
-      "twitterUsername": "NashMuhandes",
+      "twitterUsername": "_fadhli",
       "followers": 108,
-      "totalContributions": 336,
-      "privateContributions": 0,
-      "publicContributions": 336
+      "totalContributions": 4656,
+      "privateContributions": 4402,
+      "publicContributions": 254
+    },
+    {
+      "login": "aldano-ark",
+      "name": "John yk",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/34984575?s=96&u=8140f46f3aa43167dd336b9aeaebb9fffb2ca510&v=4",
+      "location": "Kuala Lumpur, Malaysia",
+      "company": "@quanta-studio",
+      "twitterUsername": null,
+      "followers": 107,
+      "totalContributions": 13107,
+      "privateContributions": 12700,
+      "publicContributions": 407
     },
     {
       "login": "byte",
@@ -2131,21 +2155,21 @@
       "company": "grok",
       "twitterUsername": "bytebot",
       "followers": 107,
-      "totalContributions": 11200,
-      "privateContributions": 10996,
+      "totalContributions": 11586,
+      "privateContributions": 11382,
       "publicContributions": 204
     },
     {
-      "login": "fadhlirahim",
-      "name": "Fadhli Rahim",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/4056?s=96&u=5814273acbeb7f3866f8b1492dbb0eaf7cafc6d5&v=4",
-      "location": "Malaysia",
+      "login": "nashmuhandes",
+      "name": "Nash Muhandes",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/4926156?s=96&v=4",
+      "location": "Kuala Lumpur, Malaysia",
       "company": null,
-      "twitterUsername": "_fadhli",
+      "twitterUsername": "NashMuhandes",
       "followers": 107,
-      "totalContributions": 4564,
-      "privateContributions": 4310,
-      "publicContributions": 254
+      "totalContributions": 336,
+      "privateContributions": 0,
+      "publicContributions": 336
     },
     {
       "login": "tureki",
@@ -2160,18 +2184,6 @@
       "publicContributions": 0
     },
     {
-      "login": "aldano-ark",
-      "name": "John yk",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/34984575?s=96&u=8140f46f3aa43167dd336b9aeaebb9fffb2ca510&v=4",
-      "location": "Kuala Lumpur, Malaysia",
-      "company": "@quanta-studio",
-      "twitterUsername": null,
-      "followers": 106,
-      "totalContributions": 13031,
-      "privateContributions": 12624,
-      "publicContributions": 407
-    },
-    {
       "login": "Justryuz",
       "name": "Fahmi Fisal",
       "avatarUrl": "https://avatars.githubusercontent.com/u/4434876?s=96&v=4",
@@ -2179,8 +2191,8 @@
       "company": "FzTech",
       "twitterUsername": "justryuz",
       "followers": 106,
-      "totalContributions": 487,
-      "privateContributions": 177,
+      "totalContributions": 490,
+      "privateContributions": 180,
       "publicContributions": 310
     },
     {
@@ -2196,18 +2208,6 @@
       "publicContributions": 472
     },
     {
-      "login": "sykezz",
-      "name": "Saiks",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6332979?s=96&u=102ec8e1916e0f34340929bd37b4cd82df663360&v=4",
-      "location": "Malaysia / Maldives",
-      "company": null,
-      "twitterUsername": "saiikzz",
-      "followers": 105,
-      "totalContributions": 210,
-      "privateContributions": 155,
-      "publicContributions": 55
-    },
-    {
       "login": "naimulcsx",
       "name": "Naimul Haque",
       "avatarUrl": "https://avatars.githubusercontent.com/u/91200810?s=96&u=c065020042ae63cb432fbe90d21ded7144385a1a&v=4",
@@ -2215,9 +2215,9 @@
       "company": null,
       "twitterUsername": "naimulcsx",
       "followers": 104,
-      "totalContributions": 1854,
-      "privateContributions": 1810,
-      "publicContributions": 44
+      "totalContributions": 1888,
+      "privateContributions": 1848,
+      "publicContributions": 40
     },
     {
       "login": "ongzzzzzz",
@@ -2228,8 +2228,20 @@
       "twitterUsername": "ongzzzzzz",
       "followers": 104,
       "totalContributions": 41,
-      "privateContributions": 21,
-      "publicContributions": 20
+      "privateContributions": 11,
+      "publicContributions": 30
+    },
+    {
+      "login": "ORCHORDS",
+      "name": "ORCHORDS.COM",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/72497645?s=96&u=069ac19d9836f8c99321a83f4f4c639cbcf5d365&v=4",
+      "location": "Malaysia",
+      "company": "ORCHORDS.COM",
+      "twitterUsername": "orchords",
+      "followers": 104,
+      "totalContributions": 17198,
+      "privateContributions": 12177,
+      "publicContributions": 5021
     },
     {
       "login": "SalmanEunus27",
@@ -2239,9 +2251,9 @@
       "company": "International Islamic University Malaysia",
       "twitterUsername": "ibne_eunus",
       "followers": 104,
-      "totalContributions": 152,
+      "totalContributions": 150,
       "privateContributions": 107,
-      "publicContributions": 45
+      "publicContributions": 43
     },
     {
       "login": "Mamanggans",
@@ -2256,6 +2268,18 @@
       "publicContributions": 40
     },
     {
+      "login": "oalhassanqt",
+      "name": "Abdullah",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/325335373?s=96&u=8530cdbc59f24f5f934231e769a51fb4ff273321&v=4",
+      "location": "Kuala Lumpur, Malaysia",
+      "company": "Grab",
+      "twitterUsername": null,
+      "followers": 103,
+      "totalContributions": 177,
+      "privateContributions": 0,
+      "publicContributions": 177
+    },
+    {
       "login": "salimi-my",
       "name": "Salimi",
       "avatarUrl": "https://avatars.githubusercontent.com/u/55532224?s=96&u=d4ae90070cf62932e6f15ae63b008b3ad77ddcea&v=4",
@@ -2263,21 +2287,33 @@
       "company": "@smarttechtank",
       "twitterUsername": null,
       "followers": 103,
-      "totalContributions": 835,
-      "privateContributions": 726,
+      "totalContributions": 790,
+      "privateContributions": 681,
       "publicContributions": 109
     },
     {
-      "login": "TheodoreGalanos",
-      "name": "Theodore Galanos",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/13436572?s=96&v=4",
-      "location": "Kuala Lumpur",
-      "company": "Austrian Institute of Technology",
-      "twitterUsername": "TheodoreGalanos",
+      "login": "sykezz",
+      "name": "Saiks",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6332979?s=96&u=102ec8e1916e0f34340929bd37b4cd82df663360&v=4",
+      "location": "Malaysia / Maldives",
+      "company": null,
+      "twitterUsername": "saiikzz",
       "followers": 103,
-      "totalContributions": 709,
-      "privateContributions": 0,
-      "publicContributions": 709
+      "totalContributions": 206,
+      "privateContributions": 155,
+      "publicContributions": 51
+    },
+    {
+      "login": "zineanteoh",
+      "name": "Zi Nean Teoh",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/58854510?s=96&u=76c9005fa326e49336b1c02305e99d4e96097ac8&v=4",
+      "location": "Kuala Lumpur, Malaysia",
+      "company": null,
+      "twitterUsername": "zineanteoh",
+      "followers": 103,
+      "totalContributions": 1714,
+      "privateContributions": 1660,
+      "publicContributions": 54
     },
     {
       "login": "abhishek71994",
@@ -2292,16 +2328,28 @@
       "publicContributions": 6
     },
     {
-      "login": "ORCHORDS",
-      "name": "ORCHORDS.COM",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/72497645?s=96&u=069ac19d9836f8c99321a83f4f4c639cbcf5d365&v=4",
-      "location": "Malaysia",
-      "company": "ORCHORDS.COM",
-      "twitterUsername": "orchords",
+      "login": "TheodoreGalanos",
+      "name": "Theodore Galanos",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/13436572?s=96&v=4",
+      "location": "Kuala Lumpur",
+      "company": "Austrian Institute of Technology",
+      "twitterUsername": "TheodoreGalanos",
       "followers": 102,
-      "totalContributions": 4984,
+      "totalContributions": 709,
       "privateContributions": 0,
-      "publicContributions": 4984
+      "publicContributions": 709
+    },
+    {
+      "login": "christopher192",
+      "name": "Christopher Hu",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/40853270?s=96&u=95d375a9c39bc9e2636f175641ffbca074fd7cb9&v=4",
+      "location": "Malaysia",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 101,
+      "totalContributions": 2,
+      "privateContributions": 0,
+      "publicContributions": 2
     },
     {
       "login": "feedsbrain",
@@ -2311,9 +2359,9 @@
       "company": "@setel-engineering",
       "twitterUsername": "feedsbrain",
       "followers": 101,
-      "totalContributions": 2485,
-      "privateContributions": 2430,
-      "publicContributions": 55
+      "totalContributions": 2488,
+      "privateContributions": 2432,
+      "publicContributions": 56
     },
     {
       "login": "muazhazali",
@@ -2322,46 +2370,10 @@
       "location": "Kuala Lumpur, Malaysia",
       "company": "University Teknologi Mara",
       "twitterUsername": null,
-      "followers": 101,
-      "totalContributions": 993,
-      "privateContributions": 374,
-      "publicContributions": 619
-    },
-    {
-      "login": "zineanteoh",
-      "name": "Zi Nean Teoh",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/58854510?s=96&u=76c9005fa326e49336b1c02305e99d4e96097ac8&v=4",
-      "location": "Kuala Lumpur, Malaysia",
-      "company": null,
-      "twitterUsername": "zineanteoh",
-      "followers": 101,
-      "totalContributions": 1668,
-      "privateContributions": 1620,
-      "publicContributions": 48
-    },
-    {
-      "login": "christopher192",
-      "name": "Christopher Hu",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/40853270?s=96&u=95d375a9c39bc9e2636f175641ffbca074fd7cb9&v=4",
-      "location": "Malaysia",
-      "company": null,
-      "twitterUsername": null,
       "followers": 100,
-      "totalContributions": 2,
-      "privateContributions": 0,
-      "publicContributions": 2
-    },
-    {
-      "login": "oalhassanqt",
-      "name": "Abdullah",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/325335373?s=96&u=8530cdbc59f24f5f934231e769a51fb4ff273321&v=4",
-      "location": "Kuala Lumpur, Malaysia",
-      "company": "Grab",
-      "twitterUsername": null,
-      "followers": 100,
-      "totalContributions": 177,
-      "privateContributions": 0,
-      "publicContributions": 177
+      "totalContributions": 1046,
+      "privateContributions": 424,
+      "publicContributions": 622
     },
     {
       "login": "renettarenula",
@@ -2371,8 +2383,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 99,
-      "totalContributions": 32,
-      "privateContributions": 32,
+      "totalContributions": 67,
+      "privateContributions": 67,
       "publicContributions": 0
     },
     {
@@ -2383,9 +2395,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 99,
-      "totalContributions": 110,
-      "privateContributions": 95,
+      "totalContributions": 104,
+      "privateContributions": 89,
       "publicContributions": 15
+    },
+    {
+      "login": "wolfyxbt",
+      "name": "wolfyxbt",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/113743235?s=96&u=37add793320dd26dbc5021407058fca4873758f0&v=4",
+      "location": "Malaysia",
+      "company": null,
+      "twitterUsername": "wolfyxbt",
+      "followers": 99,
+      "totalContributions": 405,
+      "privateContributions": 0,
+      "publicContributions": 405
     },
     {
       "login": "dark-warlord14",
@@ -2410,6 +2434,18 @@
       "totalContributions": 220,
       "privateContributions": 0,
       "publicContributions": 220
+    },
+    {
+      "login": "hollowaykeanho",
+      "name": "(Holloway) Chew, Kean Ho",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/7259572?s=96&u=20dc4baff65e35fffc314e7a07bac6a1fe4ae40a&v=4",
+      "location": "Malaysia, South East Asia",
+      "company": "Independent",
+      "twitterUsername": null,
+      "followers": 98,
+      "totalContributions": 3542,
+      "privateContributions": 0,
+      "publicContributions": 3542
     },
     {
       "login": "shangyilim",
@@ -2448,85 +2484,13 @@
       "publicContributions": 0
     },
     {
-      "login": "hollowaykeanho",
-      "name": "(Holloway) Chew, Kean Ho",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/7259572?s=96&u=20dc4baff65e35fffc314e7a07bac6a1fe4ae40a&v=4",
-      "location": "Malaysia, South East Asia",
-      "company": "Independent",
-      "twitterUsername": null,
-      "followers": 97,
-      "totalContributions": 3542,
-      "privateContributions": 0,
-      "publicContributions": 3542
-    },
-    {
-      "login": "wolfyxbt",
-      "name": "wolfyxbt",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/113743235?s=96&u=37add793320dd26dbc5021407058fca4873758f0&v=4",
-      "location": "Malaysia",
-      "company": null,
-      "twitterUsername": "wolfyxbt",
-      "followers": 97,
-      "totalContributions": 411,
-      "privateContributions": 0,
-      "publicContributions": 411
-    },
-    {
-      "login": "jk-gan",
-      "name": "Gan Jun Kai",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/7545747?s=96&u=ecd6fc8fcb20d3913c42489a1cbc9c1a5cb1aec0&v=4",
-      "location": "Malaysia",
-      "company": "@mindvalley",
-      "twitterUsername": "jk_gan",
-      "followers": 93,
-      "totalContributions": 1632,
-      "privateContributions": 1559,
-      "publicContributions": 73
-    },
-    {
-      "login": "longyap",
-      "name": "longyap",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/24841306?s=96&u=05b1c7a39e97194b324e5ccc3562920e89c5720a&v=4",
-      "location": "Malaysia",
-      "company": "Masonic Audio Technology",
-      "twitterUsername": null,
-      "followers": 93,
-      "totalContributions": 354,
-      "privateContributions": 349,
-      "publicContributions": 5
-    },
-    {
-      "login": "OysterD3",
-      "name": "Oyster Lee",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/7383278?s=96&u=2d1a348f66ea7fa21079d0ad321e09efebffde53&v=4",
-      "location": "Melaka, Malaysia",
-      "company": "@AntInternational",
-      "twitterUsername": "OysterD3",
-      "followers": 93,
-      "totalContributions": 4029,
-      "privateContributions": 3570,
-      "publicContributions": 459
-    },
-    {
-      "login": "addisonschultz",
-      "name": "Addison",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/42930383?s=96&u=759d01d33ab33a0d0d333561c329bfa05147e992&v=4",
-      "location": "Tokyo / Amsterdam / Kuala Lumpur",
-      "company": "@gitbookIO",
-      "twitterUsername": "addisonschultz",
-      "followers": 92,
-      "totalContributions": 1013,
-      "privateContributions": 621,
-      "publicContributions": 392
-    },
-    {
       "login": "ahassanjiqx",
       "name": "Aisha K.",
       "avatarUrl": "https://avatars.githubusercontent.com/u/325166509?s=96&u=b7eeafa667052440f9786a888dbbcc779455a130&v=4",
       "location": "Kuala Lumpur, Malaysia",
       "company": "Shopee",
       "twitterUsername": null,
-      "followers": 92,
+      "followers": 95,
       "totalContributions": 175,
       "privateContributions": 0,
       "publicContributions": 175
@@ -2538,10 +2502,46 @@
       "location": "Malaysia",
       "company": null,
       "twitterUsername": null,
-      "followers": 92,
-      "totalContributions": 134,
-      "privateContributions": 100,
+      "followers": 93,
+      "totalContributions": 202,
+      "privateContributions": 168,
       "publicContributions": 34
+    },
+    {
+      "login": "jk-gan",
+      "name": "Gan Jun Kai",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/7545747?s=96&u=ecd6fc8fcb20d3913c42489a1cbc9c1a5cb1aec0&v=4",
+      "location": "Malaysia",
+      "company": "@mindvalley",
+      "twitterUsername": "jk_gan",
+      "followers": 93,
+      "totalContributions": 1680,
+      "privateContributions": 1607,
+      "publicContributions": 73
+    },
+    {
+      "login": "longyap",
+      "name": "longyap",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/24841306?s=96&u=05b1c7a39e97194b324e5ccc3562920e89c5720a&v=4",
+      "location": "Malaysia",
+      "company": "Masonic Audio Technology",
+      "twitterUsername": null,
+      "followers": 93,
+      "totalContributions": 362,
+      "privateContributions": 357,
+      "publicContributions": 5
+    },
+    {
+      "login": "OysterD3",
+      "name": "Oyster Lee",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/7383278?s=96&u=2d1a348f66ea7fa21079d0ad321e09efebffde53&v=4",
+      "location": "Melaka, Malaysia",
+      "company": "@AntInternational",
+      "twitterUsername": "OysterD3",
+      "followers": 93,
+      "totalContributions": 4234,
+      "privateContributions": 3775,
+      "publicContributions": 459
     },
     {
       "login": "shadany7824",
@@ -2550,10 +2550,22 @@
       "location": "Kuala Lumpur, Malaysia",
       "company": null,
       "twitterUsername": null,
-      "followers": 92,
+      "followers": 93,
       "totalContributions": 151,
       "privateContributions": 0,
       "publicContributions": 151
+    },
+    {
+      "login": "cwkang1998",
+      "name": "WK",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/23054115?s=96&u=d55212bb26181ff2e0ee79e425dd0cce52ae9593&v=4",
+      "location": "Malaysia",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 92,
+      "totalContributions": 1599,
+      "privateContributions": 1472,
+      "publicContributions": 127
     },
     {
       "login": "si3nloong",
@@ -2563,8 +2575,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 92,
-      "totalContributions": 301,
-      "privateContributions": 276,
+      "totalContributions": 294,
+      "privateContributions": 269,
       "publicContributions": 25
     },
     {
@@ -2580,6 +2592,30 @@
       "publicContributions": 17
     },
     {
+      "login": "yudhiesh",
+      "name": "Yudhiesh Ravindranath",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/55042754?s=96&u=906030b46e6e09e1d30459b0dea7e45f802ccd7c&v=4",
+      "location": "Kuala Lumpur",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 92,
+      "totalContributions": 167,
+      "privateContributions": 49,
+      "publicContributions": 118
+    },
+    {
+      "login": "addisonschultz",
+      "name": "Addison",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/42930383?s=96&u=759d01d33ab33a0d0d333561c329bfa05147e992&v=4",
+      "location": "Tokyo / Amsterdam / Kuala Lumpur",
+      "company": "@gitbookIO",
+      "twitterUsername": "addisonschultz",
+      "followers": 91,
+      "totalContributions": 1041,
+      "privateContributions": 632,
+      "publicContributions": 409
+    },
+    {
       "login": "ccy",
       "name": "Chee-Yang, Chau",
       "avatarUrl": "https://avatars.githubusercontent.com/u/865670?s=96&u=5bf4cfc19f732f1bed06054d8e04199bea2b6756&v=4",
@@ -2592,18 +2628,6 @@
       "publicContributions": 40
     },
     {
-      "login": "cwkang1998",
-      "name": "WK",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/23054115?s=96&u=d55212bb26181ff2e0ee79e425dd0cce52ae9593&v=4",
-      "location": "Malaysia",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 91,
-      "totalContributions": 1321,
-      "privateContributions": 1194,
-      "publicContributions": 127
-    },
-    {
       "login": "jimmy54",
       "name": "jimmy54",
       "avatarUrl": "https://avatars.githubusercontent.com/u/1673958?s=96&u=92df4ce1a8b959521b4a878853ed5b222c2788e5&v=4",
@@ -2611,21 +2635,21 @@
       "company": "one",
       "twitterUsername": null,
       "followers": 91,
-      "totalContributions": 172,
+      "totalContributions": 171,
       "privateContributions": 0,
-      "publicContributions": 172
+      "publicContributions": 171
     },
     {
-      "login": "yudhiesh",
-      "name": "Yudhiesh Ravindranath",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/55042754?s=96&u=906030b46e6e09e1d30459b0dea7e45f802ccd7c&v=4",
-      "location": "Kuala Lumpur",
-      "company": null,
+      "login": "bashketchum02",
+      "name": "bash ketchum",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/46514454?s=96&u=fb3c93de8a48cc5e67394b00bc33c3f0569e0026&v=4",
+      "location": "Malaysia",
+      "company": "@grab",
       "twitterUsername": null,
-      "followers": 91,
-      "totalContributions": 167,
-      "privateContributions": 49,
-      "publicContributions": 118
+      "followers": 90,
+      "totalContributions": 628,
+      "privateContributions": 589,
+      "publicContributions": 39
     },
     {
       "login": "easonchai",
@@ -2635,9 +2659,9 @@
       "company": null,
       "twitterUsername": "easonchaiii",
       "followers": 90,
-      "totalContributions": 5166,
-      "privateContributions": 4743,
-      "publicContributions": 423
+      "totalContributions": 5610,
+      "privateContributions": 5192,
+      "publicContributions": 418
     },
     {
       "login": "h4ck4life",
@@ -2647,33 +2671,9 @@
       "company": "Dev.",
       "twitterUsername": null,
       "followers": 90,
-      "totalContributions": 673,
-      "privateContributions": 595,
+      "totalContributions": 638,
+      "privateContributions": 560,
       "publicContributions": 78
-    },
-    {
-      "login": "sumardi",
-      "name": "Sumardi Shukor",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/315603?s=96&v=4",
-      "location": "Cyberjaya, Malaysia",
-      "company": null,
-      "twitterUsername": "sumardi",
-      "followers": 90,
-      "totalContributions": 620,
-      "privateContributions": 507,
-      "publicContributions": 113
-    },
-    {
-      "login": "Amjad50",
-      "name": "Amjad Alsharafi",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/26300843?s=96&v=4",
-      "location": "Malaysia",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 89,
-      "totalContributions": 5693,
-      "privateContributions": 5491,
-      "publicContributions": 202
     },
     {
       "login": "aqhmal",
@@ -2688,28 +2688,16 @@
       "publicContributions": 7
     },
     {
-      "login": "bashketchum02",
-      "name": "bash ketchum",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/46514454?s=96&u=fb3c93de8a48cc5e67394b00bc33c3f0569e0026&v=4",
-      "location": "Malaysia",
-      "company": "@grab",
-      "twitterUsername": null,
+      "login": "RavinRau",
+      "name": "Ravin Rau",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/12477629?s=96&u=75ee24b44b9552c278e8d62c508e2b5ef3551d9c&v=4",
+      "location": "Kuala Lumpur, Malaysia",
+      "company": null,
+      "twitterUsername": "RavinRau",
       "followers": 89,
-      "totalContributions": 710,
-      "privateContributions": 671,
-      "publicContributions": 39
-    },
-    {
-      "login": "denjhang",
-      "name": "Denjhang Liu",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/61811583?s=96&u=beff83369098c18cc216dc1ffacca41b9133fc37&v=4",
-      "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
-      "company": "Denjiang's Retro Hardware",
-      "twitterUsername": "tzvyrkn734834",
-      "followers": 89,
-      "totalContributions": 2752,
-      "privateContributions": 431,
-      "publicContributions": 2321
+      "totalContributions": 1192,
+      "privateContributions": 1188,
+      "publicContributions": 4
     },
     {
       "login": "rubentlz",
@@ -2722,6 +2710,42 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
+    },
+    {
+      "login": "Amjad50",
+      "name": "Amjad Alsharafi",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/26300843?s=96&v=4",
+      "location": "Malaysia",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 88,
+      "totalContributions": 5933,
+      "privateContributions": 5657,
+      "publicContributions": 276
+    },
+    {
+      "login": "denjhang",
+      "name": "Denjhang Liu",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/61811583?s=96&u=beff83369098c18cc216dc1ffacca41b9133fc37&v=4",
+      "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+      "company": "Denjiang's Retro Hardware",
+      "twitterUsername": "tzvyrkn734834",
+      "followers": 88,
+      "totalContributions": 2852,
+      "privateContributions": 431,
+      "publicContributions": 2421
+    },
+    {
+      "login": "sumardi",
+      "name": "Sumardi Shukor",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/315603?s=96&v=4",
+      "location": "Cyberjaya, Malaysia",
+      "company": null,
+      "twitterUsername": "sumardi",
+      "followers": 88,
+      "totalContributions": 860,
+      "privateContributions": 761,
+      "publicContributions": 99
     },
     {
       "login": "sweemeng",
@@ -2743,8 +2767,8 @@
       "company": "DHL",
       "twitterUsername": "jerrychong25",
       "followers": 87,
-      "totalContributions": 424,
-      "privateContributions": 332,
+      "totalContributions": 420,
+      "privateContributions": 328,
       "publicContributions": 92
     },
     {
@@ -2767,33 +2791,9 @@
       "company": "Mindvalley",
       "twitterUsername": null,
       "followers": 87,
-      "totalContributions": 4112,
-      "privateContributions": 3988,
-      "publicContributions": 124
-    },
-    {
-      "login": "RavinRau",
-      "name": "Ravin Rau",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/12477629?s=96&u=75ee24b44b9552c278e8d62c508e2b5ef3551d9c&v=4",
-      "location": "Kuala Lumpur, Malaysia",
-      "company": null,
-      "twitterUsername": "RavinRau",
-      "followers": 87,
-      "totalContributions": 1202,
-      "privateContributions": 1198,
-      "publicContributions": 4
-    },
-    {
-      "login": "Ripwords",
-      "name": "JJ Teoh",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/58784686?s=96&u=4f4f695753ee3433007046c9ef56f40b8354dfd5&v=4",
-      "location": "Malaysia",
-      "company": "Studio20",
-      "twitterUsername": "Ripwords_",
-      "followers": 87,
-      "totalContributions": 15579,
-      "privateContributions": 11138,
-      "publicContributions": 4441
+      "totalContributions": 4225,
+      "privateContributions": 4097,
+      "publicContributions": 128
     },
     {
       "login": "allending",
@@ -2803,33 +2803,9 @@
       "company": "@snappymob",
       "twitterUsername": "alding",
       "followers": 86,
-      "totalContributions": 3316,
-      "privateContributions": 3316,
+      "totalContributions": 4737,
+      "privateContributions": 4737,
       "publicContributions": 0
-    },
-    {
-      "login": "ddrdushy",
-      "name": "ddr dushy",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/17252833?s=96&u=1fec8dadc2acbadd85774cf9c4f4b98252910094&v=4",
-      "location": "Malaysia",
-      "company": "@SymprioDev",
-      "twitterUsername": null,
-      "followers": 86,
-      "totalContributions": 2662,
-      "privateContributions": 1470,
-      "publicContributions": 1192
-    },
-    {
-      "login": "habibtalib",
-      "name": "Habib Talib",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/7113831?s=96&u=313b38d26654cf356155b691f8f8f9a3dd449ccb&v=4",
-      "location": "Malaysia",
-      "company": "Synctexs Solution",
-      "twitterUsername": "cyberx11",
-      "followers": 86,
-      "totalContributions": 36924,
-      "privateContributions": 36042,
-      "publicContributions": 882
     },
     {
       "login": "limkokhole",
@@ -2863,8 +2839,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 86,
-      "totalContributions": 162,
-      "privateContributions": 161,
+      "totalContributions": 148,
+      "privateContributions": 147,
       "publicContributions": 1
     },
     {
@@ -2875,9 +2851,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 86,
-      "totalContributions": 718,
-      "privateContributions": 399,
-      "publicContributions": 319
+      "totalContributions": 780,
+      "privateContributions": 452,
+      "publicContributions": 328
     },
     {
       "login": "zaimanza",
@@ -2892,16 +2868,40 @@
       "publicContributions": 28
     },
     {
-      "login": "Juneezee",
-      "name": "Eng Zer Jun",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/20135478?s=96&u=ff913ee45c2c6250accd6eb785a4123fb0eda01f&v=4",
+      "login": "ddrdushy",
+      "name": "ddr dushy",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/17252833?s=96&u=1fec8dadc2acbadd85774cf9c4f4b98252910094&v=4",
       "location": "Malaysia",
-      "company": null,
-      "twitterUsername": "juneezee",
+      "company": "@SymprioDev",
+      "twitterUsername": null,
       "followers": 85,
-      "totalContributions": 1920,
-      "privateContributions": 1568,
-      "publicContributions": 352
+      "totalContributions": 2662,
+      "privateContributions": 1470,
+      "publicContributions": 1192
+    },
+    {
+      "login": "habibtalib",
+      "name": "Habib Talib",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/7113831?s=96&u=313b38d26654cf356155b691f8f8f9a3dd449ccb&v=4",
+      "location": "Malaysia",
+      "company": "Synctexs Solution",
+      "twitterUsername": "cyberx11",
+      "followers": 85,
+      "totalContributions": 38240,
+      "privateContributions": 37361,
+      "publicContributions": 879
+    },
+    {
+      "login": "kwongtn",
+      "name": "KwongTN",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/5886584?s=96&u=8ff471f4fad434a2ac8a0a0621eec3c1ec838d7e&v=4",
+      "location": "Subang Jaya, Selangor, Malaysia.",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 85,
+      "totalContributions": 1582,
+      "privateContributions": 98,
+      "publicContributions": 1484
     },
     {
       "login": "xmhafiz",
@@ -2911,8 +2911,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 85,
-      "totalContributions": 3733,
-      "privateContributions": 3696,
+      "totalContributions": 3898,
+      "privateContributions": 3861,
       "publicContributions": 37
     },
     {
@@ -2923,9 +2923,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 84,
-      "totalContributions": 203,
+      "totalContributions": 191,
       "privateContributions": 0,
-      "publicContributions": 203
+      "publicContributions": 191
     },
     {
       "login": "harimau99",
@@ -2940,28 +2940,16 @@
       "publicContributions": 41
     },
     {
-      "login": "henzljw",
-      "name": "henz",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/65068770?s=96&u=a5157bfc25ac73ad45ccffa16677959494024e02&v=4",
-      "location": "Johor Darul Takzim, Malaysia",
+      "login": "lamarios",
+      "name": "Paul Fauchon",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1192563?s=96&v=4",
+      "location": "Kuala Lumpur, Malaysia",
       "company": null,
       "twitterUsername": null,
       "followers": 84,
-      "totalContributions": 8,
-      "privateContributions": 0,
-      "publicContributions": 8
-    },
-    {
-      "login": "kwongtn",
-      "name": "KwongTN",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/5886584?s=96&u=8ff471f4fad434a2ac8a0a0621eec3c1ec838d7e&v=4",
-      "location": "Subang Jaya, Selangor, Malaysia.",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 84,
-      "totalContributions": 739,
-      "privateContributions": 94,
-      "publicContributions": 645
+      "totalContributions": 1165,
+      "privateContributions": 693,
+      "publicContributions": 472
     },
     {
       "login": "leechiahwa",
@@ -2983,9 +2971,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 84,
-      "totalContributions": 900,
-      "privateContributions": 883,
-      "publicContributions": 17
+      "totalContributions": 1135,
+      "privateContributions": 1116,
+      "publicContributions": 19
+    },
+    {
+      "login": "AzimsTech",
+      "name": "Wan Azims",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/12103851?s=96&u=f1b0a0724c8893a01170fa0e26585002648fd522&v=4",
+      "location": "Malaysia",
+      "company": "AzimsTech",
+      "twitterUsername": "AzimsLives",
+      "followers": 83,
+      "totalContributions": 617,
+      "privateContributions": 77,
+      "publicContributions": 540
     },
     {
       "login": "esikmalazman",
@@ -3000,28 +3000,28 @@
       "publicContributions": 112
     },
     {
-      "login": "lamarios",
-      "name": "Paul Fauchon",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1192563?s=96&v=4",
-      "location": "Kuala Lumpur, Malaysia",
+      "login": "henzljw",
+      "name": "henz",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/65068770?s=96&u=a5157bfc25ac73ad45ccffa16677959494024e02&v=4",
+      "location": "Johor Darul Takzim, Malaysia",
       "company": null,
       "twitterUsername": null,
       "followers": 83,
-      "totalContributions": 1166,
-      "privateContributions": 688,
-      "publicContributions": 478
+      "totalContributions": 8,
+      "privateContributions": 0,
+      "publicContributions": 8
     },
     {
-      "login": "ridhwanrosman1901",
-      "name": "Ridhwan Rosman",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/93706342?s=96&u=29c44d01497b6d33700523f712eb7222fe44d338&v=4",
-      "location": "Kuala Lumpur, Malaysia",
-      "company": null,
-      "twitterUsername": null,
+      "login": "Ripwords",
+      "name": "JJ Teoh",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/58784686?s=96&u=4f4f695753ee3433007046c9ef56f40b8354dfd5&v=4",
+      "location": "Malaysia",
+      "company": "Studio20",
+      "twitterUsername": "Ripwords_",
       "followers": 83,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
+      "totalContributions": 15873,
+      "privateContributions": 11422,
+      "publicContributions": 4451
     },
     {
       "login": "zahinz",
@@ -3031,21 +3031,9 @@
       "company": "@sudo127",
       "twitterUsername": "zahinzulkipli",
       "followers": 83,
-      "totalContributions": 8777,
-      "privateContributions": 8768,
-      "publicContributions": 9
-    },
-    {
-      "login": "AzimsTech",
-      "name": "Wan Azims",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/12103851?s=96&u=f1b0a0724c8893a01170fa0e26585002648fd522&v=4",
-      "location": "Malaysia",
-      "company": "AzimsTech",
-      "twitterUsername": "AzimsLives",
-      "followers": 82,
-      "totalContributions": 610,
-      "privateContributions": 77,
-      "publicContributions": 533
+      "totalContributions": 8801,
+      "privateContributions": 8795,
+      "publicContributions": 6
     },
     {
       "login": "cylim",
@@ -3055,9 +3043,33 @@
       "company": null,
       "twitterUsername": "seewhy",
       "followers": 82,
-      "totalContributions": 3428,
-      "privateContributions": 3257,
+      "totalContributions": 3499,
+      "privateContributions": 3328,
       "publicContributions": 171
+    },
+    {
+      "login": "Juneezee",
+      "name": "Eng Zer Jun",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/20135478?s=96&u=ff913ee45c2c6250accd6eb785a4123fb0eda01f&v=4",
+      "location": "Malaysia",
+      "company": null,
+      "twitterUsername": "juneezee",
+      "followers": 82,
+      "totalContributions": 1979,
+      "privateContributions": 1631,
+      "publicContributions": 348
+    },
+    {
+      "login": "ridhwanrosman1901",
+      "name": "Ridhwan Rosman",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/93706342?s=96&u=29c44d01497b6d33700523f712eb7222fe44d338&v=4",
+      "location": "Kuala Lumpur, Malaysia",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 82,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
     },
     {
       "login": "bruceoutdoors",
@@ -3067,21 +3079,9 @@
       "company": "@MoneyLion",
       "twitterUsername": null,
       "followers": 81,
-      "totalContributions": 5347,
-      "privateContributions": 5324,
+      "totalContributions": 5423,
+      "privateContributions": 5400,
       "publicContributions": 23
-    },
-    {
-      "login": "hariadi",
-      "name": "Hariadi Hinta",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/376635?s=96&v=4",
-      "location": "Cyberjaya, Malaysia",
-      "company": "Hariadi.Org",
-      "twitterUsername": "hariadi",
-      "followers": 81,
-      "totalContributions": 200,
-      "privateContributions": 198,
-      "publicContributions": 2
     },
     {
       "login": "khalid-hussain",
@@ -3091,9 +3091,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 81,
-      "totalContributions": 255,
+      "totalContributions": 261,
       "privateContributions": 31,
-      "publicContributions": 224
+      "publicContributions": 230
     },
     {
       "login": "nawawi",
@@ -3103,8 +3103,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 81,
-      "totalContributions": 1578,
-      "privateContributions": 1526,
+      "totalContributions": 1644,
+      "privateContributions": 1592,
       "publicContributions": 52
     },
     {
@@ -3130,6 +3130,18 @@
       "totalContributions": 34,
       "privateContributions": 21,
       "publicContributions": 13
+    },
+    {
+      "login": "hariadi",
+      "name": "Hariadi Hinta",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/376635?s=96&v=4",
+      "location": "Cyberjaya, Malaysia",
+      "company": "Hariadi.Org",
+      "twitterUsername": "hariadi",
+      "followers": 80,
+      "totalContributions": 202,
+      "privateContributions": 200,
+      "publicContributions": 2
     },
     {
       "login": "firdauskotp",
@@ -3163,8 +3175,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 79,
-      "totalContributions": 2354,
-      "privateContributions": 2345,
+      "totalContributions": 2425,
+      "privateContributions": 2416,
       "publicContributions": 9
     },
     {
@@ -3187,8 +3199,20 @@
       "company": "@MoneyLion",
       "twitterUsername": null,
       "followers": 79,
-      "totalContributions": 1451,
-      "privateContributions": 1451,
+      "totalContributions": 1480,
+      "privateContributions": 1480,
+      "publicContributions": 0
+    },
+    {
+      "login": "afif-dev",
+      "name": "Afif Dev",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/8979472?s=96&u=c043852325c88d658f2202f29dc006b003ad78a2&v=4",
+      "location": "Kuala Lumpur",
+      "company": null,
+      "twitterUsername": "afif_dev",
+      "followers": 78,
+      "totalContributions": 0,
+      "privateContributions": 0,
       "publicContributions": 0
     },
     {
@@ -3204,16 +3228,16 @@
       "publicContributions": 4
     },
     {
-      "login": "marcustut",
-      "name": "Marcus Lee",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/59773847?s=96&u=b1662719777a6d8315b9842dd56f3d7ad95c5652&v=4",
-      "location": "Kuala Lumpur, Malaysia",
-      "company": "Balaena Quant",
-      "twitterUsername": "geminimarcus",
+      "login": "Light2Dark",
+      "name": "Shahmir Varqha",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/19585239?s=96&u=8a67f33c8b8eecf40179b0b91668715eff6b5e45&v=4",
+      "location": "Malaysia",
+      "company": null,
+      "twitterUsername": null,
       "followers": 78,
-      "totalContributions": 2579,
-      "privateContributions": 2142,
-      "publicContributions": 437
+      "totalContributions": 5417,
+      "privateContributions": 3202,
+      "publicContributions": 2215
     },
     {
       "login": "0xYudhishthra",
@@ -3223,21 +3247,33 @@
       "company": "Cross Margin Labs, Inc.",
       "twitterUsername": "0xYudhishthra",
       "followers": 77,
-      "totalContributions": 27494,
-      "privateContributions": 25565,
-      "publicContributions": 1929
+      "totalContributions": 29310,
+      "privateContributions": 27385,
+      "publicContributions": 1925
     },
     {
-      "login": "afif-dev",
-      "name": "Afif Dev",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/8979472?s=96&u=c043852325c88d658f2202f29dc006b003ad78a2&v=4",
-      "location": "Kuala Lumpur",
-      "company": null,
-      "twitterUsername": "afif_dev",
+      "login": "marcustut",
+      "name": "Marcus Lee",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/59773847?s=96&u=b1662719777a6d8315b9842dd56f3d7ad95c5652&v=4",
+      "location": "Kuala Lumpur, Malaysia",
+      "company": "Balaena Quant",
+      "twitterUsername": "geminimarcus",
       "followers": 77,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
+      "totalContributions": 2573,
+      "privateContributions": 2139,
+      "publicContributions": 434
+    },
+    {
+      "login": "parasquid",
+      "name": "Tristan",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/185592?s=96&u=a2a48c4ff65bf62a598ec0d16114f51f2450f95d&v=4",
+      "location": "Kuala Lumpur",
+      "company": "@hivekind",
+      "twitterUsername": null,
+      "followers": 77,
+      "totalContributions": 6781,
+      "privateContributions": 5205,
+      "publicContributions": 1576
     },
     {
       "login": "stanleyseow",
@@ -3247,21 +3283,9 @@
       "company": null,
       "twitterUsername": "StanleySeow",
       "followers": 77,
-      "totalContributions": 550,
-      "privateContributions": 511,
+      "totalContributions": 662,
+      "privateContributions": 623,
       "publicContributions": 39
-    },
-    {
-      "login": "tanghoong",
-      "name": "Charlie Tang Hoong",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/4799387?s=96&u=4a5f84b4386005c46e31bd7c257a8462179fc245&v=4",
-      "location": "Malaysia",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 77,
-      "totalContributions": 387,
-      "privateContributions": 0,
-      "publicContributions": 387
     },
     {
       "login": "AnthonyLaw",
@@ -3271,9 +3295,9 @@
       "company": null,
       "twitterUsername": "Anthony14w",
       "followers": 76,
-      "totalContributions": 245,
+      "totalContributions": 249,
       "privateContributions": 29,
-      "publicContributions": 216
+      "publicContributions": 220
     },
     {
       "login": "drkamarul",
@@ -3283,9 +3307,9 @@
       "company": "Universiti Sains Malaysia",
       "twitterUsername": "kamarul_imran",
       "followers": 76,
-      "totalContributions": 133,
-      "privateContributions": 5,
-      "publicContributions": 128
+      "totalContributions": 136,
+      "privateContributions": 9,
+      "publicContributions": 127
     },
     {
       "login": "eman1000",
@@ -3300,18 +3324,6 @@
       "publicContributions": 5
     },
     {
-      "login": "Light2Dark",
-      "name": "Shahmir Varqha",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/19585239?s=96&u=8a67f33c8b8eecf40179b0b91668715eff6b5e45&v=4",
-      "location": "Malaysia",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 76,
-      "totalContributions": 5442,
-      "privateContributions": 3251,
-      "publicContributions": 2191
-    },
-    {
       "login": "linuxmalaysia",
       "name": "Harisfazillah Jamel",
       "avatarUrl": "https://avatars.githubusercontent.com/u/72349?s=96&v=4",
@@ -3319,9 +3331,9 @@
       "company": "@SongketMail",
       "twitterUsername": null,
       "followers": 76,
-      "totalContributions": 6353,
-      "privateContributions": 1483,
-      "publicContributions": 4870
+      "totalContributions": 6504,
+      "privateContributions": 1558,
+      "publicContributions": 4946
     },
     {
       "login": "neosizzle",
@@ -3331,21 +3343,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 76,
-      "totalContributions": 22,
+      "totalContributions": 23,
       "privateContributions": 3,
-      "publicContributions": 19
-    },
-    {
-      "login": "parasquid",
-      "name": "Tristan",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/185592?s=96&u=a2a48c4ff65bf62a598ec0d16114f51f2450f95d&v=4",
-      "location": "Kuala Lumpur",
-      "company": "@hivekind",
-      "twitterUsername": null,
-      "followers": 76,
-      "totalContributions": 6483,
-      "privateContributions": 4915,
-      "publicContributions": 1568
+      "publicContributions": 20
     },
     {
       "login": "Raymai97",
@@ -3367,9 +3367,33 @@
       "company": "@clubpay",
       "twitterUsername": "sithumonline",
       "followers": 76,
-      "totalContributions": 1260,
-      "privateContributions": 1183,
+      "totalContributions": 1280,
+      "privateContributions": 1203,
       "publicContributions": 77
+    },
+    {
+      "login": "tanghoong",
+      "name": "Charlie Tang Hoong",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/4799387?s=96&u=4a5f84b4386005c46e31bd7c257a8462179fc245&v=4",
+      "location": "Malaysia",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 76,
+      "totalContributions": 387,
+      "privateContributions": 0,
+      "publicContributions": 387
+    },
+    {
+      "login": "Ugenteraan",
+      "name": "Ugenteraan Manogaran",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/17710137?s=96&u=c7029738fa8361b68afd44d9896cde9fbc78a8a1&v=4",
+      "location": "Cyberjaya, Malaysia",
+      "company": "@ombreapp @MMU-Vision-Lab @Technologia-X @DevconX",
+      "twitterUsername": null,
+      "followers": 76,
+      "totalContributions": 3429,
+      "privateContributions": 3409,
+      "publicContributions": 20
     },
     {
       "login": "WaheedNazir",
@@ -3391,9 +3415,9 @@
       "company": "iNKORE! (@iNKORE-NET)",
       "twitterUsername": "NotYoojun",
       "followers": 75,
-      "totalContributions": 2458,
-      "privateContributions": 2397,
-      "publicContributions": 61
+      "totalContributions": 2636,
+      "privateContributions": 2578,
+      "publicContributions": 58
     },
     {
       "login": "alidawud",
@@ -3415,9 +3439,9 @@
       "company": "Sinar Project",
       "twitterUsername": null,
       "followers": 74,
-      "totalContributions": 324,
+      "totalContributions": 326,
       "privateContributions": 0,
-      "publicContributions": 324
+      "publicContributions": 326
     },
     {
       "login": "mammykins",
@@ -3427,9 +3451,9 @@
       "company": "Government Digital Service",
       "twitterUsername": "mammykins_",
       "followers": 74,
-      "totalContributions": 1000,
-      "privateContributions": 836,
-      "publicContributions": 164
+      "totalContributions": 1005,
+      "privateContributions": 846,
+      "publicContributions": 159
     },
     {
       "login": "qeifar",
@@ -3444,30 +3468,6 @@
       "publicContributions": 13
     },
     {
-      "login": "Ugenteraan",
-      "name": "Ugenteraan Manogaran",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/17710137?s=96&u=c7029738fa8361b68afd44d9896cde9fbc78a8a1&v=4",
-      "location": "Cyberjaya, Malaysia",
-      "company": "@ombreapp @MMU-Vision-Lab @Technologia-X @DevconX",
-      "twitterUsername": null,
-      "followers": 74,
-      "totalContributions": 3414,
-      "privateContributions": 3394,
-      "publicContributions": 20
-    },
-    {
-      "login": "danielabdouroihamane9-gif",
-      "name": "Daniel Abdouroihamane Ibrahim Mhadji",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/241471836?s=96&u=d901eaa786e5ee4675672bbd887b72b882b0b2a3&v=4",
-      "location": "Alor Setar, Malaysia",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 73,
-      "totalContributions": 330,
-      "privateContributions": 100,
-      "publicContributions": 230
-    },
-    {
       "login": "l33tdawg",
       "name": "L33tdawg",
       "avatarUrl": "https://avatars.githubusercontent.com/u/16606836?s=96&u=69f5910d4968611cd4308a636f31f7d1f1909415&v=4",
@@ -3475,9 +3475,21 @@
       "company": "HITB",
       "twitterUsername": "l33tdawg",
       "followers": 73,
-      "totalContributions": 5200,
+      "totalContributions": 5229,
       "privateContributions": 0,
-      "publicContributions": 5200
+      "publicContributions": 5229
+    },
+    {
+      "login": "LeeRenJie",
+      "name": "Lee Ren Jie",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/67599130?s=96&u=687f579cde893a08ee1c185afdbf0eb214b2cef6&v=4",
+      "location": "Selangor, Malaysia",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 73,
+      "totalContributions": 21454,
+      "privateContributions": 21384,
+      "publicContributions": 70
     },
     {
       "login": "marchannels",
@@ -3504,16 +3516,16 @@
       "publicContributions": 2
     },
     {
-      "login": "g5n-dev",
-      "name": "Giovanni",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/25024102?s=96&u=196e44e1b9e4b31b4a37f9b6b45beb37e4d2395d&v=4",
-      "location": "Peking｜Kuala Lumpur｜Singapore",
+      "login": "danielabdouroihamane9-gif",
+      "name": "Daniel Abdouroihamane Ibrahim Mhadji",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/241471836?s=96&u=d901eaa786e5ee4675672bbd887b72b882b0b2a3&v=4",
+      "location": "Alor Setar, Malaysia",
       "company": null,
       "twitterUsername": null,
       "followers": 72,
-      "totalContributions": 711,
-      "privateContributions": 35,
-      "publicContributions": 676
+      "totalContributions": 332,
+      "privateContributions": 100,
+      "publicContributions": 232
     },
     {
       "login": "HimC29",
@@ -3528,18 +3540,6 @@
       "publicContributions": 338
     },
     {
-      "login": "LeeRenJie",
-      "name": "Lee Ren Jie",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/67599130?s=96&u=687f579cde893a08ee1c185afdbf0eb214b2cef6&v=4",
-      "location": "Selangor, Malaysia",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 72,
-      "totalContributions": 20526,
-      "privateContributions": 20461,
-      "publicContributions": 65
-    },
-    {
       "login": "MagusWyvern",
       "name": "Adi Ahmad Danish",
       "avatarUrl": "https://avatars.githubusercontent.com/u/72914828?s=96&u=56efdc5bead565a149406d2a119f1b0c302ad22f&v=4",
@@ -3547,8 +3547,8 @@
       "company": null,
       "twitterUsername": "MagusWyvern",
       "followers": 72,
-      "totalContributions": 499,
-      "privateContributions": 437,
+      "totalContributions": 496,
+      "privateContributions": 434,
       "publicContributions": 62
     },
     {
@@ -3559,9 +3559,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 72,
-      "totalContributions": 548,
-      "privateContributions": 423,
-      "publicContributions": 125
+      "totalContributions": 515,
+      "privateContributions": 391,
+      "publicContributions": 124
     },
     {
       "login": "takase1121",
@@ -3571,9 +3571,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 72,
-      "totalContributions": 110,
+      "totalContributions": 113,
       "privateContributions": 0,
-      "publicContributions": 110
+      "publicContributions": 113
+    },
+    {
+      "login": "ZhengYuTay",
+      "name": "Tay Zheng Yu",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/32449414?s=96&v=4",
+      "location": "Malaysia",
+      "company": null,
+      "twitterUsername": "zhengyutay",
+      "followers": 72,
+      "totalContributions": 4214,
+      "privateContributions": 4194,
+      "publicContributions": 20
     },
     {
       "login": "AlekseiMonakhov",
@@ -3583,9 +3595,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 71,
-      "totalContributions": 31,
+      "totalContributions": 43,
       "privateContributions": 31,
-      "publicContributions": 0
+      "publicContributions": 12
     },
     {
       "login": "DaveAppleton",
@@ -3600,16 +3612,16 @@
       "publicContributions": 0
     },
     {
-      "login": "hansolo5589-hub",
-      "name": "MOHD FIROZ",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/285649358?s=96&u=7603ae87fd7af6ba3d180c569c529389101a96fa&v=4",
-      "location": "Malaysia Selangor ,Port klang",
+      "login": "g5n-dev",
+      "name": "Giovanni",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/25024102?s=96&u=196e44e1b9e4b31b4a37f9b6b45beb37e4d2395d&v=4",
+      "location": "Peking｜Kuala Lumpur｜Singapore",
       "company": null,
       "twitterUsername": null,
       "followers": 71,
-      "totalContributions": 45,
-      "privateContributions": 0,
-      "publicContributions": 45
+      "totalContributions": 711,
+      "privateContributions": 35,
+      "publicContributions": 676
     },
     {
       "login": "haslinahashim",
@@ -3631,33 +3643,9 @@
       "company": null,
       "twitterUsername": "solahidris_",
       "followers": 71,
-      "totalContributions": 8428,
-      "privateContributions": 8293,
-      "publicContributions": 135
-    },
-    {
-      "login": "truboxl",
-      "name": "Jia Yuan Lo",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/12658589?s=96&v=4",
-      "location": "Kota Tinggi, Johor, Malaysia",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 71,
-      "totalContributions": 164,
-      "privateContributions": 0,
-      "publicContributions": 164
-    },
-    {
-      "login": "ZhengYuTay",
-      "name": "Tay Zheng Yu",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/32449414?s=96&v=4",
-      "location": "Malaysia",
-      "company": null,
-      "twitterUsername": "zhengyutay",
-      "followers": 71,
-      "totalContributions": 3842,
-      "privateContributions": 3819,
-      "publicContributions": 23
+      "totalContributions": 8646,
+      "privateContributions": 8513,
+      "publicContributions": 133
     },
     {
       "login": "ahmadshah",
@@ -3691,33 +3679,33 @@
       "company": null,
       "twitterUsername": null,
       "followers": 70,
-      "totalContributions": 612,
-      "privateContributions": 487,
+      "totalContributions": 611,
+      "privateContributions": 486,
       "publicContributions": 125
     },
     {
-      "login": "kariy",
-      "name": "Ammar Arif",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/26515232?s=96&u=576513171a6c48ffd798db2354c9e405c661b70d&v=4",
-      "location": "Malaysia",
-      "company": "@cartridge-gg",
-      "twitterUsername": "ammarif_",
-      "followers": 70,
-      "totalContributions": 3458,
-      "privateContributions": 2189,
-      "publicContributions": 1269
-    },
-    {
-      "login": "Tharshen2124",
-      "name": "Tharshen",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/109658031?s=96&u=02367abf7cd97c68a59df1ee96d9dd75310e9fb8&v=4",
-      "location": "Selangor, Malaysia",
-      "company": "Multimedia University",
+      "login": "truboxl",
+      "name": "Jia Yuan Lo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/12658589?s=96&v=4",
+      "location": "Kota Tinggi, Johor, Malaysia",
+      "company": null,
       "twitterUsername": null,
       "followers": 70,
-      "totalContributions": 815,
-      "privateContributions": 245,
-      "publicContributions": 570
+      "totalContributions": 175,
+      "privateContributions": 0,
+      "publicContributions": 175
+    },
+    {
+      "login": "Yatib",
+      "name": "Aryati Bakri",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/26847272?s=96&u=0a78f17ffbbcd6e34ae94fbe4d67e44bda643365&v=4",
+      "location": "Johor, Malaysia",
+      "company": "Faculty Computing, Universiti Teknologi Malaysia",
+      "twitterUsername": null,
+      "followers": 70,
+      "totalContributions": 3,
+      "privateContributions": 0,
+      "publicContributions": 3
     },
     {
       "login": "adibzter",
@@ -3727,9 +3715,33 @@
       "company": null,
       "twitterUsername": "adibzter",
       "followers": 69,
-      "totalContributions": 1406,
-      "privateContributions": 1365,
+      "totalContributions": 1432,
+      "privateContributions": 1391,
       "publicContributions": 41
+    },
+    {
+      "login": "hansolo5589-hub",
+      "name": "MOHD FIROZ",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/285649358?s=96&u=7603ae87fd7af6ba3d180c569c529389101a96fa&v=4",
+      "location": "Malaysia Selangor ,Port klang",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 69,
+      "totalContributions": 46,
+      "privateContributions": 0,
+      "publicContributions": 46
+    },
+    {
+      "login": "kariy",
+      "name": "Ammar Arif",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/26515232?s=96&u=576513171a6c48ffd798db2354c9e405c661b70d&v=4",
+      "location": "Malaysia",
+      "company": "@cartridge-gg",
+      "twitterUsername": "ammarif_",
+      "followers": 69,
+      "totalContributions": 3739,
+      "privateContributions": 2482,
+      "publicContributions": 1257
     },
     {
       "login": "kianmeng",
@@ -3739,9 +3751,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 69,
-      "totalContributions": 3723,
-      "privateContributions": 3451,
-      "publicContributions": 272
+      "totalContributions": 3681,
+      "privateContributions": 3426,
+      "publicContributions": 255
     },
     {
       "login": "MatinMN",
@@ -3775,9 +3787,9 @@
       "company": "@officialdad",
       "twitterUsername": null,
       "followers": 69,
-      "totalContributions": 14502,
-      "privateContributions": 11565,
-      "publicContributions": 2937
+      "totalContributions": 14689,
+      "privateContributions": 11761,
+      "publicContributions": 2928
     },
     {
       "login": "rashidi",
@@ -3787,21 +3799,33 @@
       "company": "@ezypay-pty-ltd",
       "twitterUsername": null,
       "followers": 69,
-      "totalContributions": 558,
-      "privateContributions": 307,
-      "publicContributions": 251
+      "totalContributions": 608,
+      "privateContributions": 339,
+      "publicContributions": 269
     },
     {
-      "login": "Yatib",
-      "name": "Aryati Bakri",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/26847272?s=96&u=0a78f17ffbbcd6e34ae94fbe4d67e44bda643365&v=4",
-      "location": "Johor, Malaysia",
-      "company": "Faculty Computing, Universiti Teknologi Malaysia",
+      "login": "Tharshen2124",
+      "name": "Tharshen",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/109658031?s=96&u=02367abf7cd97c68a59df1ee96d9dd75310e9fb8&v=4",
+      "location": "Selangor, Malaysia",
+      "company": "Multimedia University",
       "twitterUsername": null,
       "followers": 69,
-      "totalContributions": 3,
+      "totalContributions": 835,
+      "privateContributions": 245,
+      "publicContributions": 590
+    },
+    {
+      "login": "uhacks",
+      "name": "uptown ucoder",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/293100?s=96&u=5450720126cf8a9c85fa2bd7ffa54a9d0e0cce89&v=4",
+      "location": "kuala lumpur",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 69,
+      "totalContributions": 1,
       "privateContributions": 0,
-      "publicContributions": 3
+      "publicContributions": 1
     },
     {
       "login": "arzumy",
@@ -3811,8 +3835,8 @@
       "company": "FAVE, Billplz",
       "twitterUsername": null,
       "followers": 68,
-      "totalContributions": 3339,
-      "privateContributions": 3317,
+      "totalContributions": 3346,
+      "privateContributions": 3324,
       "publicContributions": 22
     },
     {
@@ -3835,9 +3859,9 @@
       "company": "AlphaOak",
       "twitterUsername": "CailanJhodel",
       "followers": 68,
-      "totalContributions": 451,
-      "privateContributions": 439,
-      "publicContributions": 12
+      "totalContributions": 463,
+      "privateContributions": 447,
+      "publicContributions": 16
     },
     {
       "login": "pyhoon",
@@ -3847,21 +3871,9 @@
       "company": "Computerise",
       "twitterUsername": null,
       "followers": 68,
-      "totalContributions": 3890,
-      "privateContributions": 1454,
-      "publicContributions": 2436
-    },
-    {
-      "login": "uhacks",
-      "name": "uptown ucoder",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/293100?s=96&u=5450720126cf8a9c85fa2bd7ffa54a9d0e0cce89&v=4",
-      "location": "kuala lumpur",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 68,
-      "totalContributions": 1,
-      "privateContributions": 0,
-      "publicContributions": 1
+      "totalContributions": 4030,
+      "privateContributions": 1556,
+      "publicContributions": 2474
     },
     {
       "login": "ynshung",
@@ -3871,8 +3883,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 68,
-      "totalContributions": 2912,
-      "privateContributions": 2788,
+      "totalContributions": 2917,
+      "privateContributions": 2793,
       "publicContributions": 124
     },
     {
@@ -3900,6 +3912,18 @@
       "publicContributions": 7
     },
     {
+      "login": "Ruhul-Quddus-Tamim",
+      "name": "Tamim",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/86849949?s=96&u=3f5e8177d820611d8789e48bb5d0db48bf10ad13&v=4",
+      "location": "Kuala Lumpur",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 67,
+      "totalContributions": 1082,
+      "privateContributions": 881,
+      "publicContributions": 201
+    },
+    {
       "login": "tajulasri",
       "name": "espressoByte",
       "avatarUrl": "https://avatars.githubusercontent.com/u/6530495?s=96&v=4",
@@ -3907,9 +3931,9 @@
       "company": "@codexpertmy",
       "twitterUsername": null,
       "followers": 67,
-      "totalContributions": 827,
-      "privateContributions": 801,
-      "publicContributions": 26
+      "totalContributions": 898,
+      "privateContributions": 867,
+      "publicContributions": 31
     },
     {
       "login": "CharaeKeow",
@@ -3924,18 +3948,6 @@
       "publicContributions": 18
     },
     {
-      "login": "Ruhul-Quddus-Tamim",
-      "name": "Tamim",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/86849949?s=96&u=3f5e8177d820611d8789e48bb5d0db48bf10ad13&v=4",
-      "location": "Kuala Lumpur",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 66,
-      "totalContributions": 1067,
-      "privateContributions": 865,
-      "publicContributions": 202
-    },
-    {
       "login": "xputerax",
       "name": "ad",
       "avatarUrl": "https://avatars.githubusercontent.com/u/24550890?s=96&u=4e6748eb5cbc253f58ebe3f403f8c344e3ad1145&v=4",
@@ -3943,21 +3955,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 66,
-      "totalContributions": 580,
-      "privateContributions": 438,
-      "publicContributions": 142
-    },
-    {
-      "login": "AmirolAhmad",
-      "name": "Xambitt",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1130863?s=96&u=7ffa942042ec03d96c6aa50060d1e5099ec13132&v=4",
-      "location": "Malaysia",
-      "company": "@litesoc",
-      "twitterUsername": "xambitt",
-      "followers": 65,
-      "totalContributions": 2926,
-      "privateContributions": 2711,
-      "publicContributions": 215
+      "totalContributions": 598,
+      "privateContributions": 433,
+      "publicContributions": 165
     },
     {
       "login": "darkredz",
@@ -3991,8 +3991,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 65,
-      "totalContributions": 626,
-      "privateContributions": 623,
+      "totalContributions": 618,
+      "privateContributions": 615,
       "publicContributions": 3
     },
     {
@@ -4008,18 +4008,6 @@
       "publicContributions": 119
     },
     {
-      "login": "ndoo",
-      "name": "Andrew Yong",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/262784?s=96&u=2ed236105d9fea041748e77696b0d3da71de6860&v=4",
-      "location": "Kuala Lumpur, Malaysia",
-      "company": "RGE Digital",
-      "twitterUsername": null,
-      "followers": 65,
-      "totalContributions": 1392,
-      "privateContributions": 540,
-      "publicContributions": 852
-    },
-    {
       "login": "wmthor",
       "name": "Wei-Ming Thor",
       "avatarUrl": "https://avatars.githubusercontent.com/u/2637626?s=96&u=b702b661156ea67f50aa4ca540de29f5bd56aa4c&v=4",
@@ -4027,8 +4015,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 65,
-      "totalContributions": 3599,
-      "privateContributions": 3565,
+      "totalContributions": 3636,
+      "privateContributions": 3602,
       "publicContributions": 34
     },
     {
@@ -4039,21 +4027,21 @@
       "company": "Garden International School",
       "twitterUsername": null,
       "followers": 65,
-      "totalContributions": 119,
+      "totalContributions": 120,
       "privateContributions": 19,
-      "publicContributions": 100
+      "publicContributions": 101
     },
     {
-      "login": "fyezool",
-      "name": "fyezool",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/2125447?s=96&v=4",
-      "location": "Malaysia",
-      "company": "@forkbomb444",
+      "login": "ndoo",
+      "name": "Andrew Yong",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/262784?s=96&u=2ed236105d9fea041748e77696b0d3da71de6860&v=4",
+      "location": "Kuala Lumpur, Malaysia",
+      "company": "RGE Digital",
       "twitterUsername": null,
       "followers": 64,
-      "totalContributions": 5,
-      "privateContributions": 0,
-      "publicContributions": 5
+      "totalContributions": 1411,
+      "privateContributions": 544,
+      "publicContributions": 867
     },
     {
       "login": "yrcjaya",
@@ -4063,8 +4051,8 @@
       "company": "@ServiceRocket",
       "twitterUsername": null,
       "followers": 64,
-      "totalContributions": 56,
-      "privateContributions": 56,
+      "totalContributions": 53,
+      "privateContributions": 53,
       "publicContributions": 0
     },
     {
@@ -4080,6 +4068,30 @@
       "publicContributions": 472
     },
     {
+      "login": "AmirolAhmad",
+      "name": "Xambitt",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1130863?s=96&u=7ffa942042ec03d96c6aa50060d1e5099ec13132&v=4",
+      "location": "Malaysia",
+      "company": "@litesoc",
+      "twitterUsername": "xambitt",
+      "followers": 63,
+      "totalContributions": 2895,
+      "privateContributions": 2695,
+      "publicContributions": 200
+    },
+    {
+      "login": "fyezool",
+      "name": "fyezool",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2125447?s=96&v=4",
+      "location": "Malaysia",
+      "company": "@forkbomb444",
+      "twitterUsername": null,
+      "followers": 63,
+      "totalContributions": 5,
+      "privateContributions": 0,
+      "publicContributions": 5
+    },
+    {
       "login": "kiyui",
       "name": "Dafne Kiyui",
       "avatarUrl": "https://avatars.githubusercontent.com/u/5292862?s=96&u=f21966d4e508deabad6e04748afa3f6c306050bc&v=4",
@@ -4087,8 +4099,8 @@
       "company": "@abillionveg",
       "twitterUsername": null,
       "followers": 63,
-      "totalContributions": 629,
-      "privateContributions": 628,
+      "totalContributions": 597,
+      "privateContributions": 596,
       "publicContributions": 1
     },
     {
@@ -4111,8 +4123,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 63,
-      "totalContributions": 100,
-      "privateContributions": 0,
+      "totalContributions": 630,
+      "privateContributions": 530,
       "publicContributions": 100
     },
     {
@@ -4140,16 +4152,40 @@
       "publicContributions": 105
     },
     {
-      "login": "acfatah",
-      "name": "Achmad F.  Ibrahim",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/961643?s=96&u=4ff27b648411c1c44acdb53ec737b9a64449b80c&v=4",
-      "location": "Temerloh, Pahang, Malaysia",
+      "login": "zekr89",
+      "name": "Zackry Rosli",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/112287122?s=96&u=9982a91add029ef5412f74e83b0dfa15e37b2ad7&v=4",
+      "location": "Kuala Lumpur, Malaysia",
+      "company": "@pixec @pixeclabs",
+      "twitterUsername": null,
+      "followers": 63,
+      "totalContributions": 1637,
+      "privateContributions": 1012,
+      "publicContributions": 625
+    },
+    {
+      "login": "hakimtakiyuddin",
+      "name": "Hakim Takiyuddin",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/30569068?s=96&u=d8d5bb8b80b3c703464ee6d739058544e1f5a981&v=4",
+      "location": "Kuala Lumpur, Malaysia",
       "company": null,
-      "twitterUsername": "acfatah",
+      "twitterUsername": null,
       "followers": 62,
-      "totalContributions": 3269,
-      "privateContributions": 1486,
-      "publicContributions": 1783
+      "totalContributions": 17,
+      "privateContributions": 0,
+      "publicContributions": 17
+    },
+    {
+      "login": "hymns",
+      "name": "Muhammad Hamizi Jaminan",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/232046?s=96&u=99e67c2eb2aad2465cc5a964b09103a4a83a5a4f&v=4",
+      "location": "Johor, Malaysia",
+      "company": "Swirly Technology",
+      "twitterUsername": null,
+      "followers": 62,
+      "totalContributions": 1539,
+      "privateContributions": 1457,
+      "publicContributions": 82
     },
     {
       "login": "kriskhaira",
@@ -4159,8 +4195,8 @@
       "company": "@SEEK-Jobs",
       "twitterUsername": "kriskhaira",
       "followers": 62,
-      "totalContributions": 1519,
-      "privateContributions": 1475,
+      "totalContributions": 1551,
+      "privateContributions": 1507,
       "publicContributions": 44
     },
     {
@@ -4212,6 +4248,30 @@
       "publicContributions": 1
     },
     {
+      "login": "acfatah",
+      "name": "Achmad F.  Ibrahim",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/961643?s=96&u=4ff27b648411c1c44acdb53ec737b9a64449b80c&v=4",
+      "location": "Temerloh, Pahang, Malaysia",
+      "company": null,
+      "twitterUsername": "acfatah",
+      "followers": 61,
+      "totalContributions": 3300,
+      "privateContributions": 1488,
+      "publicContributions": 1812
+    },
+    {
+      "login": "AdmiJW",
+      "name": "Soh Jun Wei",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/66473534?s=96&u=edbd4c934c6cbfa6a24fc2ebf16ad48d2a761017&v=4",
+      "location": "Malaysia",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 61,
+      "totalContributions": 191,
+      "privateContributions": 85,
+      "publicContributions": 106
+    },
+    {
       "login": "asyrique",
       "name": "Asyrique Thevendran",
       "avatarUrl": "https://avatars.githubusercontent.com/u/5598413?s=96&u=a8d245067367b4af44d0abc10ebdca6391068c8c&v=4",
@@ -4219,21 +4279,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 61,
-      "totalContributions": 3306,
-      "privateContributions": 3233,
-      "publicContributions": 73
-    },
-    {
-      "login": "chengkangzai",
-      "name": "Ching Cheng Kang",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/43839286?s=96&u=96f8911c0ca11182da7f465ccc847bc486c3a22a&v=4",
-      "location": "Damansara Perdana, Kuala Lumpur",
-      "company": "Pixalink",
-      "twitterUsername": "chengkangzai",
-      "followers": 61,
-      "totalContributions": 17916,
-      "privateContributions": 16914,
-      "publicContributions": 1002
+      "totalContributions": 3470,
+      "privateContributions": 3389,
+      "publicContributions": 81
     },
     {
       "login": "danielng620",
@@ -4255,33 +4303,21 @@
       "company": "Red Oomph Technology Sdn Bhd",
       "twitterUsername": "ethanliew",
       "followers": 61,
-      "totalContributions": 1072,
-      "privateContributions": 1071,
+      "totalContributions": 1074,
+      "privateContributions": 1073,
       "publicContributions": 1
     },
     {
-      "login": "hakimtakiyuddin",
-      "name": "Hakim Takiyuddin",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/30569068?s=96&u=d8d5bb8b80b3c703464ee6d739058544e1f5a981&v=4",
-      "location": "Kuala Lumpur, Malaysia",
+      "login": "hazelnutcloud",
+      "name": "hsnmkls",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/82351571?s=96&u=ed701a7ecae3e4de5908e4f35af974a6c402f6f1&v=4",
+      "location": "Malaysia",
       "company": null,
       "twitterUsername": null,
       "followers": 61,
-      "totalContributions": 17,
-      "privateContributions": 0,
-      "publicContributions": 17
-    },
-    {
-      "login": "hymns",
-      "name": "Muhammad Hamizi Jaminan",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/232046?s=96&u=99e67c2eb2aad2465cc5a964b09103a4a83a5a4f&v=4",
-      "location": "Johor, Malaysia",
-      "company": "Swirly Technology",
-      "twitterUsername": null,
-      "followers": 61,
-      "totalContributions": 1289,
-      "privateContributions": 1208,
-      "publicContributions": 81
+      "totalContributions": 470,
+      "privateContributions": 290,
+      "publicContributions": 180
     },
     {
       "login": "kurkurzz",
@@ -4291,8 +4327,8 @@
       "company": "enygma.ai",
       "twitterUsername": "apezzz_z",
       "followers": 61,
-      "totalContributions": 826,
-      "privateContributions": 825,
+      "totalContributions": 833,
+      "privateContributions": 832,
       "publicContributions": 1
     },
     {
@@ -4315,33 +4351,21 @@
       "company": "@sveltejs",
       "twitterUsername": null,
       "followers": 61,
-      "totalContributions": 3166,
+      "totalContributions": 3254,
       "privateContributions": 0,
-      "publicContributions": 3166
+      "publicContributions": 3254
     },
     {
-      "login": "zekr89",
-      "name": "Zackry Rosli",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/112287122?s=96&u=9982a91add029ef5412f74e83b0dfa15e37b2ad7&v=4",
-      "location": "Kuala Lumpur, Malaysia",
-      "company": "@pixec @pixeclabs",
-      "twitterUsername": null,
-      "followers": 61,
-      "totalContributions": 1507,
-      "privateContributions": 989,
-      "publicContributions": 518
-    },
-    {
-      "login": "AdmiJW",
-      "name": "Soh Jun Wei",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/66473534?s=96&u=edbd4c934c6cbfa6a24fc2ebf16ad48d2a761017&v=4",
-      "location": "Malaysia",
-      "company": null,
-      "twitterUsername": null,
+      "login": "chengkangzai",
+      "name": "Ching Cheng Kang",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/43839286?s=96&u=96f8911c0ca11182da7f465ccc847bc486c3a22a&v=4",
+      "location": "Damansara Perdana, Kuala Lumpur",
+      "company": "Pixalink",
+      "twitterUsername": "chengkangzai",
       "followers": 60,
-      "totalContributions": 102,
-      "privateContributions": 0,
-      "publicContributions": 102
+      "totalContributions": 18845,
+      "privateContributions": 17795,
+      "publicContributions": 1050
     },
     {
       "login": "gavincarr",
@@ -4351,21 +4375,9 @@
       "company": "Profound Networks",
       "twitterUsername": null,
       "followers": 60,
-      "totalContributions": 2266,
-      "privateContributions": 1802,
+      "totalContributions": 2275,
+      "privateContributions": 1811,
       "publicContributions": 464
-    },
-    {
-      "login": "hazelnutcloud",
-      "name": "hsnmkls",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/82351571?s=96&u=ed701a7ecae3e4de5908e4f35af974a6c402f6f1&v=4",
-      "location": "Malaysia",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 60,
-      "totalContributions": 480,
-      "privateContributions": 293,
-      "publicContributions": 187
     },
     {
       "login": "jumail-utm",
@@ -4387,9 +4399,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 60,
-      "totalContributions": 275,
-      "privateContributions": 153,
-      "publicContributions": 122
+      "totalContributions": 280,
+      "privateContributions": 157,
+      "publicContributions": 123
     },
     {
       "login": "techtfq",
@@ -4435,9 +4447,9 @@
       "company": "buildSOM",
       "twitterUsername": "malitfx",
       "followers": 59,
-      "totalContributions": 4326,
-      "privateContributions": 3865,
-      "publicContributions": 461
+      "totalContributions": 4293,
+      "privateContributions": 3809,
+      "publicContributions": 484
     },
     {
       "login": "muaz234",
@@ -4459,9 +4471,9 @@
       "company": "AmaSeng Software Sdn. Bhd.",
       "twitterUsername": null,
       "followers": 58,
-      "totalContributions": 580,
+      "totalContributions": 500,
       "privateContributions": 0,
-      "publicContributions": 580
+      "publicContributions": 500
     },
     {
       "login": "Jian0518",
@@ -4488,6 +4500,18 @@
       "publicContributions": 0
     },
     {
+      "login": "kennylflim",
+      "name": "Opportunity network",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/30202993?s=96&u=018bdb22b2753abb06f5d4e051a0c5b24df372ef&v=4",
+      "location": "Malaysia",
+      "company": "Not for profit",
+      "twitterUsername": null,
+      "followers": 58,
+      "totalContributions": 1,
+      "privateContributions": 0,
+      "publicContributions": 1
+    },
+    {
       "login": "mengwangk",
       "name": "Meng Wang",
       "avatarUrl": "https://avatars.githubusercontent.com/u/113252?s=96&u=35e26d5c87e8181baa421118576261a227250cec&v=4",
@@ -4495,9 +4519,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 58,
-      "totalContributions": 68,
-      "privateContributions": 30,
-      "publicContributions": 38
+      "totalContributions": 60,
+      "privateContributions": 29,
+      "publicContributions": 31
     },
     {
       "login": "poig",
@@ -4555,9 +4579,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 57,
-      "totalContributions": 975,
-      "privateContributions": 843,
-      "publicContributions": 132
+      "totalContributions": 974,
+      "privateContributions": 840,
+      "publicContributions": 134
     },
     {
       "login": "BaraaHazzaa",
@@ -4572,6 +4596,18 @@
       "publicContributions": 7
     },
     {
+      "login": "bizkut",
+      "name": "Hasanuddin Abu Bakar",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/177014?s=96&u=1d6c25766e9b1e392f2f8801627698adb19917cd&v=4",
+      "location": "Selangor, Malaysia",
+      "company": "CIA",
+      "twitterUsername": null,
+      "followers": 57,
+      "totalContributions": 1383,
+      "privateContributions": 0,
+      "publicContributions": 1383
+    },
+    {
       "login": "jamesabela",
       "name": "James Abela",
       "avatarUrl": "https://avatars.githubusercontent.com/u/16495873?s=96&u=f90b185347c51772c81bc1a7837e9c5310b84572&v=4",
@@ -4579,9 +4615,9 @@
       "company": "Garden International School",
       "twitterUsername": null,
       "followers": 57,
-      "totalContributions": 728,
+      "totalContributions": 748,
       "privateContributions": 60,
-      "publicContributions": 668
+      "publicContributions": 688
     },
     {
       "login": "joevo2",
@@ -4596,18 +4632,6 @@
       "publicContributions": 13
     },
     {
-      "login": "kennylflim",
-      "name": "Opportunity network",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/30202993?s=96&u=018bdb22b2753abb06f5d4e051a0c5b24df372ef&v=4",
-      "location": "Malaysia",
-      "company": "Not for profit",
-      "twitterUsername": null,
-      "followers": 57,
-      "totalContributions": 1,
-      "privateContributions": 0,
-      "publicContributions": 1
-    },
-    {
       "login": "sam-suresh",
       "name": "Sam Suresh",
       "avatarUrl": "https://avatars.githubusercontent.com/u/5198092?s=96&u=80f3d1a4bc2441fee3f1af87a7cd21ab0cec5b7f&v=4",
@@ -4615,8 +4639,8 @@
       "company": "@MUDOTMY",
       "twitterUsername": "samsureshx",
       "followers": 57,
-      "totalContributions": 671,
-      "privateContributions": 668,
+      "totalContributions": 669,
+      "privateContributions": 666,
       "publicContributions": 3
     },
     {
@@ -4639,8 +4663,8 @@
       "company": null,
       "twitterUsername": "VoronyanskyE",
       "followers": 57,
-      "totalContributions": 163,
-      "privateContributions": 132,
+      "totalContributions": 181,
+      "privateContributions": 150,
       "publicContributions": 31
     },
     {
@@ -4651,8 +4675,8 @@
       "company": "SICPA",
       "twitterUsername": null,
       "followers": 56,
-      "totalContributions": 63,
-      "privateContributions": 45,
+      "totalContributions": 61,
+      "privateContributions": 43,
       "publicContributions": 18
     },
     {
@@ -4663,8 +4687,8 @@
       "company": "@portable-network-graphics",
       "twitterUsername": "andyngo",
       "followers": 56,
-      "totalContributions": 1693,
-      "privateContributions": 1685,
+      "totalContributions": 1691,
+      "privateContributions": 1683,
       "publicContributions": 8
     },
     {
@@ -4678,18 +4702,6 @@
       "totalContributions": 195,
       "privateContributions": 172,
       "publicContributions": 23
-    },
-    {
-      "login": "damnitjoshua",
-      "name": "Joshua Chew Jay Han",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/46387702?s=96&u=46949308d2832983bc6534be26716ad33e711f9d&v=4",
-      "location": "Kuala Lumpur, Malaysia",
-      "company": "University of Malaya",
-      "twitterUsername": null,
-      "followers": 56,
-      "totalContributions": 1007,
-      "privateContributions": 989,
-      "publicContributions": 18
     },
     {
       "login": "dr-zool",
@@ -4711,9 +4723,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 56,
-      "totalContributions": 929,
-      "privateContributions": 905,
-      "publicContributions": 24
+      "totalContributions": 972,
+      "privateContributions": 947,
+      "publicContributions": 25
     },
     {
       "login": "ezzylan",
@@ -4723,9 +4735,9 @@
       "company": "Mercedes-Benz Tech Malaysia",
       "twitterUsername": null,
       "followers": 56,
-      "totalContributions": 52,
+      "totalContributions": 50,
       "privateContributions": 6,
-      "publicContributions": 46
+      "publicContributions": 44
     },
     {
       "login": "fzrhrs",
@@ -4771,21 +4783,21 @@
       "company": null,
       "twitterUsername": "lawweiliang",
       "followers": 56,
-      "totalContributions": 2501,
-      "privateContributions": 2418,
+      "totalContributions": 2488,
+      "privateContributions": 2405,
       "publicContributions": 83
     },
     {
-      "login": "obaidaattaee",
-      "name": "Obaida Attaee",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/28372374?s=96&u=b01db10add66c8dd463a38058f347637f597b410&v=4",
+      "login": "maail",
+      "name": "Mohamed Maail",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/955823?s=96&u=ded4fdb5f05c1fe1a6cd24518a21163f0617cd22&v=4",
       "location": "Malaysia",
-      "company": null,
-      "twitterUsername": "obaida_attaee",
+      "company": "Mindvalley",
+      "twitterUsername": "maail",
       "followers": 56,
-      "totalContributions": 2338,
-      "privateContributions": 2159,
-      "publicContributions": 179
+      "totalContributions": 20,
+      "privateContributions": 0,
+      "publicContributions": 20
     },
     {
       "login": "raunakkathuria",
@@ -4795,9 +4807,9 @@
       "company": "@deriv-enterprise",
       "twitterUsername": null,
       "followers": 56,
-      "totalContributions": 11314,
-      "privateContributions": 10282,
-      "publicContributions": 1032
+      "totalContributions": 15440,
+      "privateContributions": 14282,
+      "publicContributions": 1158
     },
     {
       "login": "veeableful",
@@ -4812,6 +4824,18 @@
       "publicContributions": 0
     },
     {
+      "login": "zubir2k",
+      "name": "Zubir Jamal",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1905339?s=96&u=f01c0da908286cd701d4cdb97e5cc9e9333bf56c&v=4",
+      "location": "Kajang, Malaysia",
+      "company": null,
+      "twitterUsername": "zubirjamal",
+      "followers": 56,
+      "totalContributions": 1100,
+      "privateContributions": 101,
+      "publicContributions": 999
+    },
+    {
       "login": "akifrabbani",
       "name": "Akif Rabbani",
       "avatarUrl": "https://avatars.githubusercontent.com/u/1407235?s=96&u=ea58c2575ec95168650bce463ccaa2e0f2039c43&v=4",
@@ -4824,16 +4848,16 @@
       "publicContributions": 0
     },
     {
-      "login": "f4ww4z",
-      "name": "Fawwaz Yusran",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/21199242?s=96&u=d6a25fd7da5700c80fe1204b4a02d3c906d60cff&v=4",
-      "location": "Yogyakarta, Terengganu, Kuala Lumpur",
-      "company": "@creative-light",
+      "login": "damnitjoshua",
+      "name": "Joshua Chew Jay Han",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/46387702?s=96&u=46949308d2832983bc6534be26716ad33e711f9d&v=4",
+      "location": "Kuala Lumpur, Malaysia",
+      "company": "University of Malaya",
       "twitterUsername": null,
       "followers": 55,
-      "totalContributions": 1378,
-      "privateContributions": 1290,
-      "publicContributions": 88
+      "totalContributions": 1052,
+      "privateContributions": 1034,
+      "publicContributions": 18
     },
     {
       "login": "gaddafirusli",
@@ -4843,8 +4867,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 55,
-      "totalContributions": 1022,
-      "privateContributions": 1019,
+      "totalContributions": 1010,
+      "privateContributions": 1007,
       "publicContributions": 3
     },
     {
@@ -4855,69 +4879,57 @@
       "company": null,
       "twitterUsername": null,
       "followers": 55,
-      "totalContributions": 5602,
-      "privateContributions": 5282,
-      "publicContributions": 320
+      "totalContributions": 5918,
+      "privateContributions": 5595,
+      "publicContributions": 323
     },
     {
-      "login": "maail",
-      "name": "Mohamed Maail",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/955823?s=96&u=ded4fdb5f05c1fe1a6cd24518a21163f0617cd22&v=4",
-      "location": "Malaysia",
-      "company": "Mindvalley",
-      "twitterUsername": "maail",
-      "followers": 55,
-      "totalContributions": 20,
-      "privateContributions": 0,
-      "publicContributions": 20
-    },
-    {
-      "login": "Sobilo34",
-      "name": "Bilal Oyeleke - SOBIL",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/122975292?s=96&u=0d6945bfd7b2d1031ad15aa7a7bc8bdc0ac08fd7&v=4",
-      "location": "Alor Setar, Malaysia",
-      "company": null,
-      "twitterUsername": "sobil56",
-      "followers": 55,
-      "totalContributions": 784,
-      "privateContributions": 60,
-      "publicContributions": 724
-    },
-    {
-      "login": "vicevirus",
-      "name": ".ko",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1129407?s=96&u=a1d6fd2e5c43ce558b1c47446bc0c03cbeeb2853&v=4",
+      "login": "obaidaattaee",
+      "name": "Obaida Attaee",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/28372374?s=96&u=b01db10add66c8dd463a38058f347637f597b410&v=4",
       "location": "Malaysia",
       "company": null,
+      "twitterUsername": "obaida_attaee",
+      "followers": 55,
+      "totalContributions": 2343,
+      "privateContributions": 2157,
+      "publicContributions": 186
+    },
+    {
+      "login": "f4ww4z",
+      "name": "Fawwaz Yusran",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/21199242?s=96&u=d6a25fd7da5700c80fe1204b4a02d3c906d60cff&v=4",
+      "location": "Yogyakarta, Terengganu, Kuala Lumpur",
+      "company": "@creative-light",
       "twitterUsername": null,
-      "followers": 55,
-      "totalContributions": 59,
-      "privateContributions": 42,
-      "publicContributions": 17
+      "followers": 54,
+      "totalContributions": 1421,
+      "privateContributions": 1322,
+      "publicContributions": 99
     },
     {
-      "login": "zubir2k",
-      "name": "Zubir Jamal",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1905339?s=96&u=f01c0da908286cd701d4cdb97e5cc9e9333bf56c&v=4",
-      "location": "Kajang, Malaysia",
-      "company": null,
-      "twitterUsername": "zubirjamal",
-      "followers": 55,
-      "totalContributions": 938,
-      "privateContributions": 82,
-      "publicContributions": 856
-    },
-    {
-      "login": "danieljoshua01",
-      "name": "Daniel Joshua Lee",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/300609395?s=96&u=5a4b66d651e18b0ddbd510eade05aff139afd0fe&v=4",
-      "location": "Kuala Lumpur, Malaysia",
+      "login": "FaizIkhwan",
+      "name": "Faiz Ikhwan",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/26380720?s=96&u=c07c6509cf83cbbca80cad85fe4072e52af79866&v=4",
+      "location": "Selangor, Malaysia",
       "company": null,
       "twitterUsername": null,
       "followers": 54,
-      "totalContributions": 1126,
+      "totalContributions": 399,
+      "privateContributions": 372,
+      "publicContributions": 27
+    },
+    {
+      "login": "joelgoh15",
+      "name": "Joel Goh Chong Hui",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/147377225?s=96&u=cd7395278ea654e3643c6f016c6cf1f4dba37ba6&v=4",
+      "location": "Malaysia",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 54,
+      "totalContributions": 101,
       "privateContributions": 0,
-      "publicContributions": 1126
+      "publicContributions": 101
     },
     {
       "login": "limchiahooi",
@@ -4940,8 +4952,8 @@
       "twitterUsername": "nurfaizfoat",
       "followers": 54,
       "totalContributions": 153,
-      "privateContributions": 67,
-      "publicContributions": 86
+      "privateContributions": 56,
+      "publicContributions": 97
     },
     {
       "login": "renyi",
@@ -4951,9 +4963,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 54,
-      "totalContributions": 5778,
-      "privateContributions": 5777,
+      "totalContributions": 5768,
+      "privateContributions": 5767,
       "publicContributions": 1
+    },
+    {
+      "login": "Sobilo34",
+      "name": "Bilal Oyeleke - SOBIL",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/122975292?s=96&u=0d6945bfd7b2d1031ad15aa7a7bc8bdc0ac08fd7&v=4",
+      "location": "Alor Setar, Malaysia",
+      "company": null,
+      "twitterUsername": "sobil56",
+      "followers": 54,
+      "totalContributions": 785,
+      "privateContributions": 59,
+      "publicContributions": 726
     },
     {
       "login": "sujaypillai",
@@ -4963,9 +4987,9 @@
       "company": "Microsoft",
       "twitterUsername": "sujaypillai",
       "followers": 54,
-      "totalContributions": 347,
+      "totalContributions": 344,
       "privateContributions": 149,
-      "publicContributions": 198
+      "publicContributions": 195
     },
     {
       "login": "u007",
@@ -4975,9 +4999,21 @@
       "company": null,
       "twitterUsername": "bcrap",
       "followers": 54,
-      "totalContributions": 10449,
-      "privateContributions": 8164,
-      "publicContributions": 2285
+      "totalContributions": 10642,
+      "privateContributions": 8258,
+      "publicContributions": 2384
+    },
+    {
+      "login": "vicevirus",
+      "name": ".ko",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1129407?s=96&u=a1d6fd2e5c43ce558b1c47446bc0c03cbeeb2853&v=4",
+      "location": "Malaysia",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 54,
+      "totalContributions": 60,
+      "privateContributions": 43,
+      "publicContributions": 17
     },
     {
       "login": "azri-cs",
@@ -4987,33 +5023,21 @@
       "company": "Labuan Financial Services Authority",
       "twitterUsername": "azri_cs",
       "followers": 53,
-      "totalContributions": 1605,
-      "privateContributions": 1529,
+      "totalContributions": 1696,
+      "privateContributions": 1620,
       "publicContributions": 76
     },
     {
-      "login": "bizkut",
-      "name": "Hasanuddin Abu Bakar",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/177014?s=96&u=1d6c25766e9b1e392f2f8801627698adb19917cd&v=4",
-      "location": "Selangor, Malaysia",
-      "company": "CIA",
-      "twitterUsername": null,
-      "followers": 53,
-      "totalContributions": 1344,
-      "privateContributions": 0,
-      "publicContributions": 1344
-    },
-    {
-      "login": "FaizIkhwan",
-      "name": "Faiz Ikhwan",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/26380720?s=96&u=c07c6509cf83cbbca80cad85fe4072e52af79866&v=4",
-      "location": "Selangor, Malaysia",
+      "login": "danieljoshua01",
+      "name": "Daniel Joshua Lee",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/300609395?s=96&u=5a4b66d651e18b0ddbd510eade05aff139afd0fe&v=4",
+      "location": "Kuala Lumpur, Malaysia",
       "company": null,
       "twitterUsername": null,
       "followers": 53,
-      "totalContributions": 385,
-      "privateContributions": 358,
-      "publicContributions": 27
+      "totalContributions": 1122,
+      "privateContributions": 0,
+      "publicContributions": 1122
     },
     {
       "login": "FarhAnonymous",
@@ -5040,18 +5064,6 @@
       "publicContributions": 2
     },
     {
-      "login": "joelgoh15",
-      "name": "Joel Goh Chong Hui",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/147377225?s=96&u=cd7395278ea654e3643c6f016c6cf1f4dba37ba6&v=4",
-      "location": "Malaysia",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 53,
-      "totalContributions": 101,
-      "privateContributions": 0,
-      "publicContributions": 101
-    },
-    {
       "login": "jssuthahar",
       "name": "Suthahar",
       "avatarUrl": "https://avatars.githubusercontent.com/u/5663351?s=96&u=79488cce025bd7955d603aa7cacbe1e6b43481c7&v=4",
@@ -5059,21 +5071,9 @@
       "company": null,
       "twitterUsername": "jssuthahar",
       "followers": 53,
-      "totalContributions": 595,
+      "totalContributions": 590,
       "privateContributions": 0,
-      "publicContributions": 595
-    },
-    {
-      "login": "olasunkanmi-SE",
-      "name": "Oyinlola Olasunkanmi Raymond",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/60177090?s=96&u=c0e4e3aa75658c775891939e83b35227f76aaed8&v=4",
-      "location": "Kuala Lumpur",
-      "company": "Carsome",
-      "twitterUsername": "kosemani1",
-      "followers": 53,
-      "totalContributions": 357,
-      "privateContributions": 71,
-      "publicContributions": 286
+      "publicContributions": 590
     },
     {
       "login": "paulschwarz",
@@ -5095,21 +5095,9 @@
       "company": "SustenyX",
       "twitterUsername": null,
       "followers": 53,
-      "totalContributions": 227,
+      "totalContributions": 233,
       "privateContributions": 108,
-      "publicContributions": 119
-    },
-    {
-      "login": "Rian8337",
-      "name": "Reza Mouna Hendrian",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/52914632?s=96&v=4",
-      "location": "Selangor, Malaysia",
-      "company": "Universiti Teknologi Malaysia",
-      "twitterUsername": null,
-      "followers": 53,
-      "totalContributions": 5441,
-      "privateContributions": 1971,
-      "publicContributions": 3470
+      "publicContributions": 125
     },
     {
       "login": "ShuvoHabib",
@@ -5119,8 +5107,8 @@
       "company": "Deriv",
       "twitterUsername": null,
       "followers": 53,
-      "totalContributions": 1423,
-      "privateContributions": 1224,
+      "totalContributions": 1471,
+      "privateContributions": 1272,
       "publicContributions": 199
     },
     {
@@ -5131,9 +5119,21 @@
       "company": "Aeste Works (M) Sdn Bhd",
       "twitterUsername": null,
       "followers": 53,
-      "totalContributions": 264,
-      "privateContributions": 264,
+      "totalContributions": 265,
+      "privateContributions": 265,
       "publicContributions": 0
+    },
+    {
+      "login": "zawawiAI",
+      "name": "ZawawiAI",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/50743060?s=96&u=05a30b0171cd46cd121db193ee9d89afe1c9a13e&v=4",
+      "location": "Kuala Lumpur",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 53,
+      "totalContributions": 55,
+      "privateContributions": 0,
+      "publicContributions": 55
     },
     {
       "login": "zklim",
@@ -5155,9 +5155,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 52,
-      "totalContributions": 447,
-      "privateContributions": 385,
-      "publicContributions": 62
+      "totalContributions": 444,
+      "privateContributions": 389,
+      "publicContributions": 55
     },
     {
       "login": "ahmadfiroz",
@@ -5167,8 +5167,8 @@
       "company": "Goava Sales Intelligence AB",
       "twitterUsername": null,
       "followers": 52,
-      "totalContributions": 1980,
-      "privateContributions": 1973,
+      "totalContributions": 2044,
+      "privateContributions": 2037,
       "publicContributions": 7
     },
     {
@@ -5179,9 +5179,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 52,
-      "totalContributions": 1519,
+      "totalContributions": 1521,
       "privateContributions": 199,
-      "publicContributions": 1320
+      "publicContributions": 1322
     },
     {
       "login": "ariffinzulkifli",
@@ -5191,8 +5191,8 @@
       "company": "@myduino",
       "twitterUsername": "ariffinastute",
       "followers": 52,
-      "totalContributions": 4709,
-      "privateContributions": 4278,
+      "totalContributions": 4790,
+      "privateContributions": 4359,
       "publicContributions": 431
     },
     {
@@ -5203,9 +5203,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 52,
-      "totalContributions": 424,
+      "totalContributions": 418,
       "privateContributions": 187,
-      "publicContributions": 237
+      "publicContributions": 231
     },
     {
       "login": "Bunyod16",
@@ -5215,8 +5215,8 @@
       "company": "42 Kuala Lumpur",
       "twitterUsername": null,
       "followers": 52,
-      "totalContributions": 626,
-      "privateContributions": 621,
+      "totalContributions": 633,
+      "privateContributions": 628,
       "publicContributions": 5
     },
     {
@@ -5251,21 +5251,9 @@
       "company": "@ArkMind-Sdn-Bhd",
       "twitterUsername": null,
       "followers": 52,
-      "totalContributions": 23667,
-      "privateContributions": 23607,
+      "totalContributions": 23528,
+      "privateContributions": 23468,
       "publicContributions": 60
-    },
-    {
-      "login": "Jaironlanda",
-      "name": "Jairon Landa",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/7873044?s=96&u=74fcbd7d7d311ef487f29bffee7cb9bbe5a6f727&v=4",
-      "location": "Sabah, Malaysia",
-      "company": "jaironlanda.com",
-      "twitterUsername": null,
-      "followers": 52,
-      "totalContributions": 3408,
-      "privateContributions": 3092,
-      "publicContributions": 316
     },
     {
       "login": "muhdlaziem",
@@ -5275,9 +5263,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 52,
-      "totalContributions": 1004,
-      "privateContributions": 1004,
-      "publicContributions": 0
+      "totalContributions": 1015,
+      "privateContributions": 995,
+      "publicContributions": 20
     },
     {
       "login": "muhdsadry",
@@ -5299,9 +5287,33 @@
       "company": "Finexus Sdn Bhd",
       "twitterUsername": null,
       "followers": 52,
-      "totalContributions": 306,
-      "privateContributions": 302,
+      "totalContributions": 300,
+      "privateContributions": 296,
       "publicContributions": 4
+    },
+    {
+      "login": "olasunkanmi-SE",
+      "name": "Oyinlola Olasunkanmi Raymond",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/60177090?s=96&u=c0e4e3aa75658c775891939e83b35227f76aaed8&v=4",
+      "location": "Kuala Lumpur",
+      "company": "Carsome",
+      "twitterUsername": "kosemani1",
+      "followers": 52,
+      "totalContributions": 356,
+      "privateContributions": 71,
+      "publicContributions": 285
+    },
+    {
+      "login": "Rian8337",
+      "name": "Reza Mouna Hendrian",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/52914632?s=96&v=4",
+      "location": "Selangor, Malaysia",
+      "company": "Universiti Teknologi Malaysia",
+      "twitterUsername": null,
+      "followers": 52,
+      "totalContributions": 5545,
+      "privateContributions": 2035,
+      "publicContributions": 3510
     },
     {
       "login": "seikan",
@@ -5311,9 +5323,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 52,
-      "totalContributions": 5,
+      "totalContributions": 3,
       "privateContributions": 0,
-      "publicContributions": 5
+      "publicContributions": 3
     },
     {
       "login": "waizwafiq",
@@ -5323,9 +5335,9 @@
       "company": "@Afterkelas , @fylix-my",
       "twitterUsername": null,
       "followers": 52,
-      "totalContributions": 5926,
-      "privateContributions": 5779,
-      "publicContributions": 147
+      "totalContributions": 6290,
+      "privateContributions": 6125,
+      "publicContributions": 165
     },
     {
       "login": "zawawimanja",
@@ -5335,8 +5347,8 @@
       "company": "awi",
       "twitterUsername": null,
       "followers": 52,
-      "totalContributions": 3483,
-      "privateContributions": 2067,
+      "totalContributions": 3512,
+      "privateContributions": 2096,
       "publicContributions": 1416
     },
     {
@@ -5352,40 +5364,28 @@
       "publicContributions": 3
     },
     {
-      "login": "az-iar",
-      "name": "Azri Ismail",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1249596?s=96&u=cc3ae0c75cf69d608240c3d6c79208ebb1b0c18f&v=4",
-      "location": "Kuala Lumpur, Malaysia",
-      "company": "@teknokhidmat @contactout",
-      "twitterUsername": "az_iar",
-      "followers": 51,
-      "totalContributions": 9069,
-      "privateContributions": 8439,
-      "publicContributions": 630
-    },
-    {
-      "login": "c4lyp5o",
-      "name": "Mohammad Aimaan",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/87253997?s=96&u=64aa5342ef5729de2002fc38e1e22c2fdd323789&v=4",
-      "location": "Dengkil, Malaysia",
-      "company": null,
+      "login": "ExistCode",
+      "name": "Hans Andreanto",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/76140889?s=96&u=aaaea3e2c5f824f202dbf013c8e047151dac36d2&v=4",
+      "location": "Kuala lumpur",
+      "company": "Juris Technologies",
       "twitterUsername": null,
       "followers": 51,
-      "totalContributions": 2140,
-      "privateContributions": 470,
-      "publicContributions": 1670
+      "totalContributions": 499,
+      "privateContributions": 266,
+      "publicContributions": 233
     },
     {
-      "login": "jiuntian",
-      "name": "Hoe Jiun Tian",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/13869695?s=96&u=e0f3b2a7ba6c3a54c7d2f52b90c4d732f29485db&v=4",
-      "location": "Penang, Malaysia",
-      "company": "Nanyang Technological University",
+      "login": "Jaironlanda",
+      "name": "Jairon Landa",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/7873044?s=96&u=74fcbd7d7d311ef487f29bffee7cb9bbe5a6f727&v=4",
+      "location": "Sabah, Malaysia",
+      "company": "jaironlanda.com",
       "twitterUsername": null,
       "followers": 51,
-      "totalContributions": 146,
-      "privateContributions": 117,
-      "publicContributions": 29
+      "totalContributions": 3503,
+      "privateContributions": 3187,
+      "publicContributions": 316
     },
     {
       "login": "VAggrippino",
@@ -5400,16 +5400,28 @@
       "publicContributions": 3
     },
     {
-      "login": "zawawiAI",
-      "name": "ZawawiAI",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/50743060?s=96&u=05a30b0171cd46cd121db193ee9d89afe1c9a13e&v=4",
-      "location": "Kuala Lumpur",
+      "login": "wanadzhar913",
+      "name": "Faiq Adzlan",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/88019612?s=96&u=1834911572b393a16e55feaef592d9edd2f2aefc&v=4",
+      "location": "W. P. Kuala Lumpur, Malaysia",
       "company": null,
       "twitterUsername": null,
       "followers": 51,
-      "totalContributions": 55,
-      "privateContributions": 0,
-      "publicContributions": 55
+      "totalContributions": 404,
+      "privateContributions": 156,
+      "publicContributions": 248
+    },
+    {
+      "login": "yuenherny",
+      "name": "Yuen Hern Yu",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/59016908?s=96&u=93cb6dd6aef1efe723291e3779221e78254aebe7&v=4",
+      "location": "Kuala Lumpur",
+      "company": "Ørsted",
+      "twitterUsername": null,
+      "followers": 51,
+      "totalContributions": 47,
+      "privateContributions": 44,
+      "publicContributions": 3
     },
     {
       "login": "aizuddin85",
@@ -5419,9 +5431,9 @@
       "company": "DHL IT Services",
       "twitterUsername": null,
       "followers": 50,
-      "totalContributions": 70,
+      "totalContributions": 66,
       "privateContributions": 5,
-      "publicContributions": 65
+      "publicContributions": 61
     },
     {
       "login": "asyazwan",
@@ -5431,8 +5443,8 @@
       "company": "Yaqeen Institute",
       "twitterUsername": null,
       "followers": 50,
-      "totalContributions": 15690,
-      "privateContributions": 15687,
+      "totalContributions": 16353,
+      "privateContributions": 16350,
       "publicContributions": 3
     },
     {
@@ -5443,21 +5455,33 @@
       "company": "@vase",
       "twitterUsername": "ayswl",
       "followers": 50,
-      "totalContributions": 32,
-      "privateContributions": 32,
+      "totalContributions": 94,
+      "privateContributions": 94,
       "publicContributions": 0
     },
     {
-      "login": "ExistCode",
-      "name": "Hans Andreanto",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/76140889?s=96&u=aaaea3e2c5f824f202dbf013c8e047151dac36d2&v=4",
-      "location": "Kuala lumpur",
-      "company": "Juris Technologies",
+      "login": "az-iar",
+      "name": "Azri Ismail",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1249596?s=96&u=cc3ae0c75cf69d608240c3d6c79208ebb1b0c18f&v=4",
+      "location": "Kuala Lumpur, Malaysia",
+      "company": "@teknokhidmat @contactout",
+      "twitterUsername": "az_iar",
+      "followers": 50,
+      "totalContributions": 9175,
+      "privateContributions": 8544,
+      "publicContributions": 631
+    },
+    {
+      "login": "c4lyp5o",
+      "name": "Mohammad Aimaan",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/87253997?s=96&u=64aa5342ef5729de2002fc38e1e22c2fdd323789&v=4",
+      "location": "Dengkil, Malaysia",
+      "company": null,
       "twitterUsername": null,
       "followers": 50,
-      "totalContributions": 415,
-      "privateContributions": 233,
-      "publicContributions": 182
+      "totalContributions": 2304,
+      "privateContributions": 542,
+      "publicContributions": 1762
     },
     {
       "login": "fabhar",
@@ -5479,9 +5503,9 @@
       "company": "OpenSource Technology Evangelist and BlockChain Enthusiast",
       "twitterUsername": null,
       "followers": 50,
-      "totalContributions": 6461,
-      "privateContributions": 1068,
-      "publicContributions": 5393
+      "totalContributions": 6697,
+      "privateContributions": 1201,
+      "publicContributions": 5496
     },
     {
       "login": "mujahidfa",
@@ -5491,21 +5515,9 @@
       "company": null,
       "twitterUsername": "mujahid_fa",
       "followers": 50,
-      "totalContributions": 4,
-      "privateContributions": 4,
+      "totalContributions": 2,
+      "privateContributions": 2,
       "publicContributions": 0
-    },
-    {
-      "login": "wanadzhar913",
-      "name": "Faiq Adzlan",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/88019612?s=96&u=1834911572b393a16e55feaef592d9edd2f2aefc&v=4",
-      "location": "W. P. Kuala Lumpur, Malaysia",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 50,
-      "totalContributions": 405,
-      "privateContributions": 156,
-      "publicContributions": 249
     },
     {
       "login": "xiihaiqal",
@@ -5515,33 +5527,9 @@
       "company": "KingKongVPN",
       "twitterUsername": null,
       "followers": 50,
-      "totalContributions": 602,
-      "privateContributions": 601,
+      "totalContributions": 620,
+      "privateContributions": 619,
       "publicContributions": 1
-    },
-    {
-      "login": "xwlee",
-      "name": "Lee Xiang Wei",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/688247?s=96&v=4",
-      "location": "Penang, Malaysia",
-      "company": "SEEK Asia",
-      "twitterUsername": "xwlee",
-      "followers": 50,
-      "totalContributions": 1,
-      "privateContributions": 0,
-      "publicContributions": 1
-    },
-    {
-      "login": "yuenherny",
-      "name": "Yuen Hern Yu",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/59016908?s=96&u=93cb6dd6aef1efe723291e3779221e78254aebe7&v=4",
-      "location": "Kuala Lumpur",
-      "company": "Ørsted",
-      "twitterUsername": null,
-      "followers": 50,
-      "totalContributions": 47,
-      "privateContributions": 44,
-      "publicContributions": 3
     },
     {
       "login": "0x4E33",
@@ -5551,21 +5539,9 @@
       "company": "SlowMist",
       "twitterUsername": null,
       "followers": 49,
-      "totalContributions": 136,
+      "totalContributions": 148,
       "privateContributions": 0,
-      "publicContributions": 136
-    },
-    {
-      "login": "alienxp03",
-      "name": "Azuan",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/672704?s=96&u=8fcf1015dda1a078992bb9ed8496eec815532756&v=4",
-      "location": "Kuala Lumpur",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 49,
-      "totalContributions": 3304,
-      "privateContributions": 2329,
-      "publicContributions": 975
+      "publicContributions": 148
     },
     {
       "login": "brainysmurf",
@@ -5575,9 +5551,9 @@
       "company": "@classroomtechtools",
       "twitterUsername": null,
       "followers": 49,
-      "totalContributions": 62,
+      "totalContributions": 48,
       "privateContributions": 0,
-      "publicContributions": 62
+      "publicContributions": 48
     },
     {
       "login": "conancat",
@@ -5623,9 +5599,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 49,
-      "totalContributions": 350,
-      "privateContributions": 209,
-      "publicContributions": 141
+      "totalContributions": 356,
+      "privateContributions": 210,
+      "publicContributions": 146
+    },
+    {
+      "login": "jiuntian",
+      "name": "Hoe Jiun Tian",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/13869695?s=96&u=e0f3b2a7ba6c3a54c7d2f52b90c4d732f29485db&v=4",
+      "location": "Penang, Malaysia",
+      "company": "Nanyang Technological University",
+      "twitterUsername": null,
+      "followers": 49,
+      "totalContributions": 145,
+      "privateContributions": 117,
+      "publicContributions": 28
     },
     {
       "login": "luqmanafif96",
@@ -5647,9 +5635,21 @@
       "company": "@Multimedia University",
       "twitterUsername": null,
       "followers": 49,
-      "totalContributions": 56,
-      "privateContributions": 13,
-      "publicContributions": 43
+      "totalContributions": 57,
+      "privateContributions": 11,
+      "publicContributions": 46
+    },
+    {
+      "login": "rohanbalkondekar",
+      "name": "Rohan Balkondekar 🦚",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/74206028?s=96&u=40a7b1d46218290956f54e5a17fbd9fcb32a0890&v=4",
+      "location": "Kuala Lumpur · San Francisco",
+      "company": "Aasra Inc.",
+      "twitterUsername": "rohanbalkonde",
+      "followers": 49,
+      "totalContributions": 410,
+      "privateContributions": 277,
+      "publicContributions": 133
     },
     {
       "login": "WanHirwanWanTalip",
@@ -5676,28 +5676,28 @@
       "publicContributions": 50
     },
     {
-      "login": "4kmal",
-      "name": "Akmal Alif",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/44127834?s=96&u=293bd6f00720925b638763d8cb7bd4a930132e91&v=4",
-      "location": "Kuala Lumpur",
-      "company": "exe00",
-      "twitterUsername": null,
-      "followers": 48,
-      "totalContributions": 4350,
-      "privateContributions": 4060,
-      "publicContributions": 290
+      "login": "xwlee",
+      "name": "Lee Xiang Wei",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/688247?s=96&v=4",
+      "location": "Penang, Malaysia",
+      "company": "SEEK Asia",
+      "twitterUsername": "xwlee",
+      "followers": 49,
+      "totalContributions": 1,
+      "privateContributions": 0,
+      "publicContributions": 1
     },
     {
-      "login": "cyysky",
-      "name": "CHONG YOE YAT",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/2968391?s=96&u=e11f12376018fd25cc68109c8ead3dfac67d263e&v=4",
-      "location": "Molek , Johor Bahru, Johor, Malaysia",
-      "company": "Fortune Machine Computer",
+      "login": "alienxp03",
+      "name": "Azuan",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/672704?s=96&u=8fcf1015dda1a078992bb9ed8496eec815532756&v=4",
+      "location": "Kuala Lumpur",
+      "company": null,
       "twitterUsername": null,
       "followers": 48,
-      "totalContributions": 1013,
-      "privateContributions": 782,
-      "publicContributions": 231
+      "totalContributions": 3464,
+      "privateContributions": 2481,
+      "publicContributions": 983
     },
     {
       "login": "HohShenYien",
@@ -5707,21 +5707,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 48,
-      "totalContributions": 2916,
-      "privateContributions": 2898,
+      "totalContributions": 2885,
+      "privateContributions": 2867,
       "publicContributions": 18
-    },
-    {
-      "login": "Ivanyong07",
-      "name": "Ivan",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/221728576?s=96&u=3136ea5e320c35eb0b0ad261ad6d73b5f26441a2&v=4",
-      "location": "Malaysia",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 48,
-      "totalContributions": 374,
-      "privateContributions": 77,
-      "publicContributions": 297
     },
     {
       "login": "karamalie",
@@ -5731,21 +5719,9 @@
       "company": "Tria",
       "twitterUsername": null,
       "followers": 48,
-      "totalContributions": 2417,
-      "privateContributions": 2416,
+      "totalContributions": 2425,
+      "privateContributions": 2424,
       "publicContributions": 1
-    },
-    {
-      "login": "mfauzaan",
-      "name": "Fauzaan",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/25294487?s=96&u=39ee2e10ff8fc79282ee460aa9e772a84c08ddca&v=4",
-      "location": "Kuala Lumpur, Malaysia",
-      "company": null,
-      "twitterUsername": "mfauzaan",
-      "followers": 48,
-      "totalContributions": 4251,
-      "privateContributions": 3007,
-      "publicContributions": 1244
     },
     {
       "login": "MiwiDots",
@@ -5755,9 +5731,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 48,
-      "totalContributions": 7875,
-      "privateContributions": 7244,
-      "publicContributions": 631
+      "totalContributions": 8000,
+      "privateContributions": 7287,
+      "publicContributions": 713
     },
     {
       "login": "rasyidialwee",
@@ -5767,9 +5743,9 @@
       "company": "Skyrem Brilliant Services",
       "twitterUsername": null,
       "followers": 48,
-      "totalContributions": 68,
+      "totalContributions": 67,
       "privateContributions": 0,
-      "publicContributions": 68
+      "publicContributions": 67
     },
     {
       "login": "Rocky111245",
@@ -5779,9 +5755,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 48,
-      "totalContributions": 14,
+      "totalContributions": 10,
       "privateContributions": 0,
-      "publicContributions": 14
+      "publicContributions": 10
+    },
+    {
+      "login": "4kmal",
+      "name": "Akmal Alif",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/44127834?s=96&u=293bd6f00720925b638763d8cb7bd4a930132e91&v=4",
+      "location": "Kuala Lumpur",
+      "company": "exe00",
+      "twitterUsername": null,
+      "followers": 47,
+      "totalContributions": 4721,
+      "privateContributions": 4432,
+      "publicContributions": 289
     },
     {
       "login": "4rvnd",
@@ -5791,9 +5779,9 @@
       "company": "Intrinsik",
       "twitterUsername": null,
       "followers": 47,
-      "totalContributions": 9480,
-      "privateContributions": 9460,
-      "publicContributions": 20
+      "totalContributions": 9540,
+      "privateContributions": 9519,
+      "publicContributions": 21
     },
     {
       "login": "CTechDidik",
@@ -5806,6 +5794,18 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
+    },
+    {
+      "login": "cyysky",
+      "name": "CHONG YOE YAT",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2968391?s=96&u=e11f12376018fd25cc68109c8ead3dfac67d263e&v=4",
+      "location": "Molek , Johor Bahru, Johor, Malaysia",
+      "company": "Fortune Machine Computer",
+      "twitterUsername": null,
+      "followers": 47,
+      "totalContributions": 1020,
+      "privateContributions": 787,
+      "publicContributions": 233
     },
     {
       "login": "devreq",
@@ -5844,16 +5844,40 @@
       "publicContributions": 0
     },
     {
-      "login": "ibrahemid",
-      "name": "Ibrahem Mahyob",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/25980614?s=96&u=b07731bd909807d4d3e9afe599823020756b8612&v=4",
-      "location": "Kuala Lumpur",
-      "company": "CTO @ Studio 20",
-      "twitterUsername": "ibrah_id",
+      "login": "Ivanyong07",
+      "name": "Ivan",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/221728576?s=96&u=3136ea5e320c35eb0b0ad261ad6d73b5f26441a2&v=4",
+      "location": "Malaysia",
+      "company": null,
+      "twitterUsername": null,
       "followers": 47,
-      "totalContributions": 12394,
-      "privateContributions": 10101,
-      "publicContributions": 2293
+      "totalContributions": 417,
+      "privateContributions": 77,
+      "publicContributions": 340
+    },
+    {
+      "login": "lejarx",
+      "name": "lejarX",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6431985?s=96&u=0a9ce4d472ca867d85ddcddfef5103921da82c82&v=4",
+      "location": "Kuala Lumpur",
+      "company": "@lejarx",
+      "twitterUsername": null,
+      "followers": 47,
+      "totalContributions": 41,
+      "privateContributions": 24,
+      "publicContributions": 17
+    },
+    {
+      "login": "manfye",
+      "name": "manfye",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/5368997?s=96&u=6a6b5202e060cbd1e9a6e909ffb0b6af3add06fb&v=4",
+      "location": "Malaysia",
+      "company": null,
+      "twitterUsername": "manfye",
+      "followers": 47,
+      "totalContributions": 10813,
+      "privateContributions": 10753,
+      "publicContributions": 60
     },
     {
       "login": "msisaifu",
@@ -5875,8 +5899,8 @@
       "company": "https://tubular-basbousa-04aed6.netlify.app/",
       "twitterUsername": null,
       "followers": 47,
-      "totalContributions": 712,
-      "privateContributions": 642,
+      "totalContributions": 787,
+      "privateContributions": 717,
       "publicContributions": 70
     },
     {
@@ -5887,9 +5911,9 @@
       "company": "ThemeXpert",
       "twitterUsername": "shamsbd71",
       "followers": 47,
-      "totalContributions": 4875,
-      "privateContributions": 4149,
-      "publicContributions": 726
+      "totalContributions": 5018,
+      "privateContributions": 4288,
+      "publicContributions": 730
     },
     {
       "login": "ApOgEE",
@@ -5916,52 +5940,16 @@
       "publicContributions": 2
     },
     {
-      "login": "HakamRaza",
-      "name": "HakamRaza",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/65484304?s=96&u=1305ad38e66178327ed7cb3b2262ee5527753df6&v=4",
+      "login": "mfauzaan",
+      "name": "Fauzaan",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/25294487?s=96&u=39ee2e10ff8fc79282ee460aa9e772a84c08ddca&v=4",
       "location": "Kuala Lumpur, Malaysia",
-      "company": null,
-      "twitterUsername": null,
+      "company": "@pluk-inc",
+      "twitterUsername": "mfauzaan",
       "followers": 46,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
-      "login": "imnirfn",
-      "name": ".",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/35915224?s=96&u=39f3789682cccfb25ce255ad3b3c0c123f809c85&v=4",
-      "location": "Malaysia",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 46,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
-      "login": "lejarx",
-      "name": "lejarX",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6431985?s=96&u=0a9ce4d472ca867d85ddcddfef5103921da82c82&v=4",
-      "location": "Kuala Lumpur",
-      "company": "@lejarx",
-      "twitterUsername": null,
-      "followers": 46,
-      "totalContributions": 41,
-      "privateContributions": 24,
-      "publicContributions": 17
-    },
-    {
-      "login": "mjm918",
-      "name": "Mohammad Julfikar",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/17846525?s=96&u=39c3766e23a8ba09a980e87ea3bfe21172cf9efa&v=4",
-      "location": "Kuala Lumpur, Malaysia",
-      "company": "EasyTech International Sdn Bhd",
-      "twitterUsername": "OrphanPid",
-      "followers": 46,
-      "totalContributions": 5912,
-      "privateContributions": 3551,
-      "publicContributions": 2361
+      "totalContributions": 4355,
+      "privateContributions": 3013,
+      "publicContributions": 1342
     },
     {
       "login": "nobodyatall648",
@@ -5976,6 +5964,18 @@
       "publicContributions": 1
     },
     {
+      "login": "qiangqiang101",
+      "name": "Bartholomew Ho",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/11488961?s=96&u=8593e6c8e518bb48ef50e501f4946ebf604fa198&v=4",
+      "location": "Malaysia",
+      "company": "Zettabyte Technology",
+      "twitterUsername": null,
+      "followers": 46,
+      "totalContributions": 644,
+      "privateContributions": 111,
+      "publicContributions": 533
+    },
+    {
       "login": "semul",
       "name": "Nazmul Hasan",
       "avatarUrl": "https://avatars.githubusercontent.com/u/8221624?s=96&u=2467b6962b0644d817310674e3b5af8dc16cbeb4&v=4",
@@ -5983,8 +5983,8 @@
       "company": "Exon Creative Solutions",
       "twitterUsername": "nazmulmys",
       "followers": 46,
-      "totalContributions": 143,
-      "privateContributions": 143,
+      "totalContributions": 141,
+      "privateContributions": 141,
       "publicContributions": 0
     },
     {
