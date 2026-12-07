@@ -1,6 +1,6 @@
 {
-  "checkpoint": 85,
-  "lastRunAt": "2026-12-06T23:42:18.471Z",
+  "checkpoint": 90,
+  "lastRunAt": "2026-12-07T08:28:20.134Z",
   "countries": {
     "afghanistan": {
       "lastCollectedAt": "2026-11-28T19:14:45.949Z"
@@ -255,13 +255,13 @@
       "lastCollectedAt": "2026-12-06T23:42:18.471Z"
     },
     "myanmar": {
-      "lastCollectedAt": "2026-11-24T18:03:14.186Z"
+      "lastCollectedAt": "2026-12-07T08:28:20.134Z"
     },
     "namibia": {
-      "lastCollectedAt": "2026-11-24T18:03:14.186Z"
+      "lastCollectedAt": "2026-12-07T08:28:20.134Z"
     },
     "nepal": {
-      "lastCollectedAt": "2026-11-24T18:03:14.186Z"
+      "lastCollectedAt": "2026-12-07T08:28:20.134Z"
     },
     "netherlands": {
       "lastCollectedAt": "2025-10-14T00:52:00.000Z"
@@ -384,7 +384,7 @@
       "lastCollectedAt": "2026-11-27T19:23:42.633Z"
     },
     "united arab emirates": {
-      "lastCollectedAt": "2026-11-09T08:23:00.169Z"
+      "lastCollectedAt": "2026-12-07T08:28:20.134Z"
     },
     "united kingdom": {
       "lastCollectedAt": "2025-11-03T02:36:00.000Z"
@@ -418,14 +418,11 @@
     }
   },
   "requeue": [
-    "united arab emirates",
     "united kingdom",
     "united states",
     "australia",
     "belgium",
     "brazil",
-    "netherlands",
-    "new zealand",
     "canada",
     "china",
     "hong kong",
@@ -457,6 +454,8 @@
     "south korea",
     "spain",
     "sweden",
-    "thailand"
+    "thailand",
+    "netherlands",
+    "new zealand"
   ]
 }
