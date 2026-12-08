@@ -1,6 +1,6 @@
 {
-  "checkpoint": 95,
-  "lastRunAt": "2026-12-07T22:08:51.359Z",
+  "checkpoint": 100,
+  "lastRunAt": "2026-12-08T08:02:16.577Z",
   "countries": {
     "afghanistan": {
       "lastCollectedAt": "2026-11-28T19:14:45.949Z"
@@ -285,19 +285,19 @@
       "lastCollectedAt": "2026-12-07T22:08:51.359Z"
     },
     "palestine": {
-      "lastCollectedAt": "2026-11-25T13:14:23.195Z"
+      "lastCollectedAt": "2026-12-08T08:02:16.577Z"
     },
     "panama": {
       "lastCollectedAt": "2025-10-18T00:43:00.000Z"
     },
     "paraguay": {
-      "lastCollectedAt": "2026-11-25T13:14:23.195Z"
+      "lastCollectedAt": "2026-12-08T08:02:16.577Z"
     },
     "peru": {
-      "lastCollectedAt": "2026-11-25T22:52:57.567Z"
+      "lastCollectedAt": "2026-12-08T08:02:16.577Z"
     },
     "philippines": {
-      "lastCollectedAt": "2026-11-25T22:52:57.567Z"
+      "lastCollectedAt": "2026-12-08T08:02:16.577Z"
     },
     "poland": {
       "lastCollectedAt": "2026-11-07T19:15:13.890Z"
@@ -418,7 +418,6 @@
     }
   },
   "requeue": [
-    "united states",
     "australia",
     "belgium",
     "brazil",
@@ -426,7 +425,6 @@
     "china",
     "hong kong",
     "taiwan",
-    "panama",
     "cyprus",
     "czechia",
     "denmark",
@@ -457,6 +455,8 @@
     "new zealand",
     "united kingdom",
     "nigeria",
-    "norway"
+    "norway",
+    "united states",
+    "panama"
   ]
 }
