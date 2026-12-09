@@ -5,7 +5,7 @@
     "bratislava",
     "košice"
   ],
-  "collectedAt": "2026-11-26T15:40:24.848Z",
+  "collectedAt": "2026-12-09T21:07:32.511Z",
   "minimumFollowers": 20,
   "users": [
     {
@@ -15,7 +15,7 @@
       "location": "Jasov, Slovakia",
       "company": null,
       "twitterUsername": null,
-      "followers": 1386,
+      "followers": 1387,
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
@@ -40,8 +40,8 @@
       "company": null,
       "twitterUsername": "Martin_Heinz_",
       "followers": 1114,
-      "totalContributions": 75,
-      "privateContributions": 75,
+      "totalContributions": 73,
+      "privateContributions": 73,
       "publicContributions": 0
     },
     {
@@ -51,9 +51,9 @@
       "location": "Košice, Slovakia",
       "company": "@ResoCoder",
       "twitterUsername": null,
-      "followers": 899,
-      "totalContributions": 4262,
-      "privateContributions": 4262,
+      "followers": 896,
+      "totalContributions": 4784,
+      "privateContributions": 4784,
       "publicContributions": 0
     },
     {
@@ -63,10 +63,10 @@
       "location": "Senec, Slovakia",
       "company": null,
       "twitterUsername": "filip_hric",
-      "followers": 717,
-      "totalContributions": 408,
+      "followers": 720,
+      "totalContributions": 395,
       "privateContributions": 0,
-      "publicContributions": 408
+      "publicContributions": 395
     },
     {
       "login": "janbodnar",
@@ -75,10 +75,10 @@
       "location": "Bratislava",
       "company": null,
       "twitterUsername": null,
-      "followers": 563,
-      "totalContributions": 1727,
+      "followers": 565,
+      "totalContributions": 1738,
       "privateContributions": 0,
-      "publicContributions": 1727
+      "publicContributions": 1738
     },
     {
       "login": "misohu",
@@ -87,10 +87,10 @@
       "location": "Bratislava",
       "company": "Canonical",
       "twitterUsername": null,
-      "followers": 518,
-      "totalContributions": 646,
+      "followers": 519,
+      "totalContributions": 651,
       "privateContributions": 14,
-      "publicContributions": 632
+      "publicContributions": 637
     },
     {
       "login": "radovankavicky",
@@ -99,7 +99,7 @@
       "location": "Bratislava, Slovakia",
       "company": "GapData Institute",
       "twitterUsername": "radovankavicky",
-      "followers": 449,
+      "followers": 450,
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
@@ -112,9 +112,9 @@
       "company": null,
       "twitterUsername": "mikulasflorek",
       "followers": 409,
-      "totalContributions": 578,
+      "totalContributions": 575,
       "privateContributions": 0,
-      "publicContributions": 578
+      "publicContributions": 575
     },
     {
       "login": "Kixunil",
@@ -123,10 +123,10 @@
       "location": "Bratislava",
       "company": null,
       "twitterUsername": null,
-      "followers": 400,
-      "totalContributions": 421,
+      "followers": 399,
+      "totalContributions": 442,
       "privateContributions": 40,
-      "publicContributions": 381
+      "publicContributions": 402
     },
     {
       "login": "petersirka",
@@ -136,9 +136,9 @@
       "company": "Total Avengers",
       "twitterUsername": "totalframework",
       "followers": 398,
-      "totalContributions": 1057,
-      "privateContributions": 361,
-      "publicContributions": 696
+      "totalContributions": 1044,
+      "privateContributions": 310,
+      "publicContributions": 734
     },
     {
       "login": "jangaraj",
@@ -147,10 +147,10 @@
       "location": "United Kingdom/Slovakia",
       "company": "Monitoring Artist",
       "twitterUsername": null,
-      "followers": 396,
-      "totalContributions": 221,
+      "followers": 397,
+      "totalContributions": 214,
       "privateContributions": 88,
-      "publicContributions": 133
+      "publicContributions": 126
     },
     {
       "login": "lalinsky",
@@ -159,10 +159,10 @@
       "location": "Trenčín, Slovakia",
       "company": null,
       "twitterUsername": null,
-      "followers": 386,
-      "totalContributions": 5810,
-      "privateContributions": 1606,
-      "publicContributions": 4204
+      "followers": 390,
+      "totalContributions": 5974,
+      "privateContributions": 1664,
+      "publicContributions": 4310
     },
     {
       "login": "ingbrzy",
@@ -172,9 +172,9 @@
       "company": "miuios.cz, xiaomi.eu",
       "twitterUsername": null,
       "followers": 349,
-      "totalContributions": 1355,
-      "privateContributions": 167,
-      "publicContributions": 1188
+      "totalContributions": 1307,
+      "privateContributions": 166,
+      "publicContributions": 1141
     },
     {
       "login": "MatejBendik",
@@ -183,10 +183,10 @@
       "location": "Slovakia",
       "company": null,
       "twitterUsername": null,
-      "followers": 336,
-      "totalContributions": 250,
+      "followers": 337,
+      "totalContributions": 291,
       "privateContributions": 39,
-      "publicContributions": 211
+      "publicContributions": 252
     },
     {
       "login": "ckissi",
@@ -196,9 +196,9 @@
       "company": "Elerion ltd",
       "twitterUsername": "csaba_kissi",
       "followers": 327,
-      "totalContributions": 994,
-      "privateContributions": 798,
-      "publicContributions": 196
+      "totalContributions": 997,
+      "privateContributions": 804,
+      "publicContributions": 193
     },
     {
       "login": "xhyrom",
@@ -208,9 +208,9 @@
       "company": "@slovensko-digital",
       "twitterUsername": null,
       "followers": 324,
-      "totalContributions": 2326,
-      "privateContributions": 1250,
-      "publicContributions": 1076
+      "totalContributions": 2571,
+      "privateContributions": 1327,
+      "publicContributions": 1244
     },
     {
       "login": "vlady0712",
@@ -231,7 +231,7 @@
       "location": "Slovakia",
       "company": null,
       "twitterUsername": null,
-      "followers": 299,
+      "followers": 295,
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
@@ -256,9 +256,9 @@
       "company": "@lablabs",
       "twitterUsername": null,
       "followers": 260,
-      "totalContributions": 2254,
-      "privateContributions": 1903,
-      "publicContributions": 351
+      "totalContributions": 2285,
+      "privateContributions": 1911,
+      "publicContributions": 374
     },
     {
       "login": "ivanahuckova",
@@ -268,9 +268,9 @@
       "company": "@grafana",
       "twitterUsername": "ivanahuckova",
       "followers": 257,
-      "totalContributions": 2039,
-      "privateContributions": 1788,
-      "publicContributions": 251
+      "totalContributions": 2141,
+      "privateContributions": 1882,
+      "publicContributions": 259
     },
     {
       "login": "mareksuscak",
@@ -280,9 +280,21 @@
       "company": null,
       "twitterUsername": "mareksuscak",
       "followers": 250,
-      "totalContributions": 28,
+      "totalContributions": 20,
       "privateContributions": 0,
-      "publicContributions": 28
+      "publicContributions": 20
+    },
+    {
+      "login": "developer-samuel",
+      "name": "Samuel Šteiner",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/56800212?s=96&u=d10492c24c01cee7b90aef808f6e4176d7ea8771&v=4",
+      "location": "Slovakia",
+      "company": "Samuel Šteiner - Solutions",
+      "twitterUsername": null,
+      "followers": 235,
+      "totalContributions": 2347,
+      "privateContributions": 834,
+      "publicContributions": 1513
     },
     {
       "login": "michalmalik",
@@ -292,9 +304,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 234,
-      "totalContributions": 1,
+      "totalContributions": 3,
       "privateContributions": 0,
-      "publicContributions": 1
+      "publicContributions": 3
     },
     {
       "login": "LOM-instruments",
@@ -303,22 +315,10 @@
       "location": "Slovakia",
       "company": "LOM",
       "twitterUsername": null,
-      "followers": 228,
+      "followers": 230,
       "totalContributions": 3,
       "privateContributions": 0,
       "publicContributions": 3
-    },
-    {
-      "login": "developer-samuel",
-      "name": "Samuel Šteiner",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/56800212?s=96&u=d10492c24c01cee7b90aef808f6e4176d7ea8771&v=4",
-      "location": "Slovakia",
-      "company": "Samuel Šteiner - Solutions",
-      "twitterUsername": null,
-      "followers": 224,
-      "totalContributions": 2332,
-      "privateContributions": 820,
-      "publicContributions": 1512
     },
     {
       "login": "itsgoingd",
@@ -352,9 +352,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 202,
-      "totalContributions": 518,
-      "privateContributions": 352,
-      "publicContributions": 166
+      "totalContributions": 505,
+      "privateContributions": 345,
+      "publicContributions": 160
     },
     {
       "login": "mrshu",
@@ -364,9 +364,9 @@
       "company": null,
       "twitterUsername": "mareksuppa",
       "followers": 201,
-      "totalContributions": 16125,
-      "privateContributions": 13679,
-      "publicContributions": 2446
+      "totalContributions": 16766,
+      "privateContributions": 14258,
+      "publicContributions": 2508
     },
     {
       "login": "bobricius",
@@ -388,9 +388,9 @@
       "company": "Slovensko.Digital",
       "twitterUsername": "jsuchal",
       "followers": 189,
-      "totalContributions": 1344,
-      "privateContributions": 695,
-      "publicContributions": 649
+      "totalContributions": 1373,
+      "privateContributions": 698,
+      "publicContributions": 675
     },
     {
       "login": "karpolan",
@@ -399,7 +399,7 @@
       "location": "Bratislava, Slovakia",
       "company": "KARPOLAN",
       "twitterUsername": "karpolan",
-      "followers": 189,
+      "followers": 187,
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
@@ -429,16 +429,16 @@
       "publicContributions": 11
     },
     {
-      "login": "janvajda",
-      "name": "Jan Vajda Attorney at Law Namestovo, Slovakia, Europe",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/3266245?s=96&v=4",
-      "location": "Slovakia, Europe",
-      "company": "Jan Vajda Attorney at Law Namestovo, Slovakia, Europe",
+      "login": "Atoryx1s",
+      "name": "Nazar Adamenko",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/208981253?s=96&u=f6bf0078bf95d59bf165e4b2466c258c401215b6&v=4",
+      "location": "Košice, Slovakia",
+      "company": "Student Technical University of Košice",
       "twitterUsername": null,
       "followers": 184,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
+      "totalContributions": 393,
+      "privateContributions": 342,
+      "publicContributions": 51
     },
     {
       "login": "Tricertops",
@@ -448,21 +448,33 @@
       "company": "@InVisionApp",
       "twitterUsername": null,
       "followers": 184,
-      "totalContributions": 1508,
-      "privateContributions": 1480,
+      "totalContributions": 1418,
+      "privateContributions": 1390,
       "publicContributions": 28
     },
     {
-      "login": "Atoryx1s",
-      "name": "Nazar Adamenko",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/208981253?s=96&u=f6bf0078bf95d59bf165e4b2466c258c401215b6&v=4",
-      "location": "Košice, Slovakia",
-      "company": "Student Technical University of Košice",
+      "login": "janvajda",
+      "name": "Jan Vajda Attorney at Law Namestovo, Slovakia, Europe",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/3266245?s=96&v=4",
+      "location": "Slovakia, Europe",
+      "company": "Jan Vajda Attorney at Law Namestovo, Slovakia, Europe",
       "twitterUsername": null,
       "followers": 183,
-      "totalContributions": 393,
-      "privateContributions": 342,
-      "publicContributions": 51
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
+      "login": "gabonator",
+      "name": "Gabriel Valky",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1020041?s=96&v=4",
+      "location": "Slovakia",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 181,
+      "totalContributions": 84,
+      "privateContributions": 0,
+      "publicContributions": 84
     },
     {
       "login": "JAndrassy",
@@ -475,18 +487,6 @@
       "totalContributions": 9,
       "privateContributions": 0,
       "publicContributions": 9
-    },
-    {
-      "login": "gabonator",
-      "name": "Gabriel Valky",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1020041?s=96&v=4",
-      "location": "Slovakia",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 180,
-      "totalContributions": 93,
-      "privateContributions": 0,
-      "publicContributions": 93
     },
     {
       "login": "mauron85",
@@ -507,10 +507,10 @@
       "location": "Slovakia",
       "company": "University of Ss. Cyril and Methodius in Trnava",
       "twitterUsername": "markub3327",
-      "followers": 164,
-      "totalContributions": 275,
+      "followers": 165,
+      "totalContributions": 279,
       "privateContributions": 1,
-      "publicContributions": 274
+      "publicContributions": 278
     },
     {
       "login": "gamelaster",
@@ -520,21 +520,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 163,
-      "totalContributions": 414,
-      "privateContributions": 267,
+      "totalContributions": 413,
+      "privateContributions": 266,
       "publicContributions": 147
-    },
-    {
-      "login": "vikiluk",
-      "name": "𝒱𝒾𝓀𝒾",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/86417627?s=96&u=c2615509dcff44eac43d763ec723dbfb1cd240d6&v=4",
-      "location": "Slovakia",
-      "company": "IBM",
-      "twitterUsername": null,
-      "followers": 162,
-      "totalContributions": 100,
-      "privateContributions": 0,
-      "publicContributions": 100
     },
     {
       "login": "mkottman",
@@ -543,7 +531,7 @@
       "location": "Bratislava, Slovakia",
       "company": null,
       "twitterUsername": null,
-      "followers": 158,
+      "followers": 159,
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
@@ -556,9 +544,9 @@
       "company": null,
       "twitterUsername": "ondrejfabry",
       "followers": 158,
-      "totalContributions": 1,
+      "totalContributions": 0,
       "privateContributions": 0,
-      "publicContributions": 1
+      "publicContributions": 0
     },
     {
       "login": "JakeBrakes1",
@@ -580,9 +568,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 156,
-      "totalContributions": 51,
+      "totalContributions": 53,
       "privateContributions": 15,
-      "publicContributions": 36
+      "publicContributions": 38
     },
     {
       "login": "amosbastian",
@@ -592,9 +580,21 @@
       "company": "@joinlifex",
       "twitterUsername": null,
       "followers": 155,
-      "totalContributions": 3694,
-      "privateContributions": 3668,
-      "publicContributions": 26
+      "totalContributions": 3609,
+      "privateContributions": 3585,
+      "publicContributions": 24
+    },
+    {
+      "login": "vikiluk",
+      "name": "𝒱𝒾𝓀𝒾",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/86417627?s=96&u=c2615509dcff44eac43d763ec723dbfb1cd240d6&v=4",
+      "location": "Slovakia",
+      "company": "IBM",
+      "twitterUsername": null,
+      "followers": 155,
+      "totalContributions": 100,
+      "privateContributions": 0,
+      "publicContributions": 100
     },
     {
       "login": "deathbeam",
@@ -604,9 +604,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 152,
-      "totalContributions": 3878,
-      "privateContributions": 1705,
-      "publicContributions": 2173
+      "totalContributions": 3925,
+      "privateContributions": 1743,
+      "publicContributions": 2182
+    },
+    {
+      "login": "miroslav-reiter",
+      "name": "Miroslav Reiter",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/24510943?s=96&u=84993b5a4e38c12e550bbcd697081afff62560b4&v=4",
+      "location": "Bratislava",
+      "company": "VITA Academy",
+      "twitterUsername": "VITA_Academy_SK",
+      "followers": 150,
+      "totalContributions": 767,
+      "privateContributions": 232,
+      "publicContributions": 535
     },
     {
       "login": "viktorvano",
@@ -616,21 +628,9 @@
       "company": "Cyberpunk technologies s.r.o.",
       "twitterUsername": null,
       "followers": 150,
-      "totalContributions": 428,
-      "privateContributions": 399,
-      "publicContributions": 29
-    },
-    {
-      "login": "miroslav-reiter",
-      "name": "Miroslav Reiter",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/24510943?s=96&u=84993b5a4e38c12e550bbcd697081afff62560b4&v=4",
-      "location": "Bratislava",
-      "company": "VITA Academy",
-      "twitterUsername": "VITA_Academy_SK",
-      "followers": 149,
-      "totalContributions": 679,
-      "privateContributions": 156,
-      "publicContributions": 523
+      "totalContributions": 515,
+      "privateContributions": 460,
+      "publicContributions": 55
     },
     {
       "login": "zpl-zak",
@@ -640,21 +640,21 @@
       "company": "@zpl-c",
       "twitterUsername": "DMadarasz",
       "followers": 149,
-      "totalContributions": 6301,
-      "privateContributions": 6077,
-      "publicContributions": 224
+      "totalContributions": 6446,
+      "privateContributions": 6225,
+      "publicContributions": 221
     },
     {
       "login": "ilyar",
       "name": "Ilyar",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/761285?s=96&u=5524981e5104ac7ed02f3faf6e86ab628f42d608&v=4",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/761285?s=96&u=d54495ea91b7fdce87c7715957d4183674cee07f&v=4",
       "location": "Slovakia",
       "company": "@ever-guild",
       "twitterUsername": "ilyarsoftware",
-      "followers": 147,
-      "totalContributions": 10672,
-      "privateContributions": 8643,
-      "publicContributions": 2029
+      "followers": 148,
+      "totalContributions": 11290,
+      "privateContributions": 8908,
+      "publicContributions": 2382
     },
     {
       "login": "vojto",
@@ -663,10 +663,10 @@
       "location": "Kosice, Slovakia",
       "company": null,
       "twitterUsername": "_vojto",
-      "followers": 144,
-      "totalContributions": 6527,
-      "privateContributions": 6043,
-      "publicContributions": 484
+      "followers": 143,
+      "totalContributions": 6980,
+      "privateContributions": 6420,
+      "publicContributions": 560
     },
     {
       "login": "lamosty",
@@ -676,8 +676,8 @@
       "company": "Lamosty.com",
       "twitterUsername": null,
       "followers": 141,
-      "totalContributions": 17116,
-      "privateContributions": 16256,
+      "totalContributions": 18474,
+      "privateContributions": 17614,
       "publicContributions": 860
     },
     {
@@ -687,10 +687,22 @@
       "location": "Bratislava, Slovakia",
       "company": "amoledwatchfaces™",
       "twitterUsername": "amoledwfs",
-      "followers": 139,
-      "totalContributions": 563,
+      "followers": 140,
+      "totalContributions": 591,
       "privateContributions": 0,
-      "publicContributions": 563
+      "publicContributions": 591
+    },
+    {
+      "login": "z4palovac1",
+      "name": "Dante Basilio",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/207080217?s=96&u=689fdf9a4b1b9b9c63604eab157b4c2f18ab4b68&v=4",
+      "location": "Slovakia",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 140,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
     },
     {
       "login": "pylerSM",
@@ -712,9 +724,9 @@
       "company": "Pixel Federation",
       "twitterUsername": null,
       "followers": 134,
-      "totalContributions": 12341,
-      "privateContributions": 12214,
-      "publicContributions": 127
+      "totalContributions": 12994,
+      "privateContributions": 12865,
+      "publicContributions": 129
     },
     {
       "login": "PetoLau",
@@ -724,8 +736,8 @@
       "company": "@PowereX-jsa",
       "twitterUsername": "petolauri",
       "followers": 129,
-      "totalContributions": 1528,
-      "privateContributions": 1518,
+      "totalContributions": 1491,
+      "privateContributions": 1481,
       "publicContributions": 10
     },
     {
@@ -736,9 +748,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 127,
-      "totalContributions": 31,
+      "totalContributions": 25,
       "privateContributions": 0,
-      "publicContributions": 31
+      "publicContributions": 25
+    },
+    {
+      "login": "michalkvasnicak",
+      "name": "Michal Kvasničák",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/174716?s=96&u=845a101157d2ec3cbf074f15cc41c2a2af9c101a&v=4",
+      "location": "Trnava, Slovakia",
+      "company": "@brosoft-sk",
+      "twitterUsername": "michalkvasnicak",
+      "followers": 126,
+      "totalContributions": 3119,
+      "privateContributions": 2372,
+      "publicContributions": 747
     },
     {
       "login": "samuelpatro",
@@ -747,10 +771,10 @@
       "location": "Slovakia",
       "company": "@dajanarodriguez",
       "twitterUsername": "sam_uell1",
-      "followers": 127,
-      "totalContributions": 16119,
-      "privateContributions": 15732,
-      "publicContributions": 387
+      "followers": 126,
+      "totalContributions": 19188,
+      "privateContributions": 18764,
+      "publicContributions": 424
     },
     {
       "login": "MartinBucko",
@@ -765,18 +789,6 @@
       "publicContributions": 0
     },
     {
-      "login": "michalkvasnicak",
-      "name": "Michal Kvasničák",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/174716?s=96&u=845a101157d2ec3cbf074f15cc41c2a2af9c101a&v=4",
-      "location": "Trnava, Slovakia",
-      "company": "@brosoft-sk",
-      "twitterUsername": "michalkvasnicak",
-      "followers": 125,
-      "totalContributions": 2904,
-      "privateContributions": 2155,
-      "publicContributions": 749
-    },
-    {
       "login": "jsarenik",
       "name": "Ján Sáreník",
       "avatarUrl": "https://avatars.githubusercontent.com/u/244565?s=96&u=4ddca544559f35dfd6c101fcc8a20907c4463aac&v=4",
@@ -784,9 +796,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 124,
-      "totalContributions": 696,
+      "totalContributions": 676,
       "privateContributions": 0,
-      "publicContributions": 696
+      "publicContributions": 676
     },
     {
       "login": "ostrolucky",
@@ -796,21 +808,9 @@
       "company": null,
       "twitterUsername": "gostrolucky",
       "followers": 123,
-      "totalContributions": 1256,
-      "privateContributions": 1119,
-      "publicContributions": 137
-    },
-    {
-      "login": "Peter-L-SVK",
-      "name": "Peter Leukanič",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/64000980?s=96&u=f78bec4f60939fccad8fd850a69aa8feee2a79ff&v=4",
-      "location": "Košice, Slovakia",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 122,
-      "totalContributions": 641,
-      "privateContributions": 0,
-      "publicContributions": 641
+      "totalContributions": 1196,
+      "privateContributions": 1076,
+      "publicContributions": 120
     },
     {
       "login": "zaggino",
@@ -820,9 +820,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 122,
-      "totalContributions": 7683,
-      "privateContributions": 7139,
-      "publicContributions": 544
+      "totalContributions": 8243,
+      "privateContributions": 7637,
+      "publicContributions": 606
     },
     {
       "login": "danielkucera",
@@ -831,10 +831,10 @@
       "location": "Trnava, Slovakia",
       "company": null,
       "twitterUsername": "danmaneu",
-      "followers": 120,
-      "totalContributions": 431,
+      "followers": 121,
+      "totalContributions": 413,
       "privateContributions": 0,
-      "publicContributions": 431
+      "publicContributions": 413
     },
     {
       "login": "JurajNyiri",
@@ -844,9 +844,9 @@
       "company": "IBM",
       "twitterUsername": null,
       "followers": 118,
-      "totalContributions": 599,
+      "totalContributions": 535,
       "privateContributions": 0,
-      "publicContributions": 599
+      "publicContributions": 535
     },
     {
       "login": "tomaskovacik",
@@ -856,21 +856,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 118,
-      "totalContributions": 355,
+      "totalContributions": 380,
       "privateContributions": 2,
-      "publicContributions": 353
-    },
-    {
-      "login": "z4palovac1",
-      "name": "Dante Basilio",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/207080217?s=96&u=689fdf9a4b1b9b9c63604eab157b4c2f18ab4b68&v=4",
-      "location": "Slovakia",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 118,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
+      "publicContributions": 378
     },
     {
       "login": "robertvazan",
@@ -880,9 +868,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 117,
-      "totalContributions": 282,
+      "totalContributions": 277,
       "privateContributions": 0,
-      "publicContributions": 282
+      "publicContributions": 277
     },
     {
       "login": "bbaronSVK",
@@ -892,9 +880,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 116,
-      "totalContributions": 9,
+      "totalContributions": 10,
       "privateContributions": 0,
-      "publicContributions": 9
+      "publicContributions": 10
     },
     {
       "login": "JakubVojvoda",
@@ -916,9 +904,9 @@
       "company": "FirstLook.gg",
       "twitterUsername": null,
       "followers": 116,
-      "totalContributions": 10015,
-      "privateContributions": 9172,
-      "publicContributions": 843
+      "totalContributions": 10003,
+      "privateContributions": 9157,
+      "publicContributions": 846
     },
     {
       "login": "Kin69",
@@ -928,9 +916,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 115,
-      "totalContributions": 1016,
-      "privateContributions": 971,
-      "publicContributions": 45
+      "totalContributions": 1300,
+      "privateContributions": 992,
+      "publicContributions": 308
+    },
+    {
+      "login": "Peter-L-SVK",
+      "name": "Peter Leukanič",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/64000980?s=96&u=f78bec4f60939fccad8fd850a69aa8feee2a79ff&v=4",
+      "location": "Košice, Slovakia",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 115,
+      "totalContributions": 536,
+      "privateContributions": 0,
+      "publicContributions": 536
     },
     {
       "login": "equivalent",
@@ -940,9 +940,9 @@
       "company": "Manza (ex. Zazu)",
       "twitterUsername": null,
       "followers": 114,
-      "totalContributions": 137,
+      "totalContributions": 140,
       "privateContributions": 0,
-      "publicContributions": 137
+      "publicContributions": 140
     },
     {
       "login": "matus-chochlik",
@@ -964,9 +964,9 @@
       "company": null,
       "twitterUsername": "lukasvinclav",
       "followers": 109,
-      "totalContributions": 804,
+      "totalContributions": 819,
       "privateContributions": 0,
-      "publicContributions": 804
+      "publicContributions": 819
     },
     {
       "login": "PavolUlicny",
@@ -975,10 +975,10 @@
       "location": "Bratislava",
       "company": "High school",
       "twitterUsername": "s0nda7",
-      "followers": 108,
-      "totalContributions": 3103,
-      "privateContributions": 748,
-      "publicContributions": 2355
+      "followers": 107,
+      "totalContributions": 3106,
+      "privateContributions": 715,
+      "publicContributions": 2391
     },
     {
       "login": "mostypc123",
@@ -987,10 +987,10 @@
       "location": "Slovakia",
       "company": null,
       "twitterUsername": null,
-      "followers": 104,
-      "totalContributions": 1545,
+      "followers": 106,
+      "totalContributions": 1518,
       "privateContributions": 31,
-      "publicContributions": 1514
+      "publicContributions": 1487
     },
     {
       "login": "michaltakac",
@@ -999,10 +999,10 @@
       "location": "Košice, Slovakia",
       "company": "@DimensionLab",
       "twitterUsername": "michaltakac",
-      "followers": 99,
-      "totalContributions": 8278,
-      "privateContributions": 7234,
-      "publicContributions": 1044
+      "followers": 101,
+      "totalContributions": 12949,
+      "privateContributions": 11891,
+      "publicContributions": 1058
     },
     {
       "login": "alvianzf",
@@ -1012,9 +1012,9 @@
       "company": "TiketQ",
       "twitterUsername": null,
       "followers": 98,
-      "totalContributions": 3825,
-      "privateContributions": 771,
-      "publicContributions": 3054
+      "totalContributions": 3945,
+      "privateContributions": 797,
+      "publicContributions": 3148
     },
     {
       "login": "juffalow",
@@ -1024,8 +1024,8 @@
       "company": null,
       "twitterUsername": "juffalow",
       "followers": 98,
-      "totalContributions": 564,
-      "privateContributions": 282,
+      "totalContributions": 565,
+      "privateContributions": 283,
       "publicContributions": 282
     },
     {
@@ -1036,9 +1036,9 @@
       "company": "Cloudbeds",
       "twitterUsername": null,
       "followers": 98,
-      "totalContributions": 12833,
-      "privateContributions": 12601,
-      "publicContributions": 232
+      "totalContributions": 12687,
+      "privateContributions": 12456,
+      "publicContributions": 231
     },
     {
       "login": "Alemiz112",
@@ -1048,8 +1048,8 @@
       "company": "@teamziax",
       "twitterUsername": null,
       "followers": 97,
-      "totalContributions": 418,
-      "privateContributions": 393,
+      "totalContributions": 348,
+      "privateContributions": 323,
       "publicContributions": 25
     },
     {
@@ -1065,6 +1065,18 @@
       "publicContributions": 0
     },
     {
+      "login": "ChmaraX",
+      "name": "Adam Chmara",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/32128755?s=96&u=503829d87c97d3190ccccbc12f109940f9c2758d&v=4",
+      "location": "Slovakia, Bratislava",
+      "company": null,
+      "twitterUsername": "adamdotenv",
+      "followers": 96,
+      "totalContributions": 2345,
+      "privateContributions": 172,
+      "publicContributions": 2173
+    },
+    {
       "login": "mireq",
       "name": "Miroslav Bendík",
       "avatarUrl": "https://avatars.githubusercontent.com/u/33599?s=96&v=4",
@@ -1072,9 +1084,9 @@
       "company": "Wisdom Technologies s.r.o.",
       "twitterUsername": null,
       "followers": 96,
-      "totalContributions": 457,
+      "totalContributions": 458,
       "privateContributions": 0,
-      "publicContributions": 457
+      "publicContributions": 458
     },
     {
       "login": "jariq",
@@ -1096,9 +1108,9 @@
       "company": "Microsoft",
       "twitterUsername": "danzatt",
       "followers": 94,
-      "totalContributions": 27,
+      "totalContributions": 26,
       "privateContributions": 0,
-      "publicContributions": 27
+      "publicContributions": 26
     },
     {
       "login": "johnnypea",
@@ -1120,9 +1132,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 93,
-      "totalContributions": 826,
+      "totalContributions": 881,
       "privateContributions": 0,
-      "publicContributions": 826
+      "publicContributions": 881
     },
     {
       "login": "dpino",
@@ -1132,9 +1144,9 @@
       "company": "Igalia",
       "twitterUsername": null,
       "followers": 92,
-      "totalContributions": 238,
+      "totalContributions": 229,
       "privateContributions": 0,
-      "publicContributions": 238
+      "publicContributions": 229
     },
     {
       "login": "rogyar",
@@ -1144,8 +1156,8 @@
       "company": "Atwix",
       "twitterUsername": "rogyar",
       "followers": 92,
-      "totalContributions": 1651,
-      "privateContributions": 1651,
+      "totalContributions": 1774,
+      "privateContributions": 1774,
       "publicContributions": 0
     },
     {
@@ -1155,9 +1167,9 @@
       "location": "Sweden/Holland/Slovakia/...",
       "company": "Chalmers/Göteborgs Universitet",
       "twitterUsername": "michalspano",
-      "followers": 90,
-      "totalContributions": 382,
-      "privateContributions": 223,
+      "followers": 91,
+      "totalContributions": 384,
+      "privateContributions": 225,
       "publicContributions": 159
     },
     {
@@ -1168,9 +1180,9 @@
       "company": null,
       "twitterUsername": "mikegogulski",
       "followers": 88,
-      "totalContributions": 21,
+      "totalContributions": 22,
       "privateContributions": 0,
-      "publicContributions": 21
+      "publicContributions": 22
     },
     {
       "login": "webmandesign",
@@ -1180,9 +1192,9 @@
       "company": "WebMan Design",
       "twitterUsername": null,
       "followers": 88,
-      "totalContributions": 100,
+      "totalContributions": 110,
       "privateContributions": 0,
-      "publicContributions": 100
+      "publicContributions": 110
     },
     {
       "login": "Ivkaa",
@@ -1192,8 +1204,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 84,
-      "totalContributions": 2952,
-      "privateContributions": 2952,
+      "totalContributions": 3072,
+      "privateContributions": 3072,
       "publicContributions": 0
     },
     {
@@ -1204,21 +1216,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 84,
-      "totalContributions": 686,
-      "privateContributions": 686,
+      "totalContributions": 846,
+      "privateContributions": 846,
       "publicContributions": 0
-    },
-    {
-      "login": "ChmaraX",
-      "name": "Adam Chmara",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/32128755?s=96&u=503829d87c97d3190ccccbc12f109940f9c2758d&v=4",
-      "location": "Slovakia, Bratislava",
-      "company": null,
-      "twitterUsername": "adamdotenv",
-      "followers": 83,
-      "totalContributions": 2256,
-      "privateContributions": 175,
-      "publicContributions": 2081
     },
     {
       "login": "jozefizso",
@@ -1228,9 +1228,9 @@
       "company": "Slido, Cisco Systems",
       "twitterUsername": null,
       "followers": 83,
-      "totalContributions": 6152,
-      "privateContributions": 4684,
-      "publicContributions": 1468
+      "totalContributions": 6358,
+      "privateContributions": 4958,
+      "publicContributions": 1400
     },
     {
       "login": "michaljuhas",
@@ -1240,8 +1240,8 @@
       "company": "@Calyflow",
       "twitterUsername": "juhasm",
       "followers": 83,
-      "totalContributions": 6797,
-      "privateContributions": 6639,
+      "totalContributions": 7112,
+      "privateContributions": 6954,
       "publicContributions": 158
     },
     {
@@ -1257,18 +1257,6 @@
       "publicContributions": 0
     },
     {
-      "login": "jbutko",
-      "name": "Jozef Butko",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/4448836?s=96&u=b7c04d8d9ca54a5c92c35cf0bc473b097cccba6d&v=4",
-      "location": "Slovakia",
-      "company": "www.jozefbutko.com",
-      "twitterUsername": null,
-      "followers": 81,
-      "totalContributions": 2,
-      "privateContributions": 0,
-      "publicContributions": 2
-    },
-    {
       "login": "andrewshadura",
       "name": "Andrej Shadura",
       "avatarUrl": "https://avatars.githubusercontent.com/u/309253?s=96&u=f0d549840cb480e95ef8f5f219e26c40dd99f4ec&v=4",
@@ -1276,21 +1264,21 @@
       "company": "Collabora",
       "twitterUsername": null,
       "followers": 80,
-      "totalContributions": 486,
-      "privateContributions": 310,
-      "publicContributions": 176
+      "totalContributions": 485,
+      "privateContributions": 296,
+      "publicContributions": 189
     },
     {
-      "login": "tekk",
-      "name": "Peter Javorsky",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/721967?s=96&u=d55d702130586de65994ed9879b90cc80abbd02e&v=4",
-      "location": "Banska Bystrica, Slovakia",
-      "company": "Freelancer",
-      "twitterUsername": "tekkoooo",
+      "login": "jbutko",
+      "name": "Jozef Butko",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/4448836?s=96&u=b7c04d8d9ca54a5c92c35cf0bc473b097cccba6d&v=4",
+      "location": "Slovakia",
+      "company": "www.jozefbutko.com",
+      "twitterUsername": null,
       "followers": 80,
-      "totalContributions": 345,
+      "totalContributions": 2,
       "privateContributions": 0,
-      "publicContributions": 345
+      "publicContributions": 2
     },
     {
       "login": "oreqizer",
@@ -1300,9 +1288,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 79,
-      "totalContributions": 6995,
-      "privateContributions": 6990,
+      "totalContributions": 7489,
+      "privateContributions": 7484,
       "publicContributions": 5
+    },
+    {
+      "login": "tekk",
+      "name": "Peter Javorsky",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/721967?s=96&u=d55d702130586de65994ed9879b90cc80abbd02e&v=4",
+      "location": "Banska Bystrica, Slovakia",
+      "company": "Freelancer",
+      "twitterUsername": "tekkoooo",
+      "followers": 79,
+      "totalContributions": 328,
+      "privateContributions": 0,
+      "publicContributions": 328
     },
     {
       "login": "j91321",
@@ -1312,21 +1312,33 @@
       "company": null,
       "twitterUsername": null,
       "followers": 78,
-      "totalContributions": 68,
+      "totalContributions": 70,
       "privateContributions": 5,
-      "publicContributions": 63
+      "publicContributions": 65
     },
     {
-      "login": "effektsvk",
-      "name": "Erik Slovák",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/10141960?s=96&u=d8d445aa65292b87d7b827838abf2c0d0f75a9cf&v=4",
+      "login": "mitschud",
+      "name": "Mitschud",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/27725676?s=96&u=b9182306e66b5dbb060c96bf4385f2d244fca421&v=4",
+      "location": "Slovakia",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 77,
+      "totalContributions": 60,
+      "privateContributions": 40,
+      "publicContributions": 20
+    },
+    {
+      "login": "defshift",
+      "name": "Ivan Sotnikov",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2997451?s=96&u=d55df3857727bc1437971b03a3e440af9b3640a8&v=4",
       "location": "Bratislava, Slovakia",
       "company": null,
-      "twitterUsername": "effeKtSVK",
+      "twitterUsername": "defshift",
       "followers": 76,
-      "totalContributions": 1007,
-      "privateContributions": 971,
-      "publicContributions": 36
+      "totalContributions": 2449,
+      "privateContributions": 2449,
+      "publicContributions": 0
     },
     {
       "login": "horar",
@@ -1341,6 +1353,18 @@
       "publicContributions": 6
     },
     {
+      "login": "adrianmihalko",
+      "name": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/733361?s=96&v=4",
+      "location": "Slovakia",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 75,
+      "totalContributions": 67,
+      "privateContributions": 0,
+      "publicContributions": 67
+    },
+    {
       "login": "CyberScoper",
       "name": "Aleksandr Murzin",
       "avatarUrl": "https://avatars.githubusercontent.com/u/129629526?s=96&u=67f73724f38f8c90899fb9d4e001e2155d94cdd9&v=4",
@@ -1348,21 +1372,9 @@
       "company": "@valpero",
       "twitterUsername": null,
       "followers": 75,
-      "totalContributions": 104,
+      "totalContributions": 100,
       "privateContributions": 0,
-      "publicContributions": 104
-    },
-    {
-      "login": "defshift",
-      "name": "Ivan Sotnikov",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/2997451?s=96&u=d55df3857727bc1437971b03a3e440af9b3640a8&v=4",
-      "location": "Bratislava, Slovakia",
-      "company": null,
-      "twitterUsername": "defshift",
-      "followers": 75,
-      "totalContributions": 2347,
-      "privateContributions": 2346,
-      "publicContributions": 1
+      "publicContributions": 100
     },
     {
       "login": "drahosp",
@@ -1377,16 +1389,16 @@
       "publicContributions": 0
     },
     {
-      "login": "adrianmihalko",
-      "name": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/733361?s=96&v=4",
-      "location": "Slovakia",
+      "login": "effektsvk",
+      "name": "Erik Slovák",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/10141960?s=96&u=d8d445aa65292b87d7b827838abf2c0d0f75a9cf&v=4",
+      "location": "Bratislava, Slovakia",
       "company": null,
-      "twitterUsername": null,
+      "twitterUsername": "effeKtSVK",
       "followers": 74,
-      "totalContributions": 87,
-      "privateContributions": 0,
-      "publicContributions": 87
+      "totalContributions": 1250,
+      "privateContributions": 1211,
+      "publicContributions": 39
     },
     {
       "login": "henrichg",
@@ -1407,22 +1419,22 @@
       "location": "Slovakia",
       "company": "Student",
       "twitterUsername": null,
-      "followers": 74,
-      "totalContributions": 281,
-      "privateContributions": 93,
-      "publicContributions": 188
+      "followers": 73,
+      "totalContributions": 311,
+      "privateContributions": 110,
+      "publicContributions": 201
     },
     {
-      "login": "radozaprazny",
-      "name": "Rado Zaprazny",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/78978684?s=96&u=33d62a2efd245c5410e2a94c0bc6d045ea8e6956&v=4",
-      "location": "Bratislava",
-      "company": "ROUX s.r.o.",
+      "login": "adcoding",
+      "name": "Adele Dendena",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/50012804?s=96&u=bbe14deacd9c4b2cc2704fddd7fbeffc2e3141c6&v=4",
+      "location": "Bratislava, Slovakia",
+      "company": null,
       "twitterUsername": null,
-      "followers": 74,
-      "totalContributions": 3218,
-      "privateContributions": 2746,
-      "publicContributions": 472
+      "followers": 71,
+      "totalContributions": 203,
+      "privateContributions": 201,
+      "publicContributions": 2
     },
     {
       "login": "MykytaSalykin",
@@ -1431,22 +1443,10 @@
       "location": "Slovakia",
       "company": "Erste Digital",
       "twitterUsername": null,
-      "followers": 72,
-      "totalContributions": 33,
-      "privateContributions": 0,
-      "publicContributions": 33
-    },
-    {
-      "login": "adcoding",
-      "name": "Adele Dendena",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/50012804?s=96&u=6290c7c0d6430aac44bdecb36c8f2e9d04809126&v=4",
-      "location": "Bratislava, Slovakia",
-      "company": null,
-      "twitterUsername": null,
       "followers": 71,
-      "totalContributions": 221,
-      "privateContributions": 219,
-      "publicContributions": 2
+      "totalContributions": 26,
+      "privateContributions": 0,
+      "publicContributions": 26
     },
     {
       "login": "RobinCsl",
@@ -1455,7 +1455,7 @@
       "location": "Trenčín, Slovakia",
       "company": "@kiwicom",
       "twitterUsername": "RobinCsl",
-      "followers": 71,
+      "followers": 70,
       "totalContributions": 283,
       "privateContributions": 279,
       "publicContributions": 4
@@ -1468,9 +1468,9 @@
       "company": "@hivewatch",
       "twitterUsername": null,
       "followers": 70,
-      "totalContributions": 127,
+      "totalContributions": 124,
       "privateContributions": 0,
-      "publicContributions": 127
+      "publicContributions": 124
     },
     {
       "login": "jmargeta",
@@ -1485,25 +1485,13 @@
       "publicContributions": 10
     },
     {
-      "login": "vaind",
-      "name": "Ivan Dlugos",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6349682?s=96&u=0c810edf84126456e2c37b6c2916b160f8db66d0&v=4",
-      "location": "Bratislava, Slovakia",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 69,
-      "totalContributions": 4000,
-      "privateContributions": 3015,
-      "publicContributions": 985
-    },
-    {
       "login": "PaulNoth",
       "name": "Pavol Pidanič",
       "avatarUrl": "https://avatars.githubusercontent.com/u/6644372?s=96&u=1a3d980ce18fdb3b845c264d11d1f862ad7f73ee&v=4",
       "location": "Slovakia",
       "company": "Bloomreach",
       "twitterUsername": null,
-      "followers": 68,
+      "followers": 69,
       "totalContributions": 112,
       "privateContributions": 2,
       "publicContributions": 110
@@ -1516,33 +1504,45 @@
       "company": null,
       "twitterUsername": null,
       "followers": 68,
-      "totalContributions": 10271,
-      "privateContributions": 10268,
+      "totalContributions": 13535,
+      "privateContributions": 13532,
       "publicContributions": 3
     },
     {
-      "login": "klevo",
-      "name": "Robert Starsi",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/32981?s=96&u=10d3eb62e327f6a1a52c5a6a54cdeb487a48666a&v=4",
-      "location": "Slovakia",
-      "company": "DesignFiles",
-      "twitterUsername": "klevo",
-      "followers": 65,
-      "totalContributions": 4916,
-      "privateContributions": 4708,
-      "publicContributions": 208
-    },
-    {
-      "login": "mitschud",
-      "name": "Mitschud",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/27725676?s=96&u=b9182306e66b5dbb060c96bf4385f2d244fca421&v=4",
-      "location": "Slovakia",
+      "login": "vaind",
+      "name": "Ivan Dlugos",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6349682?s=96&u=0c810edf84126456e2c37b6c2916b160f8db66d0&v=4",
+      "location": "Bratislava, Slovakia",
       "company": null,
       "twitterUsername": null,
+      "followers": 68,
+      "totalContributions": 4139,
+      "privateContributions": 3103,
+      "publicContributions": 1036
+    },
+    {
+      "login": "recrof",
+      "name": "Rastislav Vysoky",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1572066?s=96&u=4deef802d5e853fed68c52caf8049d637f67e2fe&v=4",
+      "location": "Bratislava, Slovakia",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 66,
+      "totalContributions": 385,
+      "privateContributions": 0,
+      "publicContributions": 385
+    },
+    {
+      "login": "radozaprazny",
+      "name": "Rado Zaprazny",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/78978684?s=96&u=33d62a2efd245c5410e2a94c0bc6d045ea8e6956&v=4",
+      "location": "Bratislava",
+      "company": "ROUX s.r.o.",
+      "twitterUsername": null,
       "followers": 65,
-      "totalContributions": 60,
-      "privateContributions": 40,
-      "publicContributions": 20
+      "totalContributions": 4373,
+      "privateContributions": 3901,
+      "publicContributions": 472
     },
     {
       "login": "sv222",
@@ -1552,69 +1552,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 65,
-      "totalContributions": 1295,
+      "totalContributions": 1331,
       "privateContributions": 0,
-      "publicContributions": 1295
+      "publicContributions": 1331
     },
     {
-      "login": "recrof",
-      "name": "Rastislav Vysoky",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1572066?s=96&u=4deef802d5e853fed68c52caf8049d637f67e2fe&v=4",
-      "location": "Bratislava, Slovakia",
-      "company": null,
-      "twitterUsername": null,
+      "login": "klevo",
+      "name": "Robert Starsi",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/32981?s=96&u=10d3eb62e327f6a1a52c5a6a54cdeb487a48666a&v=4",
+      "location": "Slovakia",
+      "company": "DesignFiles",
+      "twitterUsername": "klevo",
       "followers": 64,
-      "totalContributions": 370,
-      "privateContributions": 0,
-      "publicContributions": 370
-    },
-    {
-      "login": "cache-sk",
-      "name": "Peter Kaššák",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/48527944?s=96&u=93fae4ac763d3e44047973cf53e75ac0643d155b&v=4",
-      "location": "Slovakia",
-      "company": "InterWay a. s.",
-      "twitterUsername": null,
-      "followers": 63,
-      "totalContributions": 15,
-      "privateContributions": 0,
-      "publicContributions": 15
-    },
-    {
-      "login": "imincik",
-      "name": "Ivan Mincik",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/476346?s=96&u=ae4e003356e416c23b272c5b7059896835bbe041&v=4",
-      "location": "Slovakia",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 63,
-      "totalContributions": 6566,
-      "privateContributions": 2860,
-      "publicContributions": 3706
-    },
-    {
-      "login": "jborza",
-      "name": "Juraj Borza",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/9028155?s=96&u=23b8176d1c20e65565c1340ee2d0ef257cada867&v=4",
-      "location": "Slovakia",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 63,
-      "totalContributions": 2982,
-      "privateContributions": 2891,
-      "publicContributions": 91
-    },
-    {
-      "login": "michalnand",
-      "name": "Michal Chovanec",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1812952?s=96&u=2746e32101adac62cb88c8e85d191c9d86eb1fd5&v=4",
-      "location": "Slovakia",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 63,
-      "totalContributions": 534,
-      "privateContributions": 0,
-      "publicContributions": 534
+      "totalContributions": 6331,
+      "privateContributions": 6243,
+      "publicContributions": 88
     },
     {
       "login": "surzo18",
@@ -1623,7 +1575,7 @@
       "location": "Slovakia and Czech Republic",
       "company": null,
       "twitterUsername": null,
-      "followers": 63,
+      "followers": 64,
       "totalContributions": 40,
       "privateContributions": 0,
       "publicContributions": 40
@@ -1635,10 +1587,70 @@
       "location": "Bratislava",
       "company": "SATORI, s.r.o.",
       "twitterUsername": "Zd3N",
-      "followers": 63,
+      "followers": 64,
       "totalContributions": 27,
       "privateContributions": 27,
       "publicContributions": 0
+    },
+    {
+      "login": "cache-sk",
+      "name": "Peter Kaššák",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/48527944?s=96&u=93fae4ac763d3e44047973cf53e75ac0643d155b&v=4",
+      "location": "Slovakia",
+      "company": "InterWay a. s.",
+      "twitterUsername": null,
+      "followers": 63,
+      "totalContributions": 11,
+      "privateContributions": 0,
+      "publicContributions": 11
+    },
+    {
+      "login": "filippofilip95",
+      "name": "Filip Papranec",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/10739349?s=96&u=b0b4a48fb5d6ce35829b987c85b123825163ff9b&v=4",
+      "location": "Slovakia",
+      "company": "@Digitaliko",
+      "twitterUsername": "filippofilip95",
+      "followers": 63,
+      "totalContributions": 15282,
+      "privateContributions": 15216,
+      "publicContributions": 66
+    },
+    {
+      "login": "imincik",
+      "name": "Ivan Mincik",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/476346?s=96&u=ae4e003356e416c23b272c5b7059896835bbe041&v=4",
+      "location": "Slovakia",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 63,
+      "totalContributions": 6727,
+      "privateContributions": 3056,
+      "publicContributions": 3671
+    },
+    {
+      "login": "jangondol",
+      "name": "Jan Gondol",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/601717?s=96&u=985c860959613eb861b71ad0414f246e85330c12&v=4",
+      "location": "Bratislava, Slovakia",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 63,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
+      "login": "michalnand",
+      "name": "Michal Chovanec",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1812952?s=96&u=2746e32101adac62cb88c8e85d191c9d86eb1fd5&v=4",
+      "location": "Slovakia",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 63,
+      "totalContributions": 517,
+      "privateContributions": 0,
+      "publicContributions": 517
     },
     {
       "login": "Elfoslav",
@@ -1648,33 +1660,33 @@
       "company": null,
       "twitterUsername": null,
       "followers": 62,
-      "totalContributions": 1840,
-      "privateContributions": 1243,
-      "publicContributions": 597
+      "totalContributions": 1908,
+      "privateContributions": 1307,
+      "publicContributions": 601
     },
     {
-      "login": "filippofilip95",
-      "name": "Filip Papranec",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/10739349?s=96&u=b0b4a48fb5d6ce35829b987c85b123825163ff9b&v=4",
+      "login": "jborza",
+      "name": "Juraj Borza",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/9028155?s=96&u=23b8176d1c20e65565c1340ee2d0ef257cada867&v=4",
       "location": "Slovakia",
-      "company": "@Digitaliko",
-      "twitterUsername": "filippofilip95",
-      "followers": 62,
-      "totalContributions": 13881,
-      "privateContributions": 13823,
-      "publicContributions": 58
-    },
-    {
-      "login": "jangondol",
-      "name": "Jan Gondol",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/601717?s=96&u=985c860959613eb861b71ad0414f246e85330c12&v=4",
-      "location": "Bratislava, Slovakia",
       "company": null,
       "twitterUsername": null,
       "followers": 62,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
+      "totalContributions": 2923,
+      "privateContributions": 2834,
+      "publicContributions": 89
+    },
+    {
+      "login": "petersandor",
+      "name": "Peter Šándor",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/3933866?s=96&u=0ed43d69affae5f2fb64fc4abc747346ad86ad49&v=4",
+      "location": "Slovakia",
+      "company": "@IBM",
+      "twitterUsername": "petesandor",
+      "followers": 62,
+      "totalContributions": 1317,
+      "privateContributions": 1311,
+      "publicContributions": 6
     },
     {
       "login": "vlad-saling",
@@ -1684,9 +1696,21 @@
       "company": "@LabZoneSK",
       "twitterUsername": null,
       "followers": 62,
-      "totalContributions": 3283,
-      "privateContributions": 3273,
+      "totalContributions": 3691,
+      "privateContributions": 3681,
       "publicContributions": 10
+    },
+    {
+      "login": "bladeSk",
+      "name": "Matúš Koprda",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/4263742?s=96&u=ad0ece2d45c2abe12d65208d67d09627c40499f8&v=4",
+      "location": "Bratislava",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 61,
+      "totalContributions": 132,
+      "privateContributions": 128,
+      "publicContributions": 4
     },
     {
       "login": "inetic",
@@ -1696,9 +1720,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 61,
-      "totalContributions": 256,
+      "totalContributions": 255,
       "privateContributions": 0,
-      "publicContributions": 256
+      "publicContributions": 255
     },
     {
       "login": "jbub",
@@ -1713,18 +1737,6 @@
       "publicContributions": 43
     },
     {
-      "login": "silverqx",
-      "name": "Silver Zachara",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/86900?s=96&u=d7885affd22d390bb64b995437fdf82ad493573e&v=4",
-      "location": "Slovakia",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 61,
-      "totalContributions": 350,
-      "privateContributions": 246,
-      "publicContributions": 104
-    },
-    {
       "login": "AndraxDev",
       "name": "AndraxDev",
       "avatarUrl": "https://avatars.githubusercontent.com/u/43646136?s=96&u=112f3bd5f09cc67bb2e90004270237165810bee9&v=4",
@@ -1732,21 +1744,21 @@
       "company": "Deutsche Telekom",
       "twitterUsername": "_teslasoft_",
       "followers": 60,
-      "totalContributions": 257,
-      "privateContributions": 188,
-      "publicContributions": 69
+      "totalContributions": 271,
+      "privateContributions": 203,
+      "publicContributions": 68
     },
     {
-      "login": "bladeSk",
-      "name": "Matúš Koprda",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/4263742?s=96&u=ad0ece2d45c2abe12d65208d67d09627c40499f8&v=4",
-      "location": "Bratislava",
+      "login": "silverqx",
+      "name": "Silver Zachara",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/86900?s=96&u=d7885affd22d390bb64b995437fdf82ad493573e&v=4",
+      "location": "Slovakia",
       "company": null,
       "twitterUsername": null,
       "followers": 60,
-      "totalContributions": 133,
-      "privateContributions": 128,
-      "publicContributions": 5
+      "totalContributions": 350,
+      "privateContributions": 246,
+      "publicContributions": 104
     },
     {
       "login": "PeterPlevko",
@@ -1756,21 +1768,9 @@
       "company": "STU FIIT",
       "twitterUsername": null,
       "followers": 59,
-      "totalContributions": 1753,
-      "privateContributions": 1745,
+      "totalContributions": 1762,
+      "privateContributions": 1754,
       "publicContributions": 8
-    },
-    {
-      "login": "petersandor",
-      "name": "Peter Šándor",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/3933866?s=96&u=0ed43d69affae5f2fb64fc4abc747346ad86ad49&v=4",
-      "location": "Slovakia",
-      "company": "@IBM",
-      "twitterUsername": "petesandor",
-      "followers": 59,
-      "totalContributions": 1399,
-      "privateContributions": 1389,
-      "publicContributions": 10
     },
     {
       "login": "robert2687",
@@ -1779,10 +1779,10 @@
       "location": "Slovakia",
       "company": "RMD26",
       "twitterUsername": null,
-      "followers": 59,
-      "totalContributions": 1883,
-      "privateContributions": 562,
-      "publicContributions": 1321
+      "followers": 58,
+      "totalContributions": 1868,
+      "privateContributions": 556,
+      "publicContributions": 1312
     },
     {
       "login": "scholtzm",
@@ -1792,9 +1792,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 57,
-      "totalContributions": 452,
-      "privateContributions": 448,
+      "totalContributions": 499,
+      "privateContributions": 495,
       "publicContributions": 4
+    },
+    {
+      "login": "yanchith",
+      "name": "Ján Tóth",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1099245?s=96&u=969e9be4cc419b46ac1db5632189da57cdd46386&v=4",
+      "location": "Bratislava",
+      "company": "Without Fear of Wind or Vertigo",
+      "twitterUsername": "yanchith",
+      "followers": 57,
+      "totalContributions": 4157,
+      "privateContributions": 201,
+      "publicContributions": 3956
     },
     {
       "login": "dderevjanik",
@@ -1804,9 +1816,9 @@
       "company": "@dna-era",
       "twitterUsername": null,
       "followers": 56,
-      "totalContributions": 7423,
-      "privateContributions": 6702,
-      "publicContributions": 721
+      "totalContributions": 8089,
+      "privateContributions": 7339,
+      "publicContributions": 750
     },
     {
       "login": "stanleyondrus",
@@ -1816,21 +1828,9 @@
       "company": "StanleyProjects",
       "twitterUsername": "St4n13yProjects",
       "followers": 56,
-      "totalContributions": 70,
-      "privateContributions": 48,
-      "publicContributions": 22
-    },
-    {
-      "login": "yanchith",
-      "name": "Ján Tóth",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1099245?s=96&u=969e9be4cc419b46ac1db5632189da57cdd46386&v=4",
-      "location": "Bratislava",
-      "company": "Without Fear of Wind or Vertigo",
-      "twitterUsername": "yanchith",
-      "followers": 56,
-      "totalContributions": 4187,
-      "privateContributions": 212,
-      "publicContributions": 3975
+      "totalContributions": 63,
+      "privateContributions": 42,
+      "publicContributions": 21
     },
     {
       "login": "eIDmSDK",
@@ -1852,9 +1852,9 @@
       "company": "@form3tech @form3tech-oss",
       "twitterUsername": null,
       "followers": 55,
-      "totalContributions": 2717,
-      "privateContributions": 2569,
-      "publicContributions": 148
+      "totalContributions": 2788,
+      "privateContributions": 2638,
+      "publicContributions": 150
     },
     {
       "login": "MatusKysel",
@@ -1864,9 +1864,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 55,
-      "totalContributions": 3691,
-      "privateContributions": 2853,
-      "publicContributions": 838
+      "totalContributions": 4774,
+      "privateContributions": 3974,
+      "publicContributions": 800
     },
     {
       "login": "mhrabovcin",
@@ -1876,9 +1876,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 55,
-      "totalContributions": 531,
-      "privateContributions": 334,
-      "publicContributions": 197
+      "totalContributions": 502,
+      "privateContributions": 311,
+      "publicContributions": 191
     },
     {
       "login": "towc",
@@ -1888,9 +1888,9 @@
       "company": "yourweekly.dev",
       "twitterUsername": null,
       "followers": 55,
-      "totalContributions": 2748,
-      "privateContributions": 2558,
-      "publicContributions": 190
+      "totalContributions": 2717,
+      "privateContributions": 2528,
+      "publicContributions": 189
     },
     {
       "login": "petereon",
@@ -1900,21 +1900,9 @@
       "company": "SentinelOne",
       "twitterUsername": null,
       "followers": 54,
-      "totalContributions": 1107,
+      "totalContributions": 1081,
       "privateContributions": 63,
-      "publicContributions": 1044
-    },
-    {
-      "login": "rischo32",
-      "name": "Richard Fonfára",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/17224380?s=96&u=f1979636d7ecbeedb8242a01f7c5a415f7322468&v=4",
-      "location": "Slovakia",
-      "company": "VECTAETOS™ & VECTLAB™",
-      "twitterUsername": null,
-      "followers": 54,
-      "totalContributions": 4078,
-      "privateContributions": 251,
-      "publicContributions": 3827
+      "publicContributions": 1018
     },
     {
       "login": "satano",
@@ -1924,8 +1912,8 @@
       "company": "@Kros-sk",
       "twitterUsername": "stanopetko",
       "followers": 54,
-      "totalContributions": 290,
-      "privateContributions": 58,
+      "totalContributions": 373,
+      "privateContributions": 141,
       "publicContributions": 232
     },
     {
@@ -1936,9 +1924,9 @@
       "company": "/home/filip",
       "twitterUsername": null,
       "followers": 54,
-      "totalContributions": 2419,
-      "privateContributions": 1084,
-      "publicContributions": 1335
+      "totalContributions": 3008,
+      "privateContributions": 1542,
+      "publicContributions": 1466
     },
     {
       "login": "bazo",
@@ -1948,9 +1936,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 53,
-      "totalContributions": 12819,
-      "privateContributions": 12703,
-      "publicContributions": 116
+      "totalContributions": 16214,
+      "privateContributions": 16100,
+      "publicContributions": 114
     },
     {
       "login": "dmytro-ch",
@@ -1960,8 +1948,8 @@
       "company": "@atwix",
       "twitterUsername": null,
       "followers": 53,
-      "totalContributions": 908,
-      "privateContributions": 908,
+      "totalContributions": 877,
+      "privateContributions": 877,
       "publicContributions": 0
     },
     {
@@ -1996,9 +1984,9 @@
       "company": null,
       "twitterUsername": "adman_X",
       "followers": 52,
-      "totalContributions": 745,
-      "privateContributions": 689,
-      "publicContributions": 56
+      "totalContributions": 808,
+      "privateContributions": 744,
+      "publicContributions": 64
     },
     {
       "login": "dorny",
@@ -2008,9 +1996,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 52,
-      "totalContributions": 17,
+      "totalContributions": 16,
       "privateContributions": 0,
-      "publicContributions": 17
+      "publicContributions": 16
     },
     {
       "login": "FeroVolar",
@@ -2020,8 +2008,8 @@
       "company": null,
       "twitterUsername": "alian",
       "followers": 52,
-      "totalContributions": 386,
-      "privateContributions": 367,
+      "totalContributions": 402,
+      "privateContributions": 383,
       "publicContributions": 19
     },
     {
@@ -2032,21 +2020,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 52,
-      "totalContributions": 228,
+      "totalContributions": 189,
       "privateContributions": 0,
-      "publicContributions": 228
-    },
-    {
-      "login": "IXpoarv2v",
-      "name": "IXpoarv2v",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/60945254?s=96&u=2e4e11e65891b6d23f98ce80b99de150ce95bcf7&v=4",
-      "location": "Bratislava",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 52,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
+      "publicContributions": 189
     },
     {
       "login": "mihaliak",
@@ -2056,9 +2032,9 @@
       "company": "@roundly-consulting",
       "twitterUsername": null,
       "followers": 52,
-      "totalContributions": 14933,
-      "privateContributions": 7940,
-      "publicContributions": 6993
+      "totalContributions": 15637,
+      "privateContributions": 8460,
+      "publicContributions": 7177
     },
     {
       "login": "milankowww",
@@ -2073,16 +2049,40 @@
       "publicContributions": 202
     },
     {
+      "login": "miroslavaka",
+      "name": "miroslava ka",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/17556836?s=96&v=4",
+      "location": "Bratislava, Slovakia",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 52,
+      "totalContributions": 5,
+      "privateContributions": 0,
+      "publicContributions": 5
+    },
+    {
+      "login": "Pytlicek",
+      "name": "Tomas Pytel",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1430522?s=96&u=01b1f2f7671ce3131e0877d08e2e3f8bdbb0a38a&v=4",
+      "location": "Slovakia/Bratislava",
+      "company": null,
+      "twitterUsername": "Pytlicek",
+      "followers": 52,
+      "totalContributions": 61,
+      "privateContributions": 49,
+      "publicContributions": 12
+    },
+    {
       "login": "randybias",
       "name": "Randy Bias",
       "avatarUrl": "https://avatars.githubusercontent.com/u/25304?s=96&u=f70615e43989e5ee50d3d163fc9a7b644bc9bcc0&v=4",
       "location": "Slovakia",
-      "company": "Mirantis",
+      "company": "HostedAI",
       "twitterUsername": "randybias",
       "followers": 52,
-      "totalContributions": 5436,
+      "totalContributions": 6691,
       "privateContributions": 0,
-      "publicContributions": 5436
+      "publicContributions": 6691
     },
     {
       "login": "bielikb",
@@ -2092,14 +2092,26 @@
       "company": "Appsode",
       "twitterUsername": null,
       "followers": 51,
-      "totalContributions": 285,
-      "privateContributions": 277,
-      "publicContributions": 8
+      "totalContributions": 313,
+      "privateContributions": 304,
+      "publicContributions": 9
     },
     {
       "login": "drakh",
       "name": "Lubomir Panak",
       "avatarUrl": "https://avatars.githubusercontent.com/u/2047859?s=96&v=4",
+      "location": "Bratislava",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 51,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
+      "login": "IXpoarv2v",
+      "name": "IXpoarv2v",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/60945254?s=96&u=2e4e11e65891b6d23f98ce80b99de150ce95bcf7&v=4",
       "location": "Bratislava",
       "company": null,
       "twitterUsername": null,
@@ -2116,21 +2128,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 51,
-      "totalContributions": 938,
+      "totalContributions": 872,
       "privateContributions": 0,
-      "publicContributions": 938
+      "publicContributions": 872
     },
     {
-      "login": "Pytlicek",
-      "name": "Tomas Pytel",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1430522?s=96&u=01b1f2f7671ce3131e0877d08e2e3f8bdbb0a38a&v=4",
-      "location": "Slovakia/Bratislava",
-      "company": null,
-      "twitterUsername": "Pytlicek",
+      "login": "rischo32",
+      "name": "Richard Fonfára",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/17224380?s=96&u=f1979636d7ecbeedb8242a01f7c5a415f7322468&v=4",
+      "location": "Slovakia",
+      "company": "VECTAETOS™ & VECTLAB™",
+      "twitterUsername": null,
       "followers": 51,
-      "totalContributions": 58,
-      "privateContributions": 50,
-      "publicContributions": 8
+      "totalContributions": 4078,
+      "privateContributions": 251,
+      "publicContributions": 3827
     },
     {
       "login": "sixo",
@@ -2152,21 +2164,9 @@
       "company": "@definic",
       "twitterUsername": null,
       "followers": 50,
-      "totalContributions": 1271,
-      "privateContributions": 1271,
+      "totalContributions": 1221,
+      "privateContributions": 1221,
       "publicContributions": 0
-    },
-    {
-      "login": "martinius96",
-      "name": "Martin Chlebovec",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/14253034?s=96&u=f3864e6ea1d1097ec7eac9377aad78d1a32bb3fc&v=4",
-      "location": "Poprad, Slovakia",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 50,
-      "totalContributions": 833,
-      "privateContributions": 0,
-      "publicContributions": 833
     },
     {
       "login": "martyndavies",
@@ -2176,21 +2176,9 @@
       "company": null,
       "twitterUsername": "martynd",
       "followers": 50,
-      "totalContributions": 1539,
-      "privateContributions": 1363,
-      "publicContributions": 176
-    },
-    {
-      "login": "miroslavaka",
-      "name": "miroslava ka",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/17556836?s=96&v=4",
-      "location": "Bratislava, Slovakia",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 50,
-      "totalContributions": 5,
-      "privateContributions": 0,
-      "publicContributions": 5
+      "totalContributions": 1465,
+      "privateContributions": 1308,
+      "publicContributions": 157
     },
     {
       "login": "mrhead",
@@ -2200,21 +2188,9 @@
       "company": "@memberful",
       "twitterUsername": null,
       "followers": 50,
-      "totalContributions": 1467,
-      "privateContributions": 1210,
-      "publicContributions": 257
-    },
-    {
-      "login": "petersvec",
-      "name": "Peter Švec",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/32421639?s=96&u=1e02197c6e228d5aa2c91e5ca2b8e7a6e301c688&v=4",
-      "location": "Bratislava",
-      "company": "Slovak University of Technology",
-      "twitterUsername": null,
-      "followers": 50,
-      "totalContributions": 878,
-      "privateContributions": 867,
-      "publicContributions": 11
+      "totalContributions": 1560,
+      "privateContributions": 1300,
+      "publicContributions": 260
     },
     {
       "login": "Burgyn",
@@ -2224,21 +2200,21 @@
       "company": "@Kros-sk",
       "twitterUsername": "MinoMartiniak",
       "followers": 49,
-      "totalContributions": 7616,
-      "privateContributions": 4046,
-      "publicContributions": 3570
+      "totalContributions": 7949,
+      "privateContributions": 4348,
+      "publicContributions": 3601
     },
     {
-      "login": "ivanhrabcak",
-      "name": "Ivan Hrabčák",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/39710116?s=96&u=3c0955948ff8592d54bc82f1a2bd674a492581bf&v=4",
-      "location": "Bratislava/Brno",
-      "company": null,
+      "login": "petersvec",
+      "name": "Peter Švec",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/32421639?s=96&u=1e02197c6e228d5aa2c91e5ca2b8e7a6e301c688&v=4",
+      "location": "Bratislava",
+      "company": "Slovak University of Technology",
       "twitterUsername": null,
       "followers": 49,
-      "totalContributions": 541,
-      "privateContributions": 465,
-      "publicContributions": 76
+      "totalContributions": 993,
+      "privateContributions": 982,
+      "publicContributions": 11
     },
     {
       "login": "yanokusnir-ai",
@@ -2253,16 +2229,28 @@
       "publicContributions": 57
     },
     {
-      "login": "Plasmoxy",
-      "name": "Sebastián Petrík",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/31391787?s=96&u=f489dbfe9ad87cbbb7b4671ef8da283ac0474d6a&v=4",
-      "location": "Bratislava, Slovakia",
+      "login": "ivanhrabcak",
+      "name": "Ivan Hrabčák",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/39710116?s=96&u=3c0955948ff8592d54bc82f1a2bd674a492581bf&v=4",
+      "location": "Bratislava/Brno",
       "company": null,
       "twitterUsername": null,
       "followers": 48,
-      "totalContributions": 1899,
-      "privateContributions": 1897,
-      "publicContributions": 2
+      "totalContributions": 550,
+      "privateContributions": 468,
+      "publicContributions": 82
+    },
+    {
+      "login": "RandomTypek",
+      "name": "Šimon Krajňák",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/31035586?s=96&u=22522e6f8c963434c88f40186d230b1ffece2edb&v=4",
+      "location": "Slovakia",
+      "company": "Self-employed",
+      "twitterUsername": null,
+      "followers": 48,
+      "totalContributions": 52,
+      "privateContributions": 0,
+      "publicContributions": 52
     },
     {
       "login": "svrcekmichal",
@@ -2272,9 +2260,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 48,
-      "totalContributions": 935,
-      "privateContributions": 932,
+      "totalContributions": 971,
+      "privateContributions": 968,
       "publicContributions": 3
+    },
+    {
+      "login": "eirenik0",
+      "name": "Serhii Khalymon",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1163493?s=96&u=e63d439880c782da4d992d39de2b5b5a430fe871&v=4",
+      "location": "Bratislava",
+      "company": "@Applitools",
+      "twitterUsername": null,
+      "followers": 47,
+      "totalContributions": 3308,
+      "privateContributions": 2934,
+      "publicContributions": 374
     },
     {
       "login": "lukasMega",
@@ -2284,21 +2284,33 @@
       "company": null,
       "twitterUsername": null,
       "followers": 47,
-      "totalContributions": 728,
+      "totalContributions": 760,
       "privateContributions": 11,
-      "publicContributions": 717
+      "publicContributions": 749
     },
     {
-      "login": "RandomTypek",
-      "name": "Šimon Krajňák",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/31035586?s=96&u=22522e6f8c963434c88f40186d230b1ffece2edb&v=4",
+      "login": "mlitvaj",
+      "name": "Martin Litvaj",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1591293?s=96&u=67ea1421e5f1b22180cd23698bda446a08273934&v=4",
       "location": "Slovakia",
-      "company": "Self-employed",
+      "company": "@TRANZACT",
       "twitterUsername": null,
       "followers": 47,
-      "totalContributions": 52,
-      "privateContributions": 0,
-      "publicContributions": 52
+      "totalContributions": 829,
+      "privateContributions": 824,
+      "publicContributions": 5
+    },
+    {
+      "login": "Plasmoxy",
+      "name": "Sebastián Petrík",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/31391787?s=96&u=f489dbfe9ad87cbbb7b4671ef8da283ac0474d6a&v=4",
+      "location": "Bratislava, Slovakia",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 47,
+      "totalContributions": 1966,
+      "privateContributions": 1963,
+      "publicContributions": 3
     },
     {
       "login": "sn3d",
@@ -2308,21 +2320,21 @@
       "company": null,
       "twitterUsername": "sn3d",
       "followers": 47,
-      "totalContributions": 1467,
-      "privateContributions": 1419,
-      "publicContributions": 48
+      "totalContributions": 1493,
+      "privateContributions": 1444,
+      "publicContributions": 49
     },
     {
-      "login": "eirenik0",
-      "name": "Serhii Khalymon",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1163493?s=96&u=e63d439880c782da4d992d39de2b5b5a430fe871&v=4",
-      "location": "Bratislava",
-      "company": "@Applitools",
-      "twitterUsername": null,
-      "followers": 46,
-      "totalContributions": 3227,
-      "privateContributions": 2854,
-      "publicContributions": 373
+      "login": "VeeeneX",
+      "name": "Daniel Plakinger",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/5690163?s=96&u=1a340d629d6bb522bce3d3a866db1e2ba14ef82c&v=4",
+      "location": "Prague, Bratislava",
+      "company": "@qolab, @iceye-ltd",
+      "twitterUsername": "veeenex",
+      "followers": 47,
+      "totalContributions": 1415,
+      "privateContributions": 1414,
+      "publicContributions": 1
     },
     {
       "login": "feromakovi",
@@ -2349,18 +2361,6 @@
       "publicContributions": 23
     },
     {
-      "login": "mlitvaj",
-      "name": "Martin Litvaj",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1591293?s=96&u=67ea1421e5f1b22180cd23698bda446a08273934&v=4",
-      "location": "Slovakia",
-      "company": "@TRANZACT",
-      "twitterUsername": null,
-      "followers": 46,
-      "totalContributions": 798,
-      "privateContributions": 793,
-      "publicContributions": 5
-    },
-    {
       "login": "pepol",
       "name": "Peter Polacik",
       "avatarUrl": "https://avatars.githubusercontent.com/u/198600?s=96&u=0412bc9eac4b2539796bf5e77a07c0b6087467f4&v=4",
@@ -2368,9 +2368,9 @@
       "company": "@wundergraph",
       "twitterUsername": null,
       "followers": 46,
-      "totalContributions": 1403,
-      "privateContributions": 1135,
-      "publicContributions": 268
+      "totalContributions": 1652,
+      "privateContributions": 1382,
+      "publicContributions": 270
     },
     {
       "login": "rastislavs",
@@ -2380,21 +2380,33 @@
       "company": "Isovalent",
       "twitterUsername": null,
       "followers": 46,
-      "totalContributions": 1055,
-      "privateContributions": 741,
-      "publicContributions": 314
+      "totalContributions": 1037,
+      "privateContributions": 731,
+      "publicContributions": 306
     },
     {
-      "login": "VeeeneX",
-      "name": "Daniel Plakinger",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/5690163?s=96&u=1a340d629d6bb522bce3d3a866db1e2ba14ef82c&v=4",
-      "location": "Prague, Bratislava",
-      "company": "@qolab, @iceye-ltd",
-      "twitterUsername": "veeenex",
+      "login": "williambrach",
+      "name": "William Brach",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/29985921?s=96&u=c6a0fdf58524f19acf9126595641570a9293566a&v=4",
+      "location": "Bratislava, Slovakia",
+      "company": null,
+      "twitterUsername": "williambrach",
       "followers": 46,
-      "totalContributions": 1458,
-      "privateContributions": 1457,
-      "publicContributions": 1
+      "totalContributions": 2627,
+      "privateContributions": 2171,
+      "publicContributions": 456
+    },
+    {
+      "login": "xar",
+      "name": "Samuel",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/184865?s=96&u=78c650b0bc525af729b7d14800b2c06c2dc295cb&v=4",
+      "location": "Bratislava",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 46,
+      "totalContributions": 2887,
+      "privateContributions": 2706,
+      "publicContributions": 181
     },
     {
       "login": "bran0h",
@@ -2404,9 +2416,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 45,
-      "totalContributions": 6246,
-      "privateContributions": 6165,
-      "publicContributions": 81
+      "totalContributions": 6942,
+      "privateContributions": 6846,
+      "publicContributions": 96
     },
     {
       "login": "DominikPalo",
@@ -2416,21 +2428,21 @@
       "company": "Slido, Cisco Systems",
       "twitterUsername": "DominikPalo",
       "followers": 45,
-      "totalContributions": 2829,
-      "privateContributions": 2556,
-      "publicContributions": 273
+      "totalContributions": 2865,
+      "privateContributions": 2589,
+      "publicContributions": 276
     },
     {
-      "login": "xar",
-      "name": "Samuel",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/184865?s=96&u=78c650b0bc525af729b7d14800b2c06c2dc295cb&v=4",
-      "location": "Bratislava",
-      "company": null,
+      "login": "Sibyx",
+      "name": "Jakub Dubec",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2022531?s=96&u=561bdbc7be2efe2cecc2f75bb8883289ed0c0eac&v=4",
+      "location": "Bratislava, Slovakia",
+      "company": "Slovak University of Technology",
       "twitterUsername": null,
       "followers": 45,
-      "totalContributions": 2931,
-      "privateContributions": 2750,
-      "publicContributions": 181
+      "totalContributions": 4414,
+      "privateContributions": 3512,
+      "publicContributions": 902
     },
     {
       "login": "admtrv",
@@ -2440,9 +2452,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 44,
-      "totalContributions": 377,
-      "privateContributions": 161,
-      "publicContributions": 216
+      "totalContributions": 374,
+      "privateContributions": 145,
+      "publicContributions": 229
     },
     {
       "login": "ericek111",
@@ -2452,9 +2464,9 @@
       "company": null,
       "twitterUsername": "OM2LimaTango",
       "followers": 44,
-      "totalContributions": 90,
+      "totalContributions": 232,
       "privateContributions": 0,
-      "publicContributions": 90
+      "publicContributions": 232
     },
     {
       "login": "mochja",
@@ -2469,28 +2481,16 @@
       "publicContributions": 0
     },
     {
-      "login": "Sibyx",
-      "name": "Jakub Dubec",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/2022531?s=96&u=561bdbc7be2efe2cecc2f75bb8883289ed0c0eac&v=4",
-      "location": "Bratislava, Slovakia",
-      "company": "Slovak University of Technology",
+      "login": "samuelPapranec",
+      "name": "Samuel Papranec",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/73361463?s=96&v=4",
+      "location": "Slovakia-Germany",
+      "company": "Citadela Asset Foundation",
       "twitterUsername": null,
       "followers": 44,
-      "totalContributions": 4368,
-      "privateContributions": 3495,
-      "publicContributions": 873
-    },
-    {
-      "login": "williambrach",
-      "name": "William Brach",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/29985921?s=96&u=c6a0fdf58524f19acf9126595641570a9293566a&v=4",
-      "location": "Bratislava, Slovakia",
-      "company": null,
-      "twitterUsername": "williambrach",
-      "followers": 44,
-      "totalContributions": 2031,
-      "privateContributions": 1842,
-      "publicContributions": 189
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
     },
     {
       "login": "besnik",
@@ -2500,9 +2500,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 43,
-      "totalContributions": 58,
+      "totalContributions": 387,
       "privateContributions": 0,
-      "publicContributions": 58
+      "publicContributions": 387
     },
     {
       "login": "daemontus",
@@ -2512,9 +2512,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 43,
-      "totalContributions": 1252,
+      "totalContributions": 1229,
       "privateContributions": 380,
-      "publicContributions": 872
+      "publicContributions": 849
     },
     {
       "login": "kremso",
@@ -2524,8 +2524,8 @@
       "company": "Luigi's Box Inc., @luigisbox",
       "twitterUsername": null,
       "followers": 43,
-      "totalContributions": 1427,
-      "privateContributions": 1420,
+      "totalContributions": 1625,
+      "privateContributions": 1618,
       "publicContributions": 7
     },
     {
@@ -2536,9 +2536,9 @@
       "company": null,
       "twitterUsername": "tomasklaen",
       "followers": 43,
-      "totalContributions": 14,
+      "totalContributions": 15,
       "privateContributions": 0,
-      "publicContributions": 14
+      "publicContributions": 15
     },
     {
       "login": "TomasKovyKovacik",
@@ -2572,9 +2572,9 @@
       "company": "@spsehalova • @wezeo • @benly00",
       "twitterUsername": null,
       "followers": 42,
-      "totalContributions": 1206,
-      "privateContributions": 1023,
-      "publicContributions": 183
+      "totalContributions": 1208,
+      "privateContributions": 1020,
+      "publicContributions": 188
     },
     {
       "login": "citruslee",
@@ -2584,8 +2584,8 @@
       "company": "Red Datura Softworks s.r.o.",
       "twitterUsername": null,
       "followers": 42,
-      "totalContributions": 27,
-      "privateContributions": 18,
+      "totalContributions": 25,
+      "privateContributions": 16,
       "publicContributions": 9
     },
     {
@@ -2596,9 +2596,9 @@
       "company": "Student",
       "twitterUsername": null,
       "followers": 42,
-      "totalContributions": 2571,
-      "privateContributions": 2558,
-      "publicContributions": 13
+      "totalContributions": 2803,
+      "privateContributions": 2789,
+      "publicContributions": 14
     },
     {
       "login": "MartinRajniak",
@@ -2608,8 +2608,8 @@
       "company": null,
       "twitterUsername": "martin_rajniak",
       "followers": 42,
-      "totalContributions": 3477,
-      "privateContributions": 3308,
+      "totalContributions": 3752,
+      "privateContributions": 3583,
       "publicContributions": 169
     },
     {
@@ -2632,21 +2632,9 @@
       "company": "VacuumLabs",
       "twitterUsername": null,
       "followers": 42,
-      "totalContributions": 1057,
-      "privateContributions": 876,
+      "totalContributions": 1090,
+      "privateContributions": 909,
       "publicContributions": 181
-    },
-    {
-      "login": "samuelPapranec",
-      "name": "Samuel Papranec",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/73361463?s=96&v=4",
-      "location": "Slovakia-Germany",
-      "company": "Citadela Asset Foundation",
-      "twitterUsername": null,
-      "followers": 42,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
     },
     {
       "login": "adamkiss",
@@ -2656,9 +2644,9 @@
       "company": null,
       "twitterUsername": "adamkiss",
       "followers": 41,
-      "totalContributions": 878,
-      "privateContributions": 721,
-      "publicContributions": 157
+      "totalContributions": 780,
+      "privateContributions": 653,
+      "publicContributions": 127
     },
     {
       "login": "arqunis",
@@ -2668,9 +2656,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 41,
-      "totalContributions": 583,
-      "privateContributions": 0,
-      "publicContributions": 583
+      "totalContributions": 578,
+      "privateContributions": 10,
+      "publicContributions": 568
     },
     {
       "login": "bletvaska",
@@ -2680,9 +2668,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 41,
-      "totalContributions": 190,
+      "totalContributions": 200,
       "privateContributions": 0,
-      "publicContributions": 190
+      "publicContributions": 200
     },
     {
       "login": "dehrom",
@@ -2692,8 +2680,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 41,
-      "totalContributions": 413,
-      "privateContributions": 413,
+      "totalContributions": 407,
+      "privateContributions": 407,
       "publicContributions": 0
     },
     {
@@ -2716,9 +2704,9 @@
       "company": "nevilleweb s.r.o.",
       "twitterUsername": null,
       "followers": 41,
-      "totalContributions": 107,
+      "totalContributions": 113,
       "privateContributions": 0,
-      "publicContributions": 107
+      "publicContributions": 113
     },
     {
       "login": "newPOPE",
@@ -2733,6 +2721,18 @@
       "publicContributions": 8
     },
     {
+      "login": "pilot2254",
+      "name": "mike",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/109202734?s=96&u=bc6765b7a38b4b4b0467cd55328ab36fc4cfb494&v=4",
+      "location": "Slovakia",
+      "company": "@RedFox-Studios",
+      "twitterUsername": null,
+      "followers": 41,
+      "totalContributions": 3907,
+      "privateContributions": 2134,
+      "publicContributions": 1773
+    },
+    {
       "login": "RobiNN1",
       "name": "Róbert Kelčák",
       "avatarUrl": "https://avatars.githubusercontent.com/u/11664877?s=96&u=80a860aae705011521e3ed7e532109403ad955a7&v=4",
@@ -2740,9 +2740,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 41,
-      "totalContributions": 425,
-      "privateContributions": 158,
-      "publicContributions": 267
+      "totalContributions": 414,
+      "privateContributions": 143,
+      "publicContributions": 271
     },
     {
       "login": "teoobarca",
@@ -2752,9 +2752,9 @@
       "company": "Nexana AI",
       "twitterUsername": "teoobarca",
       "followers": 41,
-      "totalContributions": 8872,
-      "privateContributions": 8405,
-      "publicContributions": 467
+      "totalContributions": 11102,
+      "privateContributions": 10478,
+      "publicContributions": 624
     },
     {
       "login": "Ddystopia",
@@ -2764,9 +2764,21 @@
       "company": "T-Industry, STU FIIT",
       "twitterUsername": null,
       "followers": 40,
-      "totalContributions": 524,
-      "privateContributions": 116,
-      "publicContributions": 408
+      "totalContributions": 509,
+      "privateContributions": 131,
+      "publicContributions": 378
+    },
+    {
+      "login": "Jimmi08",
+      "name": "Jana Mičeková",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/5429548?s=96&u=2a9d07404f87944e3d88534f2629aa3a998de53f&v=4",
+      "location": "Slovakia",
+      "company": "JM Support s.r.o.",
+      "twitterUsername": null,
+      "followers": 40,
+      "totalContributions": 3568,
+      "privateContributions": 2917,
+      "publicContributions": 651
     },
     {
       "login": "bkontur",
@@ -2776,21 +2788,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 39,
-      "totalContributions": 1890,
-      "privateContributions": 138,
-      "publicContributions": 1752
-    },
-    {
-      "login": "Jimmi08",
-      "name": "Jana Mičeková",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/5429548?s=96&u=2a9d07404f87944e3d88534f2629aa3a998de53f&v=4",
-      "location": "Slovakia",
-      "company": "JM Support s.r.o.",
-      "twitterUsername": null,
-      "followers": 39,
-      "totalContributions": 3487,
-      "privateContributions": 2831,
-      "publicContributions": 656
+      "totalContributions": 1969,
+      "privateContributions": 141,
+      "publicContributions": 1828
     },
     {
       "login": "jlucansky",
@@ -2812,21 +2812,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 39,
-      "totalContributions": 81,
+      "totalContributions": 78,
       "privateContributions": 16,
-      "publicContributions": 65
-    },
-    {
-      "login": "pilot2254",
-      "name": "mike",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/109202734?s=96&u=bc6765b7a38b4b4b0467cd55328ab36fc4cfb494&v=4",
-      "location": "Slovakia",
-      "company": "@RedFox-Studios",
-      "twitterUsername": null,
-      "followers": 39,
-      "totalContributions": 3741,
-      "privateContributions": 1986,
-      "publicContributions": 1755
+      "publicContributions": 62
     },
     {
       "login": "Programator2",
@@ -2836,21 +2824,21 @@
       "company": "Slovak University of Technology in Bratislava",
       "twitterUsername": null,
       "followers": 39,
-      "totalContributions": 24,
-      "privateContributions": 7,
-      "publicContributions": 17
+      "totalContributions": 14,
+      "privateContributions": 5,
+      "publicContributions": 9
     },
     {
-      "login": "SKevo18",
-      "name": "Kevin Svitač",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/39010496?s=96&u=3334f58b8f0219c2e1e56a22d1723d5bcaefd39a&v=4",
-      "location": "Slovakia",
-      "company": "@sansecio",
+      "login": "slatinsky",
+      "name": "Adam Slatinský",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/43640724?s=96&v=4",
+      "location": "Bratislava, Slovakia",
+      "company": null,
       "twitterUsername": null,
       "followers": 39,
-      "totalContributions": 5669,
-      "privateContributions": 4397,
-      "publicContributions": 1272
+      "totalContributions": 1258,
+      "privateContributions": 1216,
+      "publicContributions": 42
     },
     {
       "login": "Sovak",
@@ -2860,8 +2848,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 39,
-      "totalContributions": 520,
-      "privateContributions": 520,
+      "totalContributions": 555,
+      "privateContributions": 555,
       "publicContributions": 0
     },
     {
@@ -2872,9 +2860,9 @@
       "company": null,
       "twitterUsername": "martinzdila",
       "followers": 39,
-      "totalContributions": 4635,
-      "privateContributions": 969,
-      "publicContributions": 3666
+      "totalContributions": 4726,
+      "privateContributions": 908,
+      "publicContributions": 3818
     },
     {
       "login": "Enakoneschniy",
@@ -2884,8 +2872,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 38,
-      "totalContributions": 1183,
-      "privateContributions": 1051,
+      "totalContributions": 1194,
+      "privateContributions": 1062,
       "publicContributions": 132
     },
     {
@@ -2908,9 +2896,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 38,
-      "totalContributions": 299,
+      "totalContributions": 298,
       "privateContributions": 0,
-      "publicContributions": 299
+      "publicContributions": 298
     },
     {
       "login": "matus-tomlein",
@@ -2920,9 +2908,9 @@
       "company": "@snowplow",
       "twitterUsername": "matus_tomlein",
       "followers": 38,
-      "totalContributions": 2432,
-      "privateContributions": 2015,
-      "publicContributions": 417
+      "totalContributions": 2660,
+      "privateContributions": 2232,
+      "publicContributions": 428
     },
     {
       "login": "microo8",
@@ -2956,9 +2944,9 @@
       "company": "BAE Systems OneArc",
       "twitterUsername": null,
       "followers": 38,
-      "totalContributions": 340,
-      "privateContributions": 151,
-      "publicContributions": 189
+      "totalContributions": 337,
+      "privateContributions": 157,
+      "publicContributions": 180
     },
     {
       "login": "selrond",
@@ -2968,21 +2956,9 @@
       "company": null,
       "twitterUsername": "selrond",
       "followers": 38,
-      "totalContributions": 51,
+      "totalContributions": 50,
       "privateContributions": 1,
-      "publicContributions": 50
-    },
-    {
-      "login": "tiborepcek",
-      "name": "Tibor Repček",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/10828749?s=96&u=2e04d991d29332a2aa11a59df328e745d87de284&v=4",
-      "location": "Liptovský Mikuláš, Slovakia",
-      "company": "vissim.no",
-      "twitterUsername": null,
-      "followers": 38,
-      "totalContributions": 14,
-      "privateContributions": 0,
-      "publicContributions": 14
+      "publicContributions": 49
     },
     {
       "login": "vzahradnik",
@@ -3004,9 +2980,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 37,
-      "totalContributions": 5859,
-      "privateContributions": 5857,
+      "totalContributions": 5818,
+      "privateContributions": 5816,
       "publicContributions": 2
+    },
+    {
+      "login": "freezysko",
+      "name": "Marek freezy Víger",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/661637?s=96&u=efde589e2a23edcb142c468d8ee59469f05c5c09&v=4",
+      "location": "Bratislava, Slovakia",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 37,
+      "totalContributions": 1122,
+      "privateContributions": 1011,
+      "publicContributions": 111
     },
     {
       "login": "httpstersk",
@@ -3016,9 +3004,9 @@
       "company": "1.777 Studio",
       "twitterUsername": null,
       "followers": 37,
-      "totalContributions": 2493,
-      "privateContributions": 2180,
-      "publicContributions": 313
+      "totalContributions": 2344,
+      "privateContributions": 2108,
+      "publicContributions": 236
     },
     {
       "login": "ismaresedfr",
@@ -3040,9 +3028,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 37,
-      "totalContributions": 627,
-      "privateContributions": 554,
-      "publicContributions": 73
+      "totalContributions": 611,
+      "privateContributions": 537,
+      "publicContributions": 74
     },
     {
       "login": "martin-svk",
@@ -3052,8 +3040,8 @@
       "company": "Engineer, Entrepreneur, Investor",
       "twitterUsername": "MartinToma",
       "followers": 37,
-      "totalContributions": 592,
-      "privateContributions": 586,
+      "totalContributions": 600,
+      "privateContributions": 594,
       "publicContributions": 6
     },
     {
@@ -3064,8 +3052,8 @@
       "company": "@MartinusDev",
       "twitterUsername": null,
       "followers": 37,
-      "totalContributions": 1987,
-      "privateContributions": 1973,
+      "totalContributions": 2118,
+      "privateContributions": 2104,
       "publicContributions": 14
     },
     {
@@ -3100,9 +3088,33 @@
       "company": null,
       "twitterUsername": null,
       "followers": 37,
-      "totalContributions": 2765,
-      "privateContributions": 2603,
-      "publicContributions": 162
+      "totalContributions": 3101,
+      "privateContributions": 2978,
+      "publicContributions": 123
+    },
+    {
+      "login": "tiborepcek",
+      "name": "Tibor Repček",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/10828749?s=96&u=2e04d991d29332a2aa11a59df328e745d87de284&v=4",
+      "location": "Liptovský Mikuláš, Slovakia",
+      "company": "vissim.no",
+      "twitterUsername": null,
+      "followers": 37,
+      "totalContributions": 13,
+      "privateContributions": 0,
+      "publicContributions": 13
+    },
+    {
+      "login": "WSSDude",
+      "name": "Andrej Redeky",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/41929176?s=96&u=c606a7cde3663a2d42e81a87ae00ec23b563af0e&v=4",
+      "location": "Slovakia",
+      "company": "BAE Systems OneArc",
+      "twitterUsername": null,
+      "followers": 37,
+      "totalContributions": 4,
+      "privateContributions": 0,
+      "publicContributions": 4
     },
     {
       "login": "yuraj11",
@@ -3112,8 +3124,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 37,
-      "totalContributions": 745,
-      "privateContributions": 745,
+      "totalContributions": 770,
+      "privateContributions": 770,
       "publicContributions": 0
     },
     {
@@ -3124,21 +3136,21 @@
       "company": "BrainRocket",
       "twitterUsername": null,
       "followers": 37,
-      "totalContributions": 1323,
-      "privateContributions": 0,
-      "publicContributions": 1323
+      "totalContributions": 1784,
+      "privateContributions": 901,
+      "publicContributions": 883
     },
     {
-      "login": "Andreyco",
-      "name": "Andrej Badin",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/829963?s=96&v=4",
-      "location": "Slovakia",
+      "login": "arthanzel",
+      "name": "Martin Hanzel",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1077378?s=96&u=aa3b12edd81ab99d7dd8e81a0573170917762d18&v=4",
+      "location": "Bratislava",
       "company": null,
       "twitterUsername": null,
       "followers": 36,
-      "totalContributions": 463,
-      "privateContributions": 453,
-      "publicContributions": 10
+      "totalContributions": 3,
+      "privateContributions": 0,
+      "publicContributions": 3
     },
     {
       "login": "CoolmixZero",
@@ -3148,21 +3160,9 @@
       "company": "Deutsche Telekom",
       "twitterUsername": null,
       "followers": 36,
-      "totalContributions": 362,
-      "privateContributions": 354,
-      "publicContributions": 8
-    },
-    {
-      "login": "freezysko",
-      "name": "Marek freezy Víger",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/661637?s=96&u=efde589e2a23edcb142c468d8ee59469f05c5c09&v=4",
-      "location": "Bratislava, Slovakia",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 36,
-      "totalContributions": 1111,
-      "privateContributions": 1001,
-      "publicContributions": 110
+      "totalContributions": 449,
+      "privateContributions": 447,
+      "publicContributions": 2
     },
     {
       "login": "IhorZhuk",
@@ -3172,21 +3172,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 36,
-      "totalContributions": 1024,
-      "privateContributions": 1024,
+      "totalContributions": 1041,
+      "privateContributions": 1041,
       "publicContributions": 0
-    },
-    {
-      "login": "janherich",
-      "name": "Jan Herich",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1910609?s=96&u=328f2555fe8b9a9b130c42aa52efd3a706592e29&v=4",
-      "location": "Bratislava, Slovakia",
-      "company": "Spacedelta3D",
-      "twitterUsername": null,
-      "followers": 36,
-      "totalContributions": 80,
-      "privateContributions": 0,
-      "publicContributions": 80
     },
     {
       "login": "MichalGallovic",
@@ -3196,33 +3184,21 @@
       "company": "Tratta",
       "twitterUsername": null,
       "followers": 36,
-      "totalContributions": 2441,
-      "privateContributions": 2440,
+      "totalContributions": 2635,
+      "privateContributions": 2634,
       "publicContributions": 1
     },
     {
-      "login": "NagyVikt",
-      "name": "Viktor Nagy",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/137165288?s=96&u=0071c6b0ff5a7584b1e16641e0bdcd1c16f4ef12&v=4",
-      "location": "Slovakia",
-      "company": "Kromberg & Schubert",
-      "twitterUsername": "NagyViktordp",
-      "followers": 36,
-      "totalContributions": 20663,
-      "privateContributions": 16379,
-      "publicContributions": 4284
-    },
-    {
-      "login": "slatinsky",
-      "name": "Adam Slatinský",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/43640724?s=96&v=4",
+      "login": "svkirillov",
+      "name": "Simon Kirillov",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/33870726?s=96&u=3d30ab0e502896a18fc142360150d8d31f17b081&v=4",
       "location": "Bratislava, Slovakia",
       "company": null,
       "twitterUsername": null,
       "followers": 36,
-      "totalContributions": 1202,
-      "privateContributions": 1184,
-      "publicContributions": 18
+      "totalContributions": 48,
+      "privateContributions": 44,
+      "publicContributions": 4
     },
     {
       "login": "wladimiiir",
@@ -3232,33 +3208,45 @@
       "company": null,
       "twitterUsername": "wladimiiir",
       "followers": 36,
-      "totalContributions": 1977,
+      "totalContributions": 1996,
       "privateContributions": 1,
-      "publicContributions": 1976
+      "publicContributions": 1995
     },
     {
-      "login": "WSSDude",
-      "name": "Andrej Redeky",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/41929176?s=96&u=c606a7cde3663a2d42e81a87ae00ec23b563af0e&v=4",
+      "login": "Andreyco",
+      "name": "Andrej Badin",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/829963?s=96&v=4",
       "location": "Slovakia",
-      "company": "BAE Systems OneArc",
-      "twitterUsername": null,
-      "followers": 36,
-      "totalContributions": 4,
-      "privateContributions": 0,
-      "publicContributions": 4
-    },
-    {
-      "login": "arthanzel",
-      "name": "Martin Hanzel",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1077378?s=96&u=aa3b12edd81ab99d7dd8e81a0573170917762d18&v=4",
-      "location": "Bratislava",
       "company": null,
       "twitterUsername": null,
       "followers": 35,
-      "totalContributions": 3,
+      "totalContributions": 701,
+      "privateContributions": 691,
+      "publicContributions": 10
+    },
+    {
+      "login": "janherich",
+      "name": "Jan Herich",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1910609?s=96&u=328f2555fe8b9a9b130c42aa52efd3a706592e29&v=4",
+      "location": "Bratislava, Slovakia",
+      "company": "Spacedelta3D",
+      "twitterUsername": null,
+      "followers": 35,
+      "totalContributions": 93,
       "privateContributions": 0,
-      "publicContributions": 3
+      "publicContributions": 93
+    },
+    {
+      "login": "KirinDenis",
+      "name": "Denys Kirin",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/39277935?s=96&u=a80c471d82b3eda2b3585b4bdbc00b04ce5e8048&v=4",
+      "location": "Trenčín, Slovakia",
+      "company": "OWLOS",
+      "twitterUsername": null,
+      "followers": 35,
+      "totalContributions": 703,
+      "privateContributions": 0,
+      "publicContributions": 703
     },
     {
       "login": "kuzlik340",
@@ -3268,9 +3256,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 35,
-      "totalContributions": 215,
+      "totalContributions": 202,
       "privateContributions": 3,
-      "publicContributions": 212
+      "publicContributions": 199
     },
     {
       "login": "Lopo",
@@ -3280,9 +3268,9 @@
       "company": "@Losys",
       "twitterUsername": null,
       "followers": 35,
-      "totalContributions": 34,
+      "totalContributions": 32,
       "privateContributions": 0,
-      "publicContributions": 34
+      "publicContributions": 32
     },
     {
       "login": "marianboda",
@@ -3292,9 +3280,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 35,
-      "totalContributions": 9629,
-      "privateContributions": 9622,
+      "totalContributions": 9712,
+      "privateContributions": 9705,
       "publicContributions": 7
+    },
+    {
+      "login": "ParrotDevel0per",
+      "name": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/72994504?s=96&u=102f8a4f30787f47b379ac6daae81c70e9a31a04&v=4",
+      "location": "Slovakia",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 35,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
     },
     {
       "login": "pavelrevak",
@@ -3304,9 +3304,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 35,
-      "totalContributions": 695,
-      "privateContributions": 3,
-      "publicContributions": 692
+      "totalContributions": 693,
+      "privateContributions": 12,
+      "publicContributions": 681
+    },
+    {
+      "login": "RastislavKish",
+      "name": "Rastislav Kish",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/29517985?s=96&v=4",
+      "location": "Slovakia",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 35,
+      "totalContributions": 150,
+      "privateContributions": 49,
+      "publicContributions": 101
     },
     {
       "login": "VilemKurz",
@@ -3328,9 +3340,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 35,
-      "totalContributions": 101,
+      "totalContributions": 1118,
       "privateContributions": 0,
-      "publicContributions": 101
+      "publicContributions": 1118
     },
     {
       "login": "demmojo",
@@ -3340,8 +3352,8 @@
       "company": "Voltfox",
       "twitterUsername": null,
       "followers": 34,
-      "totalContributions": 276,
-      "privateContributions": 54,
+      "totalContributions": 284,
+      "privateContributions": 62,
       "publicContributions": 222
     },
     {
@@ -3352,9 +3364,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 34,
-      "totalContributions": 880,
+      "totalContributions": 848,
       "privateContributions": 0,
-      "publicContributions": 880
+      "publicContributions": 848
     },
     {
       "login": "jose1711",
@@ -3364,21 +3376,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 34,
-      "totalContributions": 524,
+      "totalContributions": 583,
       "privateContributions": 0,
-      "publicContributions": 524
-    },
-    {
-      "login": "KirinDenis",
-      "name": "Denys Kirin",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/39277935?s=96&u=a80c471d82b3eda2b3585b4bdbc00b04ce5e8048&v=4",
-      "location": "Trenčín, Slovakia",
-      "company": "OWLOS",
-      "twitterUsername": null,
-      "followers": 34,
-      "totalContributions": 674,
-      "privateContributions": 0,
-      "publicContributions": 674
+      "publicContributions": 583
     },
     {
       "login": "madox2",
@@ -3388,9 +3388,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 34,
-      "totalContributions": 34,
+      "totalContributions": 32,
       "privateContributions": 0,
-      "publicContributions": 34
+      "publicContributions": 32
     },
     {
       "login": "ondrowan",
@@ -3400,21 +3400,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 34,
-      "totalContributions": 378,
-      "privateContributions": 374,
+      "totalContributions": 321,
+      "privateContributions": 317,
       "publicContributions": 4
-    },
-    {
-      "login": "ParrotDevel0per",
-      "name": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/72994504?s=96&u=102f8a4f30787f47b379ac6daae81c70e9a31a04&v=4",
-      "location": "Slovakia",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 34,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
     },
     {
       "login": "radoondas",
@@ -3424,21 +3412,9 @@
       "company": "@elastic",
       "twitterUsername": null,
       "followers": 34,
-      "totalContributions": 4669,
-      "privateContributions": 4665,
+      "totalContributions": 4808,
+      "privateContributions": 4804,
       "publicContributions": 4
-    },
-    {
-      "login": "RastislavKish",
-      "name": "Rastislav Kish",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/29517985?s=96&v=4",
-      "location": "Slovakia",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 34,
-      "totalContributions": 149,
-      "privateContributions": 49,
-      "publicContributions": 100
     },
     {
       "login": "rootpd",
@@ -3448,21 +3424,9 @@
       "company": "N Press, bayloft",
       "twitterUsername": "rootpd",
       "followers": 34,
-      "totalContributions": 725,
+      "totalContributions": 753,
       "privateContributions": 0,
-      "publicContributions": 725
-    },
-    {
-      "login": "svkirillov",
-      "name": "Simon Kirillov",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/33870726?s=96&u=3d30ab0e502896a18fc142360150d8d31f17b081&v=4",
-      "location": "Bratislava, Slovakia",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 34,
-      "totalContributions": 48,
-      "privateContributions": 44,
-      "publicContributions": 4
+      "publicContributions": 753
     },
     {
       "login": "jakubvano",
@@ -3475,6 +3439,18 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
+    },
+    {
+      "login": "Mak0Dev",
+      "name": "Fork",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/293367264?s=96&u=b028bf8f04a8c5989e106c48a649d9d6e4dc1cd4&v=4",
+      "location": "Slovakia",
+      "company": "forkilabs",
+      "twitterUsername": null,
+      "followers": 33,
+      "totalContributions": 22,
+      "privateContributions": 0,
+      "publicContributions": 22
     },
     {
       "login": "prescott66",
@@ -3496,9 +3472,9 @@
       "company": null,
       "twitterUsername": "sketch_macaw",
       "followers": 33,
-      "totalContributions": 98,
+      "totalContributions": 67,
       "privateContributions": 0,
-      "publicContributions": 98
+      "publicContributions": 67
     },
     {
       "login": "stefanluptak",
@@ -3508,8 +3484,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 33,
-      "totalContributions": 4933,
-      "privateContributions": 4920,
+      "totalContributions": 5299,
+      "privateContributions": 5286,
       "publicContributions": 13
     },
     {
@@ -3520,9 +3496,9 @@
       "company": "DBeaver",
       "twitterUsername": null,
       "followers": 32,
-      "totalContributions": 1798,
-      "privateContributions": 1513,
-      "publicContributions": 285
+      "totalContributions": 2268,
+      "privateContributions": 1948,
+      "publicContributions": 320
     },
     {
       "login": "DevVali",
@@ -3532,21 +3508,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 32,
-      "totalContributions": 1277,
-      "privateContributions": 1262,
-      "publicContributions": 15
-    },
-    {
-      "login": "dgerzo",
-      "name": "Daniel Gerzo",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/753071?s=96&u=961e701e2d5d5abaec4d1ebc85c1edbafbff5e76&v=4",
-      "location": "Bratislava",
-      "company": "SysCare s. r. o.",
-      "twitterUsername": "dgerzo",
-      "followers": 32,
-      "totalContributions": 3,
-      "privateContributions": 0,
-      "publicContributions": 3
+      "totalContributions": 1316,
+      "privateContributions": 1299,
+      "publicContributions": 17
     },
     {
       "login": "dobrakmato",
@@ -3556,8 +3520,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 32,
-      "totalContributions": 885,
-      "privateContributions": 712,
+      "totalContributions": 1005,
+      "privateContributions": 832,
       "publicContributions": 173
     },
     {
@@ -3592,9 +3556,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 32,
-      "totalContributions": 1840,
-      "privateContributions": 1796,
+      "totalContributions": 2284,
+      "privateContributions": 2240,
       "publicContributions": 44
+    },
+    {
+      "login": "lubo",
+      "name": "Ľubo Kučera",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2872098?s=96&u=2217be5407ab1bc37bd56be40df660144e14dad6&v=4",
+      "location": "Bratislava, Slovakia",
+      "company": "@Oy-Hedengren-Security-Ab",
+      "twitterUsername": null,
+      "followers": 32,
+      "totalContributions": 1102,
+      "privateContributions": 207,
+      "publicContributions": 895
     },
     {
       "login": "mkoczka",
@@ -3604,9 +3580,33 @@
       "company": null,
       "twitterUsername": null,
       "followers": 32,
-      "totalContributions": 372,
-      "privateContributions": 372,
+      "totalContributions": 479,
+      "privateContributions": 479,
       "publicContributions": 0
+    },
+    {
+      "login": "NagyVikt",
+      "name": "Viktor Nagy",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/137165288?s=96&u=0071c6b0ff5a7584b1e16641e0bdcd1c16f4ef12&v=4",
+      "location": "Slovakia",
+      "company": "Kromberg & Schubert",
+      "twitterUsername": "NagyViktordp",
+      "followers": 32,
+      "totalContributions": 22225,
+      "privateContributions": 17836,
+      "publicContributions": 4389
+    },
+    {
+      "login": "dgerzo",
+      "name": "Daniel Gerzo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/753071?s=96&u=961e701e2d5d5abaec4d1ebc85c1edbafbff5e76&v=4",
+      "location": "Bratislava",
+      "company": "SysCare s. r. o.",
+      "twitterUsername": "dgerzo",
+      "followers": 31,
+      "totalContributions": 3,
+      "privateContributions": 0,
+      "publicContributions": 3
     },
     {
       "login": "igor-kamil",
@@ -3616,9 +3616,9 @@
       "company": "@SlovakNationalGallery",
       "twitterUsername": null,
       "followers": 31,
-      "totalContributions": 666,
-      "privateContributions": 442,
-      "publicContributions": 224
+      "totalContributions": 647,
+      "privateContributions": 430,
+      "publicContributions": 217
     },
     {
       "login": "jurajlutter",
@@ -3628,9 +3628,9 @@
       "company": "Resulta",
       "twitterUsername": "jurajlutter",
       "followers": 31,
-      "totalContributions": 187,
+      "totalContributions": 183,
       "privateContributions": 2,
-      "publicContributions": 185
+      "publicContributions": 181
     },
     {
       "login": "Lirt",
@@ -3645,16 +3645,16 @@
       "publicContributions": 38
     },
     {
-      "login": "lubo",
-      "name": "Ľubo Kučera",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/2872098?s=96&u=2217be5407ab1bc37bd56be40df660144e14dad6&v=4",
+      "login": "mfandl",
+      "name": "Matej Fandl",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1985054?s=96&u=ad091721bcba326607c83a5c2f7fcaa77d1b8d0f&v=4",
       "location": "Bratislava, Slovakia",
-      "company": "@Oy-Hedengren-Security-Ab",
+      "company": "Mladý pes",
       "twitterUsername": null,
       "followers": 31,
-      "totalContributions": 1138,
-      "privateContributions": 244,
-      "publicContributions": 894
+      "totalContributions": 4,
+      "privateContributions": 1,
+      "publicContributions": 3
     },
     {
       "login": "oliver-kriska",
@@ -3664,9 +3664,9 @@
       "company": null,
       "twitterUsername": "quatermain32",
       "followers": 31,
-      "totalContributions": 15322,
-      "privateContributions": 13352,
-      "publicContributions": 1970
+      "totalContributions": 16481,
+      "privateContributions": 14206,
+      "publicContributions": 2275
     },
     {
       "login": "patex1987",
@@ -3676,9 +3676,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 31,
-      "totalContributions": 1051,
-      "privateContributions": 284,
-      "publicContributions": 767
+      "totalContributions": 1055,
+      "privateContributions": 286,
+      "publicContributions": 769
     },
     {
       "login": "peterpaulis",
@@ -3712,9 +3712,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 31,
-      "totalContributions": 44,
+      "totalContributions": 47,
       "privateContributions": 0,
-      "publicContributions": 44
+      "publicContributions": 47
     },
     {
       "login": "Rastusik",
@@ -3724,21 +3724,9 @@
       "company": "Lendable",
       "twitterUsername": "Rastusik",
       "followers": 31,
-      "totalContributions": 4362,
-      "privateContributions": 4053,
-      "publicContributions": 309
-    },
-    {
-      "login": "splashx",
-      "name": "Diogenes S. Jesus",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1154133?s=96&u=a5ab54eb6f671e68e988d92ca22a30eb87c20f81&v=4",
-      "location": "Bratislava",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 31,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
+      "totalContributions": 4603,
+      "privateContributions": 4288,
+      "publicContributions": 315
     },
     {
       "login": "ViliamVadocz",
@@ -3748,9 +3736,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 31,
-      "totalContributions": 384,
-      "privateContributions": 287,
-      "publicContributions": 97
+      "totalContributions": 366,
+      "privateContributions": 277,
+      "publicContributions": 89
+    },
+    {
+      "login": "xezrunner",
+      "name": "Sebastian",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/8061077?s=96&u=e1d558721e56aa1fa2ef7e89694a357118c45a39&v=4",
+      "location": "Slovakia",
+      "company": null,
+      "twitterUsername": "xezrunner",
+      "followers": 31,
+      "totalContributions": 4406,
+      "privateContributions": 4400,
+      "publicContributions": 6
     },
     {
       "login": "BetaRavener",
@@ -3796,8 +3796,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 30,
-      "totalContributions": 1450,
-      "privateContributions": 1449,
+      "totalContributions": 1488,
+      "privateContributions": 1487,
       "publicContributions": 1
     },
     {
@@ -3808,8 +3808,8 @@
       "company": null,
       "twitterUsername": "fannasm",
       "followers": 30,
-      "totalContributions": 609,
-      "privateContributions": 608,
+      "totalContributions": 698,
+      "privateContributions": 697,
       "publicContributions": 1
     },
     {
@@ -3820,8 +3820,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 30,
-      "totalContributions": 62,
-      "privateContributions": 61,
+      "totalContributions": 63,
+      "privateContributions": 62,
       "publicContributions": 1
     },
     {
@@ -3832,9 +3832,9 @@
       "company": "¯\\_(ツ)_/¯",
       "twitterUsername": null,
       "followers": 30,
-      "totalContributions": 122,
-      "privateContributions": 103,
-      "publicContributions": 19
+      "totalContributions": 101,
+      "privateContributions": 83,
+      "publicContributions": 18
     },
     {
       "login": "lentsius-bark",
@@ -3844,45 +3844,9 @@
       "company": "@Mad-Cookies-Studio",
       "twitterUsername": "lentsius_bark",
       "followers": 30,
-      "totalContributions": 3527,
-      "privateContributions": 3526,
+      "totalContributions": 3349,
+      "privateContributions": 3348,
       "publicContributions": 1
-    },
-    {
-      "login": "Mak0Dev",
-      "name": "Fork",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/293367264?s=96&u=b028bf8f04a8c5989e106c48a649d9d6e4dc1cd4&v=4",
-      "location": "Slovakia",
-      "company": "Better16",
-      "twitterUsername": null,
-      "followers": 30,
-      "totalContributions": 22,
-      "privateContributions": 0,
-      "publicContributions": 22
-    },
-    {
-      "login": "MarcelGeo",
-      "name": "Marcel Kocisek",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/12643115?s=96&u=09d969ddcff3b1b72251e1f49797980a1013c6b4&v=4",
-      "location": "Slovakia",
-      "company": "Lutra consulting",
-      "twitterUsername": null,
-      "followers": 30,
-      "totalContributions": 2545,
-      "privateContributions": 1810,
-      "publicContributions": 735
-    },
-    {
-      "login": "mfandl",
-      "name": "Matej Fandl",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1985054?s=96&u=ad091721bcba326607c83a5c2f7fcaa77d1b8d0f&v=4",
-      "location": "Bratislava, Slovakia",
-      "company": "Mladý pes",
-      "twitterUsername": null,
-      "followers": 30,
-      "totalContributions": 4,
-      "privateContributions": 1,
-      "publicContributions": 3
     },
     {
       "login": "najlepsiwebdesigner",
@@ -3892,8 +3856,8 @@
       "company": "Brightpick & Lidaretto",
       "twitterUsername": null,
       "followers": 30,
-      "totalContributions": 5197,
-      "privateContributions": 5180,
+      "totalContributions": 5545,
+      "privateContributions": 5528,
       "publicContributions": 17
     },
     {
@@ -3904,8 +3868,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 30,
-      "totalContributions": 1523,
-      "privateContributions": 1523,
+      "totalContributions": 1574,
+      "privateContributions": 1574,
       "publicContributions": 0
     },
     {
@@ -3916,9 +3880,9 @@
       "company": "SLENK Industries s. r. o.",
       "twitterUsername": null,
       "followers": 30,
-      "totalContributions": 4104,
-      "privateContributions": 4095,
-      "publicContributions": 9
+      "totalContributions": 4776,
+      "privateContributions": 4765,
+      "publicContributions": 11
     },
     {
       "login": "patrikmasiar",
@@ -3928,8 +3892,8 @@
       "company": "@Creativerse-sk @Kontentino",
       "twitterUsername": null,
       "followers": 30,
-      "totalContributions": 2539,
-      "privateContributions": 2539,
+      "totalContributions": 2704,
+      "privateContributions": 2704,
       "publicContributions": 0
     },
     {
@@ -3940,21 +3904,33 @@
       "company": null,
       "twitterUsername": null,
       "followers": 30,
-      "totalContributions": 255,
-      "privateContributions": 218,
-      "publicContributions": 37
+      "totalContributions": 284,
+      "privateContributions": 246,
+      "publicContributions": 38
     },
     {
-      "login": "xezrunner",
-      "name": "Sebastian",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/8061077?s=96&u=e1d558721e56aa1fa2ef7e89694a357118c45a39&v=4",
-      "location": "Slovakia",
+      "login": "splashx",
+      "name": "Diogenes S. Jesus",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1154133?s=96&u=a5ab54eb6f671e68e988d92ca22a30eb87c20f81&v=4",
+      "location": "Bratislava",
       "company": null,
-      "twitterUsername": "xezrunner",
+      "twitterUsername": null,
       "followers": 30,
-      "totalContributions": 3926,
-      "privateContributions": 3920,
-      "publicContributions": 6
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
+      "login": "teo-sk",
+      "name": "Matej Žilák",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/793424?s=96&u=f893a087f818f5cc79eccf9081d1b8f9309923ca&v=4",
+      "location": "Bratislava, Slovakia",
+      "company": null,
+      "twitterUsername": "teo_sk",
+      "followers": 30,
+      "totalContributions": 330,
+      "privateContributions": 301,
+      "publicContributions": 29
     },
     {
       "login": "alekseypotapov-dev",
@@ -3964,8 +3940,8 @@
       "company": "LeoVegas",
       "twitterUsername": "alekseypotapov_",
       "followers": 29,
-      "totalContributions": 424,
-      "privateContributions": 421,
+      "totalContributions": 457,
+      "privateContributions": 454,
       "publicContributions": 3
     },
     {
@@ -3976,9 +3952,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 29,
-      "totalContributions": 184,
+      "totalContributions": 229,
       "privateContributions": 0,
-      "publicContributions": 184
+      "publicContributions": 229
     },
     {
       "login": "ArkadySK",
@@ -3988,8 +3964,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 29,
-      "totalContributions": 396,
-      "privateContributions": 395,
+      "totalContributions": 414,
+      "privateContributions": 413,
       "publicContributions": 1
     },
     {
@@ -4000,9 +3976,9 @@
       "company": "University of Constantine the Philosopher in Nitra",
       "twitterUsername": null,
       "followers": 29,
-      "totalContributions": 56,
+      "totalContributions": 59,
       "privateContributions": 0,
-      "publicContributions": 56
+      "publicContributions": 59
     },
     {
       "login": "durasj",
@@ -4012,9 +3988,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 29,
-      "totalContributions": 926,
-      "privateContributions": 781,
-      "publicContributions": 145
+      "totalContributions": 948,
+      "privateContributions": 798,
+      "publicContributions": 150
     },
     {
       "login": "G43riko",
@@ -4024,9 +4000,9 @@
       "company": null,
       "twitterUsername": "g43riko",
       "followers": 29,
-      "totalContributions": 1723,
-      "privateContributions": 1657,
-      "publicContributions": 66
+      "totalContributions": 1877,
+      "privateContributions": 1804,
+      "publicContributions": 73
     },
     {
       "login": "kapraran",
@@ -4036,9 +4012,9 @@
       "company": "@bloomreach",
       "twitterUsername": null,
       "followers": 29,
-      "totalContributions": 1041,
-      "privateContributions": 913,
-      "publicContributions": 128
+      "totalContributions": 989,
+      "privateContributions": 859,
+      "publicContributions": 130
     },
     {
       "login": "krivanek06",
@@ -4048,9 +4024,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 29,
-      "totalContributions": 55,
+      "totalContributions": 53,
       "privateContributions": 23,
-      "publicContributions": 32
+      "publicContributions": 30
     },
     {
       "login": "kubadlo",
@@ -4060,9 +4036,9 @@
       "company": "@mynteo",
       "twitterUsername": null,
       "followers": 29,
-      "totalContributions": 121,
+      "totalContributions": 122,
       "privateContributions": 0,
-      "publicContributions": 121
+      "publicContributions": 122
     },
     {
       "login": "LenkaDz",
@@ -4077,6 +4053,30 @@
       "publicContributions": 0
     },
     {
+      "login": "MarcelGeo",
+      "name": "Marcel Kocisek",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/12643115?s=96&u=09d969ddcff3b1b72251e1f49797980a1013c6b4&v=4",
+      "location": "Slovakia",
+      "company": "Lutra consulting",
+      "twitterUsername": null,
+      "followers": 29,
+      "totalContributions": 2648,
+      "privateContributions": 1891,
+      "publicContributions": 757
+    },
+    {
+      "login": "marcelmokos",
+      "name": "Marcel Mokoš",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6388074?s=96&u=3383ee44cd399f7d343716c7c6735f4a24d73f0d&v=4",
+      "location": "Bratislava",
+      "company": "reactera s.r.o",
+      "twitterUsername": null,
+      "followers": 29,
+      "totalContributions": 6842,
+      "privateContributions": 6830,
+      "publicContributions": 12
+    },
+    {
       "login": "Matiasus",
       "name": "Marián",
       "avatarUrl": "https://avatars.githubusercontent.com/u/11725112?s=96&u=b0d809f68aeab783dab34b10f6869b6acf91c769&v=4",
@@ -4084,9 +4084,9 @@
       "company": "Slovakia",
       "twitterUsername": null,
       "followers": 29,
-      "totalContributions": 69,
+      "totalContributions": 65,
       "privateContributions": 58,
-      "publicContributions": 11
+      "publicContributions": 7
     },
     {
       "login": "matuszeman",
@@ -4120,9 +4120,9 @@
       "company": "Fono Labs",
       "twitterUsername": null,
       "followers": 29,
-      "totalContributions": 1127,
+      "totalContributions": 1126,
       "privateContributions": 1118,
-      "publicContributions": 9
+      "publicContributions": 8
     },
     {
       "login": "orbanbalage",
@@ -4132,9 +4132,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 29,
-      "totalContributions": 84,
-      "privateContributions": 5,
-      "publicContributions": 79
+      "totalContributions": 114,
+      "privateContributions": 29,
+      "publicContributions": 85
     },
     {
       "login": "pavol6999",
@@ -4149,16 +4149,28 @@
       "publicContributions": 0
     },
     {
-      "login": "teo-sk",
-      "name": "Matej Žilák",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/793424?s=96&u=f893a087f818f5cc79eccf9081d1b8f9309923ca&v=4",
-      "location": "Bratislava, Slovakia",
-      "company": null,
-      "twitterUsername": "teo_sk",
+      "login": "ShadowLp174",
+      "name": "ShadowLp174",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/66885971?s=96&u=1b0ccf230622cc4ce6d79df2ca818419d58f0fc1&v=4",
+      "location": "Germany; Slovakia",
+      "company": "RedTech Programming",
+      "twitterUsername": null,
       "followers": 29,
-      "totalContributions": 366,
-      "privateContributions": 337,
-      "publicContributions": 29
+      "totalContributions": 680,
+      "privateContributions": 288,
+      "publicContributions": 392
+    },
+    {
+      "login": "undeadgrishnackh",
+      "name": "Michele Brissoni",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/10141182?s=96&u=e038eed4ac767377e07c6347add56739a13d222b&v=4",
+      "location": "Bratislava",
+      "company": null,
+      "twitterUsername": "michelebrissoni",
+      "followers": 29,
+      "totalContributions": 4033,
+      "privateContributions": 3566,
+      "publicContributions": 467
     },
     {
       "login": "virgo47",
@@ -4168,9 +4180,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 29,
-      "totalContributions": 44,
+      "totalContributions": 46,
       "privateContributions": 0,
-      "publicContributions": 44
+      "publicContributions": 46
     },
     {
       "login": "cimox",
@@ -4192,9 +4204,9 @@
       "company": "@eleveo",
       "twitterUsername": "rmnvsl",
       "followers": 28,
-      "totalContributions": 206,
+      "totalContributions": 222,
       "privateContributions": 26,
-      "publicContributions": 180
+      "publicContributions": 196
     },
     {
       "login": "dvhx",
@@ -4204,9 +4216,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 28,
-      "totalContributions": 89,
+      "totalContributions": 90,
       "privateContributions": 0,
-      "publicContributions": 89
+      "publicContributions": 90
     },
     {
       "login": "Juraj-Masiar",
@@ -4216,21 +4228,9 @@
       "company": "FastAddons",
       "twitterUsername": null,
       "followers": 28,
-      "totalContributions": 21,
+      "totalContributions": 22,
       "privateContributions": 0,
-      "publicContributions": 21
-    },
-    {
-      "login": "marcelmokos",
-      "name": "Marcel Mokoš",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6388074?s=96&u=3383ee44cd399f7d343716c7c6735f4a24d73f0d&v=4",
-      "location": "Bratislava",
-      "company": "reactera s.r.o",
-      "twitterUsername": null,
-      "followers": 28,
-      "totalContributions": 3656,
-      "privateContributions": 3650,
-      "publicContributions": 6
+      "publicContributions": 22
     },
     {
       "login": "novotnicek",
@@ -4240,8 +4240,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 28,
-      "totalContributions": 50,
-      "privateContributions": 49,
+      "totalContributions": 51,
+      "privateContributions": 50,
       "publicContributions": 1
     },
     {
@@ -4252,8 +4252,8 @@
       "company": "@pygmalios @speekle",
       "twitterUsername": null,
       "followers": 28,
-      "totalContributions": 1055,
-      "privateContributions": 1054,
+      "totalContributions": 1073,
+      "privateContributions": 1072,
       "publicContributions": 1
     },
     {
@@ -4264,8 +4264,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 28,
-      "totalContributions": 10,
-      "privateContributions": 10,
+      "totalContributions": 13,
+      "privateContributions": 13,
       "publicContributions": 0
     },
     {
@@ -4276,8 +4276,8 @@
       "company": "@mashed-dev",
       "twitterUsername": null,
       "followers": 28,
-      "totalContributions": 333,
-      "privateContributions": 333,
+      "totalContributions": 326,
+      "privateContributions": 326,
       "publicContributions": 0
     },
     {
@@ -4288,8 +4288,8 @@
       "company": "@almacareer",
       "twitterUsername": null,
       "followers": 28,
-      "totalContributions": 1128,
-      "privateContributions": 1123,
+      "totalContributions": 1184,
+      "privateContributions": 1179,
       "publicContributions": 5
     },
     {
@@ -4300,21 +4300,21 @@
       "company": "Ciklum Western Europe | CN Group CZ",
       "twitterUsername": null,
       "followers": 28,
-      "totalContributions": 198,
-      "privateContributions": 101,
-      "publicContributions": 97
+      "totalContributions": 292,
+      "privateContributions": 199,
+      "publicContributions": 93
     },
     {
-      "login": "ShadowLp174",
-      "name": "ShadowLp174",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/66885971?s=96&u=1b0ccf230622cc4ce6d79df2ca818419d58f0fc1&v=4",
-      "location": "Germany; Slovakia",
-      "company": "RedTech Programming",
+      "login": "sekys",
+      "name": "Lukas Sekerak",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/8093148?s=96&u=9cd4ac774ae70f74eb1c8da09880574ec067cf30&v=4",
+      "location": "Bratislava",
+      "company": null,
       "twitterUsername": null,
       "followers": 28,
-      "totalContributions": 683,
-      "privateContributions": 288,
-      "publicContributions": 395
+      "totalContributions": 14,
+      "privateContributions": 0,
+      "publicContributions": 14
     },
     {
       "login": "stanislavpolianychko",
@@ -4324,8 +4324,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 28,
-      "totalContributions": 3459,
-      "privateContributions": 3450,
+      "totalContributions": 3336,
+      "privateContributions": 3327,
       "publicContributions": 9
     },
     {
@@ -4336,21 +4336,9 @@
       "company": "@edutone",
       "twitterUsername": null,
       "followers": 28,
-      "totalContributions": 2196,
-      "privateContributions": 2196,
+      "totalContributions": 2163,
+      "privateContributions": 2163,
       "publicContributions": 0
-    },
-    {
-      "login": "undeadgrishnackh",
-      "name": "Michele Brissoni",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/10141182?s=96&u=e038eed4ac767377e07c6347add56739a13d222b&v=4",
-      "location": "Bratislava",
-      "company": null,
-      "twitterUsername": "michelebrissoni",
-      "followers": 28,
-      "totalContributions": 4028,
-      "privateContributions": 3559,
-      "publicContributions": 469
     },
     {
       "login": "VladoPortos",
@@ -4360,9 +4348,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 28,
-      "totalContributions": 695,
+      "totalContributions": 712,
       "privateContributions": 0,
-      "publicContributions": 695
+      "publicContributions": 712
     },
     {
       "login": "Flyrell",
@@ -4384,9 +4372,21 @@
       "company": null,
       "twitterUsername": "DavidKulman3",
       "followers": 27,
-      "totalContributions": 43,
-      "privateContributions": 43,
+      "totalContributions": 53,
+      "privateContributions": 53,
       "publicContributions": 0
+    },
+    {
+      "login": "kurta999",
+      "name": "Attila Kiss",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/193645775?s=96&u=c1669e33acc3e455c7188f0699b4f10bd929a8d9&v=4",
+      "location": "Bratislava, Slovakia",
+      "company": "compact electric GmbH",
+      "twitterUsername": null,
+      "followers": 27,
+      "totalContributions": 48,
+      "privateContributions": 14,
+      "publicContributions": 34
     },
     {
       "login": "mturoci",
@@ -4396,9 +4396,9 @@
       "company": "h2o.ai",
       "twitterUsername": "unusual_code",
       "followers": 27,
-      "totalContributions": 260,
+      "totalContributions": 258,
       "privateContributions": 0,
-      "publicContributions": 260
+      "publicContributions": 258
     },
     {
       "login": "RadoBuransky",
@@ -4408,8 +4408,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 27,
-      "totalContributions": 0,
-      "privateContributions": 0,
+      "totalContributions": 48,
+      "privateContributions": 48,
       "publicContributions": 0
     },
     {
@@ -4456,9 +4456,9 @@
       "company": "@IBM",
       "twitterUsername": null,
       "followers": 27,
-      "totalContributions": 431,
+      "totalContributions": 444,
       "privateContributions": 0,
-      "publicContributions": 431
+      "publicContributions": 444
     },
     {
       "login": "adazem009",
@@ -4468,9 +4468,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 26,
-      "totalContributions": 207,
+      "totalContributions": 242,
       "privateContributions": 0,
-      "publicContributions": 207
+      "publicContributions": 242
     },
     {
       "login": "alhafoudh",
@@ -4480,9 +4480,9 @@
       "company": "Freevision s.r.o.",
       "twitterUsername": "alhafoudh",
       "followers": 26,
-      "totalContributions": 461,
+      "totalContributions": 468,
       "privateContributions": 0,
-      "publicContributions": 461
+      "publicContributions": 468
     },
     {
       "login": "branikclimbs",
@@ -4492,8 +4492,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 26,
-      "totalContributions": 2876,
-      "privateContributions": 2872,
+      "totalContributions": 3006,
+      "privateContributions": 3002,
       "publicContributions": 4
     },
     {
@@ -4504,8 +4504,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 26,
-      "totalContributions": 1,
-      "privateContributions": 1,
+      "totalContributions": 0,
+      "privateContributions": 0,
       "publicContributions": 0
     },
     {
@@ -4516,9 +4516,9 @@
       "company": "@ict-solutions-sro",
       "twitterUsername": null,
       "followers": 26,
-      "totalContributions": 5015,
-      "privateContributions": 4784,
-      "publicContributions": 231
+      "totalContributions": 5496,
+      "privateContributions": 5224,
+      "publicContributions": 272
     },
     {
       "login": "kagarlickij",
@@ -4569,6 +4569,18 @@
       "publicContributions": 0
     },
     {
+      "login": "marekpizner",
+      "name": "Marek Pizner",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/5412646?s=96&u=de5fdb5a7cbdcc5e8cc30b729ce8e1869e7861a8&v=4",
+      "location": "Bratislava",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 26,
+      "totalContributions": 454,
+      "privateContributions": 453,
+      "publicContributions": 1
+    },
+    {
       "login": "mariolacko",
       "name": "Mario Lacko",
       "avatarUrl": "https://avatars.githubusercontent.com/u/959399?s=96&u=46fb1fafcf813184a1ef83473a12bf41f688cce1&v=4",
@@ -4581,40 +4593,28 @@
       "publicContributions": 9
     },
     {
-      "login": "Quexii",
+      "login": "michalvankodev",
+      "name": "Michal Vanko",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2760618?s=96&u=7ec760c8703e30453f9d9c8d9bbb598a224ef19a&v=4",
+      "location": "Košice",
+      "company": null,
+      "twitterUsername": "michalvankodev",
+      "followers": 26,
+      "totalContributions": 1259,
+      "privateContributions": 1079,
+      "publicContributions": 180
+    },
+    {
+      "login": "Shoroa",
       "name": "shoroa",
       "avatarUrl": "https://avatars.githubusercontent.com/u/80775874?s=96&u=b6314e173c3930199f8076f32790984fde40ba3f&v=4",
       "location": "Slovakia",
       "company": null,
       "twitterUsername": null,
       "followers": 26,
-      "totalContributions": 201,
-      "privateContributions": 108,
+      "totalContributions": 199,
+      "privateContributions": 106,
       "publicContributions": 93
-    },
-    {
-      "login": "RhodosBerger",
-      "name": "Dušan Kopecký",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/221641454?s=96&u=c8c24628846e5393ffd94cead03fcdf94152079b&v=4",
-      "location": "Slovakia",
-      "company": "korrado.tech",
-      "twitterUsername": null,
-      "followers": 26,
-      "totalContributions": 600,
-      "privateContributions": 0,
-      "publicContributions": 600
-    },
-    {
-      "login": "sekys",
-      "name": "Lukas Sekerak",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/8093148?s=96&u=9cd4ac774ae70f74eb1c8da09880574ec067cf30&v=4",
-      "location": "Bratislava",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 26,
-      "totalContributions": 14,
-      "privateContributions": 0,
-      "publicContributions": 14
     },
     {
       "login": "soulik",
@@ -4660,9 +4660,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 26,
-      "totalContributions": 667,
+      "totalContributions": 655,
       "privateContributions": 1,
-      "publicContributions": 666
+      "publicContributions": 654
     },
     {
       "login": "VendelinSlezak",
@@ -4672,9 +4672,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 26,
-      "totalContributions": 260,
+      "totalContributions": 258,
       "privateContributions": 0,
-      "publicContributions": 260
+      "publicContributions": 258
     },
     {
       "login": "Antriel",
@@ -4684,9 +4684,21 @@
       "company": null,
       "twitterUsername": "PeterAchberger",
       "followers": 25,
-      "totalContributions": 1935,
-      "privateContributions": 1441,
-      "publicContributions": 494
+      "totalContributions": 2238,
+      "privateContributions": 1743,
+      "publicContributions": 495
+    },
+    {
+      "login": "fluffysnaff",
+      "name": "fluffysnaff",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/85960635?s=96&u=6c238cfb3fb70fc2f25bb364c66d76837a02e8c0&v=4",
+      "location": "Slovakia",
+      "company": "@krxclient",
+      "twitterUsername": "fluffysnaf",
+      "followers": 25,
+      "totalContributions": 162,
+      "privateContributions": 127,
+      "publicContributions": 35
     },
     {
       "login": "harrison314",
@@ -4696,9 +4708,9 @@
       "company": null,
       "twitterUsername": "harrison314_sk",
       "followers": 25,
-      "totalContributions": 651,
+      "totalContributions": 637,
       "privateContributions": 0,
-      "publicContributions": 651
+      "publicContributions": 637
     },
     {
       "login": "hvge",
@@ -4708,9 +4720,9 @@
       "company": "Wultra s.r.o.",
       "twitterUsername": null,
       "followers": 25,
-      "totalContributions": 284,
+      "totalContributions": 260,
       "privateContributions": 40,
-      "publicContributions": 244
+      "publicContributions": 220
     },
     {
       "login": "kubalav",
@@ -4720,33 +4732,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 25,
-      "totalContributions": 71,
+      "totalContributions": 73,
       "privateContributions": 0,
-      "publicContributions": 71
-    },
-    {
-      "login": "kurta999",
-      "name": "Attila Kiss",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/193645775?s=96&u=c1669e33acc3e455c7188f0699b4f10bd929a8d9&v=4",
-      "location": "Bratislava, Slovakia",
-      "company": "compact electric GmbH",
-      "twitterUsername": null,
-      "followers": 25,
-      "totalContributions": 48,
-      "privateContributions": 14,
-      "publicContributions": 34
-    },
-    {
-      "login": "marekpizner",
-      "name": "Marek Pizner",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/5412646?s=96&u=de5fdb5a7cbdcc5e8cc30b729ce8e1869e7861a8&v=4",
-      "location": "Bratislava",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 25,
-      "totalContributions": 472,
-      "privateContributions": 471,
-      "publicContributions": 1
+      "publicContributions": 73
     },
     {
       "login": "MarioUhrik",
@@ -4768,9 +4756,9 @@
       "company": "ActivIT",
       "twitterUsername": null,
       "followers": 25,
-      "totalContributions": 4122,
-      "privateContributions": 307,
-      "publicContributions": 3815
+      "totalContributions": 4081,
+      "privateContributions": 171,
+      "publicContributions": 3910
     },
     {
       "login": "martindzejky",
@@ -4780,9 +4768,9 @@
       "company": "@rozhratko",
       "twitterUsername": null,
       "followers": 25,
-      "totalContributions": 3558,
-      "privateContributions": 2374,
-      "publicContributions": 1184
+      "totalContributions": 3484,
+      "privateContributions": 2292,
+      "publicContributions": 1192
     },
     {
       "login": "michalbb1",
@@ -4797,18 +4785,6 @@
       "publicContributions": 0
     },
     {
-      "login": "michalvankodev",
-      "name": "Michal Vanko",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/2760618?s=96&u=7ec760c8703e30453f9d9c8d9bbb598a224ef19a&v=4",
-      "location": "Košice",
-      "company": null,
-      "twitterUsername": "michalvankodev",
-      "followers": 25,
-      "totalContributions": 1268,
-      "privateContributions": 1086,
-      "publicContributions": 182
-    },
-    {
       "login": "Mishco",
       "name": "Michal Slovík",
       "avatarUrl": "https://avatars.githubusercontent.com/u/17578897?s=96&u=0aa422cd9483056c00ef3cda3619379708f91088&v=4",
@@ -4816,9 +4792,9 @@
       "company": "EXXETA s.r.o.",
       "twitterUsername": null,
       "followers": 25,
-      "totalContributions": 64,
+      "totalContributions": 48,
       "privateContributions": 0,
-      "publicContributions": 64
+      "publicContributions": 48
     },
     {
       "login": "nandra",
@@ -4828,9 +4804,9 @@
       "company": "open-nandra",
       "twitterUsername": null,
       "followers": 25,
-      "totalContributions": 14,
+      "totalContributions": 19,
       "privateContributions": 0,
-      "publicContributions": 14
+      "publicContributions": 19
     },
     {
       "login": "pdudits",
@@ -4840,9 +4816,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 25,
-      "totalContributions": 1053,
-      "privateContributions": 889,
-      "publicContributions": 164
+      "totalContributions": 1062,
+      "privateContributions": 861,
+      "publicContributions": 201
     },
     {
       "login": "radeno",
@@ -4852,9 +4828,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 25,
-      "totalContributions": 2802,
-      "privateContributions": 2665,
-      "publicContributions": 137
+      "totalContributions": 3498,
+      "privateContributions": 3335,
+      "publicContributions": 163
+    },
+    {
+      "login": "RhodosBerger",
+      "name": "Dušan Kopecký",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/221641454?s=96&u=c8c24628846e5393ffd94cead03fcdf94152079b&v=4",
+      "location": "Slovakia",
+      "company": "korrado.tech",
+      "twitterUsername": null,
+      "followers": 25,
+      "totalContributions": 602,
+      "privateContributions": 0,
+      "publicContributions": 602
     },
     {
       "login": "SlenkyDev",
@@ -4864,8 +4852,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 25,
-      "totalContributions": 178,
-      "privateContributions": 178,
+      "totalContributions": 179,
+      "privateContributions": 179,
       "publicContributions": 0
     },
     {
@@ -4876,21 +4864,33 @@
       "company": "MarkWeb -> Freelancer",
       "twitterUsername": "JrSmetanka",
       "followers": 25,
-      "totalContributions": 1787,
-      "privateContributions": 1786,
+      "totalContributions": 1791,
+      "privateContributions": 1790,
       "publicContributions": 1
     },
     {
-      "login": "valasek",
-      "name": "Stanislav Valasek",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1046787?s=96&u=8b79350689d5e0b09257ea9c8674c6a1392802ff&v=4",
+      "login": "softy12",
+      "name": "Martin Maruskin",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/8441747?s=96&v=4",
       "location": "Bratislava, Slovakia",
-      "company": null,
+      "company": "http://www.percept.sk/",
       "twitterUsername": null,
       "followers": 25,
-      "totalContributions": 313,
-      "privateContributions": 52,
-      "publicContributions": 261
+      "totalContributions": 4,
+      "privateContributions": 0,
+      "publicContributions": 4
+    },
+    {
+      "login": "andrejnano",
+      "name": "Andrej Nano",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/10106815?s=96&u=7cc35bc19eb92143b6dde89b3835ec05db8505b2&v=4",
+      "location": "Bratislava, Slovakia",
+      "company": "@strangeloops-studio @qualitravel",
+      "twitterUsername": "andrejnano",
+      "followers": 24,
+      "totalContributions": 10518,
+      "privateContributions": 10505,
+      "publicContributions": 13
     },
     {
       "login": "BelKed",
@@ -4900,9 +4900,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 24,
-      "totalContributions": 2137,
-      "privateContributions": 2088,
-      "publicContributions": 49
+      "totalContributions": 2613,
+      "privateContributions": 2562,
+      "publicContributions": 51
     },
     {
       "login": "biegleux",
@@ -4917,6 +4917,18 @@
       "publicContributions": 0
     },
     {
+      "login": "danielradosa",
+      "name": "Daniel Radosa",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/13753754?s=96&u=a377eeca2a4537fc9630e46e977d34d7d4612b0a&v=4",
+      "location": "Slovakia",
+      "company": "@danielradosa",
+      "twitterUsername": null,
+      "followers": 24,
+      "totalContributions": 1310,
+      "privateContributions": 664,
+      "publicContributions": 646
+    },
+    {
       "login": "dubo",
       "name": "Miroslav Dubovský",
       "avatarUrl": "https://avatars.githubusercontent.com/u/34299?s=96&v=4",
@@ -4929,6 +4941,30 @@
       "publicContributions": 0
     },
     {
+      "login": "jakubednar",
+      "name": "Jakub Bednár",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/33372892?s=96&u=0770ddc9e458d0ae421ea051bb3cc47a5608b941&v=4",
+      "location": "Slovakia",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 24,
+      "totalContributions": 11337,
+      "privateContributions": 11309,
+      "publicContributions": 28
+    },
+    {
+      "login": "JozefZiduliak",
+      "name": "Jozef Židuliak",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/113968804?s=96&u=149164f708a5399f662638a73513aafd7dde9ac6&v=4",
+      "location": "Slovakia",
+      "company": "bAvenir",
+      "twitterUsername": null,
+      "followers": 24,
+      "totalContributions": 849,
+      "privateContributions": 724,
+      "publicContributions": 125
+    },
+    {
       "login": "jsk",
       "name": "Jozef Sevcik",
       "avatarUrl": "https://avatars.githubusercontent.com/u/91052?s=96&u=a5007234e0562f0aec107b89dd52a6843db2063f&v=4",
@@ -4936,8 +4972,8 @@
       "company": "Senseloom.com",
       "twitterUsername": null,
       "followers": 24,
-      "totalContributions": 1642,
-      "privateContributions": 1641,
+      "totalContributions": 1724,
+      "privateContributions": 1723,
       "publicContributions": 1
     },
     {
@@ -4948,9 +4984,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 24,
-      "totalContributions": 10836,
-      "privateContributions": 6793,
-      "publicContributions": 4043
+      "totalContributions": 10815,
+      "privateContributions": 7090,
+      "publicContributions": 3725
     },
     {
       "login": "martinkrcho",
@@ -4960,9 +4996,9 @@
       "company": "@cloudlinux",
       "twitterUsername": null,
       "followers": 24,
-      "totalContributions": 8,
+      "totalContributions": 10,
       "privateContributions": 2,
-      "publicContributions": 6
+      "publicContributions": 8
     },
     {
       "login": "milann",
@@ -4977,6 +5013,18 @@
       "publicContributions": 1
     },
     {
+      "login": "NightMean",
+      "name": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/5726996?s=96&u=eeef36f0c88605e805941a0d6932ef40cf411df0&v=4",
+      "location": "Slovakia",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 24,
+      "totalContributions": 3431,
+      "privateContributions": 0,
+      "publicContributions": 3431
+    },
+    {
       "login": "pajtor",
       "name": "Marek",
       "avatarUrl": "https://avatars.githubusercontent.com/u/65947112?s=96&u=ee9c4a8bbbf14fb6adf2069aa15fb52e6566f2b9&v=4",
@@ -4984,8 +5032,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 24,
-      "totalContributions": 4277,
-      "privateContributions": 4275,
+      "totalContributions": 5217,
+      "privateContributions": 5215,
       "publicContributions": 2
     },
     {
@@ -4996,8 +5044,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 24,
-      "totalContributions": 0,
-      "privateContributions": 0,
+      "totalContributions": 26,
+      "privateContributions": 26,
       "publicContributions": 0
     },
     {
@@ -5008,9 +5056,9 @@
       "company": "RIESENIA.com",
       "twitterUsername": null,
       "followers": 24,
-      "totalContributions": 47,
+      "totalContributions": 42,
       "privateContributions": 0,
-      "publicContributions": 47
+      "publicContributions": 42
     },
     {
       "login": "setuptype",
@@ -5023,18 +5071,6 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
-    },
-    {
-      "login": "softy12",
-      "name": "Martin Maruskin",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/8441747?s=96&v=4",
-      "location": "Bratislava, Slovakia",
-      "company": "http://www.percept.sk/",
-      "twitterUsername": null,
-      "followers": 24,
-      "totalContributions": 3,
-      "privateContributions": 0,
-      "publicContributions": 3
     },
     {
       "login": "Stivius",
@@ -5061,6 +5097,18 @@
       "publicContributions": 0
     },
     {
+      "login": "valasek",
+      "name": "Stanislav Valasek",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1046787?s=96&u=8b79350689d5e0b09257ea9c8674c6a1392802ff&v=4",
+      "location": "Bratislava, Slovakia",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 24,
+      "totalContributions": 346,
+      "privateContributions": 81,
+      "publicContributions": 265
+    },
+    {
       "login": "xjahic",
       "name": "Jakub Jahic",
       "avatarUrl": "https://avatars.githubusercontent.com/u/10036698?s=96&u=09b3f1012e6def359daedfd4f9ebf436d5a5508d&v=4",
@@ -5068,9 +5116,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 24,
-      "totalContributions": 12,
+      "totalContributions": 11,
       "privateContributions": 0,
-      "publicContributions": 12
+      "publicContributions": 11
     },
     {
       "login": "baldimir",
@@ -5080,33 +5128,9 @@
       "company": "IBM",
       "twitterUsername": null,
       "followers": 23,
-      "totalContributions": 891,
+      "totalContributions": 886,
       "privateContributions": 33,
-      "publicContributions": 858
-    },
-    {
-      "login": "danielradosa",
-      "name": "Daniel Radosa",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/13753754?s=96&u=a377eeca2a4537fc9630e46e977d34d7d4612b0a&v=4",
-      "location": "Slovakia",
-      "company": "@danielradosa",
-      "twitterUsername": null,
-      "followers": 23,
-      "totalContributions": 1324,
-      "privateContributions": 664,
-      "publicContributions": 660
-    },
-    {
-      "login": "denisrasulev",
-      "name": "Denis Rasulev",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/10368869?s=96&u=e3905ad2fb6686da3e05cd415a7c8cf275755277&v=4",
-      "location": "Bratislava, Slovakia",
-      "company": "Den's Hub",
-      "twitterUsername": "denisrasulev",
-      "followers": 23,
-      "totalContributions": 1185,
-      "privateContributions": 1068,
-      "publicContributions": 117
+      "publicContributions": 853
     },
     {
       "login": "FanaticExplorer",
@@ -5116,9 +5140,9 @@
       "company": "Univerzita Konštantína Filozofa",
       "twitterUsername": "FanaticExplorer",
       "followers": 23,
-      "totalContributions": 849,
-      "privateContributions": 419,
-      "publicContributions": 430
+      "totalContributions": 858,
+      "privateContributions": 429,
+      "publicContributions": 429
     },
     {
       "login": "Farraj007",
@@ -5128,21 +5152,9 @@
       "company": "@jkk-research",
       "twitterUsername": null,
       "followers": 23,
-      "totalContributions": 2243,
-      "privateContributions": 2237,
+      "totalContributions": 2357,
+      "privateContributions": 2351,
       "publicContributions": 6
-    },
-    {
-      "login": "fluffysnaff",
-      "name": "fluffysnaff",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/85960635?s=96&u=6c238cfb3fb70fc2f25bb364c66d76837a02e8c0&v=4",
-      "location": "Slovakia",
-      "company": "@krxclient",
-      "twitterUsername": "fluffysnaf",
-      "followers": 23,
-      "totalContributions": 41,
-      "privateContributions": 6,
-      "publicContributions": 35
     },
     {
       "login": "Gmod4phun",
@@ -5152,21 +5164,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 23,
-      "totalContributions": 51,
+      "totalContributions": 33,
       "privateContributions": 0,
-      "publicContributions": 51
-    },
-    {
-      "login": "jakubednar",
-      "name": "Jakub Bednár",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/33372892?s=96&u=0770ddc9e458d0ae421ea051bb3cc47a5608b941&v=4",
-      "location": "Slovakia",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 23,
-      "totalContributions": 10421,
-      "privateContributions": 10393,
-      "publicContributions": 28
+      "publicContributions": 33
     },
     {
       "login": "janTatesa",
@@ -5176,21 +5176,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 23,
-      "totalContributions": 255,
+      "totalContributions": 249,
       "privateContributions": 0,
-      "publicContributions": 255
+      "publicContributions": 249
     },
     {
-      "login": "JozefZiduliak",
-      "name": "Jozef Židuliak",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/113968804?s=96&u=149164f708a5399f662638a73513aafd7dde9ac6&v=4",
+      "login": "khons-hu",
+      "name": "Patrick Obrtal",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/73367326?s=96&u=4206a9516299fa0be0f0e9faf2524bf6557fdcc0&v=4",
       "location": "Slovakia",
-      "company": "bAvenir",
-      "twitterUsername": null,
+      "company": "@luigisbox",
+      "twitterUsername": "ptr1337_",
       "followers": 23,
-      "totalContributions": 811,
-      "privateContributions": 689,
-      "publicContributions": 122
+      "totalContributions": 657,
+      "privateContributions": 316,
+      "publicContributions": 341
     },
     {
       "login": "korzo",
@@ -5212,9 +5212,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 23,
-      "totalContributions": 1670,
-      "privateContributions": 1663,
-      "publicContributions": 7
+      "totalContributions": 1720,
+      "privateContributions": 1714,
+      "publicContributions": 6
+    },
+    {
+      "login": "lacop11",
+      "name": "Laco",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/170425120?s=96&u=ebc54ebd341be1a3bca5227b026c006d202037a9&v=4",
+      "location": "Slovakia",
+      "company": "@elevenlabs",
+      "twitterUsername": null,
+      "followers": 23,
+      "totalContributions": 7564,
+      "privateContributions": 7463,
+      "publicContributions": 101
     },
     {
       "login": "lemmon",
@@ -5224,9 +5236,9 @@
       "company": null,
       "twitterUsername": "lemmon",
       "followers": 23,
-      "totalContributions": 1659,
-      "privateContributions": 1355,
-      "publicContributions": 304
+      "totalContributions": 1785,
+      "privateContributions": 1425,
+      "publicContributions": 360
     },
     {
       "login": "lookino",
@@ -5284,9 +5296,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 23,
-      "totalContributions": 135,
+      "totalContributions": 127,
       "privateContributions": 16,
-      "publicContributions": 119
+      "publicContributions": 111
     },
     {
       "login": "MilosMosovsky",
@@ -5296,8 +5308,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 23,
-      "totalContributions": 12174,
-      "privateContributions": 12035,
+      "totalContributions": 13171,
+      "privateContributions": 13032,
       "publicContributions": 139
     },
     {
@@ -5313,30 +5325,6 @@
       "publicContributions": 75
     },
     {
-      "login": "NightMean",
-      "name": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/5726996?s=96&u=eeef36f0c88605e805941a0d6932ef40cf411df0&v=4",
-      "location": "Slovakia",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 23,
-      "totalContributions": 3422,
-      "privateContributions": 0,
-      "publicContributions": 3422
-    },
-    {
-      "login": "ProtectorRTD",
-      "name": "Yehor Oliinyk",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/72699799?s=96&u=395da3108af1f5c11dd07cd84e924b14ef51398e&v=4",
-      "location": "Bratislava, Slovakia",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 23,
-      "totalContributions": 110,
-      "privateContributions": 22,
-      "publicContributions": 88
-    },
-    {
       "login": "relaxcore",
       "name": "Yura",
       "avatarUrl": "https://avatars.githubusercontent.com/u/26333333?s=96&u=0893f0717eda3494b79c86446fab8732f09e96ed&v=4",
@@ -5344,8 +5332,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 23,
-      "totalContributions": 64,
-      "privateContributions": 64,
+      "totalContributions": 97,
+      "privateContributions": 97,
       "publicContributions": 0
     },
     {
@@ -5361,18 +5349,6 @@
       "publicContributions": 493
     },
     {
-      "login": "andrejnano",
-      "name": "Andrej Nano",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/10106815?s=96&u=7cc35bc19eb92143b6dde89b3835ec05db8505b2&v=4",
-      "location": "Bratislava, Slovakia",
-      "company": "@strangeloops-studio @qualitravel",
-      "twitterUsername": "andrejnano",
-      "followers": 22,
-      "totalContributions": 9537,
-      "privateContributions": 9522,
-      "publicContributions": 15
-    },
-    {
       "login": "bobes",
       "name": "Vladimír Tužinský",
       "avatarUrl": "https://avatars.githubusercontent.com/u/5522?s=96&v=4",
@@ -5380,9 +5356,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 22,
-      "totalContributions": 6772,
-      "privateContributions": 6765,
+      "totalContributions": 8158,
+      "privateContributions": 8151,
       "publicContributions": 7
+    },
+    {
+      "login": "denisrasulev",
+      "name": "Denis Rasulev",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/10368869?s=96&u=e3905ad2fb6686da3e05cd415a7c8cf275755277&v=4",
+      "location": "Bratislava, Slovakia",
+      "company": "Den's Hub",
+      "twitterUsername": "denisrasulev",
+      "followers": 22,
+      "totalContributions": 1215,
+      "privateContributions": 1098,
+      "publicContributions": 117
     },
     {
       "login": "eronisko",
@@ -5407,6 +5395,18 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
+    },
+    {
+      "login": "FilipMessa",
+      "name": "Filip Messa",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6354326?s=96&u=a7805af6360b7b2d2b7fe2ff7cb99a76c51565bc&v=4",
+      "location": "Piešťany, Slovakia",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 22,
+      "totalContributions": 3206,
+      "privateContributions": 2944,
+      "publicContributions": 262
     },
     {
       "login": "GeorgePanaretos",
@@ -5440,9 +5440,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 22,
-      "totalContributions": 2447,
-      "privateContributions": 2412,
-      "publicContributions": 35
+      "totalContributions": 2415,
+      "privateContributions": 2381,
+      "publicContributions": 34
     },
     {
       "login": "lacop",
@@ -5464,8 +5464,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 22,
-      "totalContributions": 388,
-      "privateContributions": 371,
+      "totalContributions": 384,
+      "privateContributions": 367,
       "publicContributions": 17
     },
     {
@@ -5488,21 +5488,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 22,
-      "totalContributions": 4922,
-      "privateContributions": 4914,
+      "totalContributions": 5223,
+      "privateContributions": 5215,
       "publicContributions": 8
     },
     {
-      "login": "Mykhailo-Sichkaruk",
-      "name": "Mykhailo Sichkaruk",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/61803101?s=96&v=4",
-      "location": "Bratislava, Slovakia",
-      "company": null,
+      "login": "MartinHutyra",
+      "name": "Martin Hutyra",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/49433570?s=96&u=bb9c6817e24a3ecd46e810e9162e7f82c01fdcfb&v=4",
+      "location": "Slovakia",
+      "company": "ShopVOX",
       "twitterUsername": null,
       "followers": 22,
-      "totalContributions": 636,
-      "privateContributions": 377,
-      "publicContributions": 259
+      "totalContributions": 113,
+      "privateContributions": 113,
+      "publicContributions": 0
     },
     {
       "login": "Nikolai-Lazovatskii",
@@ -5512,9 +5512,21 @@
       "company": "Innovatrics",
       "twitterUsername": null,
       "followers": 22,
-      "totalContributions": 269,
+      "totalContributions": 268,
       "privateContributions": 222,
-      "publicContributions": 47
+      "publicContributions": 46
+    },
+    {
+      "login": "ProtectorRTD",
+      "name": "Yehor Oliinyk",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/72699799?s=96&u=395da3108af1f5c11dd07cd84e924b14ef51398e&v=4",
+      "location": "Bratislava, Slovakia",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 22,
+      "totalContributions": 111,
+      "privateContributions": 22,
+      "publicContributions": 89
     },
     {
       "login": "RichardKanshen",
@@ -5548,9 +5560,9 @@
       "company": "Dataheroes",
       "twitterUsername": "TheMartes_",
       "followers": 22,
-      "totalContributions": 517,
-      "privateContributions": 498,
-      "publicContributions": 19
+      "totalContributions": 499,
+      "privateContributions": 494,
+      "publicContributions": 5
     },
     {
       "login": "thewaiter",
@@ -5560,9 +5572,33 @@
       "company": null,
       "twitterUsername": null,
       "followers": 22,
-      "totalContributions": 282,
+      "totalContributions": 268,
       "privateContributions": 3,
-      "publicContributions": 279
+      "publicContributions": 265
+    },
+    {
+      "login": "vavo",
+      "name": "Michal Vavak",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2755156?s=96&v=4",
+      "location": "Bratislava, Slovakia",
+      "company": "freelance AI consultant",
+      "twitterUsername": null,
+      "followers": 22,
+      "totalContributions": 4366,
+      "privateContributions": 3051,
+      "publicContributions": 1315
+    },
+    {
+      "login": "VizGhar",
+      "name": "Ján Kandráč",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/4579792?s=96&u=a7da5306329652a8f467faa81933b69bd9e3ccb2&v=4",
+      "location": "Bratislava, Slovakia",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 22,
+      "totalContributions": 3,
+      "privateContributions": 0,
+      "publicContributions": 3
     },
     {
       "login": "araghon007",
@@ -5589,6 +5625,18 @@
       "publicContributions": 4
     },
     {
+      "login": "bbrrck",
+      "name": "Tibor Stanko",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/5372742?s=96&u=71722453786344ae8a8b002259eb5cb6e7b18e04&v=4",
+      "location": "Slovakia",
+      "company": null,
+      "twitterUsername": "tiborstanko",
+      "followers": 21,
+      "totalContributions": 47,
+      "privateContributions": 0,
+      "publicContributions": 47
+    },
+    {
       "login": "Drawethree",
       "name": "Ján Kluka",
       "avatarUrl": "https://avatars.githubusercontent.com/u/26206419?s=96&u=6d90f01eb628711714a257b4af4e19b796089079&v=4",
@@ -5596,9 +5644,9 @@
       "company": "Enghouse Networks",
       "twitterUsername": null,
       "followers": 21,
-      "totalContributions": 24,
+      "totalContributions": 22,
       "privateContributions": 0,
-      "publicContributions": 24
+      "publicContributions": 22
     },
     {
       "login": "Dzmitry-Bialotski",
@@ -5620,9 +5668,9 @@
       "company": "K_CORP s.r.o.",
       "twitterUsername": "jhamrak",
       "followers": 21,
-      "totalContributions": 4335,
-      "privateContributions": 4298,
-      "publicContributions": 37
+      "totalContributions": 4466,
+      "privateContributions": 4439,
+      "publicContributions": 27
     },
     {
       "login": "JinxxSixx6",
@@ -5644,9 +5692,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 21,
-      "totalContributions": 1,
+      "totalContributions": 0,
       "privateContributions": 0,
-      "publicContributions": 1
+      "publicContributions": 0
     },
     {
       "login": "jozokovac",
@@ -5656,21 +5704,9 @@
       "company": "@TeamDay-AI",
       "twitterUsername": "jozokovac",
       "followers": 21,
-      "totalContributions": 7945,
-      "privateContributions": 7791,
-      "publicContributions": 154
-    },
-    {
-      "login": "lacop11",
-      "name": "Laco",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/170425120?s=96&u=ebc54ebd341be1a3bca5227b026c006d202037a9&v=4",
-      "location": "Slovakia",
-      "company": "@elevenlabs",
-      "twitterUsername": null,
-      "followers": 21,
-      "totalContributions": 7490,
-      "privateContributions": 7389,
-      "publicContributions": 101
+      "totalContributions": 8068,
+      "privateContributions": 7913,
+      "publicContributions": 155
     },
     {
       "login": "Magum23",
@@ -5680,33 +5716,9 @@
       "company": "CANNYPACK",
       "twitterUsername": null,
       "followers": 21,
-      "totalContributions": 3960,
-      "privateContributions": 3958,
-      "publicContributions": 2
-    },
-    {
-      "login": "MarekWadinger",
-      "name": "Marek Wadinger",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/50716630?s=96&u=a2db5081aa827baef4664a8cfa1aeb5fe68ded1e&v=4",
-      "location": "Slovakia",
-      "company": "SWAN | Slovak University of Technology",
-      "twitterUsername": null,
-      "followers": 21,
-      "totalContributions": 4757,
-      "privateContributions": 3466,
-      "publicContributions": 1291
-    },
-    {
-      "login": "MartinHutyra",
-      "name": "Martin Hutyra",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/49433570?s=96&u=bb9c6817e24a3ecd46e810e9162e7f82c01fdcfb&v=4",
-      "location": "Slovakia",
-      "company": "ShopVOX",
-      "twitterUsername": null,
-      "followers": 21,
-      "totalContributions": 124,
-      "privateContributions": 124,
-      "publicContributions": 0
+      "totalContributions": 4572,
+      "privateContributions": 4186,
+      "publicContributions": 386
     },
     {
       "login": "martinprejsa",
@@ -5716,9 +5728,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 21,
-      "totalContributions": 52,
+      "totalContributions": 59,
       "privateContributions": 0,
-      "publicContributions": 52
+      "publicContributions": 59
     },
     {
       "login": "michal-tomlein",
@@ -5728,21 +5740,33 @@
       "company": null,
       "twitterUsername": null,
       "followers": 21,
-      "totalContributions": 126,
-      "privateContributions": 74,
-      "publicContributions": 52
+      "totalContributions": 134,
+      "privateContributions": 81,
+      "publicContributions": 53
     },
     {
-      "login": "nxbodyevzncvre",
-      "name": "Danil Ignashov",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/104630599?s=96&u=a34bb08ce94a5baabce1d6c92c07ce63f7423fd8&v=4",
-      "location": "Nitra, Slovakia",
+      "login": "Mykhailo-Sichkaruk",
+      "name": "Mykhailo Sichkaruk",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/61803101?s=96&v=4",
+      "location": "Bratislava, Slovakia",
       "company": null,
       "twitterUsername": null,
       "followers": 21,
-      "totalContributions": 145,
-      "privateContributions": 2,
-      "publicContributions": 143
+      "totalContributions": 674,
+      "privateContributions": 392,
+      "publicContributions": 282
+    },
+    {
+      "login": "norbcodes",
+      "name": "Norb",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/82652695?s=96&u=21ddf458383984884e5f8d7a3e3ad2bbb28ae609&v=4",
+      "location": "Slovakia",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 21,
+      "totalContributions": 165,
+      "privateContributions": 0,
+      "publicContributions": 165
     },
     {
       "login": "ocerman",
@@ -5764,33 +5788,21 @@
       "company": "@SonarSource",
       "twitterUsername": null,
       "followers": 21,
-      "totalContributions": 1145,
-      "privateContributions": 933,
-      "publicContributions": 212
+      "totalContributions": 1123,
+      "privateContributions": 923,
+      "publicContributions": 200
     },
     {
-      "login": "vavo",
-      "name": "Michal Vavak",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/2755156?s=96&v=4",
-      "location": "Bratislava, Slovakia",
-      "company": "freelance AI consultant",
-      "twitterUsername": null,
-      "followers": 21,
-      "totalContributions": 3764,
-      "privateContributions": 2913,
-      "publicContributions": 851
-    },
-    {
-      "login": "VizGhar",
-      "name": "Ján Kandráč",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/4579792?s=96&u=a7da5306329652a8f467faa81933b69bd9e3ccb2&v=4",
-      "location": "Bratislava, Slovakia",
+      "login": "vlko",
+      "name": "vlko",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/302593?s=96&u=b15a4c106bd283f67031a68124ed5da6087e44ff&v=4",
+      "location": "Slovakia",
       "company": null,
       "twitterUsername": null,
       "followers": 21,
-      "totalContributions": 3,
-      "privateContributions": 0,
-      "publicContributions": 3
+      "totalContributions": 681,
+      "privateContributions": 500,
+      "publicContributions": 181
     },
     {
       "login": "vmoravec",
@@ -5805,16 +5817,16 @@
       "publicContributions": 0
     },
     {
-      "login": "bbrrck",
-      "name": "Tibor Stanko",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/5372742?s=96&u=71722453786344ae8a8b002259eb5cb6e7b18e04&v=4",
-      "location": "Slovakia",
+      "login": "WizzardSK",
+      "name": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/42868978?s=96&v=4",
+      "location": "Bratislava, Slovakia",
       "company": null,
-      "twitterUsername": "tiborstanko",
-      "followers": 20,
-      "totalContributions": 47,
+      "twitterUsername": null,
+      "followers": 21,
+      "totalContributions": 4111,
       "privateContributions": 0,
-      "publicContributions": 47
+      "publicContributions": 4111
     },
     {
       "login": "emenems",
@@ -5836,9 +5848,9 @@
       "company": "Pragmatic Mates s.r.o.",
       "twitterUsername": null,
       "followers": 20,
-      "totalContributions": 849,
+      "totalContributions": 866,
       "privateContributions": 2,
-      "publicContributions": 847
+      "publicContributions": 864
     },
     {
       "login": "jaroslavmraz",
@@ -5848,21 +5860,21 @@
       "company": "Allycom",
       "twitterUsername": null,
       "followers": 20,
-      "totalContributions": 12,
+      "totalContributions": 13,
       "privateContributions": 0,
-      "publicContributions": 12
+      "publicContributions": 13
     },
     {
       "login": "juraj-blahunka",
       "name": "Juraj Blahunka",
       "avatarUrl": "https://avatars.githubusercontent.com/u/203421?s=96&v=4",
       "location": "Bratislava, Slovakia",
-      "company": null,
+      "company": "@getsentry",
       "twitterUsername": null,
       "followers": 20,
-      "totalContributions": 1506,
-      "privateContributions": 1339,
-      "publicContributions": 167
+      "totalContributions": 2550,
+      "privateContributions": 2380,
+      "publicContributions": 170
     },
     {
       "login": "loumadev",
@@ -5872,9 +5884,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 20,
-      "totalContributions": 678,
-      "privateContributions": 656,
+      "totalContributions": 696,
+      "privateContributions": 674,
       "publicContributions": 22
+    },
+    {
+      "login": "MarekWadinger",
+      "name": "Marek Wadinger",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/50716630?s=96&u=a2db5081aa827baef4664a8cfa1aeb5fe68ded1e&v=4",
+      "location": "Slovakia",
+      "company": "SWAN | Slovak University of Technology",
+      "twitterUsername": null,
+      "followers": 20,
+      "totalContributions": 5708,
+      "privateContributions": 4043,
+      "publicContributions": 1665
     },
     {
       "login": "milan-fabian",
@@ -5884,9 +5908,21 @@
       "company": "@Slideshow-digital",
       "twitterUsername": null,
       "followers": 20,
-      "totalContributions": 30,
+      "totalContributions": 31,
       "privateContributions": 0,
-      "publicContributions": 30
+      "publicContributions": 31
+    },
+    {
+      "login": "MKovacik",
+      "name": "Michal Kovacik",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/12828218?s=96&u=e6883518116dac33eb7779a0afc38b3cb3310535&v=4",
+      "location": "Kosice, Slovakia",
+      "company": "Deutsche Telekom IT Solutions Slovakia",
+      "twitterUsername": null,
+      "followers": 20,
+      "totalContributions": 1013,
+      "privateContributions": 776,
+      "publicContributions": 237
     },
     {
       "login": "nssharmaofficial",
@@ -5901,16 +5937,16 @@
       "publicContributions": 2
     },
     {
-      "login": "palowashere",
-      "name": "supalonely2",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/71690048?s=96&u=2501b0c6cf816489be3a86bef376f49e10157cec&v=4",
-      "location": "Bratislava",
+      "login": "nxbodyevzncvre",
+      "name": "Danil Ignashov",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/104630599?s=96&u=a34bb08ce94a5baabce1d6c92c07ce63f7423fd8&v=4",
+      "location": "Nitra, Slovakia",
       "company": null,
       "twitterUsername": null,
       "followers": 20,
-      "totalContributions": 28,
-      "privateContributions": 17,
-      "publicContributions": 11
+      "totalContributions": 143,
+      "privateContributions": 2,
+      "publicContributions": 141
     },
     {
       "login": "pmihalcin",
@@ -5932,9 +5968,9 @@
       "company": "Red Hat",
       "twitterUsername": "ppitonak",
       "followers": 20,
-      "totalContributions": 359,
-      "privateContributions": 55,
-      "publicContributions": 304
+      "totalContributions": 400,
+      "privateContributions": 102,
+      "publicContributions": 298
     },
     {
       "login": "rudowastaken",
@@ -5944,21 +5980,9 @@
       "company": "@limedeck",
       "twitterUsername": "rudowastaken",
       "followers": 20,
-      "totalContributions": 2208,
-      "privateContributions": 2200,
+      "totalContributions": 2310,
+      "privateContributions": 2302,
       "publicContributions": 8
-    },
-    {
-      "login": "sitems",
-      "name": "MS",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/5206919?s=96&u=5bd72b8e62b71d29f0ba516993ae3923fb7627e6&v=4",
-      "location": "Slovakia",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 20,
-      "totalContributions": 9,
-      "privateContributions": 0,
-      "publicContributions": 9
     },
     {
       "login": "vlapo",
@@ -5973,18 +5997,6 @@
       "publicContributions": 8
     },
     {
-      "login": "WizzardSK",
-      "name": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/42868978?s=96&v=4",
-      "location": "Bratislava, Slovakia",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 20,
-      "totalContributions": 3861,
-      "privateContributions": 0,
-      "publicContributions": 3861
-    },
-    {
       "login": "XeynQ4",
       "name": "Xeyn",
       "avatarUrl": "https://avatars.githubusercontent.com/u/68696016?s=96&u=15665eb50f80e9d7e577443a20668ac602c91d86&v=4",
@@ -5995,18 +6007,6 @@
       "totalContributions": 7,
       "privateContributions": 0,
       "publicContributions": 7
-    },
-    {
-      "login": "YeeetSK",
-      "name": "Yeet",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/113854826?s=96&u=8655d9230a6ecffd0e067955959cf1f9db236594&v=4",
-      "location": "Slovakia",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 20,
-      "totalContributions": 1878,
-      "privateContributions": 1712,
-      "publicContributions": 166
     }
   ]
 }
