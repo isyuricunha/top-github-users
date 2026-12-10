@@ -5,7 +5,7 @@
     "khartoum",
     "omdurman"
   ],
-  "collectedAt": "2026-11-27T08:34:25.027Z",
+  "collectedAt": "2026-12-10T09:54:54.610Z",
   "minimumFollowers": 2,
   "users": [
     {
@@ -15,10 +15,10 @@
       "location": "Doha, Qatar  Sudan",
       "company": null,
       "twitterUsername": null,
-      "followers": 1400,
-      "totalContributions": 5162,
-      "privateContributions": 3152,
-      "publicContributions": 2010
+      "followers": 1416,
+      "totalContributions": 5947,
+      "privateContributions": 3695,
+      "publicContributions": 2252
     },
     {
       "login": "Maiz27",
@@ -27,10 +27,10 @@
       "location": "Juba, South Sudan",
       "company": "Nilotik General Trading Co. Ltd",
       "twitterUsername": "_Maiz27_",
-      "followers": 437,
-      "totalContributions": 12014,
-      "privateContributions": 10755,
-      "publicContributions": 1259
+      "followers": 427,
+      "totalContributions": 12187,
+      "privateContributions": 10836,
+      "publicContributions": 1351
     },
     {
       "login": "semicode-ltd",
@@ -51,10 +51,10 @@
       "location": "uk mx ksa drc cog togo cuba peru  pk mali oman usa rsa rok uae mk cod macau laos iraq qatar gabon kosovo haiti benin syria chile niger yemen ghana nepal sudan kenya japan china india egypt italy spain france russia ukraine germany norway sweden finland",
       "company": "Wajahat Ali Mir Solutions",
       "twitterUsername": "mrwajahatalimir",
-      "followers": 212,
-      "totalContributions": 5735,
+      "followers": 216,
+      "totalContributions": 5705,
       "privateContributions": 167,
-      "publicContributions": 5568
+      "publicContributions": 5538
     },
     {
       "login": "shoukreytom",
@@ -75,7 +75,7 @@
       "location": "Sudan",
       "company": "Bug Hunter",
       "twitterUsername": "wadgamaraldeen",
-      "followers": 168,
+      "followers": 169,
       "totalContributions": 13,
       "privateContributions": 3,
       "publicContributions": 10
@@ -87,10 +87,10 @@
       "location": "Khartoum,Sudan",
       "company": "Digitalize lab for information technology",
       "twitterUsername": null,
-      "followers": 150,
-      "totalContributions": 3976,
-      "privateContributions": 3777,
-      "publicContributions": 199
+      "followers": 151,
+      "totalContributions": 5896,
+      "privateContributions": 5700,
+      "publicContributions": 196
     },
     {
       "login": "dutkulang",
@@ -100,9 +100,9 @@
       "company": null,
       "twitterUsername": "DutKulang1",
       "followers": 134,
-      "totalContributions": 207,
+      "totalContributions": 206,
       "privateContributions": 111,
-      "publicContributions": 96
+      "publicContributions": 95
     },
     {
       "login": "oovaa",
@@ -111,10 +111,10 @@
       "location": "Sudan",
       "company": "SMAfrica",
       "twitterUsername": "Omarvx211",
-      "followers": 115,
-      "totalContributions": 1988,
-      "privateContributions": 855,
-      "publicContributions": 1133
+      "followers": 116,
+      "totalContributions": 1983,
+      "privateContributions": 853,
+      "publicContributions": 1130
     },
     {
       "login": "Tayeb-Ali",
@@ -124,9 +124,9 @@
       "company": "@thesmarter @AdaaSystem @SadadPayment",
       "twitterUsername": null,
       "followers": 114,
-      "totalContributions": 2281,
-      "privateContributions": 1934,
-      "publicContributions": 347
+      "totalContributions": 2319,
+      "privateContributions": 1975,
+      "publicContributions": 344
     },
     {
       "login": "adonese",
@@ -136,9 +136,9 @@
       "company": "EEBAX",
       "twitterUsername": "_adonese",
       "followers": 109,
-      "totalContributions": 3027,
-      "privateContributions": 2200,
-      "publicContributions": 827
+      "totalContributions": 3497,
+      "privateContributions": 2672,
+      "publicContributions": 825
     },
     {
       "login": "MohdMuslim92",
@@ -147,10 +147,10 @@
       "location": "Sudan - Khartoum",
       "company": null,
       "twitterUsername": "MohdMuslim92",
-      "followers": 106,
-      "totalContributions": 3169,
-      "privateContributions": 3092,
-      "publicContributions": 77
+      "followers": 105,
+      "totalContributions": 3306,
+      "privateContributions": 3216,
+      "publicContributions": 90
     },
     {
       "login": "3mrdev",
@@ -159,21 +159,9 @@
       "location": "Khartoum, Sudan | Muscat, Oman",
       "company": "@firebitsnet @firebitscode @sgcsd",
       "twitterUsername": "3mrdev",
-      "followers": 93,
-      "totalContributions": 382,
-      "privateContributions": 373,
-      "publicContributions": 9
-    },
-    {
-      "login": "Muawia24",
-      "name": "Ahmed Muawia",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/121751565?s=96&u=5109d51d6a49a5a2adc3c7c2eb4ea3987cef96fc&v=4",
-      "location": "Sudan",
-      "company": null,
-      "twitterUsername": "0x01_Muawia",
-      "followers": 92,
-      "totalContributions": 9,
-      "privateContributions": 0,
+      "followers": 94,
+      "totalContributions": 379,
+      "privateContributions": 370,
       "publicContributions": 9
     },
     {
@@ -184,9 +172,21 @@
       "company": null,
       "twitterUsername": "_phr3nzy",
       "followers": 88,
-      "totalContributions": 26,
+      "totalContributions": 202,
       "privateContributions": 0,
-      "publicContributions": 26
+      "publicContributions": 202
+    },
+    {
+      "login": "Muawia24",
+      "name": "Ahmed Muawia",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/121751565?s=96&u=5109d51d6a49a5a2adc3c7c2eb4ea3987cef96fc&v=4",
+      "location": "Sudan",
+      "company": null,
+      "twitterUsername": "0x01_Muawia",
+      "followers": 87,
+      "totalContributions": 9,
+      "privateContributions": 0,
+      "publicContributions": 9
     },
     {
       "login": "saeedo201",
@@ -195,7 +195,7 @@
       "location": "sudan",
       "company": "I work for myself ✋",
       "twitterUsername": null,
-      "followers": 77,
+      "followers": 79,
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
@@ -208,8 +208,8 @@
       "company": null,
       "twitterUsername": "abdalla__arbab",
       "followers": 74,
-      "totalContributions": 168,
-      "privateContributions": 155,
+      "totalContributions": 175,
+      "privateContributions": 162,
       "publicContributions": 13
     },
     {
@@ -219,10 +219,10 @@
       "location": "Sudan",
       "company": null,
       "twitterUsername": null,
-      "followers": 63,
-      "totalContributions": 459,
-      "privateContributions": 405,
-      "publicContributions": 54
+      "followers": 62,
+      "totalContributions": 509,
+      "privateContributions": 457,
+      "publicContributions": 52
     },
     {
       "login": "OchudhoCham",
@@ -237,15 +237,27 @@
       "publicContributions": 1
     },
     {
+      "login": "HussamAdil",
+      "name": "Hussam Adil",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/23443150?s=96&u=8b359e7744f1dc743cdc272fe1bb2dfa229d760e&v=4",
+      "location": "Sudan",
+      "company": "HussamAdil",
+      "twitterUsername": null,
+      "followers": 58,
+      "totalContributions": 354,
+      "privateContributions": 354,
+      "publicContributions": 0
+    },
+    {
       "login": "omarhussienosman",
       "name": "omarhussienosman",
       "avatarUrl": "https://avatars.githubusercontent.com/u/51265755?s=96&u=2709c26d2479624356b67edd49ac0270dfdecf42&v=4",
       "location": "Sudan - Khartoom",
       "company": "Nctr",
       "twitterUsername": null,
-      "followers": 59,
-      "totalContributions": 298,
-      "privateContributions": 294,
+      "followers": 58,
+      "totalContributions": 262,
+      "privateContributions": 258,
       "publicContributions": 4
     },
     {
@@ -255,22 +267,10 @@
       "location": "Sudan, Khartoum",
       "company": null,
       "twitterUsername": null,
-      "followers": 58,
-      "totalContributions": 335,
-      "privateContributions": 160,
-      "publicContributions": 175
-    },
-    {
-      "login": "HussamAdil",
-      "name": "Hussam Adil",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/23443150?s=96&u=8b359e7744f1dc743cdc272fe1bb2dfa229d760e&v=4",
-      "location": "Sudan",
-      "company": "HussamAdil",
-      "twitterUsername": null,
-      "followers": 58,
-      "totalContributions": 428,
-      "privateContributions": 428,
-      "publicContributions": 0
+      "followers": 57,
+      "totalContributions": 332,
+      "privateContributions": 158,
+      "publicContributions": 174
     },
     {
       "login": "attaryz",
@@ -280,9 +280,9 @@
       "company": null,
       "twitterUsername": "attaryz94",
       "followers": 57,
-      "totalContributions": 110,
-      "privateContributions": 97,
-      "publicContributions": 13
+      "totalContributions": 105,
+      "privateContributions": 95,
+      "publicContributions": 10
     },
     {
       "login": "mhadiahmed",
@@ -297,18 +297,6 @@
       "publicContributions": 16
     },
     {
-      "login": "sam-x86",
-      "name": "SAM X86",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/220234577?s=96&u=ec82a22c6625ab76e2042a298b12327d422f5c48&v=4",
-      "location": "Sudan",
-      "company": "@HackScaleTeam",
-      "twitterUsername": "sam_x86_",
-      "followers": 52,
-      "totalContributions": 80,
-      "privateContributions": 3,
-      "publicContributions": 77
-    },
-    {
       "login": "kabaros",
       "name": "Mozafar",
       "avatarUrl": "https://avatars.githubusercontent.com/u/1014725?s=96&v=4",
@@ -316,9 +304,9 @@
       "company": "nyala.dev",
       "twitterUsername": null,
       "followers": 50,
-      "totalContributions": 468,
+      "totalContributions": 451,
       "privateContributions": 0,
-      "publicContributions": 468
+      "publicContributions": 451
     },
     {
       "login": "osayami",
@@ -328,9 +316,21 @@
       "company": "@Prayas-Corporation",
       "twitterUsername": "osmanahmedhindi",
       "followers": 50,
-      "totalContributions": 62,
+      "totalContributions": 61,
       "privateContributions": 6,
-      "publicContributions": 56
+      "publicContributions": 55
+    },
+    {
+      "login": "sam-x86",
+      "name": "SAM X86",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/220234577?s=96&u=ec82a22c6625ab76e2042a298b12327d422f5c48&v=4",
+      "location": "Sudan",
+      "company": "@HackScaleTeam",
+      "twitterUsername": "sam_x86_",
+      "followers": 50,
+      "totalContributions": 72,
+      "privateContributions": 3,
+      "publicContributions": 69
     },
     {
       "login": "obaaa8",
@@ -339,10 +339,22 @@
       "location": "sudan",
       "company": "@obaaa",
       "twitterUsername": "obaaa8",
-      "followers": 47,
-      "totalContributions": 8231,
-      "privateContributions": 8202,
+      "followers": 46,
+      "totalContributions": 9153,
+      "privateContributions": 9124,
       "publicContributions": 29
+    },
+    {
+      "login": "galalen",
+      "name": "Mohammed Galalen",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/16897043?s=96&u=93ecffb8262da581bf7c8c69079d5c757cb6a783&v=4",
+      "location": "Sudan",
+      "company": null,
+      "twitterUsername": "mgalalen",
+      "followers": 44,
+      "totalContributions": 40,
+      "privateContributions": 0,
+      "publicContributions": 40
     },
     {
       "login": "DrRoot85",
@@ -364,21 +376,9 @@
       "company": "Sudagoarth Co.Ltd - سوداغورث المحدودة",
       "twitterUsername": "asimsharf",
       "followers": 42,
-      "totalContributions": 2406,
-      "privateContributions": 2353,
-      "publicContributions": 53
-    },
-    {
-      "login": "galalen",
-      "name": "Mohammed Galalen",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/16897043?s=96&u=93ecffb8262da581bf7c8c69079d5c757cb6a783&v=4",
-      "location": "Sudan",
-      "company": null,
-      "twitterUsername": "mgalalen",
-      "followers": 42,
-      "totalContributions": 40,
-      "privateContributions": 0,
-      "publicContributions": 40
+      "totalContributions": 2402,
+      "privateContributions": 2351,
+      "publicContributions": 51
     },
     {
       "login": "HajMo",
@@ -388,9 +388,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 42,
-      "totalContributions": 2003,
-      "privateContributions": 1998,
-      "publicContributions": 5
+      "totalContributions": 2150,
+      "privateContributions": 2144,
+      "publicContributions": 6
     },
     {
       "login": "motaz",
@@ -400,9 +400,9 @@
       "company": "http://code.sd",
       "twitterUsername": null,
       "followers": 41,
-      "totalContributions": 30,
+      "totalContributions": 23,
       "privateContributions": 0,
-      "publicContributions": 30
+      "publicContributions": 23
     },
     {
       "login": "daemon-bixia",
@@ -412,9 +412,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 39,
-      "totalContributions": 992,
-      "privateContributions": 853,
-      "publicContributions": 139
+      "totalContributions": 955,
+      "privateContributions": 817,
+      "publicContributions": 138
     },
     {
       "login": "kilataban",
@@ -424,9 +424,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 39,
-      "totalContributions": 15,
+      "totalContributions": 11,
       "privateContributions": 5,
-      "publicContributions": 10
+      "publicContributions": 6
     },
     {
       "login": "Moe-Baker",
@@ -436,9 +436,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 38,
-      "totalContributions": 133,
-      "privateContributions": 121,
-      "publicContributions": 12
+      "totalContributions": 2,
+      "privateContributions": 0,
+      "publicContributions": 2
     },
     {
       "login": "mortada1199",
@@ -448,9 +448,9 @@
       "company": "Nile Center",
       "twitterUsername": null,
       "followers": 38,
-      "totalContributions": 131,
+      "totalContributions": 121,
       "privateContributions": 0,
-      "publicContributions": 131
+      "publicContributions": 121
     },
     {
       "login": "mustafa-online",
@@ -460,8 +460,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 38,
-      "totalContributions": 9746,
-      "privateContributions": 9728,
+      "totalContributions": 9732,
+      "privateContributions": 9714,
       "publicContributions": 18
     },
     {
@@ -472,9 +472,9 @@
       "company": "Enigma Multi Activities Co.Ltd.",
       "twitterUsername": null,
       "followers": 37,
-      "totalContributions": 131,
-      "privateContributions": 72,
-      "publicContributions": 59
+      "totalContributions": 150,
+      "privateContributions": 97,
+      "publicContributions": 53
     },
     {
       "login": "BAZINJAN",
@@ -484,8 +484,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 37,
-      "totalContributions": 633,
-      "privateContributions": 621,
+      "totalContributions": 649,
+      "privateContributions": 637,
       "publicContributions": 12
     },
     {
@@ -496,8 +496,8 @@
       "company": null,
       "twitterUsername": "alnoor_tg",
       "followers": 37,
-      "totalContributions": 164,
-      "privateContributions": 123,
+      "totalContributions": 136,
+      "privateContributions": 95,
       "publicContributions": 41
     },
     {
@@ -508,9 +508,9 @@
       "company": "Belednai Technology",
       "twitterUsername": null,
       "followers": 36,
-      "totalContributions": 452,
+      "totalContributions": 435,
       "privateContributions": 0,
-      "publicContributions": 452
+      "publicContributions": 435
     },
     {
       "login": "jemankhalifa",
@@ -532,21 +532,9 @@
       "company": "Tamkeen Technology",
       "twitterUsername": "cre_al",
       "followers": 35,
-      "totalContributions": 2231,
-      "privateContributions": 2214,
-      "publicContributions": 17
-    },
-    {
-      "login": "almuez",
-      "name": "Almuez Ali",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/4108000?s=96&v=4",
-      "location": "Omdurman, SD",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 34,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
+      "totalContributions": 2355,
+      "privateContributions": 2336,
+      "publicContributions": 19
     },
     {
       "login": "munzir1996",
@@ -556,9 +544,21 @@
       "company": "CTC Group LTD.",
       "twitterUsername": "__Pope_",
       "followers": 34,
-      "totalContributions": 19,
+      "totalContributions": 20,
       "privateContributions": 10,
-      "publicContributions": 9
+      "publicContributions": 10
+    },
+    {
+      "login": "riakizo",
+      "name": "Riak Isaac",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/111291699?s=96&u=a9492f3054a5699a55de3d89d8a6b81a577c08b9&v=4",
+      "location": "South Sudan",
+      "company": "Abukruel international group",
+      "twitterUsername": "Riak03",
+      "followers": 34,
+      "totalContributions": 4,
+      "privateContributions": 0,
+      "publicContributions": 4
     },
     {
       "login": "3li-3bdullah",
@@ -568,8 +568,8 @@
       "company": "Injaazy",
       "twitterUsername": "AliAbdullah49",
       "followers": 33,
-      "totalContributions": 2351,
-      "privateContributions": 2335,
+      "totalContributions": 2157,
+      "privateContributions": 2141,
       "publicContributions": 16
     },
     {
@@ -585,16 +585,16 @@
       "publicContributions": 0
     },
     {
-      "login": "riakizo",
-      "name": "Riak Isaac",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/111291699?s=96&u=a9492f3054a5699a55de3d89d8a6b81a577c08b9&v=4",
-      "location": "South Sudan",
-      "company": "Abukruel international group",
-      "twitterUsername": "Riak03",
+      "login": "almuez",
+      "name": "Almuez Ali",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/4108000?s=96&v=4",
+      "location": "Omdurman, SD",
+      "company": null,
+      "twitterUsername": null,
       "followers": 33,
-      "totalContributions": 4,
+      "totalContributions": 0,
       "privateContributions": 0,
-      "publicContributions": 4
+      "publicContributions": 0
     },
     {
       "login": "uojai",
@@ -604,9 +604,9 @@
       "company": "University of Juba",
       "twitterUsername": null,
       "followers": 33,
-      "totalContributions": 316,
+      "totalContributions": 317,
       "privateContributions": 0,
-      "publicContributions": 316
+      "publicContributions": 317
     },
     {
       "login": "beko09",
@@ -616,9 +616,9 @@
       "company": "abobakerhlal09@gmail.com",
       "twitterUsername": "abobakerhilal",
       "followers": 32,
-      "totalContributions": 18,
+      "totalContributions": 19,
       "privateContributions": 0,
-      "publicContributions": 18
+      "publicContributions": 19
     },
     {
       "login": "msupercoder",
@@ -640,8 +640,8 @@
       "company": null,
       "twitterUsername": "OX_SAMA",
       "followers": 31,
-      "totalContributions": 2749,
-      "privateContributions": 2722,
+      "totalContributions": 2860,
+      "privateContributions": 2833,
       "publicContributions": 27
     },
     {
@@ -652,8 +652,8 @@
       "company": "Interface Co Ltd.",
       "twitterUsername": "kldMohammed_5",
       "followers": 30,
-      "totalContributions": 127,
-      "privateContributions": 126,
+      "totalContributions": 124,
+      "privateContributions": 123,
       "publicContributions": 1
     },
     {
@@ -676,9 +676,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 29,
-      "totalContributions": 1095,
-      "privateContributions": 563,
-      "publicContributions": 532
+      "totalContributions": 980,
+      "privateContributions": 483,
+      "publicContributions": 497
     },
     {
       "login": "TheYass1n",
@@ -688,9 +688,21 @@
       "company": null,
       "twitterUsername": "TheYass1n",
       "followers": 29,
-      "totalContributions": 9192,
-      "privateContributions": 9190,
+      "totalContributions": 9627,
+      "privateContributions": 9625,
       "publicContributions": 2
+    },
+    {
+      "login": "0xayman",
+      "name": "Ayman Tarig",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/69098812?s=96&v=4",
+      "location": "Khartoum, Sudan",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 28,
+      "totalContributions": 408,
+      "privateContributions": 371,
+      "publicContributions": 37
     },
     {
       "login": "AlierPM",
@@ -712,8 +724,8 @@
       "company": null,
       "twitterUsername": "saraahmed626",
       "followers": 28,
-      "totalContributions": 83,
-      "privateContributions": 83,
+      "totalContributions": 84,
+      "privateContributions": 84,
       "publicContributions": 0
     },
     {
@@ -724,21 +736,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 28,
-      "totalContributions": 1078,
+      "totalContributions": 1101,
       "privateContributions": 0,
-      "publicContributions": 1078
-    },
-    {
-      "login": "0xayman",
-      "name": "Ayman Tarig",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/69098812?s=96&v=4",
-      "location": "Khartoum, Sudan",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 27,
-      "totalContributions": 438,
-      "privateContributions": 401,
-      "publicContributions": 37
+      "publicContributions": 1101
     },
     {
       "login": "hamoda-dev",
@@ -748,33 +748,21 @@
       "company": "@morph-sa",
       "twitterUsername": "hamoda_dev",
       "followers": 27,
-      "totalContributions": 3479,
-      "privateContributions": 3372,
-      "publicContributions": 107
+      "totalContributions": 3662,
+      "privateContributions": 3538,
+      "publicContributions": 124
     },
     {
       "login": "Mohayyad-Muawia",
       "name": "Mohayyad Muawia",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/173700330?s=96&u=feb69e8574facad82c9ad53b96e7914f9bacc5eb&v=4",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/173700330?s=96&u=1a0ddd2d30f5a1586376393a067dc94eed3ba884&v=4",
       "location": "Sudan, Khartoum",
       "company": null,
       "twitterUsername": null,
       "followers": 27,
-      "totalContributions": 64,
+      "totalContributions": 61,
       "privateContributions": 0,
-      "publicContributions": 64
-    },
-    {
-      "login": "Noor600",
-      "name": "Mohammed Noor",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/62808626?s=96&v=4",
-      "location": "Sudan Khartoum",
-      "company": "@desktopco",
-      "twitterUsername": "m_noor5000",
-      "followers": 27,
-      "totalContributions": 77,
-      "privateContributions": 58,
-      "publicContributions": 19
+      "publicContributions": 61
     },
     {
       "login": "TobiaDiv",
@@ -796,9 +784,9 @@
       "company": null,
       "twitterUsername": "landlord01263",
       "followers": 26,
-      "totalContributions": 37,
+      "totalContributions": 40,
       "privateContributions": 31,
-      "publicContributions": 6
+      "publicContributions": 9
     },
     {
       "login": "alfatih-fdll-almola",
@@ -813,28 +801,28 @@
       "publicContributions": 0
     },
     {
-      "login": "claythe3ed",
-      "name": "Muhammad Ali (Clay)",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/28596886?s=96&u=2a633ef10ef35ab721ee40630bdd87be3021e98b&v=4",
-      "location": "Sudan",
-      "company": null,
-      "twitterUsername": null,
+      "login": "Noor600",
+      "name": "Mohammed Noor",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/62808626?s=96&v=4",
+      "location": "Sudan Khartoum",
+      "company": "@desktopco",
+      "twitterUsername": "m_noor5000",
       "followers": 26,
-      "totalContributions": 184,
-      "privateContributions": 41,
-      "publicContributions": 143
+      "totalContributions": 77,
+      "privateContributions": 58,
+      "publicContributions": 19
     },
     {
-      "login": "Wadamzmail",
-      "name": "MutwakilX",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/144057106?s=96&u=daaaab56ff6f689c4aa2ad8d5d277d04f2718307&v=4",
-      "location": "El-Obeid/Sudan",
+      "login": "sidahmed-faisal",
+      "name": "Sidahmed",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/83870963?s=96&v=4",
+      "location": "Khartoum-Sudan",
       "company": null,
       "twitterUsername": null,
       "followers": 26,
-      "totalContributions": 529,
-      "privateContributions": 44,
-      "publicContributions": 485
+      "totalContributions": 37,
+      "privateContributions": 20,
+      "publicContributions": 17
     },
     {
       "login": "Ahmedgadein",
@@ -873,18 +861,6 @@
       "publicContributions": 0
     },
     {
-      "login": "sidahmed-faisal",
-      "name": "Sidahmed",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/83870963?s=96&v=4",
-      "location": "Khartoum-Sudan",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 25,
-      "totalContributions": 37,
-      "privateContributions": 20,
-      "publicContributions": 17
-    },
-    {
       "login": "stephen-morlex",
       "name": "Stephen Victor",
       "avatarUrl": "https://avatars.githubusercontent.com/u/27579780?s=96&u=1cba7fab3be14ffc8f41b73306e180c5196f2a60&v=4",
@@ -892,9 +868,33 @@
       "company": "Freelancer",
       "twitterUsername": "stephen_morlex",
       "followers": 25,
-      "totalContributions": 543,
+      "totalContributions": 577,
       "privateContributions": 0,
-      "publicContributions": 543
+      "publicContributions": 577
+    },
+    {
+      "login": "Wadamzmail",
+      "name": "MutwakilX",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/144057106?s=96&u=daaaab56ff6f689c4aa2ad8d5d277d04f2718307&v=4",
+      "location": "El-Obeid/Sudan",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 25,
+      "totalContributions": 505,
+      "privateContributions": 44,
+      "publicContributions": 461
+    },
+    {
+      "login": "Alwil17",
+      "name": "Jean-Gaël",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/61506484?s=96&u=dca00e18506e17a60829e52333b12275df95f9ac&v=4",
+      "location": "uk mx ksa drc cog togo cuba peru pk mali oman usa rsa rok uae mk cod macau laos iraq qatar gabon kosovo haiti benin syria chile niger yemen ghana nepal sudan kenya japan china india egypt italy spain france russia ukraine germany norway sweden finland",
+      "company": "@Grey-Workers-Togo",
+      "twitterUsername": "fireskull_tg",
+      "followers": 24,
+      "totalContributions": 4552,
+      "privateContributions": 3836,
+      "publicContributions": 716
     },
     {
       "login": "Bakrialtaif",
@@ -904,9 +904,21 @@
       "company": "Kashta",
       "twitterUsername": "bakriatlaif",
       "followers": 24,
-      "totalContributions": 2437,
-      "privateContributions": 2399,
+      "totalContributions": 2335,
+      "privateContributions": 2297,
       "publicContributions": 38
+    },
+    {
+      "login": "blacksud0",
+      "name": "OMER SAEED",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/31898849?s=96&u=4acacf7dc269a194115ba78660c95a41f07d9df4&v=4",
+      "location": "Khartoum,Sudan",
+      "company": "@firewireio",
+      "twitterUsername": "blacksud0",
+      "followers": 24,
+      "totalContributions": 6021,
+      "privateContributions": 5979,
+      "publicContributions": 42
     },
     {
       "login": "hacktolove",
@@ -916,9 +928,9 @@
       "company": "Sudan News Agency - Suna",
       "twitterUsername": null,
       "followers": 24,
-      "totalContributions": 5255,
-      "privateContributions": 5144,
-      "publicContributions": 111
+      "totalContributions": 5484,
+      "privateContributions": 5374,
+      "publicContributions": 110
     },
     {
       "login": "MazinSalih",
@@ -931,18 +943,6 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
-    },
-    {
-      "login": "Mohamad-Isam",
-      "name": "Mohamed Isam",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/116897631?s=96&u=f61eae37fd0b8b9242da96a2a0a8222e47e7d441&v=4",
-      "location": "Khartoum / Sudan",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 24,
-      "totalContributions": 10,
-      "privateContributions": 0,
-      "publicContributions": 10
     },
     {
       "login": "mohammed-elhaj",
@@ -976,9 +976,9 @@
       "company": null,
       "twitterUsername": "abazramino",
       "followers": 23,
-      "totalContributions": 254,
-      "privateContributions": 154,
-      "publicContributions": 100
+      "totalContributions": 264,
+      "privateContributions": 159,
+      "publicContributions": 105
     },
     {
       "login": "alilibx",
@@ -988,33 +988,21 @@
       "company": "Penstash",
       "twitterUsername": "alilibx",
       "followers": 23,
-      "totalContributions": 1269,
+      "totalContributions": 1270,
       "privateContributions": 0,
-      "publicContributions": 1269
+      "publicContributions": 1270
     },
     {
-      "login": "Alwil17",
-      "name": "Jean-Gaël",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/61506484?s=96&u=dca00e18506e17a60829e52333b12275df95f9ac&v=4",
-      "location": "uk mx ksa drc cog togo cuba peru pk mali oman usa rsa rok uae mk cod macau laos iraq qatar gabon kosovo haiti benin syria chile niger yemen ghana nepal sudan kenya japan china india egypt italy spain france russia ukraine germany norway sweden finland",
-      "company": "@Grey-Workers-Togo",
-      "twitterUsername": "fireskull_tg",
+      "login": "facelessSudan",
+      "name": "Faceless Sudan",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/104755875?s=96&u=8cf2bb1afe9bca4d187ba929aa9909914bf1b51d&v=4",
+      "location": "Sudan",
+      "company": null,
+      "twitterUsername": null,
       "followers": 23,
-      "totalContributions": 4530,
-      "privateContributions": 3819,
-      "publicContributions": 711
-    },
-    {
-      "login": "blacksud0",
-      "name": "OMER SAEED",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/31898849?s=96&u=4acacf7dc269a194115ba78660c95a41f07d9df4&v=4",
-      "location": "Khartoum,Sudan",
-      "company": "@firewireio",
-      "twitterUsername": "blacksud0",
-      "followers": 23,
-      "totalContributions": 4713,
-      "privateContributions": 4675,
-      "publicContributions": 38
+      "totalContributions": 55,
+      "privateContributions": 43,
+      "publicContributions": 12
     },
     {
       "login": "gatchang-stephen",
@@ -1041,16 +1029,16 @@
       "publicContributions": 2
     },
     {
-      "login": "facelessSudan",
-      "name": "Faceless Sudan",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/104755875?s=96&u=8cf2bb1afe9bca4d187ba929aa9909914bf1b51d&v=4",
+      "login": "claythe3ed",
+      "name": "Muhammad Ali (Clay)",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/28596886?s=96&u=2a633ef10ef35ab721ee40630bdd87be3021e98b&v=4",
       "location": "Sudan",
-      "company": null,
+      "company": "KMC KELLY",
       "twitterUsername": null,
       "followers": 22,
-      "totalContributions": 58,
-      "privateContributions": 46,
-      "publicContributions": 12
+      "totalContributions": 203,
+      "privateContributions": 38,
+      "publicContributions": 165
     },
     {
       "login": "harranali",
@@ -1060,9 +1048,21 @@
       "company": null,
       "twitterUsername": "harran_ali",
       "followers": 22,
-      "totalContributions": 3675,
-      "privateContributions": 3631,
+      "totalContributions": 3409,
+      "privateContributions": 3365,
       "publicContributions": 44
+    },
+    {
+      "login": "Mohamad-Isam",
+      "name": "Mohamed Isam",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/116897631?s=96&u=f61eae37fd0b8b9242da96a2a0a8222e47e7d441&v=4",
+      "location": "Khartoum / Sudan",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 22,
+      "totalContributions": 10,
+      "privateContributions": 0,
+      "publicContributions": 10
     },
     {
       "login": "maysarax",
@@ -1084,9 +1084,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 21,
-      "totalContributions": 1006,
-      "privateContributions": 935,
+      "totalContributions": 965,
+      "privateContributions": 894,
       "publicContributions": 71
+    },
+    {
+      "login": "ahmed-adam-dev",
+      "name": "ahmed adam",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/109625510?s=96&u=b88d922520e5dff35b4dad56048e58b6e30c4eac&v=4",
+      "location": "Khartoum, Sudan",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 20,
+      "totalContributions": 11,
+      "privateContributions": 0,
+      "publicContributions": 11
     },
     {
       "login": "cholg2003",
@@ -1096,8 +1108,8 @@
       "company": "Xhollo",
       "twitterUsername": "cholg2003",
       "followers": 20,
-      "totalContributions": 17,
-      "privateContributions": 17,
+      "totalContributions": 15,
+      "privateContributions": 15,
       "publicContributions": 0
     },
     {
@@ -1108,9 +1120,21 @@
       "company": "Miles global Link",
       "twitterUsername": "konsonak",
       "followers": 20,
-      "totalContributions": 774,
-      "privateContributions": 565,
-      "publicContributions": 209
+      "totalContributions": 776,
+      "privateContributions": 572,
+      "publicContributions": 204
+    },
+    {
+      "login": "MoniemDev",
+      "name": "Mohamed Moniem",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/170754809?s=96&u=4db21601d6dc1fdd238da15060c28a2e4cd45115&v=4",
+      "location": "Sudan",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 20,
+      "totalContributions": 6,
+      "privateContributions": 0,
+      "publicContributions": 6
     },
     {
       "login": "YahyaAtta",
@@ -1120,21 +1144,9 @@
       "company": null,
       "twitterUsername": "yahya_atta",
       "followers": 20,
-      "totalContributions": 72,
+      "totalContributions": 65,
       "privateContributions": 0,
-      "publicContributions": 72
-    },
-    {
-      "login": "ahmed-adam-dev",
-      "name": "ahmed adam",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/109625510?s=96&u=b88d922520e5dff35b4dad56048e58b6e30c4eac&v=4",
-      "location": "Khartoum, Sudan",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 19,
-      "totalContributions": 11,
-      "privateContributions": 0,
-      "publicContributions": 11
+      "publicContributions": 65
     },
     {
       "login": "BekoSan",
@@ -1156,21 +1168,9 @@
       "company": null,
       "twitterUsername": "ki2kid",
       "followers": 19,
-      "totalContributions": 82,
+      "totalContributions": 86,
       "privateContributions": 0,
-      "publicContributions": 82
-    },
-    {
-      "login": "MoniemDev",
-      "name": "Mohamed Moniem",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/170754809?s=96&u=4db21601d6dc1fdd238da15060c28a2e4cd45115&v=4",
-      "location": "Sudan",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 19,
-      "totalContributions": 7,
-      "privateContributions": 0,
-      "publicContributions": 7
+      "publicContributions": 86
     },
     {
       "login": "PiengBol",
@@ -1185,6 +1185,18 @@
       "publicContributions": 0
     },
     {
+      "login": "thisisrootbug",
+      "name": "Hasabalrasool Yaseen",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/34863235?s=96&u=0e22472b3255ac5e0637fd8013eec5a4b25be905&v=4",
+      "location": "Khartoum",
+      "company": "Hasabtech LLC",
+      "twitterUsername": null,
+      "followers": 19,
+      "totalContributions": 1,
+      "privateContributions": 0,
+      "publicContributions": 1
+    },
+    {
       "login": "adilelsaeed",
       "name": "Adil Elsaeed",
       "avatarUrl": "https://avatars.githubusercontent.com/u/6036286?s=96&u=8a75ba3d5be295327a21a85051e87cea9482b0c5&v=4",
@@ -1192,8 +1204,8 @@
       "company": null,
       "twitterUsername": "adilelsaeed",
       "followers": 18,
-      "totalContributions": 872,
-      "privateContributions": 865,
+      "totalContributions": 874,
+      "privateContributions": 867,
       "publicContributions": 7
     },
     {
@@ -1216,9 +1228,9 @@
       "company": "Al-Khwarizmi",
       "twitterUsername": "ahmed_qure35471",
       "followers": 18,
-      "totalContributions": 24,
+      "totalContributions": 21,
       "privateContributions": 18,
-      "publicContributions": 6
+      "publicContributions": 3
     },
     {
       "login": "hassankotti",
@@ -1228,8 +1240,8 @@
       "company": "@SallaApp",
       "twitterUsername": "Hassan_Kotti",
       "followers": 18,
-      "totalContributions": 1433,
-      "privateContributions": 1409,
+      "totalContributions": 1624,
+      "privateContributions": 1600,
       "publicContributions": 24
     },
     {
@@ -1264,8 +1276,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 17,
-      "totalContributions": 2014,
-      "privateContributions": 2009,
+      "totalContributions": 1927,
+      "privateContributions": 1922,
       "publicContributions": 5
     },
     {
@@ -1276,9 +1288,9 @@
       "company": "@Ieyenu",
       "twitterUsername": "cholkany",
       "followers": 17,
-      "totalContributions": 174,
+      "totalContributions": 171,
       "privateContributions": 97,
-      "publicContributions": 77
+      "publicContributions": 74
     },
     {
       "login": "EsamElhadi",
@@ -1300,8 +1312,8 @@
       "company": null,
       "twitterUsername": "gasimhacker",
       "followers": 17,
-      "totalContributions": 52,
-      "privateContributions": 37,
+      "totalContributions": 104,
+      "privateContributions": 89,
       "publicContributions": 15
     },
     {
@@ -1312,9 +1324,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 17,
-      "totalContributions": 1586,
-      "privateContributions": 1537,
-      "publicContributions": 49
+      "totalContributions": 1693,
+      "privateContributions": 1638,
+      "publicContributions": 55
     },
     {
       "login": "osamamhd",
@@ -1336,8 +1348,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 1307,
-      "privateContributions": 1296,
+      "totalContributions": 1223,
+      "privateContributions": 1212,
       "publicContributions": 11
     },
     {
@@ -1360,9 +1372,21 @@
       "company": "Integrated Data Africa",
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 347,
-      "privateContributions": 347,
+      "totalContributions": 351,
+      "privateContributions": 351,
       "publicContributions": 0
+    },
+    {
+      "login": "JermineJunior",
+      "name": "Mohamed Ibrahem",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/46413891?s=96&u=1fe6b67066a577a25723b2765ae1b09ef9920c6f&v=4",
+      "location": "khartoum , sudan",
+      "company": "Baka Team",
+      "twitterUsername": "ju_shonen",
+      "followers": 16,
+      "totalContributions": 414,
+      "privateContributions": 184,
+      "publicContributions": 230
     },
     {
       "login": "Mohamedcoder35",
@@ -1384,9 +1408,9 @@
       "company": "Siysaat",
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 380,
-      "privateContributions": 308,
-      "publicContributions": 72
+      "totalContributions": 371,
+      "privateContributions": 301,
+      "publicContributions": 70
     },
     {
       "login": "Sudani-Coder",
@@ -1408,9 +1432,9 @@
       "company": "Freelancer",
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 13,
+      "totalContributions": 10,
       "privateContributions": 5,
-      "publicContributions": 8
+      "publicContributions": 5
     },
     {
       "login": "Amalsouthsudan23",
@@ -1432,8 +1456,8 @@
       "company": "Sudan University of Science and Technology",
       "twitterUsername": "AminOmerM",
       "followers": 15,
-      "totalContributions": 2053,
-      "privateContributions": 2050,
+      "totalContributions": 1689,
+      "privateContributions": 1686,
       "publicContributions": 3
     },
     {
@@ -1480,21 +1504,9 @@
       "company": "non",
       "twitterUsername": "jalalnx",
       "followers": 15,
-      "totalContributions": 2031,
-      "privateContributions": 2016,
+      "totalContributions": 2033,
+      "privateContributions": 2018,
       "publicContributions": 15
-    },
-    {
-      "login": "JermineJunior",
-      "name": "Mohamed Ibrahem",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/46413891?s=96&u=1fe6b67066a577a25723b2765ae1b09ef9920c6f&v=4",
-      "location": "khartoum , sudan",
-      "company": "Baka Team",
-      "twitterUsername": "ju_shonen",
-      "followers": 15,
-      "totalContributions": 394,
-      "privateContributions": 184,
-      "publicContributions": 210
     },
     {
       "login": "Junior7000",
@@ -1564,9 +1576,9 @@
       "company": null,
       "twitterUsername": "yasin_elhadi",
       "followers": 15,
-      "totalContributions": 1,
+      "totalContributions": 2,
       "privateContributions": 0,
-      "publicContributions": 1
+      "publicContributions": 2
     },
     {
       "login": "Abbasawad25",
@@ -1600,9 +1612,9 @@
       "company": "@Right-For-Advanced-Businesses",
       "twitterUsername": "a7med__sd1",
       "followers": 14,
-      "totalContributions": 596,
-      "privateContributions": 578,
-      "publicContributions": 18
+      "totalContributions": 601,
+      "privateContributions": 577,
+      "publicContributions": 24
     },
     {
       "login": "bearded7",
@@ -1629,6 +1641,30 @@
       "publicContributions": 0
     },
     {
+      "login": "felixuxx",
+      "name": "...",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/187205883?s=96&u=e6b5970b927f1db75cf8a742f3be2b456b3bba7a&v=4",
+      "location": "Juba, South Sudan",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 14,
+      "totalContributions": 810,
+      "privateContributions": 543,
+      "publicContributions": 267
+    },
+    {
+      "login": "mohmed-ahmed-dev",
+      "name": "Mohamed Ahmed Badr Eldin",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/106785784?s=96&u=82d2d1b53e1cd017d5fe7c1d6fbfd651152456dc&v=4",
+      "location": "khartoum",
+      "company": "aviato",
+      "twitterUsername": "m5ham3dahmed",
+      "followers": 14,
+      "totalContributions": 1,
+      "privateContributions": 0,
+      "publicContributions": 1
+    },
+    {
       "login": "RobinHood257",
       "name": "Robinhood",
       "avatarUrl": "https://avatars.githubusercontent.com/u/118870021?s=96&u=5c5965b5c74470d77dbd81efae5c6058cd7ffc3b&v=4",
@@ -1653,6 +1689,18 @@
       "publicContributions": 6
     },
     {
+      "login": "TajAlasfiyaa",
+      "name": "TajAlasfiyaa Ishag",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/87016999?s=96&u=8c389da781c8a2d0977635eb1ae851b2e83c3df3&v=4",
+      "location": "Sudan,Khartoum",
+      "company": "@TApGroup",
+      "twitterUsername": "TajAlasfiyaa",
+      "followers": 14,
+      "totalContributions": 316,
+      "privateContributions": 235,
+      "publicContributions": 81
+    },
+    {
       "login": "abdalla-ayman",
       "name": "Abdalla Ayman",
       "avatarUrl": "https://avatars.githubusercontent.com/u/47935976?s=96&v=4",
@@ -1660,9 +1708,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 13,
-      "totalContributions": 90,
+      "totalContributions": 79,
       "privateContributions": 0,
-      "publicContributions": 90
+      "publicContributions": 79
     },
     {
       "login": "alaa-yahia",
@@ -1684,8 +1732,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 13,
-      "totalContributions": 3561,
-      "privateContributions": 3538,
+      "totalContributions": 3447,
+      "privateContributions": 3424,
       "publicContributions": 23
     },
     {
@@ -1708,21 +1756,9 @@
       "company": null,
       "twitterUsername": "DragoSamuel2",
       "followers": 13,
-      "totalContributions": 122,
+      "totalContributions": 164,
       "privateContributions": 0,
-      "publicContributions": 122
-    },
-    {
-      "login": "felixuxx",
-      "name": "...",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/187205883?s=96&u=e6b5970b927f1db75cf8a742f3be2b456b3bba7a&v=4",
-      "location": "Juba, South Sudan",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 13,
-      "totalContributions": 810,
-      "privateContributions": 543,
-      "publicContributions": 267
+      "publicContributions": 164
     },
     {
       "login": "HudaOmer",
@@ -1761,18 +1797,6 @@
       "publicContributions": 2
     },
     {
-      "login": "mohmed-ahmed-dev",
-      "name": "Mohamed Ahmed Badr Eldin",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/106785784?s=96&u=82d2d1b53e1cd017d5fe7c1d6fbfd651152456dc&v=4",
-      "location": "khartoum",
-      "company": "aviato",
-      "twitterUsername": "m5ham3dahmed",
-      "followers": 13,
-      "totalContributions": 1,
-      "privateContributions": 0,
-      "publicContributions": 1
-    },
-    {
       "login": "montasirdev",
       "name": "Montasir",
       "avatarUrl": "https://avatars.githubusercontent.com/u/41972631?s=96&u=dbf73457c79bcc4e7af5cfbec462b6ad248a9c4b&v=4",
@@ -1809,18 +1833,6 @@
       "publicContributions": 0
     },
     {
-      "login": "TajAlasfiyaa",
-      "name": "TajAlasfiyaa Ishag",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/87016999?s=96&u=8c389da781c8a2d0977635eb1ae851b2e83c3df3&v=4",
-      "location": "Sudan,Khartoum",
-      "company": "@TApGroup",
-      "twitterUsername": "TajAlasfiyaa",
-      "followers": 13,
-      "totalContributions": 308,
-      "privateContributions": 240,
-      "publicContributions": 68
-    },
-    {
       "login": "true-hamid",
       "name": "Hamid Abdalrahman",
       "avatarUrl": "https://avatars.githubusercontent.com/u/22859831?s=96&u=17e70ee1eef0bcb262394187e11af83a7e702138&v=4",
@@ -1840,9 +1852,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 120,
+      "totalContributions": 46,
       "privateContributions": 5,
-      "publicContributions": 115
+      "publicContributions": 41
     },
     {
       "login": "CS-Osman",
@@ -1876,21 +1888,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 57,
+      "totalContributions": 43,
       "privateContributions": 0,
-      "publicContributions": 57
-    },
-    {
-      "login": "lykoi2",
-      "name": "Ahmed",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/140246764?s=96&u=38b5e0a02a69d489e209df3a75bda3487ed2f866&v=4",
-      "location": "Sudan",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 12,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
+      "publicContributions": 43
     },
     {
       "login": "m-HARD",
@@ -1900,9 +1900,9 @@
       "company": "Baka Team",
       "twitterUsername": "Musab_Mhard",
       "followers": 12,
-      "totalContributions": 1306,
-      "privateContributions": 1196,
-      "publicContributions": 110
+      "totalContributions": 1385,
+      "privateContributions": 1265,
+      "publicContributions": 120
     },
     {
       "login": "mohamedmahde",
@@ -1936,9 +1936,21 @@
       "company": "@SMT-SD",
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 335,
-      "privateContributions": 324,
-      "publicContributions": 11
+      "totalContributions": 316,
+      "privateContributions": 303,
+      "publicContributions": 13
+    },
+    {
+      "login": "Ahmed-Alkhatim",
+      "name": "Ahmed alkhatim Awadeljeed",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/55735413?s=96&v=4",
+      "location": "Sudan",
+      "company": "Inovar",
+      "twitterUsername": null,
+      "followers": 11,
+      "totalContributions": 1345,
+      "privateContributions": 1345,
+      "publicContributions": 0
     },
     {
       "login": "Ahmed-kamal1999",
@@ -2044,8 +2056,20 @@
       "company": null,
       "twitterUsername": null,
       "followers": 11,
-      "totalContributions": 53,
-      "privateContributions": 53,
+      "totalContributions": 49,
+      "privateContributions": 49,
+      "publicContributions": 0
+    },
+    {
+      "login": "lykoi2",
+      "name": "Ahmed",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/140246764?s=96&u=38b5e0a02a69d489e209df3a75bda3487ed2f866&v=4",
+      "location": "Sudan",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 11,
+      "totalContributions": 0,
+      "privateContributions": 0,
       "publicContributions": 0
     },
     {
@@ -2056,9 +2080,9 @@
       "company": "Prof-Dev Integrated Solutions",
       "twitterUsername": "mohamedOsmanIT",
       "followers": 11,
-      "totalContributions": 1754,
-      "privateContributions": 1724,
-      "publicContributions": 30
+      "totalContributions": 1772,
+      "privateContributions": 1746,
+      "publicContributions": 26
     },
     {
       "login": "mutasimbalila",
@@ -2068,8 +2092,8 @@
       "company": "@Right-For-Advanced-Businesses",
       "twitterUsername": "almutasimah",
       "followers": 11,
-      "totalContributions": 3018,
-      "privateContributions": 2991,
+      "totalContributions": 3630,
+      "privateContributions": 3603,
       "publicContributions": 27
     },
     {
@@ -2080,9 +2104,21 @@
       "company": "CBOS",
       "twitterUsername": null,
       "followers": 11,
-      "totalContributions": 432,
-      "privateContributions": 429,
-      "publicContributions": 3
+      "totalContributions": 444,
+      "privateContributions": 439,
+      "publicContributions": 5
+    },
+    {
+      "login": "Omda090",
+      "name": "Moohy_Omda",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/48172495?s=96&u=ea9256c191b8e767d0d2d13c14d826f4ffb31bbc&v=4",
+      "location": "Sudan - khartoum",
+      "company": "SudanTV website",
+      "twitterUsername": null,
+      "followers": 11,
+      "totalContributions": 7,
+      "privateContributions": 0,
+      "publicContributions": 7
     },
     {
       "login": "samides806",
@@ -2104,9 +2140,9 @@
       "company": "not employ",
       "twitterUsername": "waleedxcrazy1",
       "followers": 11,
-      "totalContributions": 16,
+      "totalContributions": 15,
       "privateContributions": 0,
-      "publicContributions": 16
+      "publicContributions": 15
     },
     {
       "login": "WANI12",
@@ -2116,21 +2152,9 @@
       "company": "@open-southsudan",
       "twitterUsername": "GeoffreyWani",
       "followers": 11,
-      "totalContributions": 600,
-      "privateContributions": 149,
-      "publicContributions": 451
-    },
-    {
-      "login": "Ahmed-Alkhatim",
-      "name": "Ahmed alkhatim Awadeljeed",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/55735413?s=96&v=4",
-      "location": "Sudan",
-      "company": "Inovar",
-      "twitterUsername": null,
-      "followers": 10,
-      "totalContributions": 1366,
-      "privateContributions": 1366,
-      "publicContributions": 0
+      "totalContributions": 624,
+      "privateContributions": 150,
+      "publicContributions": 474
     },
     {
       "login": "Basha2010",
@@ -2145,18 +2169,6 @@
       "publicContributions": 0
     },
     {
-      "login": "davelee001",
-      "name": "David Leek",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/209218865?s=96&u=b6277f59228bf52438cb9c461d1234d8655e0cf3&v=4",
-      "location": "South Sudan",
-      "company": null,
-      "twitterUsername": "barax_lee",
-      "followers": 10,
-      "totalContributions": 6602,
-      "privateContributions": 778,
-      "publicContributions": 5824
-    },
-    {
       "login": "garango123",
       "name": "Garang Makuach Deng",
       "avatarUrl": "https://avatars.githubusercontent.com/u/216372077?s=96&u=9cd8bd046e407ff928b894cb9518430fad1c9e5e&v=4",
@@ -2164,9 +2176,21 @@
       "company": "University of the People",
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 179,
+      "totalContributions": 236,
       "privateContributions": 0,
-      "publicContributions": 179
+      "publicContributions": 236
+    },
+    {
+      "login": "m-elhabib-dev",
+      "name": "Mohamed Elhabib",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/76164311?s=96&u=5b8a1a96ac253059c7f484abf36884aba5f84970&v=4",
+      "location": "Sudan, Khartoum",
+      "company": "PashaDP",
+      "twitterUsername": "m_elhabib_dev",
+      "followers": 10,
+      "totalContributions": 3083,
+      "privateContributions": 2753,
+      "publicContributions": 330
     },
     {
       "login": "MohamedElsiddig",
@@ -2176,21 +2200,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 1105,
-      "privateContributions": 986,
-      "publicContributions": 119
+      "totalContributions": 1124,
+      "privateContributions": 1004,
+      "publicContributions": 120
     },
     {
-      "login": "Omda090",
-      "name": "Moohy_Omda",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/48172495?s=96&u=ea9256c191b8e767d0d2d13c14d826f4ffb31bbc&v=4",
-      "location": "Sudan - khartoum",
-      "company": "SudanTV website",
-      "twitterUsername": null,
+      "login": "mohammedNimear",
+      "name": "Mohammed Nimear",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/111733468?s=96&u=a3e74794eb177cdab33b2fdb9eff8bf9298dfe2a&v=4",
+      "location": "khartoum",
+      "company": "waveguide engineering company",
+      "twitterUsername": "numair_h",
       "followers": 10,
-      "totalContributions": 7,
+      "totalContributions": 27,
       "privateContributions": 0,
-      "publicContributions": 7
+      "publicContributions": 27
     },
     {
       "login": "yyenki",
@@ -2212,9 +2236,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 47,
-      "privateContributions": 43,
-      "publicContributions": 4
+      "totalContributions": 20,
+      "privateContributions": 20,
+      "publicContributions": 0
     },
     {
       "login": "abdosaeedelhassan",
@@ -2224,21 +2248,9 @@
       "company": "AsayHome",
       "twitterUsername": "abdosaeedtweet",
       "followers": 9,
-      "totalContributions": 3159,
-      "privateContributions": 3132,
+      "totalContributions": 3111,
+      "privateContributions": 3084,
       "publicContributions": 27
-    },
-    {
-      "login": "Abonsama",
-      "name": "Mohamed Adil",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/76903202?s=96&u=3c9616e24ee44281ed37c5f4878641c4545644ee&v=4",
-      "location": "sudan",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 9,
-      "totalContributions": 305,
-      "privateContributions": 0,
-      "publicContributions": 305
     },
     {
       "login": "aelmardhi",
@@ -2284,8 +2296,8 @@
       "company": null,
       "twitterUsername": "jako_249",
       "followers": 9,
-      "totalContributions": 727,
-      "privateContributions": 719,
+      "totalContributions": 738,
+      "privateContributions": 730,
       "publicContributions": 8
     },
     {
@@ -2337,18 +2349,6 @@
       "publicContributions": 0
     },
     {
-      "login": "cholthi",
-      "name": "cholthipaul",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/4463755?s=96&v=4",
-      "location": "Juba, South Sudan",
-      "company": "JunubSMS",
-      "twitterUsername": null,
-      "followers": 9,
-      "totalContributions": 14,
-      "privateContributions": 0,
-      "publicContributions": 14
-    },
-    {
       "login": "code-sudan",
       "name": "Code_ Sudan",
       "avatarUrl": "https://avatars.githubusercontent.com/u/69759430?s=96&u=67d0a67bab7bff75486eea00ff25b5e812bcb331&v=4",
@@ -2359,6 +2359,18 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
+    },
+    {
+      "login": "davelee001",
+      "name": "David Leek",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/209218865?s=96&u=b6277f59228bf52438cb9c461d1234d8655e0cf3&v=4",
+      "location": "South Sudan",
+      "company": null,
+      "twitterUsername": "barax_lee",
+      "followers": 9,
+      "totalContributions": 6599,
+      "privateContributions": 778,
+      "publicContributions": 5821
     },
     {
       "login": "devmotheg",
@@ -2409,18 +2421,6 @@
       "publicContributions": 0
     },
     {
-      "login": "m-elhabib-dev",
-      "name": "Mohamed Elhabib",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/76164311?s=96&u=5b8a1a96ac253059c7f484abf36884aba5f84970&v=4",
-      "location": "Sudan, Khartoum",
-      "company": "PashaDP",
-      "twitterUsername": "m_elhabib_dev",
-      "followers": 9,
-      "totalContributions": 2975,
-      "privateContributions": 2658,
-      "publicContributions": 317
-    },
-    {
       "login": "mathyeoyel",
       "name": "Mathew Yelose",
       "avatarUrl": "https://avatars.githubusercontent.com/u/103266724?s=96&u=1cc67f209f0ef8ce8077c1e94704556cbfa0dd9c&v=4",
@@ -2445,18 +2445,6 @@
       "publicContributions": 0
     },
     {
-      "login": "mohammedNimear",
-      "name": "Mohammed Nimear",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/111733468?s=96&u=a3e74794eb177cdab33b2fdb9eff8bf9298dfe2a&v=4",
-      "location": "khartoum",
-      "company": "waveguide engineering company",
-      "twitterUsername": "numair_h",
-      "followers": 9,
-      "totalContributions": 27,
-      "privateContributions": 0,
-      "publicContributions": 27
-    },
-    {
       "login": "moheyyad",
       "name": "Mohayyad Muawia",
       "avatarUrl": "https://avatars.githubusercontent.com/u/122964858?s=96&u=dd824b4501aa0268ecf2a512f9d2a8cfe8ec8ab7&v=4",
@@ -2476,9 +2464,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 140,
+      "totalContributions": 124,
       "privateContributions": 0,
-      "publicContributions": 140
+      "publicContributions": 124
     },
     {
       "login": "Mutasim1998",
@@ -2536,8 +2524,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 2,
-      "privateContributions": 2,
+      "totalContributions": 0,
+      "privateContributions": 0,
       "publicContributions": 0
     },
     {
@@ -2548,9 +2536,9 @@
       "company": "Ani.com",
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 85,
-      "privateContributions": 33,
-      "publicContributions": 52
+      "totalContributions": 75,
+      "privateContributions": 27,
+      "publicContributions": 48
     },
     {
       "login": "zainovix",
@@ -2565,15 +2553,27 @@
       "publicContributions": 0
     },
     {
-      "login": "Abdalshrif",
-      "name": "Sharif Omer Hussen",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/91034823?s=96&u=0259c6d30405a32d9b5ad24d136ff0986b8dc625&v=4",
-      "location": "Sudan, Khortoum",
-      "company": "Alpha4Tech",
+      "login": "Abonsama",
+      "name": "Mohamed Adil",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/76903202?s=96&u=3c9616e24ee44281ed37c5f4878641c4545644ee&v=4",
+      "location": "sudan",
+      "company": null,
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 0,
+      "totalContributions": 305,
       "privateContributions": 0,
+      "publicContributions": 305
+    },
+    {
+      "login": "abualshosh",
+      "name": "Ashraf  Merghani",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/24303145?s=96&u=823ba75ef330b934544a3f45b20ebed017577510&v=4",
+      "location": "Khartoum Sudan",
+      "company": "DNA",
+      "twitterUsername": "Ashraf_Ideris",
+      "followers": 8,
+      "totalContributions": 18,
+      "privateContributions": 18,
       "publicContributions": 0
     },
     {
@@ -2608,9 +2608,9 @@
       "company": "ALSUUNI TECH",
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 8113,
-      "privateContributions": 8111,
-      "publicContributions": 2
+      "totalContributions": 8161,
+      "privateContributions": 8158,
+      "publicContributions": 3
     },
     {
       "login": "bokarios",
@@ -2625,6 +2625,18 @@
       "publicContributions": 3
     },
     {
+      "login": "cholthi",
+      "name": "cholthipaul",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/4463755?s=96&v=4",
+      "location": "Juba, South Sudan",
+      "company": "JunubSMS",
+      "twitterUsername": null,
+      "followers": 8,
+      "totalContributions": 14,
+      "privateContributions": 0,
+      "publicContributions": 14
+    },
+    {
       "login": "DANsan0909",
       "name": "Mo Mohi",
       "avatarUrl": "https://avatars.githubusercontent.com/u/65731296?s=96&u=591758617154c0d9ec1ce5e1493d0a1cee41da7f&v=4",
@@ -2637,6 +2649,18 @@
       "publicContributions": 0
     },
     {
+      "login": "Elshayeb1971",
+      "name": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/316587743?s=96&v=4",
+      "location": "Sudan",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 8,
+      "totalContributions": 6,
+      "privateContributions": 0,
+      "publicContributions": 6
+    },
+    {
       "login": "EMAD77",
       "name": "Emad777",
       "avatarUrl": "https://avatars.githubusercontent.com/u/27140992?s=96&u=79365d7598b46882d9fbf9481b9e5bfa5d1e0a7a&v=4",
@@ -2644,8 +2668,8 @@
       "company": null,
       "twitterUsername": "Emad777_",
       "followers": 8,
-      "totalContributions": 9931,
-      "privateContributions": 9930,
+      "totalContributions": 10113,
+      "privateContributions": 10112,
       "publicContributions": 1
     },
     {
@@ -2668,9 +2692,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 118,
+      "totalContributions": 112,
       "privateContributions": 0,
-      "publicContributions": 118
+      "publicContributions": 112
     },
     {
       "login": "josephakaro",
@@ -2709,6 +2733,30 @@
       "publicContributions": 0
     },
     {
+      "login": "M3D-249",
+      "name": "M3D",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/128787959?s=96&u=4fbce9b61791bad177342cac509b3a88280b77f9&v=4",
+      "location": "Sudan",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 8,
+      "totalContributions": 29,
+      "privateContributions": 0,
+      "publicContributions": 29
+    },
+    {
+      "login": "majzoub-alsiddig",
+      "name": "Majzoub Al siddig",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/220141858?s=96&u=6126ed1a3f49692d516824b032769368950c7e95&v=4",
+      "location": "Khartoum, Sudan",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 8,
+      "totalContributions": 1076,
+      "privateContributions": 769,
+      "publicContributions": 307
+    },
+    {
       "login": "Minamoo96",
       "name": "Mohamed Abass",
       "avatarUrl": "https://avatars.githubusercontent.com/u/70488635?s=96&u=7ca89d1b41a5aba548e735c5dbd678a69f2073b2&v=4",
@@ -2728,9 +2776,9 @@
       "company": "The Future University",
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 20,
+      "totalContributions": 18,
       "privateContributions": 0,
-      "publicContributions": 20
+      "publicContributions": 18
     },
     {
       "login": "Mohammed-Mah",
@@ -2752,9 +2800,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 182,
+      "totalContributions": 173,
       "privateContributions": 0,
-      "publicContributions": 182
+      "publicContributions": 173
     },
     {
       "login": "momenkamalx",
@@ -2767,18 +2815,6 @@
       "totalContributions": 147,
       "privateContributions": 0,
       "publicContributions": 147
-    },
-    {
-      "login": "Motwkel-Mohammed",
-      "name": "Motwkel Mohammed",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/40520844?s=96&u=2e1eb9af0d675225cdbc63d50ddb2d04d35255e8&v=4",
-      "location": "Sudan",
-      "company": null,
-      "twitterUsername": "motwkelmi99",
-      "followers": 8,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
     },
     {
       "login": "nelsonbaleadhan",
@@ -2812,21 +2848,9 @@
       "company": null,
       "twitterUsername": "PuochMabor",
       "followers": 8,
-      "totalContributions": 1001,
+      "totalContributions": 993,
       "privateContributions": 424,
-      "publicContributions": 577
-    },
-    {
-      "login": "SCAD24",
-      "name": "Simon Chao",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/126255490?s=96&u=c22dd8ceb01747d7b088987490f3048d5333dd82&v=4",
-      "location": "South Sudan",
-      "company": "BizEx Limited",
-      "twitterUsername": null,
-      "followers": 8,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
+      "publicContributions": 569
     },
     {
       "login": "Sherlocked1",
@@ -2836,8 +2860,8 @@
       "company": "Syber",
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 144,
-      "privateContributions": 140,
+      "totalContributions": 151,
+      "privateContributions": 147,
       "publicContributions": 4
     },
     {
@@ -2860,20 +2884,20 @@
       "company": "3bdalla3adil.github.io",
       "twitterUsername": "3bdalloz",
       "followers": 7,
-      "totalContributions": 398,
+      "totalContributions": 452,
       "privateContributions": 0,
-      "publicContributions": 398
+      "publicContributions": 452
     },
     {
-      "login": "abualshosh",
-      "name": "Ashraf  Merghani",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/24303145?s=96&u=823ba75ef330b934544a3f45b20ebed017577510&v=4",
-      "location": "Khartoum Sudan",
-      "company": "DNA",
-      "twitterUsername": "Ashraf_Ideris",
+      "login": "Abdalshrif",
+      "name": "Sharif Omer Hussen",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/91034823?s=96&u=0259c6d30405a32d9b5ad24d136ff0986b8dc625&v=4",
+      "location": "Sudan, Khortoum",
+      "company": "Alpha4Tech",
+      "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 16,
-      "privateContributions": 16,
+      "totalContributions": 0,
+      "privateContributions": 0,
       "publicContributions": 0
     },
     {
@@ -2908,8 +2932,8 @@
       "company": "@Right-For-Advanced-Businesses",
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 1179,
-      "privateContributions": 1177,
+      "totalContributions": 1402,
+      "privateContributions": 1400,
       "publicContributions": 2
     },
     {
@@ -2918,6 +2942,18 @@
       "avatarUrl": "https://avatars.githubusercontent.com/u/56520826?s=96&u=f32d46a44440eff028112f76fc574de64c0d3db8&v=4",
       "location": "Khartoum -  Sudan",
       "company": null,
+      "twitterUsername": null,
+      "followers": 7,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
+      "login": "amanya-alex",
+      "name": "Amanya Saturlino Phonse",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/58767798?s=96&u=d4a8597c470be304af56135227deac491c524e6e&v=4",
+      "location": "Juba South Sudan",
+      "company": "@REACH",
       "twitterUsername": null,
       "followers": 7,
       "totalContributions": 0,
@@ -2944,9 +2980,9 @@
       "company": "ScriptHouse",
       "twitterUsername": "breezyx28",
       "followers": 7,
-      "totalContributions": 1767,
-      "privateContributions": 1356,
-      "publicContributions": 411
+      "totalContributions": 1825,
+      "privateContributions": 1413,
+      "publicContributions": 412
     },
     {
       "login": "code4python",
@@ -2985,6 +3021,18 @@
       "publicContributions": 0
     },
     {
+      "login": "i7mada249",
+      "name": "MohammedAlmustafa Abdallah",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/125693602?s=96&v=4",
+      "location": "Sudan",
+      "company": "Freelancer",
+      "twitterUsername": null,
+      "followers": 7,
+      "totalContributions": 275,
+      "privateContributions": 259,
+      "publicContributions": 16
+    },
+    {
       "login": "Jonan23",
       "name": "Jonan Utong",
       "avatarUrl": "https://avatars.githubusercontent.com/u/144816414?s=96&u=fde591af4f6adde32aa5a5f5bb7bf8df9d8e49d1&v=4",
@@ -3021,18 +3069,6 @@
       "publicContributions": 0
     },
     {
-      "login": "M3D-249",
-      "name": "M3D",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/128787959?s=96&u=4fbce9b61791bad177342cac509b3a88280b77f9&v=4",
-      "location": "Sudan",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 7,
-      "totalContributions": 29,
-      "privateContributions": 0,
-      "publicContributions": 29
-    },
-    {
       "login": "magienol",
       "name": "James Poijo",
       "avatarUrl": "https://avatars.githubusercontent.com/u/31886366?s=96&u=a6cf917b74e7599d5415da8be65fe67405a78c36&v=4",
@@ -3043,18 +3079,6 @@
       "totalContributions": 10,
       "privateContributions": 0,
       "publicContributions": 10
-    },
-    {
-      "login": "majzoub-alsiddig",
-      "name": "Majzoub Al siddig",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/220141858?s=96&u=6126ed1a3f49692d516824b032769368950c7e95&v=4",
-      "location": "Khartoum, Sudan",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 7,
-      "totalContributions": 933,
-      "privateContributions": 639,
-      "publicContributions": 294
     },
     {
       "login": "meroechain",
@@ -3076,21 +3100,21 @@
       "company": "Banan IT",
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 2459,
-      "privateContributions": 2022,
-      "publicContributions": 437
+      "totalContributions": 2436,
+      "privateContributions": 1964,
+      "publicContributions": 472
     },
     {
-      "login": "mtmy1990",
-      "name": "Mohammed Tarig yousif",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/76185467?s=96&u=86453111ab04acce19dc435586c1abf245f9d9a7&v=4",
-      "location": "South Sudan",
-      "company": "TSM TECHNOLOGY for development &  Services",
-      "twitterUsername": null,
+      "login": "Motwkel-Mohammed",
+      "name": "Motwkel Mohammed",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/40520844?s=96&u=2e1eb9af0d675225cdbc63d50ddb2d04d35255e8&v=4",
+      "location": "Sudan",
+      "company": null,
+      "twitterUsername": "motwkelmi99",
       "followers": 7,
-      "totalContributions": 114,
-      "privateContributions": 79,
-      "publicContributions": 35
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
     },
     {
       "login": "Mustafa-Kamil",
@@ -3100,9 +3124,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 2359,
-      "privateContributions": 2359,
+      "totalContributions": 2616,
+      "privateContributions": 2616,
       "publicContributions": 0
+    },
+    {
+      "login": "muzammilsoft",
+      "name": "Muzammil Software",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/96596267?s=96&u=673b95a74cc12c045c581368114b158004006860&v=4",
+      "location": "Sudan",
+      "company": null,
+      "twitterUsername": "muzamil_yahia",
+      "followers": 7,
+      "totalContributions": 273,
+      "privateContributions": 0,
+      "publicContributions": 273
     },
     {
       "login": "omerhassan",
@@ -3124,8 +3160,8 @@
       "company": "Taawuniya Insurance Company",
       "twitterUsername": "osman_abd",
       "followers": 7,
-      "totalContributions": 2399,
-      "privateContributions": 2397,
+      "totalContributions": 2328,
+      "privateContributions": 2326,
       "publicContributions": 2
     },
     {
@@ -3136,17 +3172,17 @@
       "company": null,
       "twitterUsername": "oalsmie",
       "followers": 7,
-      "totalContributions": 83,
+      "totalContributions": 81,
       "privateContributions": 0,
-      "publicContributions": 83
+      "publicContributions": 81
     },
     {
-      "login": "Rockavella99",
-      "name": "Nobel K Wani",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/121542529?s=96&u=8d098e72342e48538a25972d9fa2d834a0feb4b1&v=4",
-      "location": "Juba, South Sudan",
-      "company": "Nilotik General trading Co. Ltd",
-      "twitterUsername": "Rockavella99",
+      "login": "SCAD24",
+      "name": "Simon Chao",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/126255490?s=96&u=c22dd8ceb01747d7b088987490f3048d5333dd82&v=4",
+      "location": "South Sudan",
+      "company": "BizEx Limited",
+      "twitterUsername": null,
       "followers": 7,
       "totalContributions": 0,
       "privateContributions": 0,
@@ -3172,9 +3208,9 @@
       "company": "@undefined",
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 711,
+      "totalContributions": 690,
       "privateContributions": 3,
-      "publicContributions": 708
+      "publicContributions": 687
     },
     {
       "login": "tsabeeeh",
@@ -3268,8 +3304,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 159,
-      "privateContributions": 141,
+      "totalContributions": 153,
+      "privateContributions": 135,
       "publicContributions": 18
     },
     {
@@ -3280,8 +3316,8 @@
       "company": null,
       "twitterUsername": "fadlmms",
       "followers": 6,
-      "totalContributions": 57,
-      "privateContributions": 57,
+      "totalContributions": 34,
+      "privateContributions": 34,
       "publicContributions": 0
     },
     {
@@ -3321,18 +3357,6 @@
       "publicContributions": 11
     },
     {
-      "login": "i7mada249",
-      "name": "MohammedAlmustafa Abdallah",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/125693602?s=96&v=4",
-      "location": "Sudan",
-      "company": "Freelancer",
-      "twitterUsername": null,
-      "followers": 6,
-      "totalContributions": 289,
-      "privateContributions": 274,
-      "publicContributions": 15
-    },
-    {
       "login": "KamelEltalib",
       "name": "Kamel Eltalib",
       "avatarUrl": "https://avatars.githubusercontent.com/u/91773519?s=96&v=4",
@@ -3340,21 +3364,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 21,
+      "totalContributions": 26,
       "privateContributions": 0,
-      "publicContributions": 21
-    },
-    {
-      "login": "Mho99-Code",
-      "name": "Mohammed Hisham",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/279906155?s=96&u=7f21a3f206de200dfd2ea1f05c710ba8f03c45da&v=4",
-      "location": "Sudan",
-      "company": "IT Student",
-      "twitterUsername": null,
-      "followers": 6,
-      "totalContributions": 34,
-      "privateContributions": 0,
-      "publicContributions": 34
+      "publicContributions": 26
     },
     {
       "login": "Moh-A-Mahdi",
@@ -3388,9 +3400,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 100,
+      "totalContributions": 19,
       "privateContributions": 0,
-      "publicContributions": 100
+      "publicContributions": 19
     },
     {
       "login": "MohamedMaliik",
@@ -3453,6 +3465,18 @@
       "publicContributions": 0
     },
     {
+      "login": "mtmy1990",
+      "name": "Mohammed Tarig yousif",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/76185467?s=96&u=86453111ab04acce19dc435586c1abf245f9d9a7&v=4",
+      "location": "South Sudan",
+      "company": "TSM TECHNOLOGY for development &  Services",
+      "twitterUsername": null,
+      "followers": 6,
+      "totalContributions": 114,
+      "privateContributions": 79,
+      "publicContributions": 35
+    },
+    {
       "login": "MugtbaM",
       "name": "Mugtba Mirghani",
       "avatarUrl": "https://avatars.githubusercontent.com/u/99028356?s=96&u=d3a05b2311cab3dcef57edca478782ad2d93c356&v=4",
@@ -3489,6 +3513,18 @@
       "publicContributions": 0
     },
     {
+      "login": "myousi",
+      "name": "Mortada Yousif",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/111753629?s=96&u=7b75611eafbcffe3b38ef1f4b4d9887822aa9d1d&v=4",
+      "location": "Khartoum Sudan",
+      "company": "Junior software engineer @Microsoft",
+      "twitterUsername": "mortada_yousi1",
+      "followers": 6,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
       "login": "nsraldynaysa",
       "name": "Nasraldeen Eisa",
       "avatarUrl": "https://avatars.githubusercontent.com/u/16429818?s=96&u=4ce07f1e2cab34534a872f94b7d644ce5be9d375&v=4",
@@ -3501,12 +3537,12 @@
       "publicContributions": 0
     },
     {
-      "login": "omermajeidy",
-      "name": "OmerMajeidy",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/13902538?s=96&u=b614ababbd64ec87cc7b42e9c23499691ed881b7&v=4",
-      "location": "Khartoum, Sudan",
-      "company": "Almotakamla International For Invest",
-      "twitterUsername": "OmerMajeidy",
+      "login": "Rockavella99",
+      "name": "Nobel K Wani",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/121542529?s=96&u=8d098e72342e48538a25972d9fa2d834a0feb4b1&v=4",
+      "location": "Juba, South Sudan",
+      "company": "Nilotik General trading Co. Ltd",
+      "twitterUsername": "Rockavella99",
       "followers": 6,
       "totalContributions": 0,
       "privateContributions": 0,
@@ -3532,9 +3568,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 93,
+      "totalContributions": 89,
       "privateContributions": 0,
-      "publicContributions": 93
+      "publicContributions": 89
     },
     {
       "login": "talha-mohamed",
@@ -3616,9 +3652,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 12,
+      "totalContributions": 1,
       "privateContributions": 0,
-      "publicContributions": 12
+      "publicContributions": 1
     },
     {
       "login": "alcoach",
@@ -3640,21 +3676,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 168,
+      "totalContributions": 149,
       "privateContributions": 0,
-      "publicContributions": 168
+      "publicContributions": 149
     },
     {
-      "login": "Alix997",
-      "name": "Ali Omer",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/29065266?s=96&u=021ef10f0c6ed0bfea82bdcce2f0a81932910153&v=4",
-      "location": "Khartoum",
-      "company": "@Parallax",
+      "login": "ALSHAZLI",
+      "name": "Apolgasim",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/81713835?s=96&u=33ca0b2a97e952f433fd86e82e98b5015ed80008&v=4",
+      "location": "Sudan",
+      "company": "https://khamsat.com/user/apolgasim",
       "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 2,
+      "totalContributions": 0,
       "privateContributions": 0,
-      "publicContributions": 2
+      "publicContributions": 0
     },
     {
       "login": "ALTNEENE",
@@ -3669,18 +3705,6 @@
       "publicContributions": 129
     },
     {
-      "login": "amanya-alex",
-      "name": "Amanya Saturlino Phonse",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/58767798?s=96&u=d4a8597c470be304af56135227deac491c524e6e&v=4",
-      "location": "Juba South Sudan",
-      "company": "@REACH",
-      "twitterUsername": null,
-      "followers": 5,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
       "login": "deng-joe",
       "name": "Joe",
       "avatarUrl": "https://avatars.githubusercontent.com/u/39078169?s=96&u=c11cb4a1ee20571ff4bf7c3c69db09f84ceda72a&v=4",
@@ -3688,8 +3712,8 @@
       "company": "MTN South Sudan",
       "twitterUsername": "joedeng_",
       "followers": 5,
-      "totalContributions": 241,
-      "privateContributions": 241,
+      "totalContributions": 235,
+      "privateContributions": 235,
       "publicContributions": 0
     },
     {
@@ -3808,9 +3832,9 @@
       "company": "maknor",
       "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 22,
+      "totalContributions": 15,
       "privateContributions": 0,
-      "publicContributions": 22
+      "publicContributions": 15
     },
     {
       "login": "loboskuya",
@@ -3832,9 +3856,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 414,
+      "totalContributions": 409,
       "privateContributions": 392,
-      "publicContributions": 22
+      "publicContributions": 17
     },
     {
       "login": "m7mdAlmujtaba",
@@ -3844,8 +3868,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 288,
-      "privateContributions": 284,
+      "totalContributions": 256,
+      "privateContributions": 252,
       "publicContributions": 4
     },
     {
@@ -3859,6 +3883,18 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
+    },
+    {
+      "login": "Mho99-Code",
+      "name": "Mohammed Hisham",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/279906155?s=96&u=7f21a3f206de200dfd2ea1f05c710ba8f03c45da&v=4",
+      "location": "Sudan",
+      "company": "IT Student",
+      "twitterUsername": null,
+      "followers": 5,
+      "totalContributions": 36,
+      "privateContributions": 0,
+      "publicContributions": 36
     },
     {
       "login": "mogbreel",
@@ -3892,8 +3928,8 @@
       "company": "Fcode && CitySoft && wayira && FlixTechnology && M Saleh Services",
       "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 1147,
-      "privateContributions": 1146,
+      "totalContributions": 1178,
+      "privateContributions": 1177,
       "publicContributions": 1
     },
     {
@@ -3928,9 +3964,9 @@
       "company": null,
       "twitterUsername": "awabazharii",
       "followers": 5,
-      "totalContributions": 92,
+      "totalContributions": 91,
       "privateContributions": 0,
-      "publicContributions": 92
+      "publicContributions": 91
     },
     {
       "login": "Muchkuoth",
@@ -3957,12 +3993,12 @@
       "publicContributions": 0
     },
     {
-      "login": "myousi",
-      "name": "Mortada Yousif",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/111753629?s=96&u=7b75611eafbcffe3b38ef1f4b4d9887822aa9d1d&v=4",
-      "location": "Khartoum Sudan",
-      "company": "Junior software engineer @Microsoft",
-      "twitterUsername": "mortada_yousi1",
+      "login": "omermajeidy",
+      "name": "OmerMajeidy",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/13902538?s=96&u=b614ababbd64ec87cc7b42e9c23499691ed881b7&v=4",
+      "location": "Khartoum, Sudan",
+      "company": "Almotakamla International For Invest",
+      "twitterUsername": "OmerMajeidy",
       "followers": 5,
       "totalContributions": 0,
       "privateContributions": 0,
@@ -4000,9 +4036,9 @@
       "company": "Ronjo Technologies",
       "twitterUsername": "bekRushde",
       "followers": 5,
-      "totalContributions": 0,
+      "totalContributions": 1,
       "privateContributions": 0,
-      "publicContributions": 0
+      "publicContributions": 1
     },
     {
       "login": "SanMajur",
@@ -4060,9 +4096,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 4,
+      "totalContributions": 12,
       "privateContributions": 0,
-      "publicContributions": 4
+      "publicContributions": 12
+    },
+    {
+      "login": "yousifyou",
+      "name": "YOUSIF ANI",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/34230516?s=96&v=4",
+      "location": "Sudan",
+      "company": "ani.com",
+      "twitterUsername": "yousiftwetter",
+      "followers": 5,
+      "totalContributions": 42,
+      "privateContributions": 16,
+      "publicContributions": 26
     },
     {
       "login": "Abdalla-wd",
@@ -4108,9 +4156,9 @@
       "company": "Sudan University of Science and Technology",
       "twitterUsername": null,
       "followers": 4,
-      "totalContributions": 144,
+      "totalContributions": 155,
       "privateContributions": 0,
-      "publicContributions": 144
+      "publicContributions": 155
     },
     {
       "login": "Agido26",
@@ -4132,8 +4180,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 4,
-      "totalContributions": 729,
-      "privateContributions": 728,
+      "totalContributions": 743,
+      "privateContributions": 742,
       "publicContributions": 1
     },
     {
@@ -4161,6 +4209,18 @@
       "publicContributions": 5
     },
     {
+      "login": "Alix997",
+      "name": "Ali Omer",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/29065266?s=96&u=021ef10f0c6ed0bfea82bdcce2f0a81932910153&v=4",
+      "location": "Khartoum",
+      "company": "@Parallax",
+      "twitterUsername": null,
+      "followers": 4,
+      "totalContributions": 2,
+      "privateContributions": 0,
+      "publicContributions": 2
+    },
+    {
       "login": "Alkhair200",
       "name": "Alkhair abdelmoneim",
       "avatarUrl": "https://avatars.githubusercontent.com/u/61309391?s=96&u=2896c354625782e68dea5b0402ce922d29e7f30a&v=4",
@@ -4180,21 +4240,9 @@
       "company": null,
       "twitterUsername": "almadih_desu",
       "followers": 4,
-      "totalContributions": 1192,
-      "privateContributions": 991,
-      "publicContributions": 201
-    },
-    {
-      "login": "ALSHAZLI",
-      "name": "Apolgasim",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/81713835?s=96&u=33ca0b2a97e952f433fd86e82e98b5015ed80008&v=4",
-      "location": "Sudan",
-      "company": "https://khamsat.com/user/apolgasim",
-      "twitterUsername": null,
-      "followers": 4,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
+      "totalContributions": 1147,
+      "privateContributions": 935,
+      "publicContributions": 212
     },
     {
       "login": "alwathig",
@@ -4235,7 +4283,7 @@
     {
       "login": "Anas396762",
       "name": "Anas Mohammed",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/85815190?s=96&u=ec5d3d01861f1ba06921fa6550462231fbeac5b9&v=4",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/85815190?s=96&u=167a8a639433ec247e1ecc94e9a1d3ab2ccf97b0&v=4",
       "location": "Sudan",
       "company": null,
       "twitterUsername": null,
@@ -4312,8 +4360,8 @@
       "company": "Hakkil System Design",
       "twitterUsername": null,
       "followers": 4,
-      "totalContributions": 246,
-      "privateContributions": 165,
+      "totalContributions": 280,
+      "privateContributions": 199,
       "publicContributions": 81
     },
     {
@@ -4336,8 +4384,8 @@
       "company": "@Right-For-Advanced-Businesses",
       "twitterUsername": null,
       "followers": 4,
-      "totalContributions": 313,
-      "privateContributions": 277,
+      "totalContributions": 467,
+      "privateContributions": 431,
       "publicContributions": 36
     },
     {
@@ -4444,9 +4492,9 @@
       "company": "st.lawrence university",
       "twitterUsername": null,
       "followers": 4,
-      "totalContributions": 0,
+      "totalContributions": 4,
       "privateContributions": 0,
-      "publicContributions": 0
+      "publicContributions": 4
     },
     {
       "login": "Ghazi101",
@@ -4504,9 +4552,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 4,
-      "totalContributions": 3,
+      "totalContributions": 0,
       "privateContributions": 0,
-      "publicContributions": 3
+      "publicContributions": 0
     },
     {
       "login": "iam-omer-mahdi",
@@ -4588,9 +4636,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 4,
-      "totalContributions": 312,
+      "totalContributions": 344,
       "privateContributions": 0,
-      "publicContributions": 312
+      "publicContributions": 344
     },
     {
       "login": "mohamedaalfadel33",
@@ -4624,9 +4672,9 @@
       "company": "MY_TK",
       "twitterUsername": null,
       "followers": 4,
-      "totalContributions": 20,
+      "totalContributions": 19,
       "privateContributions": 0,
-      "publicContributions": 20
+      "publicContributions": 19
     },
     {
       "login": "mohanadAdam",
@@ -4636,9 +4684,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 4,
-      "totalContributions": 11,
+      "totalContributions": 9,
       "privateContributions": 0,
-      "publicContributions": 11
+      "publicContributions": 9
     },
     {
       "login": "Mohie800",
@@ -4648,9 +4696,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 4,
-      "totalContributions": 2304,
-      "privateContributions": 2050,
-      "publicContributions": 254
+      "totalContributions": 2497,
+      "privateContributions": 2224,
+      "publicContributions": 273
     },
     {
       "login": "mubarack",
@@ -4708,21 +4756,9 @@
       "company": null,
       "twitterUsername": "NhialCham",
       "followers": 4,
-      "totalContributions": 294,
+      "totalContributions": 296,
       "privateContributions": 0,
-      "publicContributions": 294
-    },
-    {
-      "login": "nujoudbiotech",
-      "name": "NJOOD BASHEER",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/340936273?s=96&u=fdb093ce8777337d31af8f850eb788df06ed72fc&v=4",
-      "location": "SUDAN",
-      "company": "University student",
-      "twitterUsername": null,
-      "followers": 4,
-      "totalContributions": 76,
-      "privateContributions": 0,
-      "publicContributions": 76
+      "publicContributions": 296
     },
     {
       "login": "omama44",
@@ -4744,9 +4780,9 @@
       "company": null,
       "twitterUsername": "Osam1010",
       "followers": 4,
-      "totalContributions": 264,
+      "totalContributions": 269,
       "privateContributions": 0,
-      "publicContributions": 264
+      "publicContributions": 269
     },
     {
       "login": "Precious-3",
@@ -4840,8 +4876,8 @@
       "company": null,
       "twitterUsername": "sulimalogy",
       "followers": 4,
-      "totalContributions": 105,
-      "privateContributions": 105,
+      "totalContributions": 120,
+      "privateContributions": 120,
       "publicContributions": 0
     },
     {
@@ -4876,9 +4912,9 @@
       "company": "CODE-X",
       "twitterUsername": null,
       "followers": 4,
-      "totalContributions": 1,
+      "totalContributions": 4,
       "privateContributions": 0,
-      "publicContributions": 1
+      "publicContributions": 4
     },
     {
       "login": "WdFathiDeveloper",
@@ -4915,18 +4951,6 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
-    },
-    {
-      "login": "yousifyou",
-      "name": "YOUSIF ANI",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/34230516?s=96&v=4",
-      "location": "Sudan",
-      "company": "ani.com",
-      "twitterUsername": "yousiftwetter",
-      "followers": 4,
-      "totalContributions": 34,
-      "privateContributions": 10,
-      "publicContributions": 24
     },
     {
       "login": "zainbeau",
@@ -5025,6 +5049,18 @@
       "publicContributions": 0
     },
     {
+      "login": "ali418",
+      "name": "Ali Adam yajoub",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/56452709?s=96&u=d96158db8761385ef7b738051c48bf483e717bcc&v=4",
+      "location": "Sudan",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 3,
+      "totalContributions": 133,
+      "privateContributions": 0,
+      "publicContributions": 133
+    },
+    {
       "login": "almhdy24",
       "name": "Elmahdi Abdallh",
       "avatarUrl": "https://avatars.githubusercontent.com/u/67668895?s=96&u=e2d5a43616ca21283c3629991693f07cb070adc4&v=4",
@@ -5032,9 +5068,9 @@
       "company": "Elmahdi Dev",
       "twitterUsername": null,
       "followers": 3,
-      "totalContributions": 1158,
+      "totalContributions": 1167,
       "privateContributions": 0,
-      "publicContributions": 1158
+      "publicContributions": 1167
     },
     {
       "login": "Almuez-Azrg",
@@ -5056,9 +5092,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 3,
-      "totalContributions": 1,
+      "totalContributions": 0,
       "privateContributions": 0,
-      "publicContributions": 1
+      "publicContributions": 0
     },
     {
       "login": "amged-abdeen",
@@ -5080,9 +5116,9 @@
       "company": "Ammar SD",
       "twitterUsername": null,
       "followers": 3,
-      "totalContributions": 113,
+      "totalContributions": 109,
       "privateContributions": 0,
-      "publicContributions": 113
+      "publicContributions": 109
     },
     {
       "login": "Amononadv",
@@ -5092,9 +5128,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 3,
-      "totalContributions": 15,
+      "totalContributions": 16,
       "privateContributions": 0,
-      "publicContributions": 15
+      "publicContributions": 16
+    },
+    {
+      "login": "Anasshouran",
+      "name": "Anas Houran",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/75089818?s=96&u=042dd96515be901e8c5d71eae7314704a4f90373&v=4",
+      "location": "Sudan",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 3,
+      "totalContributions": 517,
+      "privateContributions": 0,
+      "publicContributions": 517
     },
     {
       "login": "AniesAliasGethub",
@@ -5229,6 +5277,18 @@
       "publicContributions": 0
     },
     {
+      "login": "Fury8oy96",
+      "name": "Mohamed Abass",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/224806690?s=96&v=4",
+      "location": "Khartoum - Sudan",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 3,
+      "totalContributions": 1011,
+      "privateContributions": 982,
+      "publicContributions": 29
+    },
+    {
       "login": "harithsiddiq",
       "name": "Harith Siddiq",
       "avatarUrl": "https://avatars.githubusercontent.com/u/21970011?s=96&u=89cf6e73acbd957fd347711513165b677bb49fbb&v=4",
@@ -5236,9 +5296,9 @@
       "company": null,
       "twitterUsername": "SiddiqHarith",
       "followers": 3,
-      "totalContributions": 97,
+      "totalContributions": 84,
       "privateContributions": 0,
-      "publicContributions": 97
+      "publicContributions": 84
     },
     {
       "login": "hassan-alzubair",
@@ -5272,8 +5332,8 @@
       "company": "Pixoend",
       "twitterUsername": null,
       "followers": 3,
-      "totalContributions": 116,
-      "privateContributions": 116,
+      "totalContributions": 140,
+      "privateContributions": 140,
       "publicContributions": 0
     },
     {
@@ -5281,12 +5341,12 @@
       "name": "Huzaifa Mohammed",
       "avatarUrl": "https://avatars.githubusercontent.com/u/216819251?s=96&u=696c67806aaf74bac7afd84d85e8d63274fd9cc0&v=4",
       "location": "Kassala, Sudan",
-      "company": "huzifamohammed.dev",
+      "company": null,
       "twitterUsername": null,
       "followers": 3,
-      "totalContributions": 80,
+      "totalContributions": 93,
       "privateContributions": 2,
-      "publicContributions": 78
+      "publicContributions": 91
     },
     {
       "login": "ibrahim-eo",
@@ -5308,9 +5368,21 @@
       "company": null,
       "twitterUsername": "ibrahim_fatho",
       "followers": 3,
-      "totalContributions": 7,
+      "totalContributions": 12,
       "privateContributions": 0,
-      "publicContributions": 7
+      "publicContributions": 12
+    },
+    {
+      "login": "IsrarElsharif",
+      "name": "Israr Abd Al-karim Elsharif",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/139669935?s=96&u=88c6d90fe87501496686d255c6a02c946ab5487c&v=4",
+      "location": "Sudan / Khartum",
+      "company": "Omdurman Islamic University",
+      "twitterUsername": null,
+      "followers": 3,
+      "totalContributions": 1,
+      "privateContributions": 0,
+      "publicContributions": 1
     },
     {
       "login": "Itzemmanuel",
@@ -5356,9 +5428,9 @@
       "company": "Nile Hive Concept",
       "twitterUsername": null,
       "followers": 3,
-      "totalContributions": 495,
+      "totalContributions": 497,
       "privateContributions": 0,
-      "publicContributions": 495
+      "publicContributions": 497
     },
     {
       "login": "ma7m0ud",
@@ -5428,9 +5500,9 @@
       "company": "freelancer",
       "twitterUsername": null,
       "followers": 3,
-      "totalContributions": 1,
+      "totalContributions": 0,
       "privateContributions": 0,
-      "publicContributions": 1
+      "publicContributions": 0
     },
     {
       "login": "MawadaAlrashed",
@@ -5548,9 +5620,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 3,
-      "totalContributions": 181,
+      "totalContributions": 176,
       "privateContributions": 0,
-      "publicContributions": 181
+      "publicContributions": 176
     },
     {
       "login": "mohtaddi",
@@ -5565,12 +5637,36 @@
       "publicContributions": 0
     },
     {
+      "login": "mona09209",
+      "name": "Mona Mohamed",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/71096287?s=96&u=c75e386665298585903cb82687ddfc483808669b&v=4",
+      "location": "Sudan",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 3,
+      "totalContributions": 24,
+      "privateContributions": 0,
+      "publicContributions": 24
+    },
+    {
       "login": "MuatzAzhary",
       "name": "Moataz Azhary",
       "avatarUrl": "https://avatars.githubusercontent.com/u/95884101?s=96&v=4",
       "location": "Sudan",
       "company": null,
       "twitterUsername": null,
+      "followers": 3,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
+      "login": "muazbw",
+      "name": "muazbw",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/22075413?s=96&v=4",
+      "location": "khartoum",
+      "company": null,
+      "twitterUsername": "muazsudan",
       "followers": 3,
       "totalContributions": 0,
       "privateContributions": 0,
@@ -5625,6 +5721,30 @@
       "publicContributions": 0
     },
     {
+      "login": "nujoudbiotech",
+      "name": "NJOOD BASHEER",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/340936273?s=96&u=fdb093ce8777337d31af8f850eb788df06ed72fc&v=4",
+      "location": "SUDAN",
+      "company": "University student",
+      "twitterUsername": null,
+      "followers": 3,
+      "totalContributions": 80,
+      "privateContributions": 0,
+      "publicContributions": 80
+    },
+    {
+      "login": "ohaventura",
+      "name": "Bettito",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/244531636?s=96&u=f5101c4f6420e920e15d58c59eba5305288af8bf&v=4",
+      "location": "South Sudan",
+      "company": "@onlyfans",
+      "twitterUsername": null,
+      "followers": 3,
+      "totalContributions": 4,
+      "privateContributions": 0,
+      "publicContributions": 4
+    },
+    {
       "login": "OlaKarrar",
       "name": "Ola Karrar",
       "avatarUrl": "https://avatars.githubusercontent.com/u/16732820?s=96&u=dc41b9cfa10ce77335f5541dfe49ac169b0f71ca&v=4",
@@ -5643,18 +5763,6 @@
       "location": "Sudan",
       "company": "Khartoum",
       "twitterUsername": "Zandia2020",
-      "followers": 3,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
-      "login": "Osama2012",
-      "name": "Osama Abdulhameed madani",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/91208495?s=96&u=0dac51602a7533f56fdde4b37af95ab46fcd75b7&v=4",
-      "location": "Sudan",
-      "company": null,
-      "twitterUsername": "Osama_Dev",
       "followers": 3,
       "totalContributions": 0,
       "privateContributions": 0,
@@ -5848,9 +5956,9 @@
       "company": "Sudan Financial Services Company",
       "twitterUsername": null,
       "followers": 3,
-      "totalContributions": 198,
+      "totalContributions": 204,
       "privateContributions": 33,
-      "publicContributions": 165
+      "publicContributions": 171
     },
     {
       "login": "Abu-Lujain",
@@ -5859,66 +5967,6 @@
       "location": "Sudan",
       "company": null,
       "twitterUsername": null,
-      "followers": 2,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
-      "login": "addsee",
-      "name": "Mo Suliman",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/44055513?s=96&v=4",
-      "location": "Sudan",
-      "company": "Suda tech",
-      "twitterUsername": null,
-      "followers": 2,
-      "totalContributions": 55,
-      "privateContributions": 0,
-      "publicContributions": 55
-    },
-    {
-      "login": "AliMAlsmani",
-      "name": "Ali Alsmani",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/48387945?s=96&u=17d1a302dd506629f9be5d5a83bde597b1a1deea&v=4",
-      "location": "Sudan 🇸🇩",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 2,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
-      "login": "Ana090",
-      "name": "Anas Mohamed Adam",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/191661845?s=96&u=fdfc33e31f0c078025d4ea9591b0de18c34feaee&v=4",
-      "location": "SUDAN",
-      "company": "TECHNICAL TOP FOR  ELECTRICITY & INFORMATION TECHNOLOGY",
-      "twitterUsername": null,
-      "followers": 2,
-      "totalContributions": 17,
-      "privateContributions": 0,
-      "publicContributions": 17
-    },
-    {
-      "login": "JOJOADDA",
-      "name": "Mojahed Adam",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/194369816?s=96&v=4",
-      "location": "Khartoum",
-      "company": "Suda-technologies",
-      "twitterUsername": null,
-      "followers": 2,
-      "totalContributions": 97,
-      "privateContributions": 0,
-      "publicContributions": 97
-    },
-    {
-      "login": "mohamed260",
-      "name": "Mohamed fox",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/50184103?s=96&u=a4a7e9ae59f8c710292028ac8eb8629801a25bd4&v=4",
-      "location": "Sudan Khartoum",
-      "company": "Laravel",
-      "twitterUsername": "mohamed_fox2600",
       "followers": 2,
       "totalContributions": 0,
       "privateContributions": 0,
@@ -5949,60 +5997,12 @@
       "publicContributions": 0
     },
     {
-      "login": "QShutta",
-      "name": "AbuAlqasim",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/104342138?s=96&u=308c8e956129799507b45471470d6d6ac16f045b&v=4",
-      "location": "Sudan,Khartoum,Bahri,SharqAlnail",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 2,
-      "totalContributions": 17,
-      "privateContributions": 0,
-      "publicContributions": 17
-    },
-    {
-      "login": "wadsleh",
-      "name": "Murtada saleh",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/83772089?s=96&v=4",
-      "location": "Sudan",
-      "company": "Self-employed / Freelancer",
-      "twitterUsername": null,
-      "followers": 2,
-      "totalContributions": 289,
-      "privateContributions": 0,
-      "publicContributions": 289
-    },
-    {
-      "login": "wellawet",
-      "name": "Wella Awet",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/37884745?s=96&u=8c02e9425cdf6bab12144e8fbe91e2dbca52ff3b&v=4",
-      "location": "South Sudan",
-      "company": "Kudual Systems",
-      "twitterUsername": "wellawet",
-      "followers": 2,
-      "totalContributions": 548,
-      "privateContributions": 547,
-      "publicContributions": 1
-    },
-    {
       "login": "Winter-Soldier-Sp",
       "name": "Albaraa Altjani Mohammed Osman",
       "avatarUrl": "https://avatars.githubusercontent.com/u/62789976?s=96&u=fbafe0ca386e00a88d0ff6aacf3ca59372e32c46&v=4",
       "location": "Sudan",
       "company": null,
       "twitterUsername": null,
-      "followers": 2,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
-      "login": "xaviermading",
-      "name": "_mading",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/100043515?s=96&u=abf60babf7328be64953661c0f6bbf3b3b23fe29&v=4",
-      "location": "South Sudan",
-      "company": null,
-      "twitterUsername": "mading_kuer",
       "followers": 2,
       "totalContributions": 0,
       "privateContributions": 0,
