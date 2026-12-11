@@ -1,6 +1,6 @@
 {
-  "checkpoint": 120,
-  "lastRunAt": "2026-12-10T09:56:39.897Z",
+  "checkpoint": 125,
+  "lastRunAt": "2026-12-11T03:48:03.729Z",
   "countries": {
     "afghanistan": {
       "lastCollectedAt": "2026-11-28T19:14:45.949Z"
@@ -363,16 +363,16 @@
       "lastCollectedAt": "2026-11-27T08:53:45.345Z"
     },
     "syria": {
-      "lastCollectedAt": "2026-11-27T08:53:45.345Z"
+      "lastCollectedAt": "2026-12-11T03:48:03.729Z"
     },
     "tanzania": {
-      "lastCollectedAt": "2026-11-27T08:53:45.345Z"
+      "lastCollectedAt": "2026-12-11T03:48:03.729Z"
     },
     "thailand": {
-      "lastCollectedAt": "2026-11-17T04:15:40.128Z"
+      "lastCollectedAt": "2026-12-11T03:48:03.729Z"
     },
     "tunisia": {
-      "lastCollectedAt": "2026-11-27T19:23:42.633Z"
+      "lastCollectedAt": "2026-12-11T03:48:03.729Z"
     },
     "turkey": {
       "lastCollectedAt": "2026-11-27T19:23:42.633Z"
@@ -418,7 +418,6 @@
     }
   },
   "requeue": [
-    "china",
     "hong kong",
     "taiwan",
     "cyprus",
@@ -439,7 +438,6 @@
     "japan",
     "jordan",
     "kazakhstan",
-    "thailand",
     "netherlands",
     "new zealand",
     "united kingdom",
@@ -457,6 +455,8 @@
     "canada",
     "south korea",
     "spain",
-    "sweden"
+    "sweden",
+    "china",
+    "switzerland"
   ]
 }
