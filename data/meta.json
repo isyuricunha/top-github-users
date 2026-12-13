@@ -1,12 +1,12 @@
 {
-  "checkpoint": 135,
-  "lastRunAt": "2026-12-12T11:26:40.628Z",
+  "checkpoint": 2,
+  "lastRunAt": "2026-12-13T03:13:48.815Z",
   "countries": {
     "afghanistan": {
-      "lastCollectedAt": "2026-11-28T19:14:45.949Z"
+      "lastCollectedAt": "2026-12-13T03:13:48.815Z"
     },
     "albania": {
-      "lastCollectedAt": "2026-11-28T19:14:45.949Z"
+      "lastCollectedAt": "2026-12-13T03:13:48.815Z"
     },
     "algeria": {
       "lastCollectedAt": "2026-11-28T19:14:45.949Z"
@@ -108,7 +108,7 @@
       "lastCollectedAt": "2026-11-30T22:56:41.314Z"
     },
     "cyprus": {
-      "lastCollectedAt": "2026-11-07T23:06:19.055Z"
+      "lastCollectedAt": "2026-12-13T03:13:48.815Z"
     },
     "czechia": {
       "lastCollectedAt": "2026-11-20T12:09:49.679Z"
@@ -405,20 +405,19 @@
       "lastCollectedAt": "2026-11-28T10:49:55.250Z"
     },
     "yemen": {
-      "lastCollectedAt": "2026-11-28T10:49:55.250Z"
+      "lastCollectedAt": "2026-12-13T03:13:48.815Z"
     },
     "zambia": {
-      "lastCollectedAt": "2026-11-28T10:49:55.250Z"
+      "lastCollectedAt": "2026-12-13T03:13:48.815Z"
     },
     "zimbabwe": {
-      "lastCollectedAt": "2026-11-28T10:49:55.250Z"
+      "lastCollectedAt": "2026-12-13T03:13:48.815Z"
     },
     "mozambique": {
       "lastCollectedAt": "2026-12-06T23:42:18.471Z"
     }
   },
   "requeue": [
-    "cyprus",
     "czechia",
     "denmark",
     "egypt",

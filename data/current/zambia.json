@@ -4,7 +4,7 @@
   "cities": [
     "Lusaka"
   ],
-  "collectedAt": "2026-11-28T10:46:31.282Z",
+  "collectedAt": "2026-12-13T03:04:23.150Z",
   "minimumFollowers": 6,
   "users": [
     {
@@ -14,10 +14,10 @@
       "location": "Lusaka, Zambia",
       "company": null,
       "twitterUsername": "malgamves",
-      "followers": 435,
-      "totalContributions": 225,
-      "privateContributions": 203,
-      "publicContributions": 22
+      "followers": 437,
+      "totalContributions": 220,
+      "privateContributions": 201,
+      "publicContributions": 19
     },
     {
       "login": "Billypeterlennards",
@@ -34,14 +34,14 @@
     {
       "login": "ritchiemwewa",
       "name": "Ritchie Mwewa",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/74001397?s=96&u=2e8d08399d32965e11718cd276807cc0e6199193&v=4",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/74001397?s=96&u=70fe446a2d34bc84e251694e01b6353f6aacb7f3&v=4",
       "location": "Zambia",
       "company": null,
       "twitterUsername": null,
-      "followers": 309,
-      "totalContributions": 921,
+      "followers": 311,
+      "totalContributions": 862,
       "privateContributions": 53,
-      "publicContributions": 868
+      "publicContributions": 809
     },
     {
       "login": "KMKCODER",
@@ -50,10 +50,10 @@
       "location": "Ndola, Zambia",
       "company": "KmkCoder",
       "twitterUsername": null,
-      "followers": 238,
-      "totalContributions": 280,
-      "privateContributions": 255,
-      "publicContributions": 25
+      "followers": 250,
+      "totalContributions": 304,
+      "privateContributions": 274,
+      "publicContributions": 30
     },
     {
       "login": "Joshk21758",
@@ -62,7 +62,7 @@
       "location": "Lusaka, Zambia",
       "company": null,
       "twitterUsername": null,
-      "followers": 235,
+      "followers": 238,
       "totalContributions": 105,
       "privateContributions": 0,
       "publicContributions": 105
@@ -74,10 +74,10 @@
       "location": "Zambia",
       "company": "@Lupleg",
       "twitterUsername": "Alisikaundi",
-      "followers": 219,
-      "totalContributions": 3216,
-      "privateContributions": 2468,
-      "publicContributions": 748
+      "followers": 221,
+      "totalContributions": 3268,
+      "privateContributions": 2504,
+      "publicContributions": 764
     },
     {
       "login": "boniface",
@@ -87,8 +87,8 @@
       "company": "Zambia",
       "twitterUsername": null,
       "followers": 191,
-      "totalContributions": 3288,
-      "privateContributions": 2995,
+      "totalContributions": 3256,
+      "privateContributions": 2963,
       "publicContributions": 293
     },
     {
@@ -98,9 +98,9 @@
       "location": "Zambia",
       "company": "@pencilcasestudios",
       "twitterUsername": "silumesii",
-      "followers": 170,
-      "totalContributions": 188,
-      "privateContributions": 86,
+      "followers": 169,
+      "totalContributions": 161,
+      "privateContributions": 59,
       "publicContributions": 102
     },
     {
@@ -122,10 +122,10 @@
       "location": "Zambia",
       "company": "@EducoreServices",
       "twitterUsername": null,
-      "followers": 145,
-      "totalContributions": 73,
+      "followers": 146,
+      "totalContributions": 74,
       "privateContributions": 1,
-      "publicContributions": 72
+      "publicContributions": 73
     },
     {
       "login": "akebu6",
@@ -146,10 +146,10 @@
       "location": "Lusaka, Zambia",
       "company": null,
       "twitterUsername": null,
-      "followers": 120,
-      "totalContributions": 1101,
-      "privateContributions": 331,
-      "publicContributions": 770
+      "followers": 125,
+      "totalContributions": 1218,
+      "privateContributions": 405,
+      "publicContributions": 813
     },
     {
       "login": "geraldmaboshe",
@@ -159,9 +159,9 @@
       "company": null,
       "twitterUsername": "geraldmaboshe",
       "followers": 116,
-      "totalContributions": 26,
-      "privateContributions": 18,
-      "publicContributions": 8
+      "totalContributions": 44,
+      "privateContributions": 37,
+      "publicContributions": 7
     },
     {
       "login": "KayLemba",
@@ -176,6 +176,18 @@
       "publicContributions": 80
     },
     {
+      "login": "swengineermwi",
+      "name": "Mwila B.K.",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/40128242?s=96&u=6f330df65cd875f1f5238514bf1df28da8b520f1&v=4",
+      "location": "Zambia",
+      "company": "PICKANAPP ZAMBIA",
+      "twitterUsername": null,
+      "followers": 110,
+      "totalContributions": 1118,
+      "privateContributions": 1012,
+      "publicContributions": 106
+    },
+    {
       "login": "twmbx",
       "name": "Twaambo Haamucenje",
       "avatarUrl": "https://avatars.githubusercontent.com/u/536306?s=96&u=5b070bb61a4ec9f316ba7c609470eb98c2b00d4a&v=4",
@@ -183,8 +195,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 108,
-      "totalContributions": 465,
-      "privateContributions": 458,
+      "totalContributions": 754,
+      "privateContributions": 747,
       "publicContributions": 7
     },
     {
@@ -194,9 +206,9 @@
       "location": "Lusaka, Zambia",
       "company": "Kuseni Digital Inc Zambia",
       "twitterUsername": null,
-      "followers": 106,
-      "totalContributions": 2644,
-      "privateContributions": 2641,
+      "followers": 107,
+      "totalContributions": 2542,
+      "privateContributions": 2539,
       "publicContributions": 3
     },
     {
@@ -206,22 +218,10 @@
       "location": "Zambia",
       "company": "TechTonic Inc.",
       "twitterUsername": "yambwa_imwaka",
-      "followers": 106,
-      "totalContributions": 157,
+      "followers": 107,
+      "totalContributions": 142,
       "privateContributions": 60,
-      "publicContributions": 97
-    },
-    {
-      "login": "swengineermwi",
-      "name": "Mwila B.K.",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/40128242?s=96&u=6f330df65cd875f1f5238514bf1df28da8b520f1&v=4",
-      "location": "Zambia",
-      "company": "PICKANAPP ZAMBIA",
-      "twitterUsername": null,
-      "followers": 105,
-      "totalContributions": 923,
-      "privateContributions": 820,
-      "publicContributions": 103
+      "publicContributions": 82
     },
     {
       "login": "blessedjasonmwanza",
@@ -230,9 +230,9 @@
       "location": "Lusaka, Zambia",
       "company": "@ChessiansGroup",
       "twitterUsername": "mwanzabj",
-      "followers": 104,
-      "totalContributions": 2254,
-      "privateContributions": 1975,
+      "followers": 105,
+      "totalContributions": 2493,
+      "privateContributions": 2214,
       "publicContributions": 279
     },
     {
@@ -279,21 +279,9 @@
       "company": "Diran techie",
       "twitterUsername": null,
       "followers": 96,
-      "totalContributions": 54,
+      "totalContributions": 45,
       "privateContributions": 0,
-      "publicContributions": 54
-    },
-    {
-      "login": "JojoBaPb",
-      "name": "Sipo Joe Mudenda",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/117759646?s=96&u=b6747aa98e310a1cf2784282ebb19a63492f92df&v=4",
-      "location": "Lusaka, Zambia",
-      "company": null,
-      "twitterUsername": "sipo_joe",
-      "followers": 96,
-      "totalContributions": 88,
-      "privateContributions": 47,
-      "publicContributions": 41
+      "publicContributions": 45
     },
     {
       "login": "DanielNgandu",
@@ -308,6 +296,18 @@
       "publicContributions": 7
     },
     {
+      "login": "JojoBaPb",
+      "name": "Sipo Joe Mudenda",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/117759646?s=96&u=b6747aa98e310a1cf2784282ebb19a63492f92df&v=4",
+      "location": "Lusaka, Zambia",
+      "company": null,
+      "twitterUsername": "sipo_joe",
+      "followers": 95,
+      "totalContributions": 101,
+      "privateContributions": 53,
+      "publicContributions": 48
+    },
+    {
       "login": "Doreen2002",
       "name": "MwapeDoreen",
       "avatarUrl": "https://avatars.githubusercontent.com/u/50717922?s=96&u=19789d760094d3b87c99689a2bafea1415dd70ac&v=4",
@@ -315,9 +315,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 93,
-      "totalContributions": 1164,
-      "privateContributions": 992,
-      "publicContributions": 172
+      "totalContributions": 1152,
+      "privateContributions": 968,
+      "publicContributions": 184
     },
     {
       "login": "harrybanda",
@@ -327,9 +327,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 93,
-      "totalContributions": 1419,
-      "privateContributions": 1373,
+      "totalContributions": 1526,
+      "privateContributions": 1480,
       "publicContributions": 46
+    },
+    {
+      "login": "phemia-builds",
+      "name": "Euphemia Chikungulu",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/103880289?s=96&u=3b85b52e99e1ca91a62324aaa39517833c160460&v=4",
+      "location": "Lusaka,Zambia.",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 89,
+      "totalContributions": 762,
+      "privateContributions": 78,
+      "publicContributions": 684
     },
     {
       "login": "makayi",
@@ -339,21 +351,9 @@
       "company": "@ChipperCash",
       "twitterUsername": "mbuyu_",
       "followers": 88,
-      "totalContributions": 5591,
-      "privateContributions": 5565,
-      "publicContributions": 26
-    },
-    {
-      "login": "phemia-builds",
-      "name": "Euphemia Chikungulu",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/103880289?s=96&u=3b85b52e99e1ca91a62324aaa39517833c160460&v=4",
-      "location": "Lusaka,Zambia.",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 88,
-      "totalContributions": 758,
-      "privateContributions": 68,
-      "publicContributions": 690
+      "totalContributions": 5683,
+      "privateContributions": 5656,
+      "publicContributions": 27
     },
     {
       "login": "emmanuel39hanks",
@@ -362,9 +362,9 @@
       "location": "Lusaka, Zambia",
       "company": null,
       "twitterUsername": "emmanuel_haanks",
-      "followers": 85,
-      "totalContributions": 3284,
-      "privateContributions": 2399,
+      "followers": 87,
+      "totalContributions": 3363,
+      "privateContributions": 2478,
       "publicContributions": 885
     },
     {
@@ -375,8 +375,8 @@
       "company": "TheXylem",
       "twitterUsername": "Lembani_",
       "followers": 85,
-      "totalContributions": 401,
-      "privateContributions": 400,
+      "totalContributions": 390,
+      "privateContributions": 389,
       "publicContributions": 1
     },
     {
@@ -386,9 +386,9 @@
       "location": "Lusaka, Zambia",
       "company": "Software Engineer",
       "twitterUsername": "anthony_mwenyo",
-      "followers": 81,
-      "totalContributions": 1495,
-      "privateContributions": 1483,
+      "followers": 80,
+      "totalContributions": 1480,
+      "privateContributions": 1468,
       "publicContributions": 12
     },
     {
@@ -398,10 +398,10 @@
       "location": "zambia",
       "company": null,
       "twitterUsername": null,
-      "followers": 79,
-      "totalContributions": 339,
-      "privateContributions": 93,
-      "publicContributions": 246
+      "followers": 80,
+      "totalContributions": 350,
+      "privateContributions": 102,
+      "publicContributions": 248
     },
     {
       "login": "chaw-bot",
@@ -411,8 +411,8 @@
       "company": null,
       "twitterUsername": "chawfronaut",
       "followers": 77,
-      "totalContributions": 770,
-      "privateContributions": 732,
+      "totalContributions": 861,
+      "privateContributions": 823,
       "publicContributions": 38
     },
     {
@@ -428,6 +428,18 @@
       "publicContributions": 1
     },
     {
+      "login": "engineervix",
+      "name": "Victor Miti",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/7713776?s=96&u=a3da2042f6da74a1b2c146f8bddf26bd577d3389&v=4",
+      "location": "Lusaka, Zambia",
+      "company": "@torchbox",
+      "twitterUsername": null,
+      "followers": 76,
+      "totalContributions": 3206,
+      "privateContributions": 930,
+      "publicContributions": 2276
+    },
+    {
       "login": "sjtgs",
       "name": "Joshua Chipile",
       "avatarUrl": "https://avatars.githubusercontent.com/u/7236041?s=96&u=4fbb4da86e1a0792db48c02bcf1c461f23e49adf&v=4",
@@ -435,21 +447,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 76,
-      "totalContributions": 238,
-      "privateContributions": 212,
+      "totalContributions": 295,
+      "privateContributions": 269,
       "publicContributions": 26
-    },
-    {
-      "login": "engineervix",
-      "name": "Victor Miti",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/7713776?s=96&u=a3da2042f6da74a1b2c146f8bddf26bd577d3389&v=4",
-      "location": "Lusaka, Zambia",
-      "company": "@torchbox",
-      "twitterUsername": null,
-      "followers": 75,
-      "totalContributions": 3225,
-      "privateContributions": 923,
-      "publicContributions": 2302
     },
     {
       "login": "Mutalenic",
@@ -458,10 +458,10 @@
       "location": "Livingstone, Zambia",
       "company": "Available for Hire",
       "twitterUsername": "nicomutale",
-      "followers": 75,
-      "totalContributions": 641,
-      "privateContributions": 568,
-      "publicContributions": 73
+      "followers": 74,
+      "totalContributions": 672,
+      "privateContributions": 597,
+      "publicContributions": 75
     },
     {
       "login": "chandachewe10",
@@ -471,9 +471,9 @@
       "company": "BACK-END DEVELOPER",
       "twitterUsername": "Chanda84245125",
       "followers": 73,
-      "totalContributions": 917,
-      "privateContributions": 502,
-      "publicContributions": 415
+      "totalContributions": 845,
+      "privateContributions": 419,
+      "publicContributions": 426
     },
     {
       "login": "mandelatuks",
@@ -488,28 +488,28 @@
       "publicContributions": 0
     },
     {
+      "login": "ikayz",
+      "name": "Isaac Miti",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/31007212?s=96&u=97b51978d42c9ae85855de784524ee2540f9ee8d&v=4",
+      "location": "Lusaka, Zambia",
+      "company": "Simplyblack",
+      "twitterUsername": "ikayz360",
+      "followers": 71,
+      "totalContributions": 254,
+      "privateContributions": 0,
+      "publicContributions": 254
+    },
+    {
       "login": "GraceOverMoney",
       "name": "Dev Emmanuel",
       "avatarUrl": "https://avatars.githubusercontent.com/u/173373149?s=96&v=4",
       "location": "Zambia",
       "company": null,
       "twitterUsername": null,
-      "followers": 71,
+      "followers": 70,
       "totalContributions": 1,
       "privateContributions": 0,
       "publicContributions": 1
-    },
-    {
-      "login": "ikayz",
-      "name": "Isaac Miti",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/31007212?s=96&u=97b51978d42c9ae85855de784524ee2540f9ee8d&v=4",
-      "location": "Lusaka, Zambia",
-      "company": "The Fuse",
-      "twitterUsername": "ikayz360",
-      "followers": 71,
-      "totalContributions": 247,
-      "privateContributions": 0,
-      "publicContributions": 247
     },
     {
       "login": "k9uma",
@@ -519,8 +519,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 69,
-      "totalContributions": 2457,
-      "privateContributions": 2456,
+      "totalContributions": 2719,
+      "privateContributions": 2718,
       "publicContributions": 1
     },
     {
@@ -548,18 +548,6 @@
       "publicContributions": 0
     },
     {
-      "login": "GiftBanda",
-      "name": "Gift Banda",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/43656421?s=96&u=aa5da657c54e6d919ece058bc29535e0e21fc615&v=4",
-      "location": "Lusaka, Zambia",
-      "company": "S4D Consulting",
-      "twitterUsername": "GiftBanda42",
-      "followers": 67,
-      "totalContributions": 782,
-      "privateContributions": 685,
-      "publicContributions": 97
-    },
-    {
       "login": "Big-Zude",
       "name": "Zude Mwango",
       "avatarUrl": "https://avatars.githubusercontent.com/u/40924941?s=96&u=57e806b8066eef07428daa90e3b3f01a02a9255b&v=4",
@@ -579,9 +567,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 66,
-      "totalContributions": 574,
-      "privateContributions": 573,
+      "totalContributions": 639,
+      "privateContributions": 638,
       "publicContributions": 1
+    },
+    {
+      "login": "GiftBanda",
+      "name": "Gift Banda",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/43656421?s=96&u=aa5da657c54e6d919ece058bc29535e0e21fc615&v=4",
+      "location": "Lusaka, Zambia",
+      "company": "S4D Consulting",
+      "twitterUsername": "GiftBanda42",
+      "followers": 66,
+      "totalContributions": 794,
+      "privateContributions": 697,
+      "publicContributions": 97
     },
     {
       "login": "JacobChikwanda",
@@ -591,9 +591,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 66,
-      "totalContributions": 516,
-      "privateContributions": 477,
+      "totalContributions": 506,
+      "privateContributions": 467,
       "publicContributions": 39
+    },
+    {
+      "login": "Joebbrien",
+      "name": "Joebbrien",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/17196342?s=96&u=4a82c11dc8e9b9d35b4a424022d4e72cf4a13254&v=4",
+      "location": "Lusaka, Zambia",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 66,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
     },
     {
       "login": "Chizzoz",
@@ -603,33 +615,9 @@
       "company": "One Ziko, New Revolution Inc.",
       "twitterUsername": null,
       "followers": 65,
-      "totalContributions": 2239,
-      "privateContributions": 2129,
-      "publicContributions": 110
-    },
-    {
-      "login": "Joebbrien",
-      "name": "Joebbrien",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/17196342?s=96&u=4a82c11dc8e9b9d35b4a424022d4e72cf4a13254&v=4",
-      "location": "Lusaka, Zambia",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 65,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
-      "login": "Desire01",
-      "name": "Desire Lumene",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/30283730?s=96&v=4",
-      "location": "Lusaka",
-      "company": null,
-      "twitterUsername": "Chief0v1",
-      "followers": 64,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
+      "totalContributions": 2305,
+      "privateContributions": 2152,
+      "publicContributions": 153
     },
     {
       "login": "Munsa1",
@@ -644,16 +632,40 @@
       "publicContributions": 2
     },
     {
+      "login": "Desire01",
+      "name": "Desire Lumene",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/30283730?s=96&v=4",
+      "location": "Lusaka",
+      "company": null,
+      "twitterUsername": "Chief0v1",
+      "followers": 63,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
       "login": "Chimwemwe-127001",
       "name": "Sinyinza Chimwemwe",
       "avatarUrl": "https://avatars.githubusercontent.com/u/52143815?s=96&u=32f47defc1e0b9fd64d2e0bf5ea808df3b523d62&v=4",
       "location": "Lusaka, Zambia.",
       "company": "@microverseinc",
       "twitterUsername": null,
-      "followers": 61,
-      "totalContributions": 1585,
-      "privateContributions": 1171,
-      "publicContributions": 414
+      "followers": 62,
+      "totalContributions": 1681,
+      "privateContributions": 1268,
+      "publicContributions": 413
+    },
+    {
+      "login": "Isaac-Zimba-J",
+      "name": "Isaac J Zimba",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/74758329?s=96&u=b1c58ab98f9e000363dd5f4c004d9007c9d4b05d&v=4",
+      "location": "Lusaka Zambia",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 62,
+      "totalContributions": 3240,
+      "privateContributions": 2447,
+      "publicContributions": 793
     },
     {
       "login": "daryllukas",
@@ -663,21 +675,21 @@
       "company": null,
       "twitterUsername": "daryllukas",
       "followers": 61,
-      "totalContributions": 73,
-      "privateContributions": 68,
+      "totalContributions": 78,
+      "privateContributions": 73,
       "publicContributions": 5
     },
     {
-      "login": "Isaac-Zimba-J",
-      "name": "Isaac J Zimba",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/74758329?s=96&u=b1c58ab98f9e000363dd5f4c004d9007c9d4b05d&v=4",
+      "login": "kondwani0099",
+      "name": "Kondwani Nyirenda",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/101860589?s=96&u=786e4b7b8868053ece2e64e6e262cc52d12345a2&v=4",
       "location": "Lusaka Zambia",
-      "company": null,
-      "twitterUsername": null,
+      "company": "Uniplexity AI",
+      "twitterUsername": "kondwani0099",
       "followers": 61,
-      "totalContributions": 2936,
-      "privateContributions": 2149,
-      "publicContributions": 787
+      "totalContributions": 2622,
+      "privateContributions": 2546,
+      "publicContributions": 76
     },
     {
       "login": "elisha2kyakpo1",
@@ -690,18 +702,6 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
-    },
-    {
-      "login": "kondwani0099",
-      "name": "Kondwani Nyirenda",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/101860589?s=96&u=786e4b7b8868053ece2e64e6e262cc52d12345a2&v=4",
-      "location": "Lusaka Zambia",
-      "company": "Uniplexity AI",
-      "twitterUsername": "kondwani0099",
-      "followers": 60,
-      "totalContributions": 2295,
-      "privateContributions": 2219,
-      "publicContributions": 76
     },
     {
       "login": "chichi88lyang",
@@ -723,9 +723,21 @@
       "company": "Polaris Cloud AI",
       "twitterUsername": null,
       "followers": 59,
-      "totalContributions": 305,
+      "totalContributions": 325,
       "privateContributions": 0,
-      "publicContributions": 305
+      "publicContributions": 325
+    },
+    {
+      "login": "ceethedev",
+      "name": "Cheelo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/112832809?s=96&u=647c19da0d24b3bffad5c613be4050d58f9b82e5&v=4",
+      "location": "Lusaka, Zambia.",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 57,
+      "totalContributions": 34,
+      "privateContributions": 0,
+      "publicContributions": 34
     },
     {
       "login": "medsonmoombe",
@@ -735,9 +747,9 @@
       "company": "software Developer",
       "twitterUsername": "emmanue78388405",
       "followers": 57,
-      "totalContributions": 508,
-      "privateContributions": 415,
-      "publicContributions": 93
+      "totalContributions": 497,
+      "privateContributions": 403,
+      "publicContributions": 94
     },
     {
       "login": "richie1988",
@@ -747,8 +759,8 @@
       "company": null,
       "twitterUsername": "RichardSikao",
       "followers": 57,
-      "totalContributions": 174,
-      "privateContributions": 152,
+      "totalContributions": 176,
+      "privateContributions": 154,
       "publicContributions": 22
     },
     {
@@ -762,30 +774,6 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
-    },
-    {
-      "login": "c00p75",
-      "name": "George M'sapenda",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/78291662?s=96&u=72472af8dde15c5310759a2f534f86ed26828d5a&v=4",
-      "location": "Lusaka, Zambia",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 56,
-      "totalContributions": 8150,
-      "privateContributions": 7331,
-      "publicContributions": 819
-    },
-    {
-      "login": "ceethedev",
-      "name": "Cheelo",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/112832809?s=96&u=647c19da0d24b3bffad5c613be4050d58f9b82e5&v=4",
-      "location": "Lusaka, Zambia.",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 56,
-      "totalContributions": 91,
-      "privateContributions": 0,
-      "publicContributions": 91
     },
     {
       "login": "Kondwanihm",
@@ -819,8 +807,8 @@
       "company": "@hackersguild",
       "twitterUsername": "abednegot47",
       "followers": 55,
-      "totalContributions": 2796,
-      "privateContributions": 2783,
+      "totalContributions": 2886,
+      "privateContributions": 2873,
       "publicContributions": 13
     },
     {
@@ -831,9 +819,21 @@
       "company": null,
       "twitterUsername": "MikeMambwe",
       "followers": 55,
-      "totalContributions": 403,
-      "privateContributions": 340,
-      "publicContributions": 63
+      "totalContributions": 388,
+      "privateContributions": 336,
+      "publicContributions": 52
+    },
+    {
+      "login": "c00p75",
+      "name": "George M'sapenda",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/78291662?s=96&u=72472af8dde15c5310759a2f534f86ed26828d5a&v=4",
+      "location": "Lusaka, Zambia",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 55,
+      "totalContributions": 8765,
+      "privateContributions": 7689,
+      "publicContributions": 1076
     },
     {
       "login": "kapansa",
@@ -843,9 +843,9 @@
       "company": "@ModernDevsAcademy",
       "twitterUsername": null,
       "followers": 55,
-      "totalContributions": 274,
-      "privateContributions": 257,
-      "publicContributions": 17
+      "totalContributions": 254,
+      "privateContributions": 236,
+      "publicContributions": 18
     },
     {
       "login": "kingsdisease19",
@@ -854,10 +854,10 @@
       "location": "lusaka zambia",
       "company": "Lusaka, Zambia",
       "twitterUsername": null,
-      "followers": 53,
-      "totalContributions": 39,
+      "followers": 54,
+      "totalContributions": 42,
       "privateContributions": 0,
-      "publicContributions": 39
+      "publicContributions": 42
     },
     {
       "login": "Mwapsam",
@@ -866,10 +866,10 @@
       "location": "Zambia",
       "company": "mwapsam@gmail.com",
       "twitterUsername": "mwapesamuel4",
-      "followers": 53,
-      "totalContributions": 2536,
-      "privateContributions": 2425,
-      "publicContributions": 111
+      "followers": 52,
+      "totalContributions": 2709,
+      "privateContributions": 2582,
+      "publicContributions": 127
     },
     {
       "login": "mwenku",
@@ -878,22 +878,10 @@
       "location": "Zambia",
       "company": null,
       "twitterUsername": null,
-      "followers": 53,
+      "followers": 52,
       "totalContributions": 865,
       "privateContributions": 796,
       "publicContributions": 69
-    },
-    {
-      "login": "ArnoldFromancius",
-      "name": "Arnold Fromancius. Tembo",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/40474427?s=96&u=6d1e7557756670da9fc2a15d0b572ac5f026217d&v=4",
-      "location": "Kitwe, Zambia.",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 52,
-      "totalContributions": 53,
-      "privateContributions": 21,
-      "publicContributions": 32
     },
     {
       "login": "izzyjere",
@@ -902,22 +890,10 @@
       "location": "Lusaka, Zambia",
       "company": null,
       "twitterUsername": null,
-      "followers": 52,
-      "totalContributions": 899,
-      "privateContributions": 754,
-      "publicContributions": 145
-    },
-    {
-      "login": "Dexterfury",
-      "name": "Raphael Daka",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/25161437?s=96&u=6149c1208fef0ab95ac2feb78436d357fa805d47&v=4",
-      "location": "Zambia, Lusaka",
-      "company": null,
-      "twitterUsername": null,
       "followers": 51,
-      "totalContributions": 108,
-      "privateContributions": 0,
-      "publicContributions": 108
+      "totalContributions": 991,
+      "privateContributions": 846,
+      "publicContributions": 145
     },
     {
       "login": "kinginthenorthcodez",
@@ -927,21 +903,21 @@
       "company": null,
       "twitterUsername": "kinthenorthcode",
       "followers": 51,
-      "totalContributions": 107,
-      "privateContributions": 98,
+      "totalContributions": 106,
+      "privateContributions": 97,
       "publicContributions": 9
     },
     {
-      "login": "uncledevhq",
-      "name": "Chomba",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/69033268?s=96&u=06eeebcccf5233db4cdddc784fdd3ba8cb92ed8f&v=4",
-      "location": "Lusaka, Zambia",
-      "company": "@ChatNestAI | @bongohive-consult  | @Pictopus",
-      "twitterUsername": "uncledevhq",
+      "login": "Dexterfury",
+      "name": "Raphael Daka",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/25161437?s=96&u=6149c1208fef0ab95ac2feb78436d357fa805d47&v=4",
+      "location": "Zambia, Lusaka",
+      "company": null,
+      "twitterUsername": null,
       "followers": 50,
-      "totalContributions": 1111,
-      "privateContributions": 1077,
-      "publicContributions": 34
+      "totalContributions": 107,
+      "privateContributions": 0,
+      "publicContributions": 107
     },
     {
       "login": "JEFFKAY16",
@@ -950,9 +926,9 @@
       "location": "Lusaka Zambia",
       "company": null,
       "twitterUsername": null,
-      "followers": 49,
-      "totalContributions": 575,
-      "privateContributions": 574,
+      "followers": 50,
+      "totalContributions": 536,
+      "privateContributions": 535,
       "publicContributions": 1
     },
     {
@@ -962,10 +938,46 @@
       "location": "Zambia",
       "company": "Microverse",
       "twitterUsername": null,
-      "followers": 49,
+      "followers": 50,
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
+    },
+    {
+      "login": "uncledevhq",
+      "name": "Chomba",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/69033268?s=96&u=06eeebcccf5233db4cdddc784fdd3ba8cb92ed8f&v=4",
+      "location": "Lusaka, Zambia",
+      "company": "@ChatNestAI | @bongohive-consult  | @Pictopus",
+      "twitterUsername": "uncledevhq",
+      "followers": 50,
+      "totalContributions": 1165,
+      "privateContributions": 1131,
+      "publicContributions": 34
+    },
+    {
+      "login": "ArnoldFromancius",
+      "name": "Arnold Fromancius. Tembo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/40474427?s=96&u=6d1e7557756670da9fc2a15d0b572ac5f026217d&v=4",
+      "location": "Ndola, Zambia.",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 49,
+      "totalContributions": 90,
+      "privateContributions": 32,
+      "publicContributions": 58
+    },
+    {
+      "login": "cma1uba",
+      "name": "Maluba Choonya",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/175833401?s=96&u=197aeddd697b368be9555cea07184f6ac72c017b&v=4",
+      "location": "Zambia",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 48,
+      "totalContributions": 279,
+      "privateContributions": 110,
+      "publicContributions": 169
     },
     {
       "login": "hallix",
@@ -987,9 +999,9 @@
       "company": "University of Zambia",
       "twitterUsername": "lightonphiri",
       "followers": 48,
-      "totalContributions": 903,
-      "privateContributions": 687,
-      "publicContributions": 216
+      "totalContributions": 1272,
+      "privateContributions": 990,
+      "publicContributions": 282
     },
     {
       "login": "sikaili99",
@@ -999,9 +1011,9 @@
       "company": "PanaBIOS",
       "twitterUsername": "sikaili99",
       "followers": 48,
-      "totalContributions": 915,
-      "privateContributions": 846,
-      "publicContributions": 69
+      "totalContributions": 916,
+      "privateContributions": 848,
+      "publicContributions": 68
     },
     {
       "login": "aubreyzulu",
@@ -1011,21 +1023,9 @@
       "company": "@BongoHive",
       "twitterUsername": null,
       "followers": 47,
-      "totalContributions": 1564,
-      "privateContributions": 1461,
-      "publicContributions": 103
-    },
-    {
-      "login": "cma1uba",
-      "name": "Maluba Choonya",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/175833401?s=96&u=197aeddd697b368be9555cea07184f6ac72c017b&v=4",
-      "location": "Zambia",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 47,
-      "totalContributions": 282,
-      "privateContributions": 115,
-      "publicContributions": 167
+      "totalContributions": 1798,
+      "privateContributions": 1754,
+      "publicContributions": 44
     },
     {
       "login": "Mulubwa17",
@@ -1040,6 +1040,18 @@
       "publicContributions": 14
     },
     {
+      "login": "pumulo-mufalali",
+      "name": "Pumulo Mufalali",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/110940686?s=96&u=e6aae997981fc9124959470fb4b897949c862e46&v=4",
+      "location": "Lusaka, Zambia",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 46,
+      "totalContributions": 3619,
+      "privateContributions": 3267,
+      "publicContributions": 352
+    },
+    {
       "login": "RedTechKnight",
       "name": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/39024346?s=96&u=a4c84a919021f01bd67c3c81f01e452321e989ba&v=4",
@@ -1047,8 +1059,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 46,
-      "totalContributions": 130,
-      "privateContributions": 130,
+      "totalContributions": 110,
+      "privateContributions": 110,
       "publicContributions": 0
     },
     {
@@ -1059,9 +1071,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 46,
-      "totalContributions": 561,
+      "totalContributions": 555,
       "privateContributions": 0,
-      "publicContributions": 561
+      "publicContributions": 555
     },
     {
       "login": "leemlwando",
@@ -1071,9 +1083,21 @@
       "company": "@microtechcloudsolutions",
       "twitterUsername": null,
       "followers": 45,
-      "totalContributions": 343,
-      "privateContributions": 339,
+      "totalContributions": 328,
+      "privateContributions": 324,
       "publicContributions": 4
+    },
+    {
+      "login": "madlabs-ally",
+      "name": "Madalitso Simbeye",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/55710867?s=96&u=4f262757c1e66423544ff55fc0edf74c38467146&v=4",
+      "location": "Zambia",
+      "company": "@Yeah-africa",
+      "twitterUsername": null,
+      "followers": 45,
+      "totalContributions": 1249,
+      "privateContributions": 1177,
+      "publicContributions": 72
     },
     {
       "login": "wazabanda",
@@ -1083,9 +1107,9 @@
       "company": null,
       "twitterUsername": "Dev_Waza",
       "followers": 45,
-      "totalContributions": 521,
-      "privateContributions": 450,
-      "publicContributions": 71
+      "totalContributions": 546,
+      "privateContributions": 469,
+      "publicContributions": 77
     },
     {
       "login": "Chingaipe",
@@ -1107,9 +1131,9 @@
       "company": null,
       "twitterUsername": "nday_media",
       "followers": 44,
-      "totalContributions": 108,
+      "totalContributions": 45,
       "privateContributions": 7,
-      "publicContributions": 101
+      "publicContributions": 38
     },
     {
       "login": "WEZZY2024",
@@ -1131,33 +1155,21 @@
       "company": "@bongohive",
       "twitterUsername": "alfayo_Kat",
       "followers": 43,
-      "totalContributions": 2295,
-      "privateContributions": 2286,
+      "totalContributions": 2452,
+      "privateContributions": 2443,
       "publicContributions": 9
     },
     {
-      "login": "madlabs-ally",
-      "name": "Madalitso Simbeye",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/55710867?s=96&u=4f262757c1e66423544ff55fc0edf74c38467146&v=4",
-      "location": "Zambia",
-      "company": "@Yeah-africa",
-      "twitterUsername": null,
+      "login": "knyambee",
+      "name": "Kelvin Nyambe",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/54047096?s=96&u=5833fc3507ad11da7e40dbcde50b75f4f5516fc3&v=4",
+      "location": "Lusaka, Zambia",
+      "company": "@zeydian",
+      "twitterUsername": "knyambee",
       "followers": 43,
-      "totalContributions": 1285,
-      "privateContributions": 1209,
-      "publicContributions": 76
-    },
-    {
-      "login": "Tchilo",
-      "name": "Taro Chilongoshi",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/25851836?s=96&u=cb67973bb43c99b2f15658d5a43c3f9d93b7a48c&v=4",
-      "location": "Zambia",
-      "company": "Unknown",
-      "twitterUsername": null,
-      "followers": 43,
-      "totalContributions": 16,
-      "privateContributions": 15,
-      "publicContributions": 1
+      "totalContributions": 884,
+      "privateContributions": 872,
+      "publicContributions": 12
     },
     {
       "login": "comfortchambeshi",
@@ -1167,9 +1179,9 @@
       "company": "Witlevels",
       "twitterUsername": "comfortbatcall",
       "followers": 42,
-      "totalContributions": 1773,
-      "privateContributions": 1728,
-      "publicContributions": 45
+      "totalContributions": 1726,
+      "privateContributions": 1719,
+      "publicContributions": 7
     },
     {
       "login": "kampsy",
@@ -1179,21 +1191,21 @@
       "company": null,
       "twitterUsername": "kampsy",
       "followers": 42,
-      "totalContributions": 1675,
-      "privateContributions": 1561,
-      "publicContributions": 114
+      "totalContributions": 1753,
+      "privateContributions": 1607,
+      "publicContributions": 146
     },
     {
-      "login": "knyambee",
-      "name": "Kelvin Nyambe",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/54047096?s=96&u=5833fc3507ad11da7e40dbcde50b75f4f5516fc3&v=4",
-      "location": "Lusaka, Zambia",
-      "company": "@zeydian",
-      "twitterUsername": "knyambee",
+      "login": "Tchilo",
+      "name": "Taro Chilongoshi",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/25851836?s=96&u=cb67973bb43c99b2f15658d5a43c3f9d93b7a48c&v=4",
+      "location": "Zambia",
+      "company": "Unknown",
+      "twitterUsername": null,
       "followers": 42,
-      "totalContributions": 885,
-      "privateContributions": 873,
-      "publicContributions": 12
+      "totalContributions": 20,
+      "privateContributions": 19,
+      "publicContributions": 1
     },
     {
       "login": "teke85",
@@ -1203,9 +1215,21 @@
       "company": "Tekmu Creations",
       "twitterUsername": "muttau",
       "followers": 42,
-      "totalContributions": 309,
-      "privateContributions": 296,
+      "totalContributions": 306,
+      "privateContributions": 293,
       "publicContributions": 13
+    },
+    {
+      "login": "asimumba",
+      "name": "Aaron Simumba",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/24398851?s=96&u=d196a1344ec331693141a2f094d52104b1c3742c&v=4",
+      "location": "Lusaka, Zambia",
+      "company": "Freelance",
+      "twitterUsername": "asimumba_",
+      "followers": 41,
+      "totalContributions": 3,
+      "privateContributions": 0,
+      "publicContributions": 3
     },
     {
       "login": "Kayonga99",
@@ -1215,8 +1239,8 @@
       "company": "@LintechZm",
       "twitterUsername": "KayongaChiteta3",
       "followers": 41,
-      "totalContributions": 367,
-      "privateContributions": 367,
+      "totalContributions": 365,
+      "privateContributions": 365,
       "publicContributions": 0
     },
     {
@@ -1227,21 +1251,9 @@
       "company": "Freelance",
       "twitterUsername": "McMunyaka",
       "followers": 41,
-      "totalContributions": 177,
+      "totalContributions": 156,
       "privateContributions": 0,
-      "publicContributions": 177
-    },
-    {
-      "login": "mwiingac",
-      "name": "Mwiinga Cheelo",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/30971762?s=96&u=03feefb9c12309f61d0c7c99bf4e827f1444c516&v=4",
-      "location": "Lusaka",
-      "company": "World Bank",
-      "twitterUsername": null,
-      "followers": 41,
-      "totalContributions": 2,
-      "privateContributions": 0,
-      "publicContributions": 2
+      "publicContributions": 156
     },
     {
       "login": "thulani196",
@@ -1256,30 +1268,6 @@
       "publicContributions": 1
     },
     {
-      "login": "asimumba",
-      "name": "Aaron Simumba",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/24398851?s=96&u=d196a1344ec331693141a2f094d52104b1c3742c&v=4",
-      "location": "Lusaka, Zambia",
-      "company": "Freelance",
-      "twitterUsername": "asimumba_",
-      "followers": 40,
-      "totalContributions": 3,
-      "privateContributions": 0,
-      "publicContributions": 3
-    },
-    {
-      "login": "DalitsoKasonde",
-      "name": "Dalitso Kasonde",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/42833473?s=96&u=8b3e6e8d2ef10c9360042cf7847ce33d2db56108&v=4",
-      "location": "Lusaka, Zambia",
-      "company": null,
-      "twitterUsername": "dalitso__",
-      "followers": 40,
-      "totalContributions": 79,
-      "privateContributions": 69,
-      "publicContributions": 10
-    },
-    {
       "login": "Deewiliams",
       "name": "Desire Irankunda",
       "avatarUrl": "https://avatars.githubusercontent.com/u/78843705?s=96&u=b072c01caa8d94f408965ec5c7d3381e47a57480&v=4",
@@ -1287,9 +1275,9 @@
       "company": "desireirankundawilliams@gmail.com",
       "twitterUsername": "DesireIrankund7",
       "followers": 40,
-      "totalContributions": 2112,
-      "privateContributions": 2056,
-      "publicContributions": 56
+      "totalContributions": 2097,
+      "privateContributions": 2014,
+      "publicContributions": 83
     },
     {
       "login": "lazyCode-404",
@@ -1304,16 +1292,28 @@
       "publicContributions": 0
     },
     {
-      "login": "SubiyaCryolite",
-      "name": "Ifunga Ndana",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/16505156?s=96&u=32e6512404ff904d98d0cdb25326198356baa972&v=4",
+      "login": "mwiingac",
+      "name": "Mwiinga Cheelo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/30971762?s=96&u=03feefb9c12309f61d0c7c99bf4e827f1444c516&v=4",
+      "location": "Lusaka",
+      "company": "World Bank",
+      "twitterUsername": null,
+      "followers": 40,
+      "totalContributions": 2,
+      "privateContributions": 0,
+      "publicContributions": 2
+    },
+    {
+      "login": "DalitsoKasonde",
+      "name": "Dalitso Kasonde",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/42833473?s=96&u=8b3e6e8d2ef10c9360042cf7847ce33d2db56108&v=4",
       "location": "Lusaka, Zambia",
-      "company": "@Andela",
-      "twitterUsername": "SubiyaCryolite",
-      "followers": 38,
-      "totalContributions": 87,
-      "privateContributions": 36,
-      "publicContributions": 51
+      "company": null,
+      "twitterUsername": "dalitso__",
+      "followers": 39,
+      "totalContributions": 84,
+      "privateContributions": 74,
+      "publicContributions": 10
     },
     {
       "login": "TamaniPhiri",
@@ -1322,10 +1322,34 @@
       "location": "lusaka Zambia",
       "company": "TamaTech",
       "twitterUsername": null,
-      "followers": 38,
-      "totalContributions": 300,
-      "privateContributions": 298,
+      "followers": 39,
+      "totalContributions": 307,
+      "privateContributions": 305,
       "publicContributions": 2
+    },
+    {
+      "login": "Lupleg-dev",
+      "name": "Lupleg Developers",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/152859422?s=96&u=d17c732a97053cd6678830419b69335a2a8074a9&v=4",
+      "location": "Lusaka",
+      "company": "Lupleg",
+      "twitterUsername": "Lupleg_Dev",
+      "followers": 38,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
+      "login": "SubiyaCryolite",
+      "name": "Ifunga Ndana",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/16505156?s=96&u=32e6512404ff904d98d0cdb25326198356baa972&v=4",
+      "location": "Lusaka, Zambia",
+      "company": "@Andela",
+      "twitterUsername": "SubiyaCryolite",
+      "followers": 38,
+      "totalContributions": 94,
+      "privateContributions": 41,
+      "publicContributions": 53
     },
     {
       "login": "chaiwa-berian",
@@ -1364,30 +1388,6 @@
       "publicContributions": 0
     },
     {
-      "login": "Lupleg-dev",
-      "name": "Lupleg Developers",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/152859422?s=96&u=d17c732a97053cd6678830419b69335a2a8074a9&v=4",
-      "location": "Lusaka",
-      "company": "Lupleg",
-      "twitterUsername": "Lupleg_Dev",
-      "followers": 37,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
-      "login": "pumulo-mufalali",
-      "name": "Pumulo Mufalali",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/110940686?s=96&u=e6aae997981fc9124959470fb4b897949c862e46&v=4",
-      "location": "Lusaka, Zambia",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 37,
-      "totalContributions": 3509,
-      "privateContributions": 3180,
-      "publicContributions": 329
-    },
-    {
       "login": "SuwilanjiTrey",
       "name": "Suwilanji Trey Chellah",
       "avatarUrl": "https://avatars.githubusercontent.com/u/143183924?s=96&u=032acd68d5c5384139ad3f91d25f8dfa1bc52aed&v=4",
@@ -1395,8 +1395,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 37,
-      "totalContributions": 381,
-      "privateContributions": 295,
+      "totalContributions": 426,
+      "privateContributions": 340,
       "publicContributions": 86
     },
     {
@@ -1407,8 +1407,8 @@
       "company": null,
       "twitterUsername": "masumba_k",
       "followers": 36,
-      "totalContributions": 1127,
-      "privateContributions": 1122,
+      "totalContributions": 1207,
+      "privateContributions": 1202,
       "publicContributions": 5
     },
     {
@@ -1431,9 +1431,9 @@
       "company": "Plastal-Bot Builders",
       "twitterUsername": "mwepufredrick",
       "followers": 35,
-      "totalContributions": 337,
-      "privateContributions": 11,
-      "publicContributions": 326
+      "totalContributions": 388,
+      "privateContributions": 18,
+      "publicContributions": 370
     },
     {
       "login": "lacksonmunthali",
@@ -1443,8 +1443,8 @@
       "company": "Trinolux",
       "twitterUsername": "LacksonMunthali",
       "followers": 35,
-      "totalContributions": 3241,
-      "privateContributions": 3240,
+      "totalContributions": 3284,
+      "privateContributions": 3283,
       "publicContributions": 1
     },
     {
@@ -1455,9 +1455,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 35,
-      "totalContributions": 1322,
-      "privateContributions": 1285,
+      "totalContributions": 1272,
+      "privateContributions": 1235,
       "publicContributions": 37
+    },
+    {
+      "login": "innocent1105",
+      "name": "Innocent Mugwadi",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/157174831?s=96&u=3d58f502ac48754289104478be409a3e75559b39&v=4",
+      "location": "Lusaka, Zambia",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 34,
+      "totalContributions": 710,
+      "privateContributions": 519,
+      "publicContributions": 191
     },
     {
       "login": "killian-coder",
@@ -1467,9 +1479,21 @@
       "company": "HypaTech Analystics",
       "twitterUsername": null,
       "followers": 34,
-      "totalContributions": 214,
-      "privateContributions": 207,
+      "totalContributions": 218,
+      "privateContributions": 211,
       "publicContributions": 7
+    },
+    {
+      "login": "NandiLov",
+      "name": "Nandila Mulilalila",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/89518874?s=96&u=fffd94a8468704cee72277a14f8d853549ce1e2b&v=4",
+      "location": "Zambia",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 34,
+      "totalContributions": 97,
+      "privateContributions": 0,
+      "publicContributions": 97
     },
     {
       "login": "stctheproducer",
@@ -1479,8 +1503,8 @@
       "company": "@kukuraio",
       "twitterUsername": "stctheproducer",
       "followers": 34,
-      "totalContributions": 2438,
-      "privateContributions": 2366,
+      "totalContributions": 2477,
+      "privateContributions": 2405,
       "publicContributions": 72
     },
     {
@@ -1491,33 +1515,33 @@
       "company": null,
       "twitterUsername": "yoramg_g",
       "followers": 34,
-      "totalContributions": 3290,
-      "privateContributions": 3278,
+      "totalContributions": 4210,
+      "privateContributions": 4198,
       "publicContributions": 12
     },
     {
-      "login": "innocent1105",
-      "name": "Innocent Mugwadi",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/157174831?s=96&u=3d58f502ac48754289104478be409a3e75559b39&v=4",
-      "location": "Lusaka, Zambia",
-      "company": null,
+      "login": "kampambashula",
+      "name": "Kampamba Shula",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/226080870?s=96&u=3800a2b4d1d45e19dc5b043f254fbc2bd52de766&v=4",
+      "location": "Lusaka",
+      "company": "Nsembe Technologies",
       "twitterUsername": null,
       "followers": 33,
-      "totalContributions": 704,
-      "privateContributions": 494,
-      "publicContributions": 210
+      "totalContributions": 506,
+      "privateContributions": 403,
+      "publicContributions": 103
     },
     {
-      "login": "NandiLov",
-      "name": "Nandila Mulilalila",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/89518874?s=96&u=fffd94a8468704cee72277a14f8d853549ce1e2b&v=4",
-      "location": "Zambia",
-      "company": null,
-      "twitterUsername": null,
+      "login": "Sonickmumba",
+      "name": "Sonick Mumba",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/106140591?s=96&u=0c5d464c934dbecdef8bb2253a9afd88a69932e5&v=4",
+      "location": "Lusaka, Zambia",
+      "company": "Full Stack Developer",
+      "twitterUsername": "MumbaSonick",
       "followers": 33,
-      "totalContributions": 95,
+      "totalContributions": 1085,
       "privateContributions": 0,
-      "publicContributions": 95
+      "publicContributions": 1085
     },
     {
       "login": "Taonganambela",
@@ -1527,8 +1551,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 33,
-      "totalContributions": 1697,
-      "privateContributions": 1689,
+      "totalContributions": 1474,
+      "privateContributions": 1466,
       "publicContributions": 8
     },
     {
@@ -1551,8 +1575,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 32,
-      "totalContributions": 527,
-      "privateContributions": 522,
+      "totalContributions": 540,
+      "privateContributions": 535,
       "publicContributions": 5
     },
     {
@@ -1563,21 +1587,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 32,
-      "totalContributions": 440,
-      "privateContributions": 369,
-      "publicContributions": 71
-    },
-    {
-      "login": "Sonickmumba",
-      "name": "Sonick Mumba",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/106140591?s=96&u=0c5d464c934dbecdef8bb2253a9afd88a69932e5&v=4",
-      "location": "Lusaka, Zambia",
-      "company": "Full Stack Developer",
-      "twitterUsername": "MumbaSonick",
-      "followers": 32,
-      "totalContributions": 1069,
-      "privateContributions": 0,
-      "publicContributions": 1069
+      "totalContributions": 411,
+      "privateContributions": 352,
+      "publicContributions": 59
     },
     {
       "login": "AaronMbuzi",
@@ -1587,9 +1599,9 @@
       "company": "Software Engineer",
       "twitterUsername": null,
       "followers": 31,
-      "totalContributions": 927,
-      "privateContributions": 843,
-      "publicContributions": 84
+      "totalContributions": 807,
+      "privateContributions": 744,
+      "publicContributions": 63
     },
     {
       "login": "butlermuwo",
@@ -1604,16 +1616,16 @@
       "publicContributions": 0
     },
     {
-      "login": "kampambashula",
-      "name": "Kampamba Shula",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/226080870?s=96&u=3800a2b4d1d45e19dc5b043f254fbc2bd52de766&v=4",
+      "login": "limpop",
+      "name": "D L Phiri",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/200864?s=96&u=9cafffeb0d1bf736c3a76218d7cf4686fac44f70&v=4",
       "location": "Lusaka",
-      "company": "Nsembe Technologies",
-      "twitterUsername": null,
+      "company": null,
+      "twitterUsername": "dlphiri",
       "followers": 31,
-      "totalContributions": 489,
-      "privateContributions": 386,
-      "publicContributions": 103
+      "totalContributions": 1,
+      "privateContributions": 0,
+      "publicContributions": 1
     },
     {
       "login": "kasonde",
@@ -1623,21 +1635,9 @@
       "company": "Strapi Sr. Support Engineer",
       "twitterUsername": "rknsama",
       "followers": 30,
-      "totalContributions": 298,
-      "privateContributions": 294,
+      "totalContributions": 300,
+      "privateContributions": 296,
       "publicContributions": 4
-    },
-    {
-      "login": "limpop",
-      "name": "D L Phiri",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/200864?s=96&u=9cafffeb0d1bf736c3a76218d7cf4686fac44f70&v=4",
-      "location": "Lusaka",
-      "company": null,
-      "twitterUsername": "dlphiri",
-      "followers": 30,
-      "totalContributions": 1,
-      "privateContributions": 0,
-      "publicContributions": 1
     },
     {
       "login": "SiansandaTamara",
@@ -1659,9 +1659,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 29,
-      "totalContributions": 1148,
-      "privateContributions": 1063,
-      "publicContributions": 85
+      "totalContributions": 1223,
+      "privateContributions": 1162,
+      "publicContributions": 61
     },
     {
       "login": "ice949",
@@ -1676,6 +1676,18 @@
       "publicContributions": 3
     },
     {
+      "login": "Kwaleyela-Ikafa",
+      "name": "Kwaleyela Musilizo Ikafa",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/86778388?s=96&u=ca073d7a3524189a9694b3b2b80c102cf41b0810&v=4",
+      "location": "Zambia, Western province, Mongu",
+      "company": null,
+      "twitterUsername": "K_Ikafa",
+      "followers": 29,
+      "totalContributions": 1993,
+      "privateContributions": 1973,
+      "publicContributions": 20
+    },
+    {
       "login": "mapalochibwe",
       "name": "Mapalo  Mwape Chibwe",
       "avatarUrl": "https://avatars.githubusercontent.com/u/36625620?s=96&u=adc6e74a075702e066dacfa6256270ef96e2be3a&v=4",
@@ -1683,8 +1695,8 @@
       "company": "Saverick Africa",
       "twitterUsername": "Maverickblessi1",
       "followers": 29,
-      "totalContributions": 187,
-      "privateContributions": 123,
+      "totalContributions": 183,
+      "privateContributions": 119,
       "publicContributions": 64
     },
     {
@@ -1695,8 +1707,8 @@
       "company": "@dhmgroup",
       "twitterUsername": "dhmuhone",
       "followers": 29,
-      "totalContributions": 1257,
-      "privateContributions": 1217,
+      "totalContributions": 1529,
+      "privateContributions": 1489,
       "publicContributions": 40
     },
     {
@@ -1707,21 +1719,9 @@
       "company": "@Plus94-Research",
       "twitterUsername": "damianochintala",
       "followers": 28,
-      "totalContributions": 11923,
-      "privateContributions": 11831,
-      "publicContributions": 92
-    },
-    {
-      "login": "Kwaleyela-Ikafa",
-      "name": "Kwaleyela Musilizo Ikafa",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/86778388?s=96&u=ca073d7a3524189a9694b3b2b80c102cf41b0810&v=4",
-      "location": "Zambia, Western province, Mongu",
-      "company": null,
-      "twitterUsername": "K_Ikafa",
-      "followers": 28,
-      "totalContributions": 1964,
-      "privateContributions": 1944,
-      "publicContributions": 20
+      "totalContributions": 13242,
+      "privateContributions": 13133,
+      "publicContributions": 109
     },
     {
       "login": "Mukumbuta",
@@ -1731,9 +1731,21 @@
       "company": "@Webway.host",
       "twitterUsername": "Mukumbuta8",
       "followers": 28,
-      "totalContributions": 456,
-      "privateContributions": 454,
+      "totalContributions": 556,
+      "privateContributions": 554,
       "publicContributions": 2
+    },
+    {
+      "login": "Abdurrahmaan9",
+      "name": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/114228057?s=96&u=460eed705aff1350399683c425764a2997686d2c&v=4",
+      "location": "Lusaka, Zambia",
+      "company": null,
+      "twitterUsername": "AbdurChimalo",
+      "followers": 27,
+      "totalContributions": 7695,
+      "privateContributions": 681,
+      "publicContributions": 7014
     },
     {
       "login": "balldash",
@@ -1755,8 +1767,8 @@
       "company": "@Zedtutors-Online-Services-Limited",
       "twitterUsername": null,
       "followers": 27,
-      "totalContributions": 952,
-      "privateContributions": 952,
+      "totalContributions": 1104,
+      "privateContributions": 1104,
       "publicContributions": 0
     },
     {
@@ -1780,8 +1792,20 @@
       "twitterUsername": "peter_zyambo",
       "followers": 27,
       "totalContributions": 1170,
-      "privateContributions": 628,
-      "publicContributions": 542
+      "privateContributions": 647,
+      "publicContributions": 523
+    },
+    {
+      "login": "SokoJames",
+      "name": "James Soko",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/187570048?s=96&u=4ae93483e10b74156b39bb66fa7af102f64f6daf&v=4",
+      "location": "Lusaka, Zambia",
+      "company": "@sokonalysis",
+      "twitterUsername": null,
+      "followers": 27,
+      "totalContributions": 321,
+      "privateContributions": 165,
+      "publicContributions": 156
     },
     {
       "login": "Aypak",
@@ -1803,8 +1827,8 @@
       "company": "72 Degrees",
       "twitterUsername": "SaintUx",
       "followers": 26,
-      "totalContributions": 2046,
-      "privateContributions": 2007,
+      "totalContributions": 2042,
+      "privateContributions": 2003,
       "publicContributions": 39
     },
     {
@@ -1827,9 +1851,9 @@
       "company": null,
       "twitterUsername": "eddyshivers",
       "followers": 26,
-      "totalContributions": 1471,
-      "privateContributions": 1436,
-      "publicContributions": 35
+      "totalContributions": 1746,
+      "privateContributions": 1706,
+      "publicContributions": 40
     },
     {
       "login": "geraldPhiri",
@@ -1864,8 +1888,8 @@
       "twitterUsername": "MisheckLivingi2",
       "followers": 26,
       "totalContributions": 989,
-      "privateContributions": 753,
-      "publicContributions": 236
+      "privateContributions": 754,
+      "publicContributions": 235
     },
     {
       "login": "mwan9ilwa",
@@ -1875,9 +1899,9 @@
       "company": "iZyane InovSolutions",
       "twitterUsername": "Billr64cp1",
       "followers": 26,
-      "totalContributions": 845,
-      "privateContributions": 467,
-      "publicContributions": 378
+      "totalContributions": 1257,
+      "privateContributions": 857,
+      "publicContributions": 400
     },
     {
       "login": "RichardChileya",
@@ -1899,21 +1923,9 @@
       "company": "Student",
       "twitterUsername": null,
       "followers": 26,
-      "totalContributions": 2939,
-      "privateContributions": 2931,
+      "totalContributions": 2840,
+      "privateContributions": 2832,
       "publicContributions": 8
-    },
-    {
-      "login": "Abdurrahmaan9",
-      "name": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/114228057?s=96&u=460eed705aff1350399683c425764a2997686d2c&v=4",
-      "location": "Lusaka, Zambia",
-      "company": null,
-      "twitterUsername": "AbdurChimalo",
-      "followers": 25,
-      "totalContributions": 7644,
-      "privateContributions": 657,
-      "publicContributions": 6987
     },
     {
       "login": "aubryll",
@@ -1923,8 +1935,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 25,
-      "totalContributions": 1738,
-      "privateContributions": 1738,
+      "totalContributions": 2185,
+      "privateContributions": 2185,
       "publicContributions": 0
     },
     {
@@ -1935,21 +1947,21 @@
       "company": "Imuks",
       "twitterUsername": "brianmuks",
       "followers": 25,
-      "totalContributions": 3435,
-      "privateContributions": 3386,
+      "totalContributions": 3672,
+      "privateContributions": 3623,
       "publicContributions": 49
     },
     {
-      "login": "SokoJames",
-      "name": "James Soko",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/187570048?s=96&u=4ae93483e10b74156b39bb66fa7af102f64f6daf&v=4",
-      "location": "Lusaka, Zambia",
-      "company": "@sokonalysis",
+      "login": "malvernbright",
+      "name": "The LazyCoder",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/39300755?s=96&v=4",
+      "location": "Lusaka",
+      "company": "ByteShere Dev",
       "twitterUsername": null,
       "followers": 25,
-      "totalContributions": 320,
-      "privateContributions": 163,
-      "publicContributions": 157
+      "totalContributions": 1538,
+      "privateContributions": 1297,
+      "publicContributions": 241
     },
     {
       "login": "zairdon20",
@@ -1964,18 +1976,6 @@
       "publicContributions": 14
     },
     {
-      "login": "abigailmwanza",
-      "name": "Abigail Mwanza",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/142483798?s=96&u=cfe70311c01f0c131624fa176aebb1ec6e5ef352&v=4",
-      "location": "Lusaka, Zambia",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 24,
-      "totalContributions": 56,
-      "privateContributions": 0,
-      "publicContributions": 56
-    },
-    {
       "login": "BabiMumba",
       "name": "Babi Mumba",
       "avatarUrl": "https://avatars.githubusercontent.com/u/104514894?s=96&u=337f9bf2519a7df86f23bea1321250e4ad5551cf&v=4",
@@ -1983,8 +1983,8 @@
       "company": "SmirlTech",
       "twitterUsername": "BabiMumba",
       "followers": 24,
-      "totalContributions": 636,
-      "privateContributions": 613,
+      "totalContributions": 656,
+      "privateContributions": 633,
       "publicContributions": 23
     },
     {
@@ -1995,8 +1995,8 @@
       "company": "Lightfields Food Stuff",
       "twitterUsername": "dtembo965",
       "followers": 24,
-      "totalContributions": 319,
-      "privateContributions": 319,
+      "totalContributions": 317,
+      "privateContributions": 317,
       "publicContributions": 0
     },
     {
@@ -2019,33 +2019,9 @@
       "company": null,
       "twitterUsername": "kanombola_s",
       "followers": 24,
-      "totalContributions": 57,
-      "privateContributions": 22,
+      "totalContributions": 81,
+      "privateContributions": 46,
       "publicContributions": 35
-    },
-    {
-      "login": "malvernbright",
-      "name": "The LazyCoder",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/39300755?s=96&v=4",
-      "location": "Lusaka",
-      "company": "ByteShere Dev",
-      "twitterUsername": null,
-      "followers": 24,
-      "totalContributions": 1585,
-      "privateContributions": 1339,
-      "publicContributions": 246
-    },
-    {
-      "login": "namz182",
-      "name": "Mainza Namangani",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/142816118?s=96&u=6e483e8837d1aeeb6b80f01668954c7d7c7e8afa&v=4",
-      "location": "Ndola,Zambia",
-      "company": null,
-      "twitterUsername": "mainamz",
-      "followers": 24,
-      "totalContributions": 1420,
-      "privateContributions": 1174,
-      "publicContributions": 246
     },
     {
       "login": "Serge-N",
@@ -2055,9 +2031,21 @@
       "company": "Freelancer",
       "twitterUsername": null,
       "followers": 24,
-      "totalContributions": 10,
+      "totalContributions": 9,
       "privateContributions": 0,
-      "publicContributions": 10
+      "publicContributions": 9
+    },
+    {
+      "login": "abigailmwanza",
+      "name": "Abigail Mwanza",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/142483798?s=96&u=cfe70311c01f0c131624fa176aebb1ec6e5ef352&v=4",
+      "location": "Lusaka, Zambia",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 23,
+      "totalContributions": 59,
+      "privateContributions": 0,
+      "publicContributions": 59
     },
     {
       "login": "DalitsoSakala",
@@ -2067,9 +2055,21 @@
       "company": "Syngenta",
       "twitterUsername": "AboutDalitso",
       "followers": 23,
-      "totalContributions": 224,
-      "privateContributions": 199,
+      "totalContributions": 248,
+      "privateContributions": 223,
       "publicContributions": 25
+    },
+    {
+      "login": "likandokayombo",
+      "name": "Likando Kayombo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/88784446?s=96&u=461968304f6c69f73f54b919eebbc6176338dc0e&v=4",
+      "location": "Lusaka",
+      "company": null,
+      "twitterUsername": "likandokayombo",
+      "followers": 23,
+      "totalContributions": 634,
+      "privateContributions": 259,
+      "publicContributions": 375
     },
     {
       "login": "Mirriam6",
@@ -2096,6 +2096,30 @@
       "publicContributions": 0
     },
     {
+      "login": "namz182",
+      "name": "Mainza Namangani",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/142816118?s=96&u=6e483e8837d1aeeb6b80f01668954c7d7c7e8afa&v=4",
+      "location": "Ndola,Zambia",
+      "company": null,
+      "twitterUsername": "mainamz",
+      "followers": 23,
+      "totalContributions": 1550,
+      "privateContributions": 1277,
+      "publicContributions": 273
+    },
+    {
+      "login": "POLLARD1145",
+      "name": "Pollard Samba",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/69053974?s=96&u=410ec4c66ca580e1e27447bfde1c23fa4143d606&v=4",
+      "location": "Lusaka",
+      "company": "ZRA",
+      "twitterUsername": null,
+      "followers": 23,
+      "totalContributions": 214,
+      "privateContributions": 114,
+      "publicContributions": 100
+    },
+    {
       "login": "thisis-Solomon",
       "name": "Solomon Njobvu",
       "avatarUrl": "https://avatars.githubusercontent.com/u/20889289?s=96&u=e20876b50a330e5229cdb3731432b63a01769ead&v=4",
@@ -2115,9 +2139,9 @@
       "company": null,
       "twitterUsername": "0chavic",
       "followers": 22,
-      "totalContributions": 977,
-      "privateContributions": 461,
-      "publicContributions": 516
+      "totalContributions": 1266,
+      "privateContributions": 714,
+      "publicContributions": 552
     },
     {
       "login": "Chuma04",
@@ -2127,8 +2151,8 @@
       "company": "Pistis Foundation Limited | Zambezi Digital | Kuala Tech",
       "twitterUsername": null,
       "followers": 22,
-      "totalContributions": 1460,
-      "privateContributions": 1429,
+      "totalContributions": 1552,
+      "privateContributions": 1521,
       "publicContributions": 31
     },
     {
@@ -2139,8 +2163,8 @@
       "company": "@Lassod-Consulting",
       "twitterUsername": "erickmndev",
       "followers": 22,
-      "totalContributions": 3748,
-      "privateContributions": 3681,
+      "totalContributions": 4126,
+      "privateContributions": 4059,
       "publicContributions": 67
     },
     {
@@ -2156,30 +2180,6 @@
       "publicContributions": 10
     },
     {
-      "login": "likandokayombo",
-      "name": "Likando Kayombo",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/88784446?s=96&u=461968304f6c69f73f54b919eebbc6176338dc0e&v=4",
-      "location": "Lusaka",
-      "company": null,
-      "twitterUsername": "likandokayombo",
-      "followers": 22,
-      "totalContributions": 651,
-      "privateContributions": 259,
-      "publicContributions": 392
-    },
-    {
-      "login": "POLLARD1145",
-      "name": "Pollard Samba",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/69053974?s=96&u=410ec4c66ca580e1e27447bfde1c23fa4143d606&v=4",
-      "location": "Lusaka",
-      "company": "ZRA",
-      "twitterUsername": null,
-      "followers": 22,
-      "totalContributions": 200,
-      "privateContributions": 101,
-      "publicContributions": 99
-    },
-    {
       "login": "satoru260",
       "name": "Muma",
       "avatarUrl": "https://avatars.githubusercontent.com/u/18518167?s=96&u=2722c9d4e731817ed43ee1f7076531a7986d3b79&v=4",
@@ -2190,18 +2190,6 @@
       "totalContributions": 10,
       "privateContributions": 0,
       "publicContributions": 10
-    },
-    {
-      "login": "Dalliso-banda",
-      "name": "DalitsoBanda",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/112899523?s=96&v=4",
-      "location": "Lusaka, zambia",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 21,
-      "totalContributions": 437,
-      "privateContributions": 212,
-      "publicContributions": 225
     },
     {
       "login": "Munalula-Sikazwe",
@@ -2235,8 +2223,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 21,
-      "totalContributions": 6557,
-      "privateContributions": 6556,
+      "totalContributions": 7168,
+      "privateContributions": 7167,
       "publicContributions": 1
     },
     {
@@ -2252,6 +2240,18 @@
       "publicContributions": 0
     },
     {
+      "login": "Dalliso-banda",
+      "name": "DalitsoBanda",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/112899523?s=96&v=4",
+      "location": "Lusaka, zambia",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 20,
+      "totalContributions": 451,
+      "privateContributions": 243,
+      "publicContributions": 208
+    },
+    {
       "login": "fish-afk",
       "name": "Shihab",
       "avatarUrl": "https://avatars.githubusercontent.com/u/82692648?s=96&u=70e3e3e3308faed17b5822aac9f3576dd1b49fe7&v=4",
@@ -2259,8 +2259,8 @@
       "company": null,
       "twitterUsername": "sl1d3e",
       "followers": 20,
-      "totalContributions": 372,
-      "privateContributions": 361,
+      "totalContributions": 362,
+      "privateContributions": 351,
       "publicContributions": 11
     },
     {
@@ -2271,8 +2271,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 20,
-      "totalContributions": 994,
-      "privateContributions": 993,
+      "totalContributions": 1148,
+      "privateContributions": 1147,
       "publicContributions": 1
     },
     {
@@ -2307,9 +2307,9 @@
       "company": null,
       "twitterUsername": "lwandokas",
       "followers": 20,
-      "totalContributions": 2866,
-      "privateContributions": 2810,
-      "publicContributions": 56
+      "totalContributions": 3541,
+      "privateContributions": 3459,
+      "publicContributions": 82
     },
     {
       "login": "michael-codesjs",
@@ -2319,8 +2319,8 @@
       "company": "@tryskeet",
       "twitterUsername": "iam_dante_solo",
       "followers": 20,
-      "totalContributions": 1981,
-      "privateContributions": 1955,
+      "totalContributions": 1979,
+      "privateContributions": 1953,
       "publicContributions": 26
     },
     {
@@ -2331,9 +2331,9 @@
       "company": null,
       "twitterUsername": "mishieck_dev",
       "followers": 20,
-      "totalContributions": 742,
-      "privateContributions": 338,
-      "publicContributions": 404
+      "totalContributions": 723,
+      "privateContributions": 324,
+      "publicContributions": 399
     },
     {
       "login": "mwala-zm",
@@ -2343,9 +2343,9 @@
       "company": null,
       "twitterUsername": "mwala_zm",
       "followers": 20,
-      "totalContributions": 2811,
-      "privateContributions": 2724,
-      "publicContributions": 87
+      "totalContributions": 2936,
+      "privateContributions": 2845,
+      "publicContributions": 91
     },
     {
       "login": "Pateh-mj",
@@ -2355,9 +2355,9 @@
       "company": "All-in Computing LTD",
       "twitterUsername": null,
       "followers": 20,
-      "totalContributions": 313,
+      "totalContributions": 302,
       "privateContributions": 0,
-      "publicContributions": 313
+      "publicContributions": 302
     },
     {
       "login": "Patiencejohnmukupa",
@@ -2379,8 +2379,8 @@
       "company": "@Visionary-Minds-Innovation",
       "twitterUsername": "paulousranks",
       "followers": 20,
-      "totalContributions": 22,
-      "privateContributions": 14,
+      "totalContributions": 18,
+      "privateContributions": 10,
       "publicContributions": 8
     },
     {
@@ -2408,18 +2408,6 @@
       "publicContributions": 0
     },
     {
-      "login": "mule-codex",
-      "name": "Raymond Simba",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/89454446?s=96&u=822f8f3dcae998fb4640e55c3cbb3ef0912e2acd&v=4",
-      "location": "zambia",
-      "company": "Motho Software Systems",
-      "twitterUsername": "baggins_tusixty",
-      "followers": 19,
-      "totalContributions": 48,
-      "privateContributions": 0,
-      "publicContributions": 48
-    },
-    {
       "login": "namycodes",
       "name": "namycodes",
       "avatarUrl": "https://avatars.githubusercontent.com/u/122107350?s=96&u=b6df156e5d35914411b5169e56535c96e0a4b244&v=4",
@@ -2427,9 +2415,9 @@
       "company": null,
       "twitterUsername": "namycodes",
       "followers": 19,
-      "totalContributions": 1564,
-      "privateContributions": 1552,
-      "publicContributions": 12
+      "totalContributions": 1743,
+      "privateContributions": 1732,
+      "publicContributions": 11
     },
     {
       "login": "ngandugilbert",
@@ -2439,9 +2427,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 1620,
-      "privateContributions": 1566,
-      "publicContributions": 54
+      "totalContributions": 1617,
+      "privateContributions": 1541,
+      "publicContributions": 76
     },
     {
       "login": "patrickmwila",
@@ -2451,9 +2439,9 @@
       "company": "Public Service Pensions Fund",
       "twitterUsername": "ndinecoder",
       "followers": 19,
-      "totalContributions": 20,
+      "totalContributions": 19,
       "privateContributions": 16,
-      "publicContributions": 4
+      "publicContributions": 3
     },
     {
       "login": "prototype1496",
@@ -2468,6 +2456,18 @@
       "publicContributions": 0
     },
     {
+      "login": "Safina-Nyirasafari",
+      "name": "Safina Nyirasafari",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/93988054?s=96&u=6291b40cc121764df70db8b959c1f4a89d04e9a8&v=4",
+      "location": "Zambia - Lusaka",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 19,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
       "login": "Taombawkry",
       "name": "Thomas Gondwe",
       "avatarUrl": "https://avatars.githubusercontent.com/u/83420013?s=96&u=f988dff9bc45fe7ffb9f4beed1f6970f26f68fed&v=4",
@@ -2475,8 +2475,8 @@
       "company": null,
       "twitterUsername": "Thomas_Gondwe_",
       "followers": 19,
-      "totalContributions": 736,
-      "privateContributions": 629,
+      "totalContributions": 785,
+      "privateContributions": 678,
       "publicContributions": 107
     },
     {
@@ -2487,9 +2487,9 @@
       "company": "Smart Zambia Institute",
       "twitterUsername": "ItIsEntropy",
       "followers": 18,
-      "totalContributions": 293,
-      "privateContributions": 32,
-      "publicContributions": 261
+      "totalContributions": 342,
+      "privateContributions": 71,
+      "publicContributions": 271
     },
     {
       "login": "brucetruth",
@@ -2499,8 +2499,8 @@
       "company": "@broosaction",
       "twitterUsername": null,
       "followers": 18,
-      "totalContributions": 4869,
-      "privateContributions": 4731,
+      "totalContributions": 5037,
+      "privateContributions": 4899,
       "publicContributions": 138
     },
     {
@@ -2523,8 +2523,20 @@
       "company": "DiCE Labs",
       "twitterUsername": null,
       "followers": 18,
-      "totalContributions": 1566,
-      "privateContributions": 1556,
+      "totalContributions": 1557,
+      "privateContributions": 1547,
+      "publicContributions": 10
+    },
+    {
+      "login": "Duncan-Nkhata",
+      "name": "Duncan Nkhata",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/43377107?s=96&u=f8aae11b3d5492e28d01bfcddbe0f2d8708b9e60&v=4",
+      "location": "Lusaka, Zambia",
+      "company": "Planet Earth",
+      "twitterUsername": null,
+      "followers": 18,
+      "totalContributions": 69,
+      "privateContributions": 59,
       "publicContributions": 10
     },
     {
@@ -2535,9 +2547,9 @@
       "company": "Emnex Technologies",
       "twitterUsername": null,
       "followers": 18,
-      "totalContributions": 1391,
-      "privateContributions": 1199,
-      "publicContributions": 192
+      "totalContributions": 1368,
+      "privateContributions": 1239,
+      "publicContributions": 129
     },
     {
       "login": "KausaChangs",
@@ -2552,6 +2564,30 @@
       "publicContributions": 0
     },
     {
+      "login": "mosesmwila",
+      "name": "Moses Mwila",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/17261110?s=96&u=61bab2bf73f1ae90e5a168057ff774cb1d693362&v=4",
+      "location": "Ndola, Zambia",
+      "company": "Zykar Solutions",
+      "twitterUsername": "imosesmwila",
+      "followers": 18,
+      "totalContributions": 1105,
+      "privateContributions": 1089,
+      "publicContributions": 16
+    },
+    {
+      "login": "mule-codex",
+      "name": "Raymond Simba",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/89454446?s=96&u=822f8f3dcae998fb4640e55c3cbb3ef0912e2acd&v=4",
+      "location": "zambia",
+      "company": "Motho Software Systems",
+      "twitterUsername": "baggins_tusixty",
+      "followers": 18,
+      "totalContributions": 48,
+      "privateContributions": 0,
+      "publicContributions": 48
+    },
+    {
       "login": "ProgrammerN",
       "name": "Nigel Chomba",
       "avatarUrl": "https://avatars.githubusercontent.com/u/17877712?s=96&u=7b6c857e9e47046f9e8db1b0d75d7a5f36669505&v=4",
@@ -2559,20 +2595,8 @@
       "company": "Android Developer at DVT Consulting ABSA",
       "twitterUsername": "nigel_chomba",
       "followers": 18,
-      "totalContributions": 2066,
-      "privateContributions": 2066,
-      "publicContributions": 0
-    },
-    {
-      "login": "Safina-Nyirasafari",
-      "name": "Safina Nyirasafari",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/93988054?s=96&u=6291b40cc121764df70db8b959c1f4a89d04e9a8&v=4",
-      "location": "Zambia - Lusaka",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 18,
-      "totalContributions": 0,
-      "privateContributions": 0,
+      "totalContributions": 2093,
+      "privateContributions": 2093,
       "publicContributions": 0
     },
     {
@@ -2619,8 +2643,8 @@
       "company": "Afrika Keative Agency",
       "twitterUsername": null,
       "followers": 17,
-      "totalContributions": 757,
-      "privateContributions": 727,
+      "totalContributions": 739,
+      "privateContributions": 709,
       "publicContributions": 30
     },
     {
@@ -2631,21 +2655,21 @@
       "company": "Syngenta",
       "twitterUsername": "chilubeats",
       "followers": 17,
-      "totalContributions": 404,
-      "privateContributions": 284,
-      "publicContributions": 120
+      "totalContributions": 328,
+      "privateContributions": 210,
+      "publicContributions": 118
     },
     {
-      "login": "Duncan-Nkhata",
-      "name": "Duncan Nkhata",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/43377107?s=96&u=f8aae11b3d5492e28d01bfcddbe0f2d8708b9e60&v=4",
+      "login": "dbwitso",
+      "name": "Dabwitso Elvis Mweemba",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/252191890?s=96&u=77a0df7d595e33d065e0b308512049179672c6ec&v=4",
       "location": "Lusaka, Zambia",
-      "company": "Planet Earth",
-      "twitterUsername": null,
+      "company": "Tupane Payments",
+      "twitterUsername": "dvbwitso",
       "followers": 17,
-      "totalContributions": 69,
-      "privateContributions": 59,
-      "publicContributions": 10
+      "totalContributions": 572,
+      "privateContributions": 460,
+      "publicContributions": 112
     },
     {
       "login": "Ebelielk",
@@ -2703,9 +2727,21 @@
       "company": null,
       "twitterUsername": "MupelaN",
       "followers": 17,
-      "totalContributions": 2385,
-      "privateContributions": 2373,
+      "totalContributions": 2301,
+      "privateContributions": 2289,
       "publicContributions": 12
+    },
+    {
+      "login": "MulleOne",
+      "name": "Zeeng",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/11800534?s=96&u=8ac839ea0952617d17629ee36ddf76181a48780f&v=4",
+      "location": "Lusaka, Zambia",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 17,
+      "totalContributions": 315,
+      "privateContributions": 222,
+      "publicContributions": 93
     },
     {
       "login": "ackmawe",
@@ -2715,8 +2751,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 281,
-      "privateContributions": 261,
+      "totalContributions": 282,
+      "privateContributions": 262,
       "publicContributions": 20
     },
     {
@@ -2751,8 +2787,8 @@
       "company": "cazterk",
       "twitterUsername": "cazterk",
       "followers": 16,
-      "totalContributions": 1144,
-      "privateContributions": 1143,
+      "totalContributions": 1156,
+      "privateContributions": 1155,
       "publicContributions": 1
     },
     {
@@ -2768,18 +2804,6 @@
       "publicContributions": 43
     },
     {
-      "login": "dbwitso",
-      "name": "Dabwitso Elvis Mweemba",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/252191890?s=96&u=77a0df7d595e33d065e0b308512049179672c6ec&v=4",
-      "location": "Lusaka, Zambia",
-      "company": "Tupane Payments",
-      "twitterUsername": "dvbwitso",
-      "followers": 16,
-      "totalContributions": 550,
-      "privateContributions": 438,
-      "publicContributions": 112
-    },
-    {
       "login": "glitch21-dev",
       "name": "glitch21-dev",
       "avatarUrl": "https://avatars.githubusercontent.com/u/185571590?s=96&u=1121aa8b86f52f7cff645266c83cb76d1d897b16&v=4",
@@ -2787,9 +2811,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 77,
+      "totalContributions": 76,
       "privateContributions": 0,
-      "publicContributions": 77
+      "publicContributions": 76
     },
     {
       "login": "jayOnechild",
@@ -2811,9 +2835,9 @@
       "company": null,
       "twitterUsername": "kasuba97",
       "followers": 16,
-      "totalContributions": 36,
+      "totalContributions": 37,
       "privateContributions": 24,
-      "publicContributions": 12
+      "publicContributions": 13
     },
     {
       "login": "LuisRoyZulu06",
@@ -2847,33 +2871,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 530,
-      "privateContributions": 334,
-      "publicContributions": 196
-    },
-    {
-      "login": "mosesmwila",
-      "name": "Moses Mwila",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/17261110?s=96&u=61bab2bf73f1ae90e5a168057ff774cb1d693362&v=4",
-      "location": "Ndola, Zambia",
-      "company": "Zykar Solutions",
-      "twitterUsername": "imosesmwila",
-      "followers": 16,
-      "totalContributions": 1039,
-      "privateContributions": 1025,
-      "publicContributions": 14
-    },
-    {
-      "login": "MulleOne",
-      "name": "Zeeng",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/11800534?s=96&u=8ac839ea0952617d17629ee36ddf76181a48780f&v=4",
-      "location": "Lusaka, Zambia",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 16,
-      "totalContributions": 344,
-      "privateContributions": 251,
-      "publicContributions": 93
+      "totalContributions": 641,
+      "privateContributions": 448,
+      "publicContributions": 193
     },
     {
       "login": "samzoom",
@@ -2895,9 +2895,9 @@
       "company": "Covian hive technologies",
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 2419,
-      "privateContributions": 1716,
-      "publicContributions": 703
+      "totalContributions": 2545,
+      "privateContributions": 1845,
+      "publicContributions": 700
     },
     {
       "login": "ChikoMutandwa",
@@ -2919,8 +2919,8 @@
       "company": "TinnovAce",
       "twitterUsername": "DevFidelis",
       "followers": 15,
-      "totalContributions": 498,
-      "privateContributions": 496,
+      "totalContributions": 501,
+      "privateContributions": 499,
       "publicContributions": 2
     },
     {
@@ -2931,9 +2931,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 1293,
-      "privateContributions": 1225,
+      "totalContributions": 1189,
+      "privateContributions": 1121,
       "publicContributions": 68
+    },
+    {
+      "login": "hellen004",
+      "name": "Hellen Zulu",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/143143556?s=96&u=ac3c6fd1674b1598eee02f61495697f2d027d28f&v=4",
+      "location": "Lusaka, Zambia",
+      "company": "University of Zambia",
+      "twitterUsername": null,
+      "followers": 15,
+      "totalContributions": 93,
+      "privateContributions": 51,
+      "publicContributions": 42
     },
     {
       "login": "Hezron-Simumba",
@@ -2967,9 +2979,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 60,
+      "totalContributions": 63,
       "privateContributions": 0,
-      "publicContributions": 60
+      "publicContributions": 63
     },
     {
       "login": "mumbichishimba",
@@ -2979,9 +2991,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 0,
+      "totalContributions": 89,
       "privateContributions": 0,
-      "publicContributions": 0
+      "publicContributions": 89
     },
     {
       "login": "nalakwenda",
@@ -3015,8 +3027,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 874,
-      "privateContributions": 747,
+      "totalContributions": 848,
+      "privateContributions": 721,
       "publicContributions": 127
     },
     {
@@ -3063,8 +3075,8 @@
       "company": "Pixel Pulse Studios",
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 2439,
-      "privateContributions": 2420,
+      "totalContributions": 2900,
+      "privateContributions": 2881,
       "publicContributions": 19
     },
     {
@@ -3075,9 +3087,9 @@
       "company": "@Interwebb",
       "twitterUsername": "thompsonmanda08",
       "followers": 15,
-      "totalContributions": 11619,
-      "privateContributions": 10887,
-      "publicContributions": 732
+      "totalContributions": 13095,
+      "privateContributions": 12382,
+      "publicContributions": 713
     },
     {
       "login": "ZwelithiniMphanza",
@@ -3099,8 +3111,8 @@
       "company": "Baboons.nl",
       "twitterUsername": "BNamangala",
       "followers": 14,
-      "totalContributions": 1238,
-      "privateContributions": 1224,
+      "totalContributions": 1134,
+      "privateContributions": 1120,
       "publicContributions": 14
     },
     {
@@ -3111,9 +3123,9 @@
       "company": "AppSet",
       "twitterUsername": null,
       "followers": 14,
-      "totalContributions": 1886,
-      "privateContributions": 1884,
-      "publicContributions": 2
+      "totalContributions": 1971,
+      "privateContributions": 1971,
+      "publicContributions": 0
     },
     {
       "login": "blessedzulu",
@@ -3123,8 +3135,8 @@
       "company": null,
       "twitterUsername": "blessedzulu_",
       "followers": 14,
-      "totalContributions": 2109,
-      "privateContributions": 1969,
+      "totalContributions": 2532,
+      "privateContributions": 2392,
       "publicContributions": 140
     },
     {
@@ -3135,9 +3147,9 @@
       "company": "Uvatechs",
       "twitterUsername": "bkwakiza",
       "followers": 14,
-      "totalContributions": 17,
-      "privateContributions": 16,
-      "publicContributions": 1
+      "totalContributions": 16,
+      "privateContributions": 14,
+      "publicContributions": 2
     },
     {
       "login": "DavidNkana",
@@ -3147,21 +3159,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 14,
-      "totalContributions": 148,
+      "totalContributions": 153,
       "privateContributions": 0,
-      "publicContributions": 148
+      "publicContributions": 153
     },
     {
-      "login": "hellen004",
-      "name": "Hellen Zulu",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/143143556?s=96&u=ac3c6fd1674b1598eee02f61495697f2d027d28f&v=4",
-      "location": "Lusaka, Zambia",
-      "company": "University of Zambia",
+      "login": "GerradChibuye",
+      "name": "GerradChibuye",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/213325283?s=96&u=090ae592974aa36799e614def6584e6fbf6afae8&v=4",
+      "location": "Lusaka,Zambia",
+      "company": "GTech Academy",
       "twitterUsername": null,
       "followers": 14,
-      "totalContributions": 91,
-      "privateContributions": 49,
-      "publicContributions": 42
+      "totalContributions": 267,
+      "privateContributions": 0,
+      "publicContributions": 267
     },
     {
       "login": "KawemeKowa",
@@ -3171,8 +3183,8 @@
       "company": null,
       "twitterUsername": "ElChico",
       "followers": 14,
-      "totalContributions": 464,
-      "privateContributions": 451,
+      "totalContributions": 463,
+      "privateContributions": 450,
       "publicContributions": 13
     },
     {
@@ -3183,9 +3195,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 14,
-      "totalContributions": 12,
+      "totalContributions": 2,
       "privateContributions": 0,
-      "publicContributions": 12
+      "publicContributions": 2
     },
     {
       "login": "Mukela12",
@@ -3195,9 +3207,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 14,
-      "totalContributions": 2376,
-      "privateContributions": 1783,
-      "publicContributions": 593
+      "totalContributions": 2426,
+      "privateContributions": 1849,
+      "publicContributions": 577
     },
     {
       "login": "Mwambu1",
@@ -3207,9 +3219,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 14,
-      "totalContributions": 2061,
-      "privateContributions": 1920,
-      "publicContributions": 141
+      "totalContributions": 2147,
+      "privateContributions": 1994,
+      "publicContributions": 153
     },
     {
       "login": "NatashaChuza",
@@ -3231,8 +3243,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 14,
-      "totalContributions": 865,
-      "privateContributions": 721,
+      "totalContributions": 1475,
+      "privateContributions": 1331,
       "publicContributions": 144
     },
     {
@@ -3243,9 +3255,9 @@
       "company": "Osystems Limited",
       "twitterUsername": null,
       "followers": 14,
-      "totalContributions": 10,
+      "totalContributions": 9,
       "privateContributions": 0,
-      "publicContributions": 10
+      "publicContributions": 9
     },
     {
       "login": "Thermister",
@@ -3260,6 +3272,18 @@
       "publicContributions": 0
     },
     {
+      "login": "TresforWrld",
+      "name": "ANICADE Tech",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/210197031?s=96&u=7079f46b84a9ab096b7e8ea4d08b821d63437f85&v=4",
+      "location": "Zambia",
+      "company": "ANICADE Tech",
+      "twitterUsername": null,
+      "followers": 14,
+      "totalContributions": 2533,
+      "privateContributions": 0,
+      "publicContributions": 2533
+    },
+    {
       "login": "Wazanyirenda",
       "name": "Wazama",
       "avatarUrl": "https://avatars.githubusercontent.com/u/81625836?s=96&u=d0dee59d756346ff65baf3b415729c809e0f540c&v=4",
@@ -3267,9 +3291,9 @@
       "company": null,
       "twitterUsername": "wazama_twt",
       "followers": 14,
-      "totalContributions": 274,
+      "totalContributions": 267,
       "privateContributions": 0,
-      "publicContributions": 274
+      "publicContributions": 267
     },
     {
       "login": "arthurkay",
@@ -3279,8 +3303,8 @@
       "company": "Living Open Source",
       "twitterUsername": "ArthurKalikiti",
       "followers": 13,
-      "totalContributions": 1349,
-      "privateContributions": 939,
+      "totalContributions": 1466,
+      "privateContributions": 1056,
       "publicContributions": 410
     },
     {
@@ -3291,9 +3315,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 13,
-      "totalContributions": 279,
+      "totalContributions": 282,
       "privateContributions": 0,
-      "publicContributions": 279
+      "publicContributions": 282
     },
     {
       "login": "drcarter20",
@@ -3308,6 +3332,18 @@
       "publicContributions": 0
     },
     {
+      "login": "edwards698",
+      "name": "EDWARD PHIRI",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/72227750?s=96&u=2f4445ba0d8e5b3fe0823380b21ccb622e6a0556&v=4",
+      "location": "Lusaka, Zambia",
+      "company": "EO Robotics Lab",
+      "twitterUsername": "Edwardphirijr1",
+      "followers": 13,
+      "totalContributions": 274,
+      "privateContributions": 261,
+      "publicContributions": 13
+    },
+    {
       "login": "JehkTech",
       "name": "Jeh",
       "avatarUrl": "https://avatars.githubusercontent.com/u/46088151?s=96&u=fc9833bddfa7fe368c032bb4a23e9f0aa175af19&v=4",
@@ -3315,9 +3351,9 @@
       "company": "@mamastops",
       "twitterUsername": null,
       "followers": 13,
-      "totalContributions": 1316,
-      "privateContributions": 1250,
-      "publicContributions": 66
+      "totalContributions": 1381,
+      "privateContributions": 1304,
+      "publicContributions": 77
     },
     {
       "login": "JEREMIAHPHIRI",
@@ -3339,9 +3375,9 @@
       "company": "Yamfumu Technologies Limited",
       "twitterUsername": null,
       "followers": 13,
-      "totalContributions": 1503,
-      "privateContributions": 1326,
-      "publicContributions": 177
+      "totalContributions": 2274,
+      "privateContributions": 2096,
+      "publicContributions": 178
     },
     {
       "login": "kzcipherr404",
@@ -3387,8 +3423,8 @@
       "company": "Sempya Systems",
       "twitterUsername": "mulengakatebe",
       "followers": 13,
-      "totalContributions": 2987,
-      "privateContributions": 2987,
+      "totalContributions": 2989,
+      "privateContributions": 2989,
       "publicContributions": 0
     },
     {
@@ -3399,21 +3435,9 @@
       "company": "Zambia Flying Doctor",
       "twitterUsername": null,
       "followers": 13,
-      "totalContributions": 1858,
-      "privateContributions": 1735,
-      "publicContributions": 123
-    },
-    {
-      "login": "ngambip",
-      "name": "Priscilla Ngambi",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/171139789?s=96&u=ba30c41b7723abfb4b27fadc4b68953f7f1f42dd&v=4",
-      "location": "ZAMBIA",
-      "company": "Trendline Training & Consultancy Ltd",
-      "twitterUsername": null,
-      "followers": 13,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
+      "totalContributions": 1882,
+      "privateContributions": 1724,
+      "publicContributions": 158
     },
     {
       "login": "NuMellow",
@@ -3428,6 +3452,30 @@
       "publicContributions": 80
     },
     {
+      "login": "paritybits",
+      "name": "Parity Chizela",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/91063752?s=96&v=4",
+      "location": "Zambia",
+      "company": "@palnet-solutions",
+      "twitterUsername": "mrbits64",
+      "followers": 13,
+      "totalContributions": 2600,
+      "privateContributions": 2600,
+      "publicContributions": 0
+    },
+    {
+      "login": "rkchellah",
+      "name": "Chella Kamina",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/44195939?s=96&u=154411950d7950165630d2a69da39dacb20e7934&v=4",
+      "location": "Zambia",
+      "company": null,
+      "twitterUsername": "rkchellah",
+      "followers": 13,
+      "totalContributions": 398,
+      "privateContributions": 0,
+      "publicContributions": 398
+    },
+    {
       "login": "Ackson507",
       "name": "Ackson Mutoba",
       "avatarUrl": "https://avatars.githubusercontent.com/u/84422970?s=96&u=1c6a28442fb3513c285e94b6b59f68bf0e70a632&v=4",
@@ -3440,6 +3488,18 @@
       "publicContributions": 0
     },
     {
+      "login": "amasiye",
+      "name": "Andrew Masiye",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/5607605?s=96&v=4",
+      "location": "Lusaka, Zambia",
+      "company": "@atatusoft-ltd",
+      "twitterUsername": "feenix11",
+      "followers": 12,
+      "totalContributions": 12052,
+      "privateContributions": 5695,
+      "publicContributions": 6357
+    },
+    {
       "login": "Atupele4",
       "name": "Atupele Mboya",
       "avatarUrl": "https://avatars.githubusercontent.com/u/2271863?s=96&u=694e7f227067134395d336b31ec8d5efc2792fda&v=4",
@@ -3447,21 +3507,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 529,
-      "privateContributions": 519,
+      "totalContributions": 593,
+      "privateContributions": 583,
       "publicContributions": 10
-    },
-    {
-      "login": "edwards698",
-      "name": "EDWARD PHIRI",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/72227750?s=96&u=2f4445ba0d8e5b3fe0823380b21ccb622e6a0556&v=4",
-      "location": "Lusaka, Zambia",
-      "company": "EO Robotics Lab",
-      "twitterUsername": "Edwardphirijr1",
-      "followers": 12,
-      "totalContributions": 270,
-      "privateContributions": 257,
-      "publicContributions": 13
     },
     {
       "login": "Ernest-Sakala",
@@ -3483,21 +3531,9 @@
       "company": null,
       "twitterUsername": "Rosegold_126",
       "followers": 12,
-      "totalContributions": 76,
-      "privateContributions": 47,
+      "totalContributions": 71,
+      "privateContributions": 42,
       "publicContributions": 29
-    },
-    {
-      "login": "GerradChibuye",
-      "name": "GerradChibuye",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/213325283?s=96&u=090ae592974aa36799e614def6584e6fbf6afae8&v=4",
-      "location": "Lusaka,Zambia",
-      "company": "GTech Academy",
-      "twitterUsername": null,
-      "followers": 12,
-      "totalContributions": 262,
-      "privateContributions": 0,
-      "publicContributions": 262
     },
     {
       "login": "ian-chanda",
@@ -3507,9 +3543,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 136,
+      "totalContributions": 141,
       "privateContributions": 2,
-      "publicContributions": 134
+      "publicContributions": 139
+    },
+    {
+      "login": "jake1808",
+      "name": "Jacob Mutale",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/51802968?s=96&u=fac0da0769f3d24d4492825486d529ef4254aea9&v=4",
+      "location": "Lusaka Zambia",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 12,
+      "totalContributions": 80,
+      "privateContributions": 42,
+      "publicContributions": 38
     },
     {
       "login": "jamesnjovu",
@@ -3519,9 +3567,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 3622,
-      "privateContributions": 3416,
-      "publicContributions": 206
+      "totalContributions": 3776,
+      "privateContributions": 3581,
+      "publicContributions": 195
     },
     {
       "login": "JosephBhanniel",
@@ -3567,9 +3615,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 418,
+      "totalContributions": 417,
       "privateContributions": 231,
-      "publicContributions": 187
+      "publicContributions": 186
     },
     {
       "login": "makandok",
@@ -3582,18 +3630,6 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
-    },
-    {
-      "login": "malama996",
-      "name": "Malama Arnold",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/178338528?s=96&u=eeccc4e0826ba5046acf45955ce63a099419075d&v=4",
-      "location": "Copperbelt  , Ndola, zambia",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 12,
-      "totalContributions": 209,
-      "privateContributions": 32,
-      "publicContributions": 177
     },
     {
       "login": "MalashaRemmy",
@@ -3615,9 +3651,9 @@
       "company": "Imangatech Innovations",
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 1660,
-      "privateContributions": 1040,
-      "publicContributions": 620
+      "totalContributions": 1556,
+      "privateContributions": 1025,
+      "publicContributions": 531
     },
     {
       "login": "Mike-Nyambe",
@@ -3627,8 +3663,8 @@
       "company": "Kyindu Ranch / Chisamba Ranching & Cropping",
       "twitterUsername": "MikeNyambe3410",
       "followers": 12,
-      "totalContributions": 3559,
-      "privateContributions": 3547,
+      "totalContributions": 3693,
+      "privateContributions": 3681,
       "publicContributions": 12
     },
     {
@@ -3651,9 +3687,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 1134,
-      "privateContributions": 1131,
+      "totalContributions": 1086,
+      "privateContributions": 1083,
       "publicContributions": 3
+    },
+    {
+      "login": "ngambip",
+      "name": "Priscilla Ngambi",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/171139789?s=96&u=ba30c41b7723abfb4b27fadc4b68953f7f1f42dd&v=4",
+      "location": "ZAMBIA",
+      "company": "Trendline Training & Consultancy Ltd",
+      "twitterUsername": null,
+      "followers": 12,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
     },
     {
       "login": "nickych",
@@ -3680,18 +3728,6 @@
       "publicContributions": 64
     },
     {
-      "login": "paritybits",
-      "name": "Parity Chizela",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/91063752?s=96&v=4",
-      "location": "Zambia",
-      "company": "@palnet-solutions",
-      "twitterUsername": "mrbits64",
-      "followers": 12,
-      "totalContributions": 2414,
-      "privateContributions": 2414,
-      "publicContributions": 0
-    },
-    {
       "login": "pmusole2",
       "name": "Prince M",
       "avatarUrl": "https://avatars.githubusercontent.com/u/51131803?s=96&u=32e1ab0f63830c876e3d30bde54cc378773b5ab5&v=4",
@@ -3699,9 +3735,21 @@
       "company": null,
       "twitterUsername": "princezuko9222",
       "followers": 12,
-      "totalContributions": 8287,
-      "privateContributions": 8265,
-      "publicContributions": 22
+      "totalContributions": 12793,
+      "privateContributions": 12759,
+      "publicContributions": 34
+    },
+    {
+      "login": "rayne22",
+      "name": "changa Lesa",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/22864622?s=96&v=4",
+      "location": "Lusaka, Zambia",
+      "company": "Euler Investments limited",
+      "twitterUsername": null,
+      "followers": 12,
+      "totalContributions": 888,
+      "privateContributions": 888,
+      "publicContributions": 0
     },
     {
       "login": "Rhodwell-Chima",
@@ -3711,21 +3759,9 @@
       "company": "University of Zambia",
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 519,
-      "privateContributions": 124,
-      "publicContributions": 395
-    },
-    {
-      "login": "rkchellah",
-      "name": "Chella Kamina",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/44195939?s=96&u=154411950d7950165630d2a69da39dacb20e7934&v=4",
-      "location": "Zambia",
-      "company": null,
-      "twitterUsername": "rkchellah",
-      "followers": 12,
-      "totalContributions": 399,
-      "privateContributions": 0,
-      "publicContributions": 399
+      "totalContributions": 522,
+      "privateContributions": 134,
+      "publicContributions": 388
     },
     {
       "login": "tafarathedev",
@@ -3752,18 +3788,6 @@
       "publicContributions": 13
     },
     {
-      "login": "Twaambo",
-      "name": "Twaambo Munaumba",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/8166456?s=96&u=fd686d454d5e58565f20fc778ba7c203e382b37b&v=4",
-      "location": "Lusaka",
-      "company": "Skycend",
-      "twitterUsername": null,
-      "followers": 12,
-      "totalContributions": 4,
-      "privateContributions": 4,
-      "publicContributions": 0
-    },
-    {
       "login": "vkanyoze",
       "name": "mr_kanyoze",
       "avatarUrl": "https://avatars.githubusercontent.com/u/6734574?s=96&u=aed7ea5996376241ea90a222b0e8065fc7172b58&v=4",
@@ -3783,21 +3807,9 @@
       "company": "@GSCashAdvance",
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 111,
+      "totalContributions": 121,
       "privateContributions": 0,
-      "publicContributions": 111
-    },
-    {
-      "login": "williemwewa",
-      "name": "Willie Mwewa",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/7612479?s=96&u=1d94b340f23b9b0425d0bfa343ffb81851ea7722&v=4",
-      "location": "Ndola, Zambia",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 12,
-      "totalContributions": 2,
-      "privateContributions": 0,
-      "publicContributions": 2
+      "publicContributions": 121
     },
     {
       "login": "ziangani",
@@ -3807,8 +3819,8 @@
       "company": "Ckz-Mtga",
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 2520,
-      "privateContributions": 2517,
+      "totalContributions": 2535,
+      "privateContributions": 2532,
       "publicContributions": 3
     },
     {
@@ -3819,21 +3831,9 @@
       "company": "@",
       "twitterUsername": null,
       "followers": 11,
-      "totalContributions": 1528,
-      "privateContributions": 1417,
-      "publicContributions": 111
-    },
-    {
-      "login": "amasiye",
-      "name": "Andrew Masiye",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/5607605?s=96&v=4",
-      "location": "Lusaka, Zambia",
-      "company": "@atatusoft-ltd",
-      "twitterUsername": "feenix11",
-      "followers": 11,
-      "totalContributions": 10812,
-      "privateContributions": 4792,
-      "publicContributions": 6020
+      "totalContributions": 1992,
+      "privateContributions": 1887,
+      "publicContributions": 105
     },
     {
       "login": "Boxroma",
@@ -3843,9 +3843,9 @@
       "company": "Grind All Day Limited",
       "twitterUsername": null,
       "followers": 11,
-      "totalContributions": 0,
+      "totalContributions": 55,
       "privateContributions": 0,
-      "publicContributions": 0
+      "publicContributions": 55
     },
     {
       "login": "brianmbewe75",
@@ -3896,18 +3896,6 @@
       "publicContributions": 6
     },
     {
-      "login": "DEPJR",
-      "name": "DALISO PHIRI",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/111108419?s=96&v=4",
-      "location": "ZAMBIA",
-      "company": "DMEJ & CO",
-      "twitterUsername": null,
-      "followers": 11,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
       "login": "frankfembo",
       "name": "Frank",
       "avatarUrl": "https://avatars.githubusercontent.com/u/90220472?s=96&u=e2b6534180a951f4169071b9aca7ce25888180e9&v=4",
@@ -3932,18 +3920,6 @@
       "publicContributions": 0
     },
     {
-      "login": "jake1808",
-      "name": "Jacob Mutale",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/51802968?s=96&u=fac0da0769f3d24d4492825486d529ef4254aea9&v=4",
-      "location": "Lusaka Zambia",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 11,
-      "totalContributions": 81,
-      "privateContributions": 43,
-      "publicContributions": 38
-    },
-    {
       "login": "kelvin4mubanga",
       "name": "Kelvin mubanga",
       "avatarUrl": "https://avatars.githubusercontent.com/u/126490076?s=96&v=4",
@@ -3963,21 +3939,21 @@
       "company": null,
       "twitterUsername": "david_lyangenda",
       "followers": 11,
-      "totalContributions": 29,
+      "totalContributions": 12,
       "privateContributions": 3,
-      "publicContributions": 26
+      "publicContributions": 9
     },
     {
-      "login": "MalubaLikando",
-      "name": "Maluba Likando",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/172542157?s=96&u=455597c68be065de9b63c98b72f715344ee75236&v=4",
-      "location": "Lusaka, Zambia",
+      "login": "malama996",
+      "name": "Malama Arnold",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/178338528?s=96&u=eeccc4e0826ba5046acf45955ce63a099419075d&v=4",
+      "location": "Copperbelt  , Ndola, zambia",
       "company": null,
       "twitterUsername": null,
       "followers": 11,
-      "totalContributions": 16,
-      "privateContributions": 0,
-      "publicContributions": 16
+      "totalContributions": 198,
+      "privateContributions": 32,
+      "publicContributions": 166
     },
     {
       "login": "Martin1998215",
@@ -3999,8 +3975,8 @@
       "company": "@izyane InnovSolutions",
       "twitterUsername": "JMcwayz",
       "followers": 11,
-      "totalContributions": 670,
-      "privateContributions": 603,
+      "totalContributions": 683,
+      "privateContributions": 616,
       "publicContributions": 67
     },
     {
@@ -4035,9 +4011,9 @@
       "company": "@Visionary-Minds-Innovation",
       "twitterUsername": null,
       "followers": 11,
-      "totalContributions": 8,
+      "totalContributions": 9,
       "privateContributions": 0,
-      "publicContributions": 8
+      "publicContributions": 9
     },
     {
       "login": "mwikosinyangwe",
@@ -4049,30 +4025,6 @@
       "followers": 11,
       "totalContributions": 0,
       "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
-      "login": "pickanapp",
-      "name": "PICKANAPP AFRICA",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/40536200?s=96&u=3df2821e257e68d6e0eba7d3cf34bd6439d423bc&v=4",
-      "location": "Zambia",
-      "company": "@PICKANAPP-ZAMBIA",
-      "twitterUsername": "pickanappzambia",
-      "followers": 11,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
-      "login": "rayne22",
-      "name": "changa Lesa",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/22864622?s=96&v=4",
-      "location": "Lusaka, Zambia",
-      "company": "Euler Investments limited",
-      "twitterUsername": null,
-      "followers": 11,
-      "totalContributions": 460,
-      "privateContributions": 460,
       "publicContributions": 0
     },
     {
@@ -4088,16 +4040,40 @@
       "publicContributions": 4
     },
     {
-      "login": "tomyxlungu",
-      "name": "Tom",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/253957336?s=96&u=71bcd0d3fdc9d1bb19fdb148247ffdc9f427d625&v=4",
+      "login": "Twaambo",
+      "name": "Twaambo Munaumba",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/8166456?s=96&u=fd686d454d5e58565f20fc778ba7c203e382b37b&v=4",
       "location": "Lusaka",
+      "company": "Skycend",
+      "twitterUsername": null,
+      "followers": 11,
+      "totalContributions": 4,
+      "privateContributions": 4,
+      "publicContributions": 0
+    },
+    {
+      "login": "williemwewa",
+      "name": "Willie Mwewa",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/7612479?s=96&u=1d94b340f23b9b0425d0bfa343ffb81851ea7722&v=4",
+      "location": "Ndola, Zambia",
       "company": null,
       "twitterUsername": null,
       "followers": 11,
-      "totalContributions": 149,
-      "privateContributions": 7,
-      "publicContributions": 142
+      "totalContributions": 2,
+      "privateContributions": 0,
+      "publicContributions": 2
+    },
+    {
+      "login": "albertzulu",
+      "name": "Albert Zulu",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/66112506?s=96&u=21b67c04b845a8327e813370cd90d98fee3eaa3f&v=4",
+      "location": "Lusaka",
+      "company": "ASTUTE Business Technologies Limited",
+      "twitterUsername": null,
+      "followers": 10,
+      "totalContributions": 21,
+      "privateContributions": 0,
+      "publicContributions": 21
     },
     {
       "login": "andray-nkhatel",
@@ -4107,9 +4083,9 @@
       "company": "Quantumlogix Systems",
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 474,
-      "privateContributions": 367,
-      "publicContributions": 107
+      "totalContributions": 435,
+      "privateContributions": 381,
+      "publicContributions": 54
     },
     {
       "login": "BenBand",
@@ -4131,8 +4107,8 @@
       "company": "Strataforge Technologies",
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 749,
-      "privateContributions": 547,
+      "totalContributions": 708,
+      "privateContributions": 506,
       "publicContributions": 202
     },
     {
@@ -4143,9 +4119,9 @@
       "company": "@simmonsstudio",
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 281,
+      "totalContributions": 280,
       "privateContributions": 0,
-      "publicContributions": 281
+      "publicContributions": 280
     },
     {
       "login": "CodeK1ng",
@@ -4155,21 +4131,9 @@
       "company": "Hobbiton Technologies",
       "twitterUsername": "malama_zambia",
       "followers": 10,
-      "totalContributions": 154,
-      "privateContributions": 152,
+      "totalContributions": 160,
+      "privateContributions": 158,
       "publicContributions": 2
-    },
-    {
-      "login": "David3D-AndweM",
-      "name": "David Mwape",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/127220902?s=96&v=4",
-      "location": "Chingola, Zambia",
-      "company": "REGTECH",
-      "twitterUsername": null,
-      "followers": 10,
-      "totalContributions": 736,
-      "privateContributions": 529,
-      "publicContributions": 207
     },
     {
       "login": "davidwitika",
@@ -4177,6 +4141,18 @@
       "avatarUrl": "https://avatars.githubusercontent.com/u/47716516?s=96&u=6326e202b8498cc83794cb5166b25294d55dcb61&v=4",
       "location": "lusaka, Zambia",
       "company": "Emedia and Witpower Inco",
+      "twitterUsername": null,
+      "followers": 10,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
+      "login": "DEPJR",
+      "name": "DALISO PHIRI",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/111108419?s=96&v=4",
+      "location": "ZAMBIA",
+      "company": "DMEJ & CO",
       "twitterUsername": null,
       "followers": 10,
       "totalContributions": 0,
@@ -4203,9 +4179,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 96,
-      "privateContributions": 7,
-      "publicContributions": 89
+      "totalContributions": 117,
+      "privateContributions": 0,
+      "publicContributions": 117
     },
     {
       "login": "kanaisteve",
@@ -4215,9 +4191,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 139,
-      "privateContributions": 136,
-      "publicContributions": 3
+      "totalContributions": 141,
+      "privateContributions": 137,
+      "publicContributions": 4
     },
     {
       "login": "Kayzm18",
@@ -4227,9 +4203,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 148,
-      "privateContributions": 90,
+      "totalContributions": 156,
+      "privateContributions": 98,
       "publicContributions": 58
+    },
+    {
+      "login": "MalubaLikando",
+      "name": "Maluba Likando",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/172542157?s=96&u=455597c68be065de9b63c98b72f715344ee75236&v=4",
+      "location": "Lusaka, Zambia",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 10,
+      "totalContributions": 15,
+      "privateContributions": 0,
+      "publicContributions": 15
     },
     {
       "login": "martin-genomics",
@@ -4251,8 +4239,8 @@
       "company": null,
       "twitterUsername": "FidechilzM",
       "followers": 10,
-      "totalContributions": 0,
-      "privateContributions": 0,
+      "totalContributions": 3,
+      "privateContributions": 3,
       "publicContributions": 0
     },
     {
@@ -4275,9 +4263,9 @@
       "company": "@Inpsyde-Global-Service-Provider",
       "twitterUsername": "mwale_and_sons",
       "followers": 10,
-      "totalContributions": 21564,
-      "privateContributions": 21422,
-      "publicContributions": 142
+      "totalContributions": 22504,
+      "privateContributions": 22368,
+      "publicContributions": 136
     },
     {
       "login": "nchimunyascripts",
@@ -4304,6 +4292,18 @@
       "publicContributions": 0
     },
     {
+      "login": "pickanapp",
+      "name": "PICKANAPP AFRICA",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/40536200?s=96&u=3df2821e257e68d6e0eba7d3cf34bd6439d423bc&v=4",
+      "location": "Zambia",
+      "company": "@PICKANAPP-ZAMBIA",
+      "twitterUsername": "pickanappzambia",
+      "followers": 10,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
       "login": "samjilowa",
       "name": "samjilowa",
       "avatarUrl": "https://avatars.githubusercontent.com/u/54450360?s=96&u=9f24404bc3a95dea07d69288e48ad3eadc240836&v=4",
@@ -4314,6 +4314,18 @@
       "totalContributions": 74,
       "privateContributions": 63,
       "publicContributions": 11
+    },
+    {
+      "login": "tomyxlungu",
+      "name": "Tom",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/253957336?s=96&u=71bcd0d3fdc9d1bb19fdb148247ffdc9f427d625&v=4",
+      "location": "Lusaka",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 10,
+      "totalContributions": 149,
+      "privateContributions": 7,
+      "publicContributions": 142
     },
     {
       "login": "webdeveloperszambia",
@@ -4335,9 +4347,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 989,
-      "privateContributions": 960,
+      "totalContributions": 1151,
+      "privateContributions": 1122,
       "publicContributions": 29
+    },
+    {
+      "login": "Zoonadi",
+      "name": "Mayamiko Z Mendamenda",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/53826382?s=96&u=d53d1e02d186c3c14dcd3fb5c989915d6990368c&v=4",
+      "location": "Lusaka, Zambia",
+      "company": "@cidrz-reporting-team",
+      "twitterUsername": "MayamikoZo",
+      "followers": 10,
+      "totalContributions": 46,
+      "privateContributions": 0,
+      "publicContributions": 46
     },
     {
       "login": "a1inani",
@@ -4347,9 +4371,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 1059,
+      "totalContributions": 1068,
       "privateContributions": 773,
-      "publicContributions": 286
+      "publicContributions": 295
     },
     {
       "login": "alushaks",
@@ -4383,9 +4407,9 @@
       "company": null,
       "twitterUsername": "Milkitpapi",
       "followers": 9,
-      "totalContributions": 304,
-      "privateContributions": 258,
-      "publicContributions": 46
+      "totalContributions": 306,
+      "privateContributions": 264,
+      "publicContributions": 42
     },
     {
       "login": "chipimo",
@@ -4407,9 +4431,21 @@
       "company": "chiyembekezo",
       "twitterUsername": "ChiyembekezoP",
       "followers": 9,
-      "totalContributions": 82,
-      "privateContributions": 76,
+      "totalContributions": 91,
+      "privateContributions": 85,
       "publicContributions": 6
+    },
+    {
+      "login": "David3D-AndweM",
+      "name": "David Mwape",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/127220902?s=96&v=4",
+      "location": "Chingola, Zambia",
+      "company": "REGTECH",
+      "twitterUsername": null,
+      "followers": 9,
+      "totalContributions": 736,
+      "privateContributions": 525,
+      "publicContributions": 211
     },
     {
       "login": "DumisaniLesley",
@@ -4431,9 +4467,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 130,
+      "totalContributions": 131,
       "privateContributions": 0,
-      "publicContributions": 130
+      "publicContributions": 131
     },
     {
       "login": "fshangala",
@@ -4443,9 +4479,9 @@
       "company": "EXSAE",
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 557,
-      "privateContributions": 211,
-      "publicContributions": 346
+      "totalContributions": 550,
+      "privateContributions": 198,
+      "publicContributions": 352
     },
     {
       "login": "ImzIssa",
@@ -4455,8 +4491,8 @@
       "company": null,
       "twitterUsername": "fka_imran",
       "followers": 9,
-      "totalContributions": 2307,
-      "privateContributions": 2307,
+      "totalContributions": 2362,
+      "privateContributions": 2362,
       "publicContributions": 0
     },
     {
@@ -4467,9 +4503,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 340,
-      "privateContributions": 306,
-      "publicContributions": 34
+      "totalContributions": 333,
+      "privateContributions": 302,
+      "publicContributions": 31
     },
     {
       "login": "JamesrPrince",
@@ -4479,9 +4515,9 @@
       "company": "James Prince",
       "twitterUsername": "ChisengaPrince",
       "followers": 9,
-      "totalContributions": 88,
+      "totalContributions": 103,
       "privateContributions": 0,
-      "publicContributions": 88
+      "publicContributions": 103
     },
     {
       "login": "johnSoneka",
@@ -4503,9 +4539,21 @@
       "company": null,
       "twitterUsername": "jonas18939942",
       "followers": 9,
-      "totalContributions": 535,
-      "privateContributions": 528,
-      "publicContributions": 7
+      "totalContributions": 775,
+      "privateContributions": 766,
+      "publicContributions": 9
+    },
+    {
+      "login": "kalindasiaminwe",
+      "name": "Kalinda Siaminwe",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/88937757?s=96&u=8e6c7e7c9e6d8cb8981d390410d71a7df8a6d624&v=4",
+      "location": "Lusaka, Zambia",
+      "company": null,
+      "twitterUsername": "kalinda_23",
+      "followers": 9,
+      "totalContributions": 264,
+      "privateContributions": 214,
+      "publicContributions": 50
     },
     {
       "login": "Lukumo",
@@ -4527,9 +4575,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 7,
+      "totalContributions": 4,
       "privateContributions": 0,
-      "publicContributions": 7
+      "publicContributions": 4
     },
     {
       "login": "mambwechafs",
@@ -4568,18 +4616,6 @@
       "publicContributions": 0
     },
     {
-      "login": "Musa-dabwe",
-      "name": "Fackson Musa",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/220226433?s=96&u=9201c8def372ed83897120e88917ba10571bb824&v=4",
-      "location": "Zambia",
-      "company": "Fackson Mutetesha",
-      "twitterUsername": null,
-      "followers": 9,
-      "totalContributions": 1088,
-      "privateContributions": 0,
-      "publicContributions": 1088
-    },
-    {
       "login": "Musanza",
       "name": "Musanza",
       "avatarUrl": "https://avatars.githubusercontent.com/u/44146137?s=96&u=4add42ecb1779e0bfd83963b21e424d289d939c5&v=4",
@@ -4587,8 +4623,8 @@
       "company": "ProWeb Limited",
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 6,
-      "privateContributions": 6,
+      "totalContributions": 7,
+      "privateContributions": 7,
       "publicContributions": 0
     },
     {
@@ -4599,9 +4635,9 @@
       "company": "Osabox Limited",
       "twitterUsername": "j_m_a_b_c",
       "followers": 9,
-      "totalContributions": 66,
-      "privateContributions": 54,
-      "publicContributions": 12
+      "totalContributions": 61,
+      "privateContributions": 50,
+      "publicContributions": 11
     },
     {
       "login": "mwakabela",
@@ -4623,9 +4659,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 120,
+      "totalContributions": 123,
       "privateContributions": 0,
-      "publicContributions": 120
+      "publicContributions": 123
     },
     {
       "login": "patrickchilz",
@@ -4640,6 +4676,18 @@
       "publicContributions": 0
     },
     {
+      "login": "Prince-Mwape",
+      "name": "Prince Mwape",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/232782693?s=96&v=4",
+      "location": "Lusaka, Zambia",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 9,
+      "totalContributions": 45,
+      "privateContributions": 0,
+      "publicContributions": 45
+    },
+    {
       "login": "reuelrmx",
       "name": "Ruel Mumba",
       "avatarUrl": "https://avatars.githubusercontent.com/u/131676290?s=96&u=753a4fe6c49e54eaa6022fdc7d3d34c2198337d8&v=4",
@@ -4647,9 +4695,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 55,
+      "totalContributions": 69,
       "privateContributions": 0,
-      "publicContributions": 55
+      "publicContributions": 69
+    },
+    {
+      "login": "ROOT-X17",
+      "name": "ROOT",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/81036262?s=96&u=fc1558356f7e190156c4440b89d4d0a1cd1d49f5&v=4",
+      "location": "Lusaka, Zambia",
+      "company": "Student",
+      "twitterUsername": null,
+      "followers": 9,
+      "totalContributions": 6,
+      "privateContributions": 2,
+      "publicContributions": 4
     },
     {
       "login": "rwx-700",
@@ -4683,21 +4743,9 @@
       "company": "@baroombi",
       "twitterUsername": "sleepchild3",
       "followers": 9,
-      "totalContributions": 157,
-      "privateContributions": 49,
-      "publicContributions": 108
-    },
-    {
-      "login": "Zoonadi",
-      "name": "Mayamiko Z Mendamenda",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/53826382?s=96&u=d53d1e02d186c3c14dcd3fb5c989915d6990368c&v=4",
-      "location": "Lusaka, Zambia",
-      "company": "@cidrz-reporting-team",
-      "twitterUsername": "MayamikoZo",
-      "followers": 9,
-      "totalContributions": 46,
-      "privateContributions": 0,
-      "publicContributions": 46
+      "totalContributions": 208,
+      "privateContributions": 52,
+      "publicContributions": 156
     },
     {
       "login": "AlfiedTM",
@@ -4719,8 +4767,8 @@
       "company": "BinaryCrafts",
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 1678,
-      "privateContributions": 1672,
+      "totalContributions": 1687,
+      "privateContributions": 1681,
       "publicContributions": 6
     },
     {
@@ -4731,8 +4779,8 @@
       "company": "Software Engineer and AI Engineer",
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 392,
-      "privateContributions": 263,
+      "totalContributions": 890,
+      "privateContributions": 761,
       "publicContributions": 129
     },
     {
@@ -4743,21 +4791,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 177,
-      "privateContributions": 173,
+      "totalContributions": 226,
+      "privateContributions": 222,
       "publicContributions": 4
-    },
-    {
-      "login": "Chabbylupuuta",
-      "name": "Chabby the Samurai",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/109098605?s=96&u=74531add5ad7c6b78892a50e97ba9f90d1ae240a&v=4",
-      "location": "Lusaka, Zmbia",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 8,
-      "totalContributions": 232,
-      "privateContributions": 0,
-      "publicContributions": 232
     },
     {
       "login": "Chile02",
@@ -4820,6 +4856,18 @@
       "publicContributions": 3
     },
     {
+      "login": "evans0909",
+      "name": "EvansBwalya",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/165310139?s=96&u=413f5db5ef3dbb97e5b877d89fd72c573de4d692&v=4",
+      "location": "Zambia",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 8,
+      "totalContributions": 902,
+      "privateContributions": 0,
+      "publicContributions": 902
+    },
+    {
       "login": "Gabriel-Banda",
       "name": "Gabri-El",
       "avatarUrl": "https://avatars.githubusercontent.com/u/210508510?s=96&u=3c4cec8b9f21a1e0db53da28bd071b83c27c0510&v=4",
@@ -4827,9 +4875,9 @@
       "company": null,
       "twitterUsername": "Gabrielbandax",
       "followers": 8,
-      "totalContributions": 82,
+      "totalContributions": 60,
       "privateContributions": 7,
-      "publicContributions": 75
+      "publicContributions": 53
     },
     {
       "login": "genthegreat",
@@ -4839,8 +4887,8 @@
       "company": "@AdsOnAds",
       "twitterUsername": "princekwesi7",
       "followers": 8,
-      "totalContributions": 3649,
-      "privateContributions": 3630,
+      "totalContributions": 3694,
+      "privateContributions": 3675,
       "publicContributions": 19
     },
     {
@@ -4851,9 +4899,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 3850,
-      "privateContributions": 3746,
-      "publicContributions": 104
+      "totalContributions": 3799,
+      "privateContributions": 3691,
+      "publicContributions": 108
     },
     {
       "login": "GlitchGuru19",
@@ -4863,9 +4911,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 66,
+      "totalContributions": 65,
       "privateContributions": 0,
-      "publicContributions": 66
+      "publicContributions": 65
     },
     {
       "login": "jackinthewoods",
@@ -4878,6 +4926,18 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
+    },
+    {
+      "login": "jayderb",
+      "name": "John Mambwe",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/72950414?s=96&u=687d973f5af012615d489ca8a870b037f50f5aa1&v=4",
+      "location": "Lusaka, Zambia",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 8,
+      "totalContributions": 269,
+      "privateContributions": 40,
+      "publicContributions": 229
     },
     {
       "login": "jayzimba",
@@ -4902,18 +4962,6 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
-    },
-    {
-      "login": "kalindasiaminwe",
-      "name": "Kalinda Siaminwe",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/88937757?s=96&u=8e6c7e7c9e6d8cb8981d390410d71a7df8a6d624&v=4",
-      "location": "Lusaka, Zambia",
-      "company": null,
-      "twitterUsername": "kalinda_23",
-      "followers": 8,
-      "totalContributions": 260,
-      "privateContributions": 207,
-      "publicContributions": 53
     },
     {
       "login": "lightonkalumba",
@@ -4947,8 +4995,8 @@
       "company": "Emtech Zambia",
       "twitterUsername": "NYEMBAMARTIN",
       "followers": 8,
-      "totalContributions": 2700,
-      "privateContributions": 2696,
+      "totalContributions": 2560,
+      "privateContributions": 2556,
       "publicContributions": 4
     },
     {
@@ -4971,21 +5019,21 @@
       "company": "@byte-data",
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 412,
-      "privateContributions": 411,
+      "totalContributions": 436,
+      "privateContributions": 435,
       "publicContributions": 1
     },
     {
-      "login": "MaxMuyalwa",
-      "name": "Max Muyalwa",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/255102350?s=96&u=e54c1f24b63b9474f25f34c4867cd118524442b8&v=4",
-      "location": "Lusaka, Zambia",
-      "company": "Hytel",
+      "login": "Musa-dabwe",
+      "name": "Fackson Musa",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/220226433?s=96&u=9201c8def372ed83897120e88917ba10571bb824&v=4",
+      "location": "Zambia",
+      "company": "Fackson Mutetesha",
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 2196,
-      "privateContributions": 2102,
-      "publicContributions": 94
+      "totalContributions": 1147,
+      "privateContributions": 0,
+      "publicContributions": 1147
     },
     {
       "login": "Mwiche96",
@@ -4995,9 +5043,9 @@
       "company": "@open-energy-transition",
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 171,
-      "privateContributions": 31,
-      "publicContributions": 140
+      "totalContributions": 193,
+      "privateContributions": 56,
+      "publicContributions": 137
     },
     {
       "login": "NeXTendo",
@@ -5007,9 +5055,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 121,
+      "totalContributions": 122,
       "privateContributions": 0,
-      "publicContributions": 121
+      "publicContributions": 122
     },
     {
       "login": "petertemboii",
@@ -5019,8 +5067,8 @@
       "company": null,
       "twitterUsername": "petertemboii",
       "followers": 8,
-      "totalContributions": 2566,
-      "privateContributions": 2566,
+      "totalContributions": 2719,
+      "privateContributions": 2719,
       "publicContributions": 0
     },
     {
@@ -5031,8 +5079,8 @@
       "company": "Creative Republic",
       "twitterUsername": "EddieMusabula",
       "followers": 8,
-      "totalContributions": 9,
-      "privateContributions": 8,
+      "totalContributions": 21,
+      "privateContributions": 20,
       "publicContributions": 1
     },
     {
@@ -5048,30 +5096,6 @@
       "publicContributions": 0
     },
     {
-      "login": "Prince-Mwape",
-      "name": "Prince Mwape",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/232782693?s=96&v=4",
-      "location": "Lusaka, Zambia",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 8,
-      "totalContributions": 49,
-      "privateContributions": 0,
-      "publicContributions": 49
-    },
-    {
-      "login": "ROOT-X17",
-      "name": "ROOT",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/81036262?s=96&u=fc1558356f7e190156c4440b89d4d0a1cd1d49f5&v=4",
-      "location": "Lusaka, Zambia",
-      "company": "Student",
-      "twitterUsername": null,
-      "followers": 8,
-      "totalContributions": 6,
-      "privateContributions": 2,
-      "publicContributions": 4
-    },
-    {
       "login": "senorMk",
       "name": "Penjani M",
       "avatarUrl": "https://avatars.githubusercontent.com/u/46524533?s=96&u=50607ea14e900150a56f19f970fd4a2036b4fb23&v=4",
@@ -5079,9 +5103,9 @@
       "company": null,
       "twitterUsername": "senorMk",
       "followers": 8,
-      "totalContributions": 7782,
-      "privateContributions": 7559,
-      "publicContributions": 223
+      "totalContributions": 8093,
+      "privateContributions": 7869,
+      "publicContributions": 224
     },
     {
       "login": "szulucodx",
@@ -5103,8 +5127,8 @@
       "company": null,
       "twitterUsername": "tvmvni",
       "followers": 8,
-      "totalContributions": 274,
-      "privateContributions": 180,
+      "totalContributions": 249,
+      "privateContributions": 155,
       "publicContributions": 94
     },
     {
@@ -5115,8 +5139,8 @@
       "company": "ICT Association of Zambia",
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 773,
-      "privateContributions": 771,
+      "totalContributions": 786,
+      "privateContributions": 784,
       "publicContributions": 2
     },
     {
@@ -5130,18 +5154,6 @@
       "totalContributions": 7,
       "privateContributions": 0,
       "publicContributions": 7
-    },
-    {
-      "login": "Trengatrust",
-      "name": "Tresford Chilufya Kalunga",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/146182777?s=96&u=56d330586f31bfd066125cd0f682e2d8ce379874&v=4",
-      "location": "Lusaka, Zambia",
-      "company": "Learn Educational Trust Consultancy",
-      "twitterUsername": "KalungaTre72890",
-      "followers": 8,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
     },
     {
       "login": "Tulonga",
@@ -5175,9 +5187,9 @@
       "company": "Crystalised Liquid Enterprises Limited",
       "twitterUsername": "websplee",
       "followers": 8,
-      "totalContributions": 182,
-      "privateContributions": 175,
-      "publicContributions": 7
+      "totalContributions": 197,
+      "privateContributions": 197,
+      "publicContributions": 0
     },
     {
       "login": "WESLEYCHILANGI",
@@ -5211,8 +5223,8 @@
       "company": "Bitsmiths",
       "twitterUsername": "Ali_Sichone",
       "followers": 8,
-      "totalContributions": 1878,
-      "privateContributions": 1876,
+      "totalContributions": 1968,
+      "privateContributions": 1966,
       "publicContributions": 2
     },
     {
@@ -5271,9 +5283,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 3800,
-      "privateContributions": 3782,
-      "publicContributions": 18
+      "totalContributions": 3777,
+      "privateContributions": 3751,
+      "publicContributions": 26
     },
     {
       "login": "BoldwinMax",
@@ -5307,9 +5319,9 @@
       "company": "OpenEarth Foundation",
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 965,
+      "totalContributions": 1018,
       "privateContributions": 193,
-      "publicContributions": 772
+      "publicContributions": 825
     },
     {
       "login": "chaampavictor",
@@ -5319,9 +5331,33 @@
       "company": null,
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 2,
+      "totalContributions": 0,
       "privateContributions": 0,
-      "publicContributions": 2
+      "publicContributions": 0
+    },
+    {
+      "login": "Chabbylupuuta",
+      "name": "Chabby the Samurai",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/109098605?s=96&u=bcb4d772c2c4e27ebd797b354cd0b1531c28a2d6&v=4",
+      "location": "Lusaka, Zmbia",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 7,
+      "totalContributions": 220,
+      "privateContributions": 0,
+      "publicContributions": 220
+    },
+    {
+      "login": "CHAMA18",
+      "name": "Chungu Chipimo Chama",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/29226252?s=96&u=df2282b3ccc3a2b251815f30f8951cf39c011232&v=4",
+      "location": "Lusaka, Zambia",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 7,
+      "totalContributions": 11872,
+      "privateContributions": 8668,
+      "publicContributions": 3204
     },
     {
       "login": "chandae",
@@ -5331,8 +5367,8 @@
       "company": "Justtap Payments",
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 1411,
-      "privateContributions": 1410,
+      "totalContributions": 1501,
+      "privateContributions": 1500,
       "publicContributions": 1
     },
     {
@@ -5355,8 +5391,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 1886,
-      "privateContributions": 1750,
+      "totalContributions": 2041,
+      "privateContributions": 1905,
       "publicContributions": 136
     },
     {
@@ -5379,9 +5415,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 77,
+      "totalContributions": 39,
       "privateContributions": 0,
-      "publicContributions": 77
+      "publicContributions": 39
     },
     {
       "login": "chomula",
@@ -5415,9 +5451,9 @@
       "company": "Tactco Labs",
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 80,
+      "totalContributions": 70,
       "privateContributions": 0,
-      "publicContributions": 80
+      "publicContributions": 70
     },
     {
       "login": "DesireMungezi",
@@ -5451,21 +5487,9 @@
       "company": "Qalikeeper Inv Ltd",
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 212,
+      "totalContributions": 204,
       "privateContributions": 111,
-      "publicContributions": 101
-    },
-    {
-      "login": "evans0909",
-      "name": "EvansBwalya",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/165310139?s=96&u=413f5db5ef3dbb97e5b877d89fd72c573de4d692&v=4",
-      "location": "Zambia",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 7,
-      "totalContributions": 902,
-      "privateContributions": 0,
-      "publicContributions": 902
+      "publicContributions": 93
     },
     {
       "login": "francischiputa",
@@ -5490,30 +5514,6 @@
       "totalContributions": 257,
       "privateContributions": 257,
       "publicContributions": 0
-    },
-    {
-      "login": "isaacZEK",
-      "name": "isaac chama",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/61948544?s=96&u=32fc6254e7ef125e45865afcad38cd92455eb67b&v=4",
-      "location": "Lusaka",
-      "company": "Probase",
-      "twitterUsername": null,
-      "followers": 7,
-      "totalContributions": 37,
-      "privateContributions": 0,
-      "publicContributions": 37
-    },
-    {
-      "login": "jayderb",
-      "name": "John Mambwe",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/72950414?s=96&u=687d973f5af012615d489ca8a870b037f50f5aa1&v=4",
-      "location": "Lusaka, Zambia",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 7,
-      "totalContributions": 211,
-      "privateContributions": 29,
-      "publicContributions": 182
     },
     {
       "login": "JayKamana",
@@ -5547,8 +5547,8 @@
       "company": "Student",
       "twitterUsername": "JChabwe",
       "followers": 7,
-      "totalContributions": 108,
-      "privateContributions": 108,
+      "totalContributions": 135,
+      "privateContributions": 135,
       "publicContributions": 0
     },
     {
@@ -5559,8 +5559,8 @@
       "company": "@The-Wandi-App",
       "twitterUsername": "kalande_kapaya",
       "followers": 7,
-      "totalContributions": 2552,
-      "privateContributions": 2551,
+      "totalContributions": 2619,
+      "privateContributions": 2618,
       "publicContributions": 1
     },
     {
@@ -5571,9 +5571,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 148,
+      "totalContributions": 153,
       "privateContributions": 98,
-      "publicContributions": 50
+      "publicContributions": 55
     },
     {
       "login": "kel-coder",
@@ -5583,9 +5583,9 @@
       "company": "@uhl.homes",
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 542,
-      "privateContributions": 526,
-      "publicContributions": 16
+      "totalContributions": 592,
+      "privateContributions": 527,
+      "publicContributions": 65
     },
     {
       "login": "kundamwelwa",
@@ -5595,9 +5595,9 @@
       "company": "Fiscal Edge Solutions",
       "twitterUsername": "TechPrint10",
       "followers": 7,
-      "totalContributions": 626,
-      "privateContributions": 524,
-      "publicContributions": 102
+      "totalContributions": 679,
+      "privateContributions": 628,
+      "publicContributions": 51
     },
     {
       "login": "LubindaNawa2000",
@@ -5648,6 +5648,18 @@
       "publicContributions": 0
     },
     {
+      "login": "MaxMuyalwa",
+      "name": "Max Muyalwa",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/255102350?s=96&u=e54c1f24b63b9474f25f34c4867cd118524442b8&v=4",
+      "location": "Lusaka, Zambia",
+      "company": "Hytel",
+      "twitterUsername": null,
+      "followers": 7,
+      "totalContributions": 2570,
+      "privateContributions": 2476,
+      "publicContributions": 94
+    },
+    {
       "login": "Mich5",
       "name": "Micho Ngoma",
       "avatarUrl": "https://avatars.githubusercontent.com/u/16474937?s=96&u=b7738e7a15574b9559aa9cd3904965c0e67fa4cc&v=4",
@@ -5655,8 +5667,8 @@
       "company": null,
       "twitterUsername": "ngomamich",
       "followers": 7,
-      "totalContributions": 40,
-      "privateContributions": 40,
+      "totalContributions": 43,
+      "privateContributions": 43,
       "publicContributions": 0
     },
     {
@@ -5679,9 +5691,9 @@
       "company": "manongotech",
       "twitterUsername": "moongamanongo",
       "followers": 7,
-      "totalContributions": 22,
+      "totalContributions": 19,
       "privateContributions": 0,
-      "publicContributions": 22
+      "publicContributions": 19
     },
     {
       "login": "mrrobotics355",
@@ -5691,8 +5703,8 @@
       "company": "Pulsewave Digital Solutions",
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 36,
-      "privateContributions": 33,
+      "totalContributions": 148,
+      "privateContributions": 145,
       "publicContributions": 3
     },
     {
@@ -5703,9 +5715,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 22,
+      "totalContributions": 20,
       "privateContributions": 0,
-      "publicContributions": 22
+      "publicContributions": 20
     },
     {
       "login": "Musunga",
@@ -5715,8 +5727,8 @@
       "company": "@kukura @pareza @PICZ @Ziko",
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 178,
-      "privateContributions": 155,
+      "totalContributions": 195,
+      "privateContributions": 172,
       "publicContributions": 23
     },
     {
@@ -5739,8 +5751,8 @@
       "company": "BANTUZI ENTERPRISES LIMITED",
       "twitterUsername": "mwambaekaenga",
       "followers": 7,
-      "totalContributions": 17299,
-      "privateContributions": 17299,
+      "totalContributions": 19227,
+      "privateContributions": 19227,
       "publicContributions": 0
     },
     {
@@ -5775,9 +5787,9 @@
       "company": "Fail-Safe",
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 27,
+      "totalContributions": 24,
       "privateContributions": 0,
-      "publicContributions": 27
+      "publicContributions": 24
     },
     {
       "login": "Nanetu",
@@ -5835,8 +5847,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 791,
-      "privateContributions": 712,
+      "totalContributions": 926,
+      "privateContributions": 847,
       "publicContributions": 79
     },
     {
@@ -5859,8 +5871,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 1462,
-      "privateContributions": 1364,
+      "totalContributions": 1308,
+      "privateContributions": 1210,
       "publicContributions": 98
     },
     {
@@ -5870,6 +5882,18 @@
       "location": "lusaka zambia",
       "company": "non so far",
       "twitterUsername": null,
+      "followers": 7,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
+      "login": "Trengatrust",
+      "name": "Tresford Chilufya Kalunga",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/146182777?s=96&u=56d330586f31bfd066125cd0f682e2d8ce379874&v=4",
+      "location": "Lusaka, Zambia",
+      "company": "Learn Educational Trust Consultancy",
+      "twitterUsername": "KalungaTre72890",
       "followers": 7,
       "totalContributions": 0,
       "privateContributions": 0,
@@ -5900,6 +5924,18 @@
       "publicContributions": 10
     },
     {
+      "login": "Bensonmusonda",
+      "name": "Benson Musonda",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/70434034?s=96&u=872d7ef784fd678bb71b8b2fcea0f7e1765fe139&v=4",
+      "location": "kabwe,zambia",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 6,
+      "totalContributions": 631,
+      "privateContributions": 119,
+      "publicContributions": 512
+    },
+    {
       "login": "ChilaKasonde",
       "name": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/11228076?s=96&u=fc914bc19bdb660c9c6c89c06e939ae522f647a1&v=4",
@@ -5907,21 +5943,21 @@
       "company": "Fredom Solutions",
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 1299,
-      "privateContributions": 1299,
+      "totalContributions": 1314,
+      "privateContributions": 1314,
       "publicContributions": 0
     },
     {
-      "login": "Deni247",
-      "name": "Denise Seti",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/143174599?s=96&v=4",
-      "location": "Lusaka, Zambia",
+      "login": "JevisBwalya",
+      "name": "Jevis Bwalya",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/87284808?s=96&u=2240943ae51edd925b84152fbf5ae4dad0fb1fa8&v=4",
+      "location": "Zambia",
       "company": null,
-      "twitterUsername": null,
+      "twitterUsername": "JevisBwalya",
       "followers": 6,
-      "totalContributions": 3,
-      "privateContributions": 0,
-      "publicContributions": 3
+      "totalContributions": 127,
+      "privateContributions": 115,
+      "publicContributions": 12
     },
     {
       "login": "joel-musonda",
@@ -5931,9 +5967,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 216,
+      "totalContributions": 237,
       "privateContributions": 0,
-      "publicContributions": 216
+      "publicContributions": 237
     },
     {
       "login": "lubosy",
@@ -5946,18 +5982,6 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
-    },
-    {
-      "login": "Rodhack406",
-      "name": "Moses R. Kaluba",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/132083226?s=96&u=0cc81ad922fdf65ad88c83581d61ead30c68dd7a&v=4",
-      "location": "Lusaka, Zambia",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 6,
-      "totalContributions": 226,
-      "privateContributions": 174,
-      "publicContributions": 52
     },
     {
       "login": "Thompsonclutchman02",
@@ -5982,30 +6006,6 @@
       "totalContributions": 2,
       "privateContributions": 1,
       "publicContributions": 1
-    },
-    {
-      "login": "YOBAH8",
-      "name": "John Yobah",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/84442489?s=96&u=42e8fa1aa00ca093e81fb9ec61f32059ee15e140&v=4",
-      "location": "Zambia",
-      "company": "Siyo Ventures",
-      "twitterUsername": "ryanyobah",
-      "followers": 6,
-      "totalContributions": 151,
-      "privateContributions": 109,
-      "publicContributions": 42
-    },
-    {
-      "login": "YOBUZULU",
-      "name": "Yobu Zulu",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/187440801?s=96&u=cc9726515911ae182bd99129d3a854a143fbf5b7&v=4",
-      "location": "Lusaka, Zambia",
-      "company": "Mwangazi Tech Solutions",
-      "twitterUsername": null,
-      "followers": 6,
-      "totalContributions": 88,
-      "privateContributions": 40,
-      "publicContributions": 48
     }
   ]
 }
