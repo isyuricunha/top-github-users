@@ -1,6 +1,6 @@
 {
-  "checkpoint": 7,
-  "lastRunAt": "2026-12-13T18:03:49.691Z",
+  "checkpoint": 12,
+  "lastRunAt": "2026-12-14T08:16:29.069Z",
   "countries": {
     "afghanistan": {
       "lastCollectedAt": "2026-12-13T03:13:48.815Z"
@@ -27,16 +27,16 @@
       "lastCollectedAt": "2025-11-26T01:13:00.000Z"
     },
     "austria": {
-      "lastCollectedAt": "2026-11-29T01:01:52.658Z"
+      "lastCollectedAt": "2026-12-14T08:16:29.069Z"
     },
     "azerbaijan": {
-      "lastCollectedAt": "2026-11-29T01:01:52.658Z"
+      "lastCollectedAt": "2026-12-14T08:16:29.069Z"
     },
     "bahrain": {
-      "lastCollectedAt": "2026-11-29T09:08:19.272Z"
+      "lastCollectedAt": "2026-12-14T08:16:29.069Z"
     },
     "bangladesh": {
-      "lastCollectedAt": "2026-11-29T09:08:19.272Z"
+      "lastCollectedAt": "2026-12-14T08:16:29.069Z"
     },
     "belarus": {
       "lastCollectedAt": "2026-11-29T09:08:19.272Z"
@@ -114,7 +114,7 @@
       "lastCollectedAt": "2026-11-20T12:09:49.679Z"
     },
     "denmark": {
-      "lastCollectedAt": "2026-11-20T12:09:49.679Z"
+      "lastCollectedAt": "2026-12-14T08:16:29.069Z"
     },
     "dominican republic": {
       "lastCollectedAt": "2026-12-03T13:47:33.368Z"
@@ -418,7 +418,6 @@
     }
   },
   "requeue": [
-    "denmark",
     "egypt",
     "estonia",
     "france",
@@ -439,7 +438,6 @@
     "nigeria",
     "norway",
     "panama",
-    "australia",
     "poland",
     "portugal",
     "belgium",
@@ -458,6 +456,7 @@
     "united states",
     "uruguay",
     "vietnam",
-    "czechia"
+    "czechia",
+    "australia"
   ]
 }
