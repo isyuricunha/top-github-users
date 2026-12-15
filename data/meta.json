@@ -1,6 +1,6 @@
 {
-  "checkpoint": 12,
-  "lastRunAt": "2026-12-14T08:16:29.069Z",
+  "checkpoint": 17,
+  "lastRunAt": "2026-12-15T05:24:45.685Z",
   "countries": {
     "afghanistan": {
       "lastCollectedAt": "2026-12-13T03:13:48.815Z"
@@ -39,19 +39,19 @@
       "lastCollectedAt": "2026-12-14T08:16:29.069Z"
     },
     "belarus": {
-      "lastCollectedAt": "2026-11-29T09:08:19.272Z"
+      "lastCollectedAt": "2026-12-15T05:24:45.685Z"
     },
     "belgium": {
       "lastCollectedAt": "2025-11-30T01:12:00.000Z"
     },
     "benin": {
-      "lastCollectedAt": "2026-11-29T09:08:19.272Z"
+      "lastCollectedAt": "2026-12-15T05:24:45.685Z"
     },
     "bhutan": {
-      "lastCollectedAt": "2026-11-29T18:10:42.526Z"
+      "lastCollectedAt": "2026-12-15T05:24:45.685Z"
     },
     "bolivia": {
-      "lastCollectedAt": "2026-11-29T18:10:42.526Z"
+      "lastCollectedAt": "2026-12-15T05:24:45.685Z"
     },
     "bosnia and herzegovina": {
       "lastCollectedAt": "2026-11-29T18:10:42.526Z"
@@ -123,7 +123,7 @@
       "lastCollectedAt": "2026-12-03T13:47:33.368Z"
     },
     "egypt": {
-      "lastCollectedAt": "2026-11-20T20:38:24.788Z"
+      "lastCollectedAt": "2026-12-15T05:24:45.685Z"
     },
     "el salvador": {
       "lastCollectedAt": "2026-12-04T08:59:02.900Z"
@@ -418,7 +418,6 @@
     }
   },
   "requeue": [
-    "egypt",
     "estonia",
     "france",
     "georgia",
@@ -440,7 +439,6 @@
     "panama",
     "poland",
     "portugal",
-    "belgium",
     "serbia",
     "brazil",
     "singapore",
@@ -457,6 +455,7 @@
     "uruguay",
     "vietnam",
     "czechia",
-    "australia"
+    "australia",
+    "belgium"
   ]
 }
