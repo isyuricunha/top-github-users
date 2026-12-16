@@ -1,6 +1,6 @@
 {
-  "checkpoint": 22,
-  "lastRunAt": "2026-12-16T01:27:30.720Z",
+  "checkpoint": 27,
+  "lastRunAt": "2026-12-16T12:43:13.757Z",
   "countries": {
     "afghanistan": {
       "lastCollectedAt": "2026-12-13T03:13:48.815Z"
@@ -69,19 +69,19 @@
       "lastCollectedAt": "2026-12-16T01:27:30.720Z"
     },
     "burundi": {
-      "lastCollectedAt": "2026-11-30T00:32:32.937Z"
+      "lastCollectedAt": "2026-12-16T12:43:13.757Z"
     },
     "cambodia": {
-      "lastCollectedAt": "2026-11-30T00:32:32.937Z"
+      "lastCollectedAt": "2026-12-16T12:43:13.757Z"
     },
     "cameroon": {
-      "lastCollectedAt": "2026-11-30T00:32:32.937Z"
+      "lastCollectedAt": "2026-12-16T12:43:13.757Z"
     },
     "canada": {
       "lastCollectedAt": "2026-11-09T01:23:51.775Z"
     },
     "chad": {
-      "lastCollectedAt": "2026-11-30T08:42:32.665Z"
+      "lastCollectedAt": "2026-12-16T12:43:13.757Z"
     },
     "chile": {
       "lastCollectedAt": "2026-11-30T08:42:32.665Z"
@@ -418,7 +418,6 @@
     }
   },
   "requeue": [
-    "france",
     "georgia",
     "germany",
     "greece",
@@ -440,7 +439,6 @@
     "portugal",
     "serbia",
     "singapore",
-    "canada",
     "south korea",
     "spain",
     "sweden",
@@ -456,6 +454,8 @@
     "australia",
     "belgium",
     "estonia",
-    "brazil"
+    "brazil",
+    "france",
+    "canada"
   ]
 }
