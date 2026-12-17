@@ -8,7 +8,7 @@
     "ambato",
     "manta"
   ],
-  "collectedAt": "2026-12-03T13:47:33.366Z",
+  "collectedAt": "2026-12-17T21:29:41.974Z",
   "minimumFollowers": 16,
   "users": [
     {
@@ -18,7 +18,7 @@
       "location": "Ecuador",
       "company": "WHITE HACKS © 2022",
       "twitterUsername": null,
-      "followers": 1545,
+      "followers": 1548,
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
@@ -30,10 +30,10 @@
       "location": "Cuenca, Ecuador",
       "company": "Independent Developer",
       "twitterUsername": "fastsquatch",
-      "followers": 1277,
-      "totalContributions": 4457,
-      "privateContributions": 1699,
-      "publicContributions": 2758
+      "followers": 1278,
+      "totalContributions": 4339,
+      "privateContributions": 1648,
+      "publicContributions": 2691
     },
     {
       "login": "monster555",
@@ -43,8 +43,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 625,
-      "totalContributions": 6337,
-      "privateContributions": 6335,
+      "totalContributions": 8786,
+      "privateContributions": 8784,
       "publicContributions": 2
     },
     {
@@ -54,10 +54,10 @@
       "location": "Quito, Ecuador",
       "company": "Centro de Autonomía Digital",
       "twitterUsername": null,
-      "followers": 621,
-      "totalContributions": 112,
+      "followers": 620,
+      "totalContributions": 46,
       "privateContributions": 0,
-      "publicContributions": 112
+      "publicContributions": 46
     },
     {
       "login": "GataNina-Li",
@@ -66,7 +66,7 @@
       "location": "Ecuador",
       "company": "@Evolution-Global-Bots",
       "twitterUsername": null,
-      "followers": 591,
+      "followers": 590,
       "totalContributions": 2,
       "privateContributions": 0,
       "publicContributions": 2
@@ -78,10 +78,10 @@
       "location": "Ecuador",
       "company": "@readthedocs",
       "twitterUsername": "stsewd",
-      "followers": 535,
-      "totalContributions": 1585,
-      "privateContributions": 780,
-      "publicContributions": 805
+      "followers": 541,
+      "totalContributions": 2462,
+      "privateContributions": 1635,
+      "publicContributions": 827
     },
     {
       "login": "asantibanez",
@@ -91,8 +91,8 @@
       "company": "Andrés Santibáñez",
       "twitterUsername": "asantibanez",
       "followers": 514,
-      "totalContributions": 4187,
-      "privateContributions": 4184,
+      "totalContributions": 4268,
+      "privateContributions": 4265,
       "publicContributions": 3
     },
     {
@@ -103,8 +103,8 @@
       "company": "Back-end and Front-end Developer",
       "twitterUsername": null,
       "followers": 497,
-      "totalContributions": 3922,
-      "privateContributions": 3869,
+      "totalContributions": 4090,
+      "privateContributions": 4037,
       "publicContributions": 53
     },
     {
@@ -114,10 +114,10 @@
       "location": "Guayaquil",
       "company": "Universidad de Poltécnica Salesiana",
       "twitterUsername": null,
-      "followers": 465,
-      "totalContributions": 210,
+      "followers": 464,
+      "totalContributions": 224,
       "privateContributions": 0,
-      "publicContributions": 210
+      "publicContributions": 224
     },
     {
       "login": "eythaann",
@@ -126,10 +126,10 @@
       "location": "Ecuador",
       "company": "@Seelen-Corp",
       "twitterUsername": null,
-      "followers": 410,
-      "totalContributions": 1413,
-      "privateContributions": 436,
-      "publicContributions": 977
+      "followers": 414,
+      "totalContributions": 1416,
+      "privateContributions": 426,
+      "publicContributions": 990
     },
     {
       "login": "GabySol",
@@ -150,7 +150,7 @@
       "location": "Ecuador",
       "company": null,
       "twitterUsername": null,
-      "followers": 311,
+      "followers": 310,
       "totalContributions": 51,
       "privateContributions": 0,
       "publicContributions": 51
@@ -162,10 +162,10 @@
       "location": "Ecuador",
       "company": "DevCoreX",
       "twitterUsername": "DevCoreX",
-      "followers": 291,
-      "totalContributions": 239,
+      "followers": 292,
+      "totalContributions": 235,
       "privateContributions": 0,
-      "publicContributions": 239
+      "publicContributions": 235
     },
     {
       "login": "cromewar",
@@ -174,7 +174,7 @@
       "location": "Ecuador",
       "company": "Cromewar",
       "twitterUsername": null,
-      "followers": 248,
+      "followers": 247,
       "totalContributions": 126,
       "privateContributions": 0,
       "publicContributions": 126
@@ -187,9 +187,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 227,
-      "totalContributions": 331,
+      "totalContributions": 324,
       "privateContributions": 256,
-      "publicContributions": 75
+      "publicContributions": 68
     },
     {
       "login": "jxlarrea",
@@ -198,10 +198,10 @@
       "location": "Ecuador",
       "company": null,
       "twitterUsername": "jxlarrea",
-      "followers": 184,
-      "totalContributions": 5121,
+      "followers": 203,
+      "totalContributions": 5853,
       "privateContributions": 0,
-      "publicContributions": 5121
+      "publicContributions": 5853
     },
     {
       "login": "juandtap",
@@ -210,10 +210,10 @@
       "location": "Ecuador",
       "company": null,
       "twitterUsername": null,
-      "followers": 148,
-      "totalContributions": 143,
+      "followers": 154,
+      "totalContributions": 145,
       "privateContributions": 0,
-      "publicContributions": 143
+      "publicContributions": 145
     },
     {
       "login": "duzhi5368",
@@ -222,10 +222,10 @@
       "location": "Ecuador",
       "company": "Electronic Arts",
       "twitterUsername": null,
-      "followers": 142,
-      "totalContributions": 571,
+      "followers": 141,
+      "totalContributions": 574,
       "privateContributions": 160,
-      "publicContributions": 411
+      "publicContributions": 414
     },
     {
       "login": "br-programmer",
@@ -235,9 +235,21 @@
       "company": null,
       "twitterUsername": "br_programmer",
       "followers": 133,
-      "totalContributions": 6825,
-      "privateContributions": 6825,
+      "totalContributions": 6807,
+      "privateContributions": 6807,
       "publicContributions": 0
+    },
+    {
+      "login": "yjot-dev",
+      "name": "YASSER ORTIZ T.",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/65629345?s=96&u=52212db239abfa48982078d19a4ea2da385204a3&v=4",
+      "location": "Ecuador",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 127,
+      "totalContributions": 288,
+      "privateContributions": 0,
+      "publicContributions": 288
     },
     {
       "login": "omarjcm",
@@ -252,18 +264,6 @@
       "publicContributions": 0
     },
     {
-      "login": "yjot-dev",
-      "name": "YASSER ORTIZ T.",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/65629345?s=96&u=52212db239abfa48982078d19a4ea2da385204a3&v=4",
-      "location": "Ecuador",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 120,
-      "totalContributions": 299,
-      "privateContributions": 0,
-      "publicContributions": 299
-    },
-    {
       "login": "Bryan-Herrera-DEV",
       "name": "Bryan Herrera ~ ርᚱ1ናተᛰ ᚻህᚥተპᚱ",
       "avatarUrl": "https://avatars.githubusercontent.com/u/50712646?s=96&u=c2af6f88d07673a2e3dae54e4e4ba67b72cdcd6e&v=4",
@@ -271,9 +271,21 @@
       "company": "AXIOS click",
       "twitterUsername": "BryanHe52482198",
       "followers": 118,
-      "totalContributions": 666,
-      "privateContributions": 282,
-      "publicContributions": 384
+      "totalContributions": 891,
+      "privateContributions": 461,
+      "publicContributions": 430
+    },
+    {
+      "login": "Davichobits",
+      "name": "David Ruiz",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/123121338?s=96&u=0af759f74cf1a889de77344bc571078122d5bdf9&v=4",
+      "location": "Ecuador",
+      "company": null,
+      "twitterUsername": "CodingTube",
+      "followers": 116,
+      "totalContributions": 699,
+      "privateContributions": 426,
+      "publicContributions": 273
     },
     {
       "login": "andrasio",
@@ -283,21 +295,9 @@
       "company": "Andrab",
       "twitterUsername": null,
       "followers": 115,
-      "totalContributions": 3399,
-      "privateContributions": 3399,
+      "totalContributions": 3346,
+      "privateContributions": 3346,
       "publicContributions": 0
-    },
-    {
-      "login": "Davichobits",
-      "name": "David Ruiz",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/123121338?s=96&u=0af759f74cf1a889de77344bc571078122d5bdf9&v=4",
-      "location": "Ecuador",
-      "company": null,
-      "twitterUsername": "CodingTube",
-      "followers": 115,
-      "totalContributions": 704,
-      "privateContributions": 415,
-      "publicContributions": 289
     },
     {
       "login": "devrchancay",
@@ -307,9 +307,9 @@
       "company": null,
       "twitterUsername": "devrchancay",
       "followers": 110,
-      "totalContributions": 9440,
-      "privateContributions": 9105,
-      "publicContributions": 335
+      "totalContributions": 10139,
+      "privateContributions": 9784,
+      "publicContributions": 355
     },
     {
       "login": "see-ecuador",
@@ -331,8 +331,8 @@
       "company": null,
       "twitterUsername": "TaurusOmar_",
       "followers": 108,
-      "totalContributions": 59,
-      "privateContributions": 51,
+      "totalContributions": 175,
+      "privateContributions": 167,
       "publicContributions": 8
     },
     {
@@ -342,10 +342,22 @@
       "location": "Quito, Ecuador",
       "company": "@littlehorse-enterprises",
       "twitterUsername": null,
-      "followers": 103,
-      "totalContributions": 1439,
-      "privateContributions": 385,
-      "publicContributions": 1054
+      "followers": 102,
+      "totalContributions": 1475,
+      "privateContributions": 378,
+      "publicContributions": 1097
+    },
+    {
+      "login": "r1vs3c",
+      "name": "r1vs3c",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/80863982?s=96&u=3c5465ca79ae2b58518ed2b63e1ee47bdb258674&v=4",
+      "location": "Ecuador",
+      "company": null,
+      "twitterUsername": "r1vs3c",
+      "followers": 101,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
     },
     {
       "login": "shoniisrael",
@@ -367,9 +379,9 @@
       "company": null,
       "twitterUsername": "luisreinosodev",
       "followers": 99,
-      "totalContributions": 6541,
-      "privateContributions": 5971,
-      "publicContributions": 570
+      "totalContributions": 7303,
+      "privateContributions": 6720,
+      "publicContributions": 583
     },
     {
       "login": "bayasdev",
@@ -379,9 +391,9 @@
       "company": null,
       "twitterUsername": "victorbayas",
       "followers": 97,
-      "totalContributions": 4332,
-      "privateContributions": 4247,
-      "publicContributions": 85
+      "totalContributions": 4963,
+      "privateContributions": 4795,
+      "publicContributions": 168
     },
     {
       "login": "karlavdelgadof",
@@ -396,27 +408,15 @@
       "publicContributions": 0
     },
     {
-      "login": "r1vs3c",
-      "name": "r1vs3c",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/80863982?s=96&u=3c5465ca79ae2b58518ed2b63e1ee47bdb258674&v=4",
-      "location": "Ecuador",
-      "company": null,
-      "twitterUsername": "r1vs3c",
-      "followers": 97,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
       "login": "wgcv",
       "name": "W. Gustavo Cevallos",
       "avatarUrl": "https://avatars.githubusercontent.com/u/8989089?s=96&u=1543906dd6de1f4017e3bb7befdc6d5e4de41eed&v=4",
       "location": "United States - Ecuador",
       "company": null,
       "twitterUsername": null,
-      "followers": 97,
-      "totalContributions": 1769,
-      "privateContributions": 1678,
+      "followers": 96,
+      "totalContributions": 1827,
+      "privateContributions": 1736,
       "publicContributions": 91
     },
     {
@@ -427,33 +427,9 @@
       "company": null,
       "twitterUsername": "devsebastian44",
       "followers": 95,
-      "totalContributions": 1851,
+      "totalContributions": 1817,
       "privateContributions": 189,
-      "publicContributions": 1662
-    },
-    {
-      "login": "davidcoachdev",
-      "name": "David H. Caycedo Blum.",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/69812733?s=96&u=fe854e9cfc4d5dde8040735fabd06a4d21d5f657&v=4",
-      "location": "Ecuador",
-      "company": "Dc Studio",
-      "twitterUsername": "davidcoachdev",
-      "followers": 93,
-      "totalContributions": 1176,
-      "privateContributions": 34,
-      "publicContributions": 1142
-    },
-    {
-      "login": "elkuku",
-      "name": "Nikolai Plath",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/33978?s=96&v=4",
-      "location": "Atacames - Ecuador",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 93,
-      "totalContributions": 2149,
-      "privateContributions": 150,
-      "publicContributions": 1999
+      "publicContributions": 1628
     },
     {
       "login": "NicoSerranoP",
@@ -463,9 +439,21 @@
       "company": "PSE at Ethereum Foundation",
       "twitterUsername": "NicoSerranoP",
       "followers": 93,
-      "totalContributions": 580,
+      "totalContributions": 556,
       "privateContributions": 0,
-      "publicContributions": 580
+      "publicContributions": 556
+    },
+    {
+      "login": "vasanza",
+      "name": "vasanza",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/12642226?s=96&u=8d4bcc0c737892a7d9de870eb97de4a1bc40b683&v=4",
+      "location": "Ecuador",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 93,
+      "totalContributions": 13,
+      "privateContributions": 0,
+      "publicContributions": 13
     },
     {
       "login": "Alcatraz2033",
@@ -480,28 +468,28 @@
       "publicContributions": 1
     },
     {
+      "login": "elkuku",
+      "name": "Nikolai Plath",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/33978?s=96&v=4",
+      "location": "Atacames - Ecuador",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 92,
+      "totalContributions": 2400,
+      "privateContributions": 174,
+      "publicContributions": 2226
+    },
+    {
       "login": "MarcoS9309",
       "name": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/217665993?s=96&u=713c50346e402710d4f2bdfe0ea9ef4de34c72e0&v=4",
       "location": "Ecuador",
       "company": null,
       "twitterUsername": "vinicio_salto",
-      "followers": 92,
+      "followers": 91,
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
-    },
-    {
-      "login": "vasanza",
-      "name": "vasanza",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/12642226?s=96&u=8d4bcc0c737892a7d9de870eb97de4a1bc40b683&v=4",
-      "location": "Ecuador",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 92,
-      "totalContributions": 13,
-      "privateContributions": 0,
-      "publicContributions": 13
     },
     {
       "login": "Danii2020",
@@ -511,9 +499,21 @@
       "company": null,
       "twitterUsername": "daniiee_29",
       "followers": 89,
-      "totalContributions": 433,
-      "privateContributions": 225,
-      "publicContributions": 208
+      "totalContributions": 447,
+      "privateContributions": 227,
+      "publicContributions": 220
+    },
+    {
+      "login": "davidcoachdev",
+      "name": "David H. Caycedo Blum.",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/69812733?s=96&u=fe854e9cfc4d5dde8040735fabd06a4d21d5f657&v=4",
+      "location": "Ecuador",
+      "company": "Dc Studio",
+      "twitterUsername": "davidcoachdev",
+      "followers": 89,
+      "totalContributions": 1326,
+      "privateContributions": 188,
+      "publicContributions": 1138
     },
     {
       "login": "mateo951",
@@ -534,22 +534,22 @@
       "location": "Ecuador",
       "company": null,
       "twitterUsername": "JosephSan2301",
-      "followers": 87,
-      "totalContributions": 495,
-      "privateContributions": 480,
-      "publicContributions": 15
+      "followers": 88,
+      "totalContributions": 524,
+      "privateContributions": 506,
+      "publicContributions": 18
     },
     {
-      "login": "jhon-p16",
-      "name": "Jhon Paulo JP",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/42450153?s=96&u=103f5ecaafb56b20f440ee6cb1cf65531f39a048&v=4",
-      "location": "Guayaquil, Ecuador",
-      "company": "FunPython",
+      "login": "vargasjona",
+      "name": "Jonathan Vargas",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/23468720?s=96&u=3d835e27060a984d84ef2477a73249b7ea5b84c4&v=4",
+      "location": "Quito, Ecuador",
+      "company": "@allient",
       "twitterUsername": null,
-      "followers": 86,
-      "totalContributions": 34,
-      "privateContributions": 34,
-      "publicContributions": 0
+      "followers": 87,
+      "totalContributions": 7633,
+      "privateContributions": 6823,
+      "publicContributions": 810
     },
     {
       "login": "rowanseymour",
@@ -559,9 +559,21 @@
       "company": "@nyaruka",
       "twitterUsername": null,
       "followers": 86,
-      "totalContributions": 7695,
+      "totalContributions": 8926,
       "privateContributions": 0,
-      "publicContributions": 7695
+      "publicContributions": 8926
+    },
+    {
+      "login": "jhon-p16",
+      "name": "Jhon Paulo JP",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/42450153?s=96&u=103f5ecaafb56b20f440ee6cb1cf65531f39a048&v=4",
+      "location": "Guayaquil, Ecuador",
+      "company": "FunPython",
+      "twitterUsername": null,
+      "followers": 85,
+      "totalContributions": 35,
+      "privateContributions": 35,
+      "publicContributions": 0
     },
     {
       "login": "statick88",
@@ -570,22 +582,10 @@
       "location": "Loja, Ecuador",
       "company": null,
       "twitterUsername": "statick_ds",
-      "followers": 86,
-      "totalContributions": 3186,
-      "privateContributions": 542,
-      "publicContributions": 2644
-    },
-    {
-      "login": "vargasjona",
-      "name": "Jonathan Vargas",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/23468720?s=96&u=3d835e27060a984d84ef2477a73249b7ea5b84c4&v=4",
-      "location": "Quito, Ecuador",
-      "company": "@allient",
-      "twitterUsername": null,
-      "followers": 86,
-      "totalContributions": 6377,
-      "privateContributions": 5789,
-      "publicContributions": 588
+      "followers": 85,
+      "totalContributions": 3630,
+      "privateContributions": 548,
+      "publicContributions": 3082
     },
     {
       "login": "RaulCoello",
@@ -594,10 +594,34 @@
       "location": "Ecuador",
       "company": null,
       "twitterUsername": null,
-      "followers": 84,
+      "followers": 83,
       "totalContributions": 86,
       "privateContributions": 0,
       "publicContributions": 86
+    },
+    {
+      "login": "0xSoul24",
+      "name": "0xSoul",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/31786518?s=96&u=0a9eb9963d7241861be1cdcbc80b2a56718fa5e0&v=4",
+      "location": "Guayaquil, Ecuador",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 81,
+      "totalContributions": 360,
+      "privateContributions": 0,
+      "publicContributions": 360
+    },
+    {
+      "login": "jreyes33",
+      "name": "Jonathan Reyes",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/117723?s=96&u=70965b025ac7bf303aeb212ac888d72ec55fd9a7&v=4",
+      "location": "Quito, Ecuador",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 81,
+      "totalContributions": 17,
+      "privateContributions": 0,
+      "publicContributions": 17
     },
     {
       "login": "midrovo",
@@ -606,7 +630,7 @@
       "location": "Guayaquil/Ecuador",
       "company": "Manexware",
       "twitterUsername": null,
-      "followers": 81,
+      "followers": 80,
       "totalContributions": 26,
       "privateContributions": 17,
       "publicContributions": 9
@@ -618,34 +642,10 @@
       "location": "Santo Domingo, Ecuador",
       "company": null,
       "twitterUsername": "devpato7",
-      "followers": 80,
-      "totalContributions": 84,
+      "followers": 77,
+      "totalContributions": 83,
       "privateContributions": 48,
-      "publicContributions": 36
-    },
-    {
-      "login": "jreyes33",
-      "name": "Jonathan Reyes",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/117723?s=96&u=70965b025ac7bf303aeb212ac888d72ec55fd9a7&v=4",
-      "location": "Quito, Ecuador",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 80,
-      "totalContributions": 17,
-      "privateContributions": 0,
-      "publicContributions": 17
-    },
-    {
-      "login": "0xSoul24",
-      "name": "0xSoul",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/31786518?s=96&u=0a9eb9963d7241861be1cdcbc80b2a56718fa5e0&v=4",
-      "location": "Guayaquil, Ecuador",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 78,
-      "totalContributions": 299,
-      "privateContributions": 0,
-      "publicContributions": 299
+      "publicContributions": 35
     },
     {
       "login": "jckuri",
@@ -667,9 +667,9 @@
       "company": null,
       "twitterUsername": "cristofima2016",
       "followers": 76,
-      "totalContributions": 2914,
-      "privateContributions": 1343,
-      "publicContributions": 1571
+      "totalContributions": 2797,
+      "privateContributions": 1328,
+      "publicContributions": 1469
     },
     {
       "login": "GianniCarlo",
@@ -679,9 +679,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 76,
-      "totalContributions": 2643,
-      "privateContributions": 1121,
-      "publicContributions": 1522
+      "totalContributions": 2664,
+      "privateContributions": 1140,
+      "publicContributions": 1524
     },
     {
       "login": "VeronicaGuaman",
@@ -703,21 +703,9 @@
       "company": "Full Stack Developer",
       "twitterUsername": null,
       "followers": 75,
-      "totalContributions": 170,
+      "totalContributions": 172,
       "privateContributions": 52,
-      "publicContributions": 118
-    },
-    {
-      "login": "cagr1",
-      "name": "Carlos Gallardo",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/18517357?s=96&u=b4590fe73e9d64f5863732521cfb0192da7ec9c1&v=4",
-      "location": "Ecuador",
-      "company": null,
-      "twitterUsername": "CarlosGallar85",
-      "followers": 75,
-      "totalContributions": 2930,
-      "privateContributions": 830,
-      "publicContributions": 2100
+      "publicContributions": 120
     },
     {
       "login": "alvaroarmijos",
@@ -727,9 +715,9 @@
       "company": "Universidad de Cuenca",
       "twitterUsername": "AlvaroArmijoss",
       "followers": 73,
-      "totalContributions": 78,
+      "totalContributions": 79,
       "privateContributions": 0,
-      "publicContributions": 78
+      "publicContributions": 79
     },
     {
       "login": "ddmendozac",
@@ -751,9 +739,21 @@
       "company": null,
       "twitterUsername": "tedevs_",
       "followers": 73,
-      "totalContributions": 1892,
-      "privateContributions": 1887,
+      "totalContributions": 1944,
+      "privateContributions": 1939,
       "publicContributions": 5
+    },
+    {
+      "login": "cagr1",
+      "name": "Carlos Gallardo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/18517357?s=96&u=b4590fe73e9d64f5863732521cfb0192da7ec9c1&v=4",
+      "location": "Ecuador",
+      "company": null,
+      "twitterUsername": "CarlosGallar85",
+      "followers": 72,
+      "totalContributions": 3346,
+      "privateContributions": 880,
+      "publicContributions": 2466
     },
     {
       "login": "sestrella",
@@ -763,21 +763,9 @@
       "company": null,
       "twitterUsername": "sestrella_h",
       "followers": 72,
-      "totalContributions": 388,
+      "totalContributions": 373,
       "privateContributions": 0,
-      "publicContributions": 388
-    },
-    {
-      "login": "israteneda",
-      "name": "Israel Teneda",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/20668624?s=96&u=b57a5067c28292be9a15bc0b3a4dcb0db6f8031b&v=4",
-      "location": "Ecuador",
-      "company": "ioet",
-      "twitterUsername": "israteneda",
-      "followers": 71,
-      "totalContributions": 2342,
-      "privateContributions": 2293,
-      "publicContributions": 49
+      "publicContributions": 373
     },
     {
       "login": "pasthortown",
@@ -787,9 +775,45 @@
       "company": null,
       "twitterUsername": null,
       "followers": 71,
-      "totalContributions": 13,
+      "totalContributions": 10,
       "privateContributions": 0,
-      "publicContributions": 13
+      "publicContributions": 10
+    },
+    {
+      "login": "ronnypro1",
+      "name": "RN_ny",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/77854490?s=96&u=f8cb298fed321d789b28bd1da98605e071968fb7&v=4",
+      "location": "Guayaquil, Ecuador",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 71,
+      "totalContributions": 9829,
+      "privateContributions": 9569,
+      "publicContributions": 260
+    },
+    {
+      "login": "dmgk",
+      "name": "Dmitri Goutnik",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/5332688?s=96&u=1b3c4998816719d133b428fdf8bfb3207fa5ab58&v=4",
+      "location": "Ecuador",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 70,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
+      "login": "israteneda",
+      "name": "Israel Teneda",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/20668624?s=96&u=b57a5067c28292be9a15bc0b3a4dcb0db6f8031b&v=4",
+      "location": "Ecuador",
+      "company": "ioet",
+      "twitterUsername": "israteneda",
+      "followers": 70,
+      "totalContributions": 2478,
+      "privateContributions": 2429,
+      "publicContributions": 49
     },
     {
       "login": "adrianeguez",
@@ -804,18 +828,6 @@
       "publicContributions": 73
     },
     {
-      "login": "dmgk",
-      "name": "Dmitri Goutnik",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/5332688?s=96&u=1b3c4998816719d133b428fdf8bfb3207fa5ab58&v=4",
-      "location": "Ecuador",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 69,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
       "login": "Eddycrack864",
       "name": "Eddycrack 864",
       "avatarUrl": "https://avatars.githubusercontent.com/u/89285504?s=96&u=632b9c5424901df460562abb35d753755e35f5de&v=4",
@@ -823,8 +835,8 @@
       "company": "AI HUB",
       "twitterUsername": null,
       "followers": 67,
-      "totalContributions": 253,
-      "privateContributions": 137,
+      "totalContributions": 299,
+      "privateContributions": 183,
       "publicContributions": 116
     },
     {
@@ -835,9 +847,9 @@
       "company": "software manta",
       "twitterUsername": null,
       "followers": 67,
-      "totalContributions": 182,
+      "totalContributions": 179,
       "privateContributions": 0,
-      "publicContributions": 182
+      "publicContributions": 179
     },
     {
       "login": "iribel97",
@@ -847,8 +859,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 66,
-      "totalContributions": 821,
-      "privateContributions": 819,
+      "totalContributions": 835,
+      "privateContributions": 833,
       "publicContributions": 2
     },
     {
@@ -859,9 +871,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 66,
-      "totalContributions": 160,
+      "totalContributions": 165,
       "privateContributions": 12,
-      "publicContributions": 148
+      "publicContributions": 153
     },
     {
       "login": "iFeli",
@@ -871,9 +883,9 @@
       "company": null,
       "twitterUsername": "iFeliLM",
       "followers": 65,
-      "totalContributions": 19,
+      "totalContributions": 29,
       "privateContributions": 0,
-      "publicContributions": 19
+      "publicContributions": 29
     },
     {
       "login": "mat1520",
@@ -883,21 +895,9 @@
       "company": "PUCE",
       "twitterUsername": null,
       "followers": 65,
-      "totalContributions": 509,
+      "totalContributions": 501,
       "privateContributions": 11,
-      "publicContributions": 498
-    },
-    {
-      "login": "IngDavidTM",
-      "name": "David A. Tamayo",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/105117832?s=96&u=bf6413e12e2a5d3bace13b6c573f4a61dba58199&v=4",
-      "location": "Quito, Ecuador",
-      "company": "Full Stack Software Developer",
-      "twitterUsername": "David5TM",
-      "followers": 64,
-      "totalContributions": 378,
-      "privateContributions": 56,
-      "publicContributions": 322
+      "publicContributions": 490
     },
     {
       "login": "ppalacios92",
@@ -906,10 +906,34 @@
       "location": "Quito, Ecuador",
       "company": "Torrefuerte",
       "twitterUsername": null,
-      "followers": 64,
-      "totalContributions": 1208,
+      "followers": 65,
+      "totalContributions": 1212,
       "privateContributions": 0,
-      "publicContributions": 1208
+      "publicContributions": 1212
+    },
+    {
+      "login": "IngDavidTM",
+      "name": "David A. Tamayo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/105117832?s=96&u=bf6413e12e2a5d3bace13b6c573f4a61dba58199&v=4",
+      "location": "Quito, Ecuador",
+      "company": "Full Stack Software Developer",
+      "twitterUsername": "David5TM",
+      "followers": 63,
+      "totalContributions": 391,
+      "privateContributions": 70,
+      "publicContributions": 321
+    },
+    {
+      "login": "Wilo",
+      "name": "William Méndez",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1874853?s=96&v=4",
+      "location": "Ecuador",
+      "company": "Avanet",
+      "twitterUsername": null,
+      "followers": 63,
+      "totalContributions": 34,
+      "privateContributions": 31,
+      "publicContributions": 3
     },
     {
       "login": "alx741",
@@ -919,8 +943,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 62,
-      "totalContributions": 300,
-      "privateContributions": 242,
+      "totalContributions": 322,
+      "privateContributions": 264,
       "publicContributions": 58
     },
     {
@@ -931,33 +955,9 @@
       "company": "Microverse | Full-Stack Developer",
       "twitterUsername": "marcooquendoc",
       "followers": 62,
-      "totalContributions": 6,
+      "totalContributions": 1,
       "privateContributions": 0,
-      "publicContributions": 6
-    },
-    {
-      "login": "ronnypro1",
-      "name": "RN_ny",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/77854490?s=96&u=f8cb298fed321d789b28bd1da98605e071968fb7&v=4",
-      "location": "Guayaquil, Ecuador",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 62,
-      "totalContributions": 9910,
-      "privateContributions": 9802,
-      "publicContributions": 108
-    },
-    {
-      "login": "Wilo",
-      "name": "William Méndez",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1874853?s=96&v=4",
-      "location": "Ecuador",
-      "company": "Avanet",
-      "twitterUsername": null,
-      "followers": 62,
-      "totalContributions": 28,
-      "privateContributions": 24,
-      "publicContributions": 4
+      "publicContributions": 1
     },
     {
       "login": "JErazo7",
@@ -967,21 +967,9 @@
       "company": "MGM Resorts International",
       "twitterUsername": "josuelifter",
       "followers": 61,
-      "totalContributions": 1500,
-      "privateContributions": 905,
-      "publicContributions": 595
-    },
-    {
-      "login": "andres-asm",
-      "name": "Andrés",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1721040?s=96&v=4",
-      "location": "Quito, Ecuador",
-      "company": "Polygon",
-      "twitterUsername": "andres_asm__",
-      "followers": 60,
-      "totalContributions": 3289,
-      "privateContributions": 831,
-      "publicContributions": 2458
+      "totalContributions": 1560,
+      "privateContributions": 964,
+      "publicContributions": 596
     },
     {
       "login": "AurelienEC",
@@ -991,9 +979,33 @@
       "company": "@Kickersoft",
       "twitterUsername": null,
       "followers": 60,
-      "totalContributions": 1380,
-      "privateContributions": 1361,
-      "publicContributions": 19
+      "totalContributions": 1574,
+      "privateContributions": 1557,
+      "publicContributions": 17
+    },
+    {
+      "login": "diegoDevCodee",
+      "name": "Diego Polanco",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/143859659?s=96&u=3e321146c5e65e9eb1b76ab42ce36a90b3a7731a&v=4",
+      "location": "Cuenca, Ecuador",
+      "company": "@Makersclub-Team @Highstack-Labs",
+      "twitterUsername": null,
+      "followers": 60,
+      "totalContributions": 306,
+      "privateContributions": 0,
+      "publicContributions": 306
+    },
+    {
+      "login": "rmcpantoja",
+      "name": "Mateo Cedillo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/54605382?s=96&v=4",
+      "location": "Ecuador",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 60,
+      "totalContributions": 263,
+      "privateContributions": 141,
+      "publicContributions": 122
     },
     {
       "login": "vperilla",
@@ -1008,16 +1020,16 @@
       "publicContributions": 0
     },
     {
-      "login": "diegoDevCodee",
-      "name": "Diego Polanco",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/143859659?s=96&u=3e321146c5e65e9eb1b76ab42ce36a90b3a7731a&v=4",
-      "location": "Cuenca, Ecuador",
-      "company": "@Makersclub-Team @Highstack-Labs",
-      "twitterUsername": null,
+      "login": "andres-asm",
+      "name": "Andrés",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1721040?s=96&v=4",
+      "location": "Quito, Ecuador",
+      "company": "Polygon",
+      "twitterUsername": "andres_asm__",
       "followers": 59,
-      "totalContributions": 304,
-      "privateContributions": 0,
-      "publicContributions": 304
+      "totalContributions": 3769,
+      "privateContributions": 1218,
+      "publicContributions": 2551
     },
     {
       "login": "GAumala",
@@ -1027,33 +1039,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 59,
-      "totalContributions": 325,
-      "privateContributions": 248,
-      "publicContributions": 77
-    },
-    {
-      "login": "rmcpantoja",
-      "name": "Mateo Cedillo",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/54605382?s=96&v=4",
-      "location": "Ecuador",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 59,
-      "totalContributions": 272,
-      "privateContributions": 147,
-      "publicContributions": 125
-    },
-    {
-      "login": "skyness2official",
-      "name": "Stive Montalvo",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/99422338?s=96&u=f60cd567b33287029c9b7dca822cc568f3a889ef&v=4",
-      "location": "Esmeraldas, Ecuador",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 59,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
+      "totalContributions": 310,
+      "privateContributions": 229,
+      "publicContributions": 81
     },
     {
       "login": "pabloesdev1",
@@ -1063,21 +1051,33 @@
       "company": null,
       "twitterUsername": "pabloesdev",
       "followers": 58,
-      "totalContributions": 14,
+      "totalContributions": 21,
       "privateContributions": 0,
-      "publicContributions": 14
+      "publicContributions": 21
     },
     {
-      "login": "vfred0",
-      "name": "Víctor Arreaga",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/86375181?s=96&v=4",
-      "location": "Ecuador",
+      "login": "Patogol35",
+      "name": "Jorge Patricio Santamaría Cherrez",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/128660919?s=96&u=2095d56eff03aa7f1f70da2d1de60cf7142a1b14&v=4",
+      "location": "Ambato, Ecuador",
       "company": null,
       "twitterUsername": null,
       "followers": 58,
-      "totalContributions": 1419,
-      "privateContributions": 1367,
-      "publicContributions": 52
+      "totalContributions": 4985,
+      "privateContributions": 0,
+      "publicContributions": 4985
+    },
+    {
+      "login": "elgabo82",
+      "name": "Gabriel Morejón",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/44560472?s=96&u=183a32e23834ad7a4813fe658e0eabc49008a0c0&v=4",
+      "location": "Ecuador",
+      "company": "GrupoFMO @GrupoFMO",
+      "twitterUsername": "elgabo82ec",
+      "followers": 57,
+      "totalContributions": 180,
+      "privateContributions": 50,
+      "publicContributions": 130
     },
     {
       "login": "joselo",
@@ -1087,21 +1087,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 57,
-      "totalContributions": 2904,
-      "privateContributions": 2767,
+      "totalContributions": 2640,
+      "privateContributions": 2503,
       "publicContributions": 137
     },
     {
-      "login": "Patogol35",
-      "name": "Jorge Patricio Santamaría Cherrez",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/128660919?s=96&u=2095d56eff03aa7f1f70da2d1de60cf7142a1b14&v=4",
-      "location": "Ambato, Ecuador",
+      "login": "skyness2official",
+      "name": "Stive Montalvo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/99422338?s=96&u=f60cd567b33287029c9b7dca822cc568f3a889ef&v=4",
+      "location": "Esmeraldas, Ecuador",
       "company": null,
       "twitterUsername": null,
       "followers": 57,
-      "totalContributions": 5252,
+      "totalContributions": 0,
       "privateContributions": 0,
-      "publicContributions": 5252
+      "publicContributions": 0
     },
     {
       "login": "TeoDev1611",
@@ -1111,9 +1111,9 @@
       "company": null,
       "twitterUsername": "TeoDev1611",
       "followers": 57,
-      "totalContributions": 511,
+      "totalContributions": 508,
       "privateContributions": 364,
-      "publicContributions": 147
+      "publicContributions": 144
     },
     {
       "login": "Artbsc1992",
@@ -1152,18 +1152,6 @@
       "publicContributions": 18
     },
     {
-      "login": "juanitourquiza",
-      "name": "Juan Urquiza",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/332299?s=96&u=be8f0385d5a5d54390879389a01d083b5ecf292c&v=4",
-      "location": "Quito",
-      "company": "hackeruna.com",
-      "twitterUsername": "juanitourquiza",
-      "followers": 56,
-      "totalContributions": 1792,
-      "privateContributions": 1299,
-      "publicContributions": 493
-    },
-    {
       "login": "mijailr",
       "name": "Mijaíl Rondón",
       "avatarUrl": "https://avatars.githubusercontent.com/u/1911813?s=96&u=088903cb259f5fb87519b5ceefd9d52e83e092c4&v=4",
@@ -1171,21 +1159,21 @@
       "company": "@littlehorse-enterprises",
       "twitterUsername": "MijailR",
       "followers": 56,
-      "totalContributions": 1603,
-      "privateContributions": 1496,
-      "publicContributions": 107
+      "totalContributions": 1630,
+      "privateContributions": 1524,
+      "publicContributions": 106
     },
     {
-      "login": "pauloesteban",
-      "name": "Paulo Chiliguano",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/12860112?s=96&u=02f8899e344dcb9bc309394dfd613f65d9df6335&v=4",
+      "login": "vfred0",
+      "name": "Víctor Arreaga",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/86375181?s=96&v=4",
       "location": "Ecuador",
       "company": null,
       "twitterUsername": null,
       "followers": 56,
-      "totalContributions": 58,
-      "privateContributions": 48,
-      "publicContributions": 10
+      "totalContributions": 1431,
+      "privateContributions": 1379,
+      "publicContributions": 52
     },
     {
       "login": "wbandabarragan",
@@ -1195,9 +1183,9 @@
       "company": "Universidad Yachay Tech",
       "twitterUsername": "wbandabarragan",
       "followers": 56,
-      "totalContributions": 946,
+      "totalContributions": 938,
       "privateContributions": 89,
-      "publicContributions": 857
+      "publicContributions": 849
     },
     {
       "login": "ennerperez",
@@ -1207,8 +1195,8 @@
       "company": "Enner Pérez™",
       "twitterUsername": "ennerperez",
       "followers": 55,
-      "totalContributions": 1717,
-      "privateContributions": 1516,
+      "totalContributions": 1550,
+      "privateContributions": 1349,
       "publicContributions": 201
     },
     {
@@ -1224,6 +1212,18 @@
       "publicContributions": 71
     },
     {
+      "login": "juanitourquiza",
+      "name": "Juan Urquiza",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/332299?s=96&u=be8f0385d5a5d54390879389a01d083b5ecf292c&v=4",
+      "location": "Quito",
+      "company": "hackeruna.com",
+      "twitterUsername": "juanitourquiza",
+      "followers": 55,
+      "totalContributions": 2230,
+      "privateContributions": 1552,
+      "publicContributions": 678
+    },
+    {
       "login": "macool",
       "name": "Mario Andrés",
       "avatarUrl": "https://avatars.githubusercontent.com/u/1407000?s=96&u=dfed3ec8173157aac5ac1b83e9e9311409093e61&v=4",
@@ -1231,8 +1231,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 55,
-      "totalContributions": 146,
-      "privateContributions": 146,
+      "totalContributions": 101,
+      "privateContributions": 101,
       "publicContributions": 0
     },
     {
@@ -1248,6 +1248,18 @@
       "publicContributions": 99
     },
     {
+      "login": "pauloesteban",
+      "name": "Paulo Chiliguano",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/12860112?s=96&u=02f8899e344dcb9bc309394dfd613f65d9df6335&v=4",
+      "location": "Ecuador",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 55,
+      "totalContributions": 56,
+      "privateContributions": 48,
+      "publicContributions": 8
+    },
+    {
       "login": "Charlytoc",
       "name": "Charly Chacón",
       "avatarUrl": "https://avatars.githubusercontent.com/u/107764250?s=96&u=be8c9b34bb5e2ad16adc19ae05212c69fdd614bf&v=4",
@@ -1255,33 +1267,9 @@
       "company": "@breatheco-de",
       "twitterUsername": null,
       "followers": 54,
-      "totalContributions": 1578,
-      "privateContributions": 858,
-      "publicContributions": 720
-    },
-    {
-      "login": "elgabo82",
-      "name": "Gabriel Morejón",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/44560472?s=96&u=183a32e23834ad7a4813fe658e0eabc49008a0c0&v=4",
-      "location": "Ecuador",
-      "company": "GrupoFMO @GrupoFMO",
-      "twitterUsername": "elgabo82ec",
-      "followers": 54,
-      "totalContributions": 137,
-      "privateContributions": 7,
-      "publicContributions": 130
-    },
-    {
-      "login": "santteegt",
-      "name": "Santiago Gonzalez Toral",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/926341?s=96&v=4",
-      "location": "Cuenca, Ecuador",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 54,
-      "totalContributions": 773,
-      "privateContributions": 9,
-      "publicContributions": 764
+      "totalContributions": 1608,
+      "privateContributions": 875,
+      "publicContributions": 733
     },
     {
       "login": "dimirc",
@@ -1291,9 +1279,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 53,
-      "totalContributions": 4745,
-      "privateContributions": 4744,
+      "totalContributions": 5332,
+      "privateContributions": 5331,
       "publicContributions": 1
+    },
+    {
+      "login": "santteegt",
+      "name": "Santiago Gonzalez Toral",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/926341?s=96&v=4",
+      "location": "Cuenca, Ecuador",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 53,
+      "totalContributions": 803,
+      "privateContributions": 38,
+      "publicContributions": 765
     },
     {
       "login": "christmo",
@@ -1315,9 +1315,9 @@
       "company": "Universidad Tecnica de Ambato",
       "twitterUsername": "clayaldas",
       "followers": 52,
-      "totalContributions": 26,
+      "totalContributions": 25,
       "privateContributions": 0,
-      "publicContributions": 26
+      "publicContributions": 25
     },
     {
       "login": "EstebanCarrilloG",
@@ -1327,21 +1327,21 @@
       "company": "EDEPTEC",
       "twitterUsername": null,
       "followers": 52,
-      "totalContributions": 1332,
-      "privateContributions": 1198,
-      "publicContributions": 134
+      "totalContributions": 1333,
+      "privateContributions": 1203,
+      "publicContributions": 130
     },
     {
-      "login": "fjch100",
-      "name": "Felix Centeno",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/24528172?s=96&v=4",
-      "location": "Quito, EC",
-      "company": "Wellperf Ecuador",
-      "twitterUsername": null,
+      "login": "moonstar-x",
+      "name": "Christian López",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/14969195?s=96&u=bac358467dd7b66172c1aecfb0ef840f1f54c900&v=4",
+      "location": "Quito, Ecuador",
+      "company": "Devsu",
+      "twitterUsername": "moonstar_x99",
       "followers": 52,
-      "totalContributions": 5,
-      "privateContributions": 0,
-      "publicContributions": 5
+      "totalContributions": 415,
+      "privateContributions": 278,
+      "publicContributions": 137
     },
     {
       "login": "rtufino",
@@ -1351,9 +1351,21 @@
       "company": "Universidad Politécnica Salesiana",
       "twitterUsername": null,
       "followers": 52,
-      "totalContributions": 160,
+      "totalContributions": 161,
       "privateContributions": 0,
-      "publicContributions": 160
+      "publicContributions": 161
+    },
+    {
+      "login": "fjch100",
+      "name": "Felix Centeno",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/24528172?s=96&v=4",
+      "location": "Quito, EC",
+      "company": "Wellperf Ecuador",
+      "twitterUsername": null,
+      "followers": 51,
+      "totalContributions": 5,
+      "privateContributions": 0,
+      "publicContributions": 5
     },
     {
       "login": "indigodavid",
@@ -1375,21 +1387,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 51,
-      "totalContributions": 20,
+      "totalContributions": 18,
       "privateContributions": 0,
-      "publicContributions": 20
+      "publicContributions": 18
     },
     {
-      "login": "moonstar-x",
-      "name": "Christian López",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/14969195?s=96&u=bac358467dd7b66172c1aecfb0ef840f1f54c900&v=4",
-      "location": "Quito, Ecuador",
-      "company": "Devsu",
-      "twitterUsername": "moonstar_x99",
+      "login": "RobertoPatino1",
+      "name": "Roberto Patiño",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/93289504?s=96&u=b6b107406ecdba0828ebd2fb1d2cbb1229065efd&v=4",
+      "location": "Guayaquil, Ecuador",
+      "company": "@Taws-Espol",
+      "twitterUsername": "Roberto_Patino1",
       "followers": 51,
-      "totalContributions": 426,
-      "privateContributions": 291,
-      "publicContributions": 135
+      "totalContributions": 28,
+      "privateContributions": 14,
+      "publicContributions": 14
     },
     {
       "login": "gabusleon",
@@ -1399,8 +1411,8 @@
       "company": "Universidad Politécnica Salesiana",
       "twitterUsername": null,
       "followers": 50,
-      "totalContributions": 188,
-      "privateContributions": 173,
+      "totalContributions": 185,
+      "privateContributions": 170,
       "publicContributions": 15
     },
     {
@@ -1411,33 +1423,21 @@
       "company": "@microverseinc",
       "twitterUsername": "Juanse77930",
       "followers": 50,
-      "totalContributions": 312,
-      "privateContributions": 289,
+      "totalContributions": 306,
+      "privateContributions": 283,
       "publicContributions": 23
     },
     {
-      "login": "RobertoPatino1",
-      "name": "Roberto Patiño",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/93289504?s=96&u=b6b107406ecdba0828ebd2fb1d2cbb1229065efd&v=4",
-      "location": "Guayaquil, Ecuador",
-      "company": "@Taws-Espol",
-      "twitterUsername": "Roberto_Patino1",
+      "login": "KevinhoMorales",
+      "name": "Kevin Morales",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/11968743?s=96&u=3156946e0ab71b96330349501c96a87d20f8a093&v=4",
+      "location": "Quito, EC",
+      "company": "Meniuz",
+      "twitterUsername": "KevinhoMorales",
       "followers": 50,
-      "totalContributions": 32,
-      "privateContributions": 18,
-      "publicContributions": 14
-    },
-    {
-      "login": "rpalaciosg",
-      "name": "Richard Palacios G.",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/11642622?s=96&u=db42688a1a3319d8b35b49e0eeabd21c765523a8&v=4",
-      "location": "Cuenca, Ecuador",
-      "company": "Mutualista Azuay",
-      "twitterUsername": "rpalaciosg_",
-      "followers": 50,
-      "totalContributions": 142,
-      "privateContributions": 45,
-      "publicContributions": 97
+      "totalContributions": 3422,
+      "privateContributions": 3135,
+      "publicContributions": 287
     },
     {
       "login": "danifromecuador",
@@ -1447,21 +1447,21 @@
       "company": "Mennova Consulting",
       "twitterUsername": null,
       "followers": 49,
-      "totalContributions": 326,
-      "privateContributions": 77,
-      "publicContributions": 249
+      "totalContributions": 282,
+      "privateContributions": 74,
+      "publicContributions": 208
     },
     {
-      "login": "KevinhoMorales",
-      "name": "Kevin Morales",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/11968743?s=96&u=3156946e0ab71b96330349501c96a87d20f8a093&v=4",
-      "location": "Quito, EC",
-      "company": "Meniuz",
-      "twitterUsername": "KevinhoMorales",
+      "login": "rpalaciosg",
+      "name": "Richard Palacios G.",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/11642622?s=96&u=db42688a1a3319d8b35b49e0eeabd21c765523a8&v=4",
+      "location": "Cuenca, Ecuador",
+      "company": "Mutualista Azuay",
+      "twitterUsername": "rpalaciosg_",
       "followers": 49,
-      "totalContributions": 3261,
-      "privateContributions": 2974,
-      "publicContributions": 287
+      "totalContributions": 142,
+      "privateContributions": 45,
+      "publicContributions": 97
     },
     {
       "login": "Maedea9",
@@ -1476,16 +1476,16 @@
       "publicContributions": 0
     },
     {
-      "login": "baesparza",
-      "name": "Bruno Esparza",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/24482939?s=96&u=543beeddd2c1776f59d7afc2a7381a03bff4e514&v=4",
-      "location": "Ecuador",
-      "company": "Globant",
-      "twitterUsername": "ByBrunoDev",
+      "login": "123-code",
+      "name": "Jose Ignacio Naranjo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/52728126?s=96&u=22081b772d13eebfa49f4f20f1b16b6c27ddfc7c&v=4",
+      "location": "Quito",
+      "company": null,
+      "twitterUsername": null,
       "followers": 47,
-      "totalContributions": 2334,
-      "privateContributions": 2308,
-      "publicContributions": 26
+      "totalContributions": 888,
+      "privateContributions": 661,
+      "publicContributions": 227
     },
     {
       "login": "martosfre",
@@ -1507,9 +1507,21 @@
       "company": "Dynecron",
       "twitterUsername": "Alejandro_1Ec",
       "followers": 46,
-      "totalContributions": 3957,
-      "privateContributions": 3933,
+      "totalContributions": 4329,
+      "privateContributions": 4305,
       "publicContributions": 24
+    },
+    {
+      "login": "baesparza",
+      "name": "Bruno Esparza",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/24482939?s=96&u=543beeddd2c1776f59d7afc2a7381a03bff4e514&v=4",
+      "location": "Ecuador",
+      "company": "Globant",
+      "twitterUsername": "ByBrunoDev",
+      "followers": 46,
+      "totalContributions": 2709,
+      "privateContributions": 2683,
+      "publicContributions": 26
     },
     {
       "login": "franclobo",
@@ -1543,33 +1555,21 @@
       "company": "Globant",
       "twitterUsername": null,
       "followers": 46,
-      "totalContributions": 2705,
-      "privateContributions": 2651,
-      "publicContributions": 54
+      "totalContributions": 2875,
+      "privateContributions": 2819,
+      "publicContributions": 56
     },
     {
-      "login": "byron7cueva",
-      "name": "Byron Cueva",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/3842968?s=96&u=4743e3d3a7d3e74121ac772e62f08c203c15e3ba&v=4",
-      "location": "Otavalo - Ecuador",
+      "login": "vmoprojs",
+      "name": "vmoraleso",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/36767945?s=96&u=e9d15d9048b71963e24856b4777432ff34deb94a&v=4",
+      "location": "Pelileo, Ecuador",
       "company": null,
-      "twitterUsername": "byron7cueva",
-      "followers": 45,
-      "totalContributions": 41,
-      "privateContributions": 0,
-      "publicContributions": 41
-    },
-    {
-      "login": "danielandeta",
-      "name": "Daniela Landeta",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/65782346?s=96&u=091842624b66f5440a66608d09a8811fc4170a7a&v=4",
-      "location": "Guayaquil-Ecuador",
-      "company": "ESPOL",
-      "twitterUsername": "danielandeta",
-      "followers": 45,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
+      "twitterUsername": "VictorMoralesO",
+      "followers": 46,
+      "totalContributions": 129,
+      "privateContributions": 13,
+      "publicContributions": 116
     },
     {
       "login": "fizzvr",
@@ -1579,8 +1579,8 @@
       "company": "@masterdev593",
       "twitterUsername": null,
       "followers": 45,
-      "totalContributions": 88,
-      "privateContributions": 86,
+      "totalContributions": 53,
+      "privateContributions": 51,
       "publicContributions": 2
     },
     {
@@ -1591,21 +1591,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 45,
-      "totalContributions": 253,
-      "privateContributions": 240,
+      "totalContributions": 234,
+      "privateContributions": 221,
       "publicContributions": 13
-    },
-    {
-      "login": "vmoprojs",
-      "name": "vmoraleso",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/36767945?s=96&u=e9d15d9048b71963e24856b4777432ff34deb94a&v=4",
-      "location": "Pelileo, Ecuador",
-      "company": null,
-      "twitterUsername": "VictorMoralesO",
-      "followers": 45,
-      "totalContributions": 129,
-      "privateContributions": 13,
-      "publicContributions": 116
     },
     {
       "login": "andyicazaecuador",
@@ -1620,6 +1608,42 @@
       "publicContributions": 0
     },
     {
+      "login": "byron7cueva",
+      "name": "Byron Cueva",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/3842968?s=96&u=4743e3d3a7d3e74121ac772e62f08c203c15e3ba&v=4",
+      "location": "Otavalo - Ecuador",
+      "company": null,
+      "twitterUsername": "byron7cueva",
+      "followers": 44,
+      "totalContributions": 42,
+      "privateContributions": 0,
+      "publicContributions": 42
+    },
+    {
+      "login": "danielandeta",
+      "name": "Daniela Landeta",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/65782346?s=96&u=091842624b66f5440a66608d09a8811fc4170a7a&v=4",
+      "location": "Guayaquil-Ecuador",
+      "company": "ESPOL",
+      "twitterUsername": "danielandeta",
+      "followers": 44,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
+      "login": "franmc01",
+      "name": "Francisco",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/50973629?s=96&u=228cf89e4958cd737f340a5aaaea30819d1cc5e2&v=4",
+      "location": "Ecuador",
+      "company": "Katarion",
+      "twitterUsername": null,
+      "followers": 44,
+      "totalContributions": 10382,
+      "privateContributions": 10351,
+      "publicContributions": 31
+    },
+    {
       "login": "fzzio",
       "name": "Fabricio Orrala",
       "avatarUrl": "https://avatars.githubusercontent.com/u/1187461?s=96&u=ccd9a4b179aff72e4f5ce202f3177c362a941b86&v=4",
@@ -1627,8 +1651,8 @@
       "company": null,
       "twitterUsername": "fzzio",
       "followers": 44,
-      "totalContributions": 4976,
-      "privateContributions": 4916,
+      "totalContributions": 5072,
+      "privateContributions": 5012,
       "publicContributions": 60
     },
     {
@@ -1639,8 +1663,8 @@
       "company": "@smith-carson",
       "twitterUsername": "MarceloAndrade",
       "followers": 44,
-      "totalContributions": 3436,
-      "privateContributions": 3425,
+      "totalContributions": 3505,
+      "privateContributions": 3494,
       "publicContributions": 11
     },
     {
@@ -1663,8 +1687,8 @@
       "company": "@Trafilea",
       "twitterUsername": "anthony_manotoa",
       "followers": 43,
-      "totalContributions": 9431,
-      "privateContributions": 9099,
+      "totalContributions": 10871,
+      "privateContributions": 10539,
       "publicContributions": 332
     },
     {
@@ -1675,8 +1699,8 @@
       "company": "@Cyber-Dev-Matrix",
       "twitterUsername": null,
       "followers": 43,
-      "totalContributions": 150,
-      "privateContributions": 124,
+      "totalContributions": 112,
+      "privateContributions": 86,
       "publicContributions": 26
     },
     {
@@ -1687,21 +1711,9 @@
       "company": "@Sparken-EC",
       "twitterUsername": "DavichoDev",
       "followers": 43,
-      "totalContributions": 3827,
-      "privateContributions": 3748,
+      "totalContributions": 4437,
+      "privateContributions": 4358,
       "publicContributions": 79
-    },
-    {
-      "login": "franmc01",
-      "name": "Francisco",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/50973629?s=96&v=4",
-      "location": "Ecuador",
-      "company": "Katarion",
-      "twitterUsername": null,
-      "followers": 43,
-      "totalContributions": 8230,
-      "privateContributions": 8199,
-      "publicContributions": 31
     },
     {
       "login": "FreddyEcu-Ch",
@@ -1716,18 +1728,6 @@
       "publicContributions": 65
     },
     {
-      "login": "pabloveintimilla",
-      "name": "Pablo Veintimilla",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/31135?s=96&u=7406bc91b06e19a2d98ec4b1fd48dd8938c1fe17&v=4",
-      "location": "Quito, Ecuador",
-      "company": "PPM",
-      "twitterUsername": "pveintimilla",
-      "followers": 43,
-      "totalContributions": 9,
-      "privateContributions": 0,
-      "publicContributions": 9
-    },
-    {
       "login": "protocolwhisper",
       "name": "protocolwhisper",
       "avatarUrl": "https://avatars.githubusercontent.com/u/57886661?s=96&u=c9c5fb10d0283e11176ddbd5f2c0475f06d501e8&v=4",
@@ -1735,9 +1735,9 @@
       "company": null,
       "twitterUsername": "protocolllo",
       "followers": 43,
-      "totalContributions": 521,
+      "totalContributions": 535,
       "privateContributions": 81,
-      "publicContributions": 440
+      "publicContributions": 454
     },
     {
       "login": "Santiago220991",
@@ -1752,18 +1752,6 @@
       "publicContributions": 0
     },
     {
-      "login": "123-code",
-      "name": "Jose Ignacio Naranjo",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/52728126?s=96&u=22081b772d13eebfa49f4f20f1b16b6c27ddfc7c&v=4",
-      "location": "Quito",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 42,
-      "totalContributions": 882,
-      "privateContributions": 656,
-      "publicContributions": 226
-    },
-    {
       "login": "alejandro-llanganate",
       "name": "Alejandro ⚡",
       "avatarUrl": "https://avatars.githubusercontent.com/u/20259832?s=96&u=0784b5671af390e2cd45b9c2251e4c858eaccb48&v=4",
@@ -1771,9 +1759,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 42,
-      "totalContributions": 34,
+      "totalContributions": 50,
       "privateContributions": 0,
-      "publicContributions": 34
+      "publicContributions": 50
     },
     {
       "login": "jameswilson",
@@ -1783,9 +1771,9 @@
       "company": "Bluespark",
       "twitterUsername": null,
       "followers": 42,
-      "totalContributions": 2884,
-      "privateContributions": 2722,
-      "publicContributions": 162
+      "totalContributions": 2912,
+      "privateContributions": 2736,
+      "publicContributions": 176
     },
     {
       "login": "juanpaucar",
@@ -1795,9 +1783,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 42,
-      "totalContributions": 1051,
-      "privateContributions": 1051,
+      "totalContributions": 1065,
+      "privateContributions": 1065,
       "publicContributions": 0
+    },
+    {
+      "login": "pabloveintimilla",
+      "name": "Pablo Veintimilla",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/31135?s=96&u=7406bc91b06e19a2d98ec4b1fd48dd8938c1fe17&v=4",
+      "location": "Quito, Ecuador",
+      "company": "PPM",
+      "twitterUsername": "pveintimilla",
+      "followers": 42,
+      "totalContributions": 8,
+      "privateContributions": 0,
+      "publicContributions": 8
     },
     {
       "login": "sanieni6",
@@ -1807,9 +1807,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 42,
-      "totalContributions": 9997,
-      "privateContributions": 9982,
+      "totalContributions": 10972,
+      "privateContributions": 10957,
       "publicContributions": 15
+    },
+    {
+      "login": "thomasklz",
+      "name": "Tomás Loor",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/19434102?s=96&u=e7e8d554e68e6c13b93b886866f22e46d7a3c6ca&v=4",
+      "location": "Ecuador, Manabí",
+      "company": "BitCrafters",
+      "twitterUsername": "ThomasLVera",
+      "followers": 42,
+      "totalContributions": 64,
+      "privateContributions": 0,
+      "publicContributions": 64
     },
     {
       "login": "Alexoid1",
@@ -1824,18 +1836,6 @@
       "publicContributions": 50
     },
     {
-      "login": "aloussase",
-      "name": "Alexander Goussas",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/84427521?s=96&u=e4fbed8c32ea0a20112fd779eb3a48c0af5d3306&v=4",
-      "location": "Cuenca, Ecuador",
-      "company": "Thoughtworks",
-      "twitterUsername": null,
-      "followers": 41,
-      "totalContributions": 47,
-      "privateContributions": 0,
-      "publicContributions": 47
-    },
-    {
       "login": "CristhianMotoche",
       "name": "Cristhian Motoche",
       "avatarUrl": "https://avatars.githubusercontent.com/u/8370088?s=96&u=f358325d862a77355b3c7eb4d8e9bfb4935c0c56&v=4",
@@ -1843,9 +1843,9 @@
       "company": "@stackbuilders",
       "twitterUsername": null,
       "followers": 41,
-      "totalContributions": 412,
-      "privateContributions": 323,
-      "publicContributions": 89
+      "totalContributions": 370,
+      "privateContributions": 280,
+      "publicContributions": 90
     },
     {
       "login": "DarioCabas",
@@ -1884,28 +1884,16 @@
       "publicContributions": 14
     },
     {
-      "login": "martiniturbide",
-      "name": "Martin Iturbide",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/498092?s=96&u=ca92def244fda08ff87fcdb05da0ba8e7abbbcbf&v=4",
-      "location": "Quito, Ecuador",
-      "company": "Os2World",
+      "login": "aloussase",
+      "name": "Alexander Goussas",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/84427521?s=96&u=e4fbed8c32ea0a20112fd779eb3a48c0af5d3306&v=4",
+      "location": "Cuenca, Ecuador",
+      "company": "Thoughtworks",
       "twitterUsername": null,
-      "followers": 41,
-      "totalContributions": 792,
+      "followers": 40,
+      "totalContributions": 49,
       "privateContributions": 0,
-      "publicContributions": 792
-    },
-    {
-      "login": "thomasklz",
-      "name": "Tomás Loor",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/19434102?s=96&u=e7e8d554e68e6c13b93b886866f22e46d7a3c6ca&v=4",
-      "location": "Ecuador, Manabí",
-      "company": "BitCrafters",
-      "twitterUsername": "ThomasLVera",
-      "followers": 41,
-      "totalContributions": 64,
-      "privateContributions": 0,
-      "publicContributions": 64
+      "publicContributions": 49
     },
     {
       "login": "AlvaradoBa",
@@ -1932,18 +1920,6 @@
       "publicContributions": 0
     },
     {
-      "login": "ChrisJRM92",
-      "name": "Christian R",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/43833120?s=96&u=1adf49f145b436a092777d10fe00a19140185919&v=4",
-      "location": "Ecuador",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 40,
-      "totalContributions": 342,
-      "privateContributions": 223,
-      "publicContributions": 119
-    },
-    {
       "login": "eraad",
       "name": "Eduardo Raad",
       "avatarUrl": "https://avatars.githubusercontent.com/u/74592?s=96&v=4",
@@ -1951,21 +1927,21 @@
       "company": "@datil",
       "twitterUsername": null,
       "followers": 40,
-      "totalContributions": 452,
-      "privateContributions": 441,
-      "publicContributions": 11
+      "totalContributions": 587,
+      "privateContributions": 573,
+      "publicContributions": 14
     },
     {
-      "login": "jcsuscriptor",
-      "name": "Juan Carlos Saavedra",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/222181?s=96&v=4",
-      "location": "Ecuador, Loja",
-      "company": "Espiral Digital",
+      "login": "martiniturbide",
+      "name": "Martin Iturbide",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/498092?s=96&u=ca92def244fda08ff87fcdb05da0ba8e7abbbcbf&v=4",
+      "location": "Quito, Ecuador",
+      "company": "Os2World",
       "twitterUsername": null,
       "followers": 40,
-      "totalContributions": 110,
+      "totalContributions": 845,
       "privateContributions": 0,
-      "publicContributions": 110
+      "publicContributions": 845
     },
     {
       "login": "MattGomb",
@@ -2004,16 +1980,16 @@
       "publicContributions": 0
     },
     {
-      "login": "Byrontosh",
-      "name": "BYRON LOARTE",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/26908663?s=96&u=49f94b29390632f362a4f9cb7cdd79a42cab1baa&v=4",
-      "location": "Quito",
-      "company": "EPN",
+      "login": "ChrisJRM92",
+      "name": "Christian R",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/43833120?s=96&u=1adf49f145b436a092777d10fe00a19140185919&v=4",
+      "location": "Ecuador",
+      "company": null,
       "twitterUsername": null,
       "followers": 39,
-      "totalContributions": 38,
-      "privateContributions": 0,
-      "publicContributions": 38
+      "totalContributions": 286,
+      "privateContributions": 223,
+      "publicContributions": 63
     },
     {
       "login": "f3r10",
@@ -2023,9 +1999,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 39,
-      "totalContributions": 499,
+      "totalContributions": 500,
       "privateContributions": 127,
-      "publicContributions": 372
+      "publicContributions": 373
+    },
+    {
+      "login": "jcsuscriptor",
+      "name": "Juan Carlos Saavedra",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/222181?s=96&v=4",
+      "location": "Ecuador, Loja",
+      "company": "Espiral Digital",
+      "twitterUsername": null,
+      "followers": 39,
+      "totalContributions": 113,
+      "privateContributions": 0,
+      "publicContributions": 113
     },
     {
       "login": "Kimura-IV",
@@ -2040,13 +2028,61 @@
       "publicContributions": 0
     },
     {
+      "login": "SaulM12",
+      "name": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/60261653?s=96&u=3cfb1a52a6b88aed43f20006fd5e73763437b330&v=4",
+      "location": "Quito, Ecuador",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 39,
+      "totalContributions": 111,
+      "privateContributions": 107,
+      "publicContributions": 4
+    },
+    {
+      "login": "acamino",
+      "name": "Agustin Camino",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/957202?s=96&u=3b6dbadf1c6f24cb80ff9772cf2ac5917f671992&v=4",
+      "location": "Quito, Ecuador",
+      "company": "MCF Consulting, LLC",
+      "twitterUsername": null,
+      "followers": 38,
+      "totalContributions": 1128,
+      "privateContributions": 993,
+      "publicContributions": 135
+    },
+    {
+      "login": "margottig",
+      "name": "Marcelo Argotti Gómez",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/45902265?s=96&u=7283def02840667b468ebb8f4b2281ea5707810c&v=4",
+      "location": "Quito, Ecuador",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 38,
+      "totalContributions": 9,
+      "privateContributions": 8,
+      "publicContributions": 1
+    },
+    {
+      "login": "obernal",
+      "name": "Oscar Bernal",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/379148?s=96&u=ba33d962f3e2be2a6bc4b099e7d9197d97d5af9a&v=4",
+      "location": "Ecuador",
+      "company": "Spin Tennis",
+      "twitterUsername": "obernal",
+      "followers": 38,
+      "totalContributions": 4,
+      "privateContributions": 0,
+      "publicContributions": 4
+    },
+    {
       "login": "po5i",
       "name": "Carlos V.",
       "avatarUrl": "https://avatars.githubusercontent.com/u/1675168?s=96&u=b99deeb54eab1a0a8b9cfdaf5cb36e519ec4eba0&v=4",
       "location": "Ecuador",
       "company": null,
       "twitterUsername": null,
-      "followers": 39,
+      "followers": 38,
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
@@ -2058,10 +2094,10 @@
       "location": "Guayaquil, Ecuador",
       "company": "FunPython",
       "twitterUsername": null,
-      "followers": 39,
-      "totalContributions": 561,
-      "privateContributions": 456,
-      "publicContributions": 105
+      "followers": 38,
+      "totalContributions": 526,
+      "privateContributions": 248,
+      "publicContributions": 278
     },
     {
       "login": "saulfabregwiivc",
@@ -2070,70 +2106,22 @@
       "location": "Ecuador",
       "company": null,
       "twitterUsername": "saulfabregwiivc",
-      "followers": 39,
+      "followers": 38,
       "totalContributions": 23,
       "privateContributions": 0,
       "publicContributions": 23
     },
     {
-      "login": "SaulM12",
-      "name": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/60261653?s=96&u=3cfb1a52a6b88aed43f20006fd5e73763437b330&v=4",
-      "location": "Quito, Ecuador",
-      "company": null,
+      "login": "Byrontosh",
+      "name": "BYRON LOARTE",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/26908663?s=96&u=49f94b29390632f362a4f9cb7cdd79a42cab1baa&v=4",
+      "location": "Quito",
+      "company": "EPN",
       "twitterUsername": null,
-      "followers": 39,
-      "totalContributions": 109,
-      "privateContributions": 105,
-      "publicContributions": 4
-    },
-    {
-      "login": "acamino",
-      "name": "Agustin Camino",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/957202?s=96&u=3b6dbadf1c6f24cb80ff9772cf2ac5917f671992&v=4",
-      "location": "Quito, Ecuador",
-      "company": "MCF Consulting, LLC",
-      "twitterUsername": null,
-      "followers": 38,
-      "totalContributions": 1168,
-      "privateContributions": 1033,
-      "publicContributions": 135
-    },
-    {
-      "login": "margottig",
-      "name": "Marcelo Argotti Gómez",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/45902265?s=96&u=7283def02840667b468ebb8f4b2281ea5707810c&v=4",
-      "location": "Quito, Ecuador",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 38,
-      "totalContributions": 10,
-      "privateContributions": 9,
-      "publicContributions": 1
-    },
-    {
-      "login": "obernal",
-      "name": "Oscar Bernal",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/379148?s=96&u=ba33d962f3e2be2a6bc4b099e7d9197d97d5af9a&v=4",
-      "location": "Ecuador",
-      "company": "Spin Tennis",
-      "twitterUsername": "obernal",
-      "followers": 38,
-      "totalContributions": 0,
+      "followers": 37,
+      "totalContributions": 36,
       "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
-      "login": "restevesd",
-      "name": "Roberto Esteves",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/8096616?s=96&u=b88f43d6638baaf4b09d5dd8f165c74c24db88a8&v=4",
-      "location": "Ecuador",
-      "company": "Masapp",
-      "twitterUsername": "restevesd",
-      "followers": 38,
-      "totalContributions": 1656,
-      "privateContributions": 1521,
-      "publicContributions": 135
+      "publicContributions": 36
     },
     {
       "login": "danielvera69",
@@ -2148,52 +2136,52 @@
       "publicContributions": 23
     },
     {
+      "login": "restevesd",
+      "name": "Roberto Esteves",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/8096616?s=96&u=b88f43d6638baaf4b09d5dd8f165c74c24db88a8&v=4",
+      "location": "Ecuador",
+      "company": "Masapp",
+      "twitterUsername": "restevesd",
+      "followers": 37,
+      "totalContributions": 1665,
+      "privateContributions": 1530,
+      "publicContributions": 135
+    },
+    {
+      "login": "baguilar6174",
+      "name": "Bryan Aguilar",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/47910273?s=96&u=14c757f937ac955fe6d4ef082cc7a143423c27c2&v=4",
+      "location": "Riobamba, Ecuador",
+      "company": "Karta",
+      "twitterUsername": "baguilar6174",
+      "followers": 36,
+      "totalContributions": 901,
+      "privateContributions": 896,
+      "publicContributions": 5
+    },
+    {
+      "login": "DavidLuceroSigcho",
+      "name": "David Lucero Sigcho",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/14005639?s=96&u=1eaa7fae5259dbe27a856d442935559b54bbf21f&v=4",
+      "location": "Quito, Ecuador",
+      "company": "Methamonkey",
+      "twitterUsername": null,
+      "followers": 36,
+      "totalContributions": 2531,
+      "privateContributions": 2521,
+      "publicContributions": 10
+    },
+    {
       "login": "jpcadena",
       "name": "Juan Pablo Cadena Aguilar",
       "avatarUrl": "https://avatars.githubusercontent.com/u/32247470?s=96&u=b8fd309d248361acae4ac8b00c38634c1cef2ce9&v=4",
       "location": "Guayaquil, Ecuador",
       "company": "Globant",
       "twitterUsername": "JuanPabloCadena",
-      "followers": 37,
-      "totalContributions": 1186,
-      "privateContributions": 1171,
+      "followers": 36,
+      "totalContributions": 1207,
+      "privateContributions": 1192,
       "publicContributions": 15
-    },
-    {
-      "login": "santiyounger",
-      "name": "Santi",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/51902730?s=96&u=104bb1cccc468a44c03824a5fb28e810a36f9e10&v=4",
-      "location": "Quito - Ecuador",
-      "company": "Santi Younger",
-      "twitterUsername": "santiyounger",
-      "followers": 37,
-      "totalContributions": 136,
-      "privateContributions": 0,
-      "publicContributions": 136
-    },
-    {
-      "login": "DavidLuceroSigcho",
-      "name": "David Lucero Sigcho",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/14005639?s=96&u=729e8f7cf83d305f4dc7df6554967abe705afb9d&v=4",
-      "location": "Quito, Ecuador",
-      "company": "Methamonkey",
-      "twitterUsername": null,
-      "followers": 36,
-      "totalContributions": 1027,
-      "privateContributions": 1022,
-      "publicContributions": 5
-    },
-    {
-      "login": "ElPitagoras14",
-      "name": "Jonathan García Alvarez",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/73242534?s=96&u=c7284972dba75dbf9c1a867a61a8019c4d51dd41&v=4",
-      "location": "Guayaquil, Ecuador",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 36,
-      "totalContributions": 873,
-      "privateContributions": 305,
-      "publicContributions": 568
     },
     {
       "login": "mishka911",
@@ -2208,6 +2196,18 @@
       "publicContributions": 0
     },
     {
+      "login": "NullEntity001",
+      "name": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/176250945?s=96&u=4279f16d2e253846e1f38182415b8eea89d3a53d&v=4",
+      "location": "Guayaquil, Ecuador",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 36,
+      "totalContributions": 3,
+      "privateContributions": 0,
+      "publicContributions": 3
+    },
+    {
       "login": "RomelSan",
       "name": "Romel Vera",
       "avatarUrl": "https://avatars.githubusercontent.com/u/11341002?s=96&u=e3a405670e5e43fe8e3d46ddfccb37558328d203&v=4",
@@ -2220,16 +2220,16 @@
       "publicContributions": 5
     },
     {
-      "login": "SalvadorOrt",
-      "name": "Salvador Ortega",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/81934578?s=96&u=648e08b1b973c7079ddde2528d1f423647c7800d&v=4",
-      "location": "Ecuador",
-      "company": null,
-      "twitterUsername": null,
+      "login": "santiyounger",
+      "name": "Santi",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/51902730?s=96&u=104bb1cccc468a44c03824a5fb28e810a36f9e10&v=4",
+      "location": "Quito - Ecuador",
+      "company": "Santi Younger",
+      "twitterUsername": "santiyounger",
       "followers": 36,
-      "totalContributions": 563,
+      "totalContributions": 135,
       "privateContributions": 0,
-      "publicContributions": 563
+      "publicContributions": 135
     },
     {
       "login": "smunoz1988",
@@ -2239,8 +2239,8 @@
       "company": "Full-Stack Developer",
       "twitterUsername": "Santiag24209785",
       "followers": 36,
-      "totalContributions": 4,
-      "privateContributions": 4,
+      "totalContributions": 7,
+      "privateContributions": 7,
       "publicContributions": 0
     },
     {
@@ -2256,18 +2256,6 @@
       "publicContributions": 0
     },
     {
-      "login": "baguilar6174",
-      "name": "Bryan Aguilar",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/47910273?s=96&u=14c757f937ac955fe6d4ef082cc7a143423c27c2&v=4",
-      "location": "Riobamba, Ecuador",
-      "company": "Karta",
-      "twitterUsername": "baguilar6174",
-      "followers": 35,
-      "totalContributions": 749,
-      "privateContributions": 732,
-      "publicContributions": 17
-    },
-    {
       "login": "BlassGO",
       "name": "BlassGO",
       "avatarUrl": "https://avatars.githubusercontent.com/u/100144723?s=96&u=d646851c001c016f1128811641693fe07524bbb6&v=4",
@@ -2275,9 +2263,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 35,
-      "totalContributions": 243,
-      "privateContributions": 179,
-      "publicContributions": 64
+      "totalContributions": 272,
+      "privateContributions": 188,
+      "publicContributions": 84
     },
     {
       "login": "CarlosTwT",
@@ -2292,6 +2280,18 @@
       "publicContributions": 45
     },
     {
+      "login": "ElPitagoras14",
+      "name": "Jonathan García Alvarez",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/73242534?s=96&u=c7284972dba75dbf9c1a867a61a8019c4d51dd41&v=4",
+      "location": "Guayaquil, Ecuador",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 35,
+      "totalContributions": 881,
+      "privateContributions": 314,
+      "publicContributions": 567
+    },
+    {
       "login": "jllerenac",
       "name": "Jose Alfredo Llerena",
       "avatarUrl": "https://avatars.githubusercontent.com/u/46797181?s=96&u=5455b266021370c8a727f77baee5c574afda3586&v=4",
@@ -2302,18 +2302,6 @@
       "totalContributions": 2,
       "privateContributions": 2,
       "publicContributions": 0
-    },
-    {
-      "login": "NullEntity001",
-      "name": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/176250945?s=96&u=4279f16d2e253846e1f38182415b8eea89d3a53d&v=4",
-      "location": "Guayaquil, Ecuador",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 35,
-      "totalContributions": 3,
-      "privateContributions": 0,
-      "publicContributions": 3
     },
     {
       "login": "oovillagran",
@@ -2340,6 +2328,18 @@
       "publicContributions": 317
     },
     {
+      "login": "whitehacks00",
+      "name": "WHITE HACKS",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/98094960?s=96&u=7c443d7cc6a4b905f89ea609e6a4fe9fdbbbe972&v=4",
+      "location": "Ecuador",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 35,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
       "login": "bitops",
       "name": "Sebastian Wittenkamp",
       "avatarUrl": "https://avatars.githubusercontent.com/u/610374?s=96&u=97224c4490866ee45a0be2cf6875ec1f0ddc3c25&v=4",
@@ -2347,21 +2347,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 34,
-      "totalContributions": 708,
-      "privateContributions": 698,
+      "totalContributions": 684,
+      "privateContributions": 674,
       "publicContributions": 10
-    },
-    {
-      "login": "crycodex",
-      "name": "Cristhian David Recalde",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/89264838?s=96&u=609d628b850dab50245b4014cc2cbb4b22db85d9&v=4",
-      "location": "Ecuador",
-      "company": "Cry.code",
-      "twitterUsername": "isntocristhianr",
-      "followers": 34,
-      "totalContributions": 1856,
-      "privateContributions": 1225,
-      "publicContributions": 631
     },
     {
       "login": "enaranjoc",
@@ -2395,9 +2383,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 34,
-      "totalContributions": 89,
-      "privateContributions": 79,
-      "publicContributions": 10
+      "totalContributions": 95,
+      "privateContributions": 80,
+      "publicContributions": 15
     },
     {
       "login": "mhernandezve",
@@ -2407,45 +2395,9 @@
       "company": null,
       "twitterUsername": "constraint_ops",
       "followers": 34,
-      "totalContributions": 550,
-      "privateContributions": 391,
+      "totalContributions": 597,
+      "privateContributions": 438,
       "publicContributions": 159
-    },
-    {
-      "login": "pedropalau",
-      "name": "Pedro Palau",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/12257885?s=96&u=5cee0347a894d9be0973378c5d215aa575c7b8c0&v=4",
-      "location": "Quito, Ecuador",
-      "company": "Ballast Lane Applications, LLC",
-      "twitterUsername": "SoyPedroPalau",
-      "followers": 34,
-      "totalContributions": 6259,
-      "privateContributions": 6132,
-      "publicContributions": 127
-    },
-    {
-      "login": "whitehacks00",
-      "name": "WHITE HACKS",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/98094960?s=96&u=7c443d7cc6a4b905f89ea609e6a4fe9fdbbbe972&v=4",
-      "location": "Ecuador",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 34,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
-      "login": "CarlosTaipe",
-      "name": "Carlos David Taipe",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/50587898?s=96&u=f5d951af022626cc36d40933c08d8224b8a609da&v=4",
-      "location": "From Quito - Ecuador",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 33,
-      "totalContributions": 7,
-      "privateContributions": 7,
-      "publicContributions": 0
     },
     {
       "login": "christophfink",
@@ -2455,9 +2407,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 33,
-      "totalContributions": 246,
-      "privateContributions": 7,
-      "publicContributions": 239
+      "totalContributions": 249,
+      "privateContributions": 4,
+      "publicContributions": 245
+    },
+    {
+      "login": "crycodex",
+      "name": "Cristhian David Recalde",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/89264838?s=96&u=609d628b850dab50245b4014cc2cbb4b22db85d9&v=4",
+      "location": "Ecuador",
+      "company": "Cry.code",
+      "twitterUsername": "isntocristhianr",
+      "followers": 33,
+      "totalContributions": 1787,
+      "privateContributions": 1201,
+      "publicContributions": 586
     },
     {
       "login": "edgarsanchez",
@@ -2479,8 +2443,8 @@
       "company": "E/MENESES Developers",
       "twitterUsername": null,
       "followers": 33,
-      "totalContributions": 271,
-      "privateContributions": 232,
+      "totalContributions": 272,
+      "privateContributions": 233,
       "publicContributions": 39
     },
     {
@@ -2491,9 +2455,9 @@
       "company": "Geosolutions",
       "twitterUsername": null,
       "followers": 33,
-      "totalContributions": 214,
-      "privateContributions": 107,
-      "publicContributions": 107
+      "totalContributions": 224,
+      "privateContributions": 115,
+      "publicContributions": 109
     },
     {
       "login": "jorgeandrespadilla",
@@ -2503,8 +2467,8 @@
       "company": "Bayteq",
       "twitterUsername": "jorgeapadilla01",
       "followers": 33,
-      "totalContributions": 1464,
-      "privateContributions": 1464,
+      "totalContributions": 1447,
+      "privateContributions": 1447,
       "publicContributions": 0
     },
     {
@@ -2515,9 +2479,21 @@
       "company": null,
       "twitterUsername": "jpzaldumbide",
       "followers": 33,
-      "totalContributions": 122,
+      "totalContributions": 157,
       "privateContributions": 10,
-      "publicContributions": 112
+      "publicContributions": 147
+    },
+    {
+      "login": "pedropalau",
+      "name": "Pedro Palau",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/12257885?s=96&u=5cee0347a894d9be0973378c5d215aa575c7b8c0&v=4",
+      "location": "Quito, Ecuador",
+      "company": "Ballast Lane Applications, LLC",
+      "twitterUsername": "SoyPedroPalau",
+      "followers": 33,
+      "totalContributions": 6894,
+      "privateContributions": 6767,
+      "publicContributions": 127
     },
     {
       "login": "rarguello",
@@ -2527,21 +2503,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 33,
-      "totalContributions": 5430,
-      "privateContributions": 2994,
-      "publicContributions": 2436
+      "totalContributions": 7051,
+      "privateContributions": 4477,
+      "publicContributions": 2574
     },
     {
-      "login": "rickypcyt",
-      "name": "Ricky",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/105986682?s=96&u=044b1281db0a6ad920f3c401b3d2df5e2328442b&v=4",
-      "location": "Ecuador/Spain",
+      "login": "SalvadorOrt",
+      "name": "Salvador Ortega",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/81934578?s=96&u=648e08b1b973c7079ddde2528d1f423647c7800d&v=4",
+      "location": "Ecuador",
       "company": null,
       "twitterUsername": null,
       "followers": 33,
-      "totalContributions": 879,
+      "totalContributions": 15,
       "privateContributions": 0,
-      "publicContributions": 879
+      "publicContributions": 15
     },
     {
       "login": "tomaspozo",
@@ -2551,9 +2527,9 @@
       "company": "@supabase",
       "twitterUsername": "tomaspozo",
       "followers": 33,
-      "totalContributions": 558,
+      "totalContributions": 594,
       "privateContributions": 0,
-      "publicContributions": 558
+      "publicContributions": 594
     },
     {
       "login": "VAUTPL",
@@ -2575,9 +2551,9 @@
       "company": null,
       "twitterUsername": "wachin_id",
       "followers": 33,
-      "totalContributions": 4461,
-      "privateContributions": 1434,
-      "publicContributions": 3027
+      "totalContributions": 4590,
+      "privateContributions": 1450,
+      "publicContributions": 3140
     },
     {
       "login": "WashingtonYandun",
@@ -2587,33 +2563,9 @@
       "company": "WySofia",
       "twitterUsername": null,
       "followers": 33,
-      "totalContributions": 1247,
-      "privateContributions": 232,
-      "publicContributions": 1015
-    },
-    {
-      "login": "XaviMontero",
-      "name": "Oscar Montero",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/24358710?s=96&u=605332efd20a7b33d3072cd74673eb95f9046926&v=4",
-      "location": "Cuenca Ecuador",
-      "company": "@Bonoxs",
-      "twitterUsername": "Xavi95m",
-      "followers": 33,
-      "totalContributions": 2936,
-      "privateContributions": 2922,
-      "publicContributions": 14
-    },
-    {
-      "login": "andresbermeoq",
-      "name": "Andres Bermeo",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/24640851?s=96&u=0915c2cf4102ea440f9f00045262bbec570b6910&v=4",
-      "location": "Cuenca,Ecuador",
-      "company": null,
-      "twitterUsername": "PandiAndres",
-      "followers": 32,
-      "totalContributions": 2,
-      "privateContributions": 0,
-      "publicContributions": 2
+      "totalContributions": 1266,
+      "privateContributions": 244,
+      "publicContributions": 1022
     },
     {
       "login": "AngelJumbo",
@@ -2623,21 +2575,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 32,
-      "totalContributions": 152,
+      "totalContributions": 146,
       "privateContributions": 0,
-      "publicContributions": 152
-    },
-    {
-      "login": "BoloVEVO",
-      "name": "Bolo",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/88955176?s=96&u=3fd76a3c997bbf2d4df3f75445684acabb22b6a3&v=4",
-      "location": "Ecuador",
-      "company": "Your mom A.S",
-      "twitterUsername": "BoloVEVO",
-      "followers": 32,
-      "totalContributions": 54,
-      "privateContributions": 35,
-      "publicContributions": 19
+      "publicContributions": 146
     },
     {
       "login": "bram70",
@@ -2652,16 +2592,16 @@
       "publicContributions": 1
     },
     {
-      "login": "codediaz",
-      "name": "Sergio Díaz",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/50778384?s=96&u=f9ce99835030e6c523a276a088423ae8f321e1ba&v=4",
-      "location": "Ecuador, Guayaquil",
-      "company": "Monterrey Institute of Technology and Higher Education",
-      "twitterUsername": "codediaz_",
+      "login": "CarlosTaipe",
+      "name": "Carlos David Taipe",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/50587898?s=96&u=f5d951af022626cc36d40933c08d8224b8a609da&v=4",
+      "location": "From Quito - Ecuador",
+      "company": null,
+      "twitterUsername": null,
       "followers": 32,
-      "totalContributions": 824,
-      "privateContributions": 494,
-      "publicContributions": 330
+      "totalContributions": 7,
+      "privateContributions": 7,
+      "publicContributions": 0
     },
     {
       "login": "JossFranco",
@@ -2671,9 +2611,33 @@
       "company": null,
       "twitterUsername": null,
       "followers": 32,
-      "totalContributions": 2,
+      "totalContributions": 1,
       "privateContributions": 0,
-      "publicContributions": 2
+      "publicContributions": 1
+    },
+    {
+      "login": "JunLovin",
+      "name": "Said Ruíz",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/96802832?s=96&u=ce80bc71cb4b951a132f3ff038230267e1620d75&v=4",
+      "location": "Ecuador",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 32,
+      "totalContributions": 1551,
+      "privateContributions": 914,
+      "publicContributions": 637
+    },
+    {
+      "login": "rickypcyt",
+      "name": "Ricky",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/105986682?s=96&u=044b1281db0a6ad920f3c401b3d2df5e2328442b&v=4",
+      "location": "Ecuador/Spain",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 32,
+      "totalContributions": 886,
+      "privateContributions": 0,
+      "publicContributions": 886
     },
     {
       "login": "sourcestatlab",
@@ -2719,9 +2683,21 @@
       "company": "ESPE",
       "twitterUsername": "vinicio_borja10",
       "followers": 32,
-      "totalContributions": 890,
-      "privateContributions": 855,
-      "publicContributions": 35
+      "totalContributions": 845,
+      "privateContributions": 813,
+      "publicContributions": 32
+    },
+    {
+      "login": "XaviMontero",
+      "name": "Oscar Montero",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/24358710?s=96&u=605332efd20a7b33d3072cd74673eb95f9046926&v=4",
+      "location": "Cuenca Ecuador",
+      "company": "@Bonoxs",
+      "twitterUsername": "Xavi95m",
+      "followers": 32,
+      "totalContributions": 3254,
+      "privateContributions": 3239,
+      "publicContributions": 15
     },
     {
       "login": "Yomalex",
@@ -2731,9 +2707,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 32,
-      "totalContributions": 7,
+      "totalContributions": 5,
       "privateContributions": 0,
-      "publicContributions": 7
+      "publicContributions": 5
     },
     {
       "login": "aavendan",
@@ -2743,21 +2719,45 @@
       "company": "ESPOL",
       "twitterUsername": "xallam",
       "followers": 31,
-      "totalContributions": 330,
+      "totalContributions": 335,
       "privateContributions": 0,
-      "publicContributions": 330
+      "publicContributions": 335
     },
     {
-      "login": "CarlosJChileS",
-      "name": "Carlos Chile",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/150838094?s=96&u=80d568d06f0772d16301017ff5d0297dd34959f7&v=4",
-      "location": "Ecuador",
+      "login": "andresbermeoq",
+      "name": "Andres Bermeo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/24640851?s=96&u=0915c2cf4102ea440f9f00045262bbec570b6910&v=4",
+      "location": "Cuenca,Ecuador",
       "company": null,
-      "twitterUsername": null,
+      "twitterUsername": "PandiAndres",
       "followers": 31,
-      "totalContributions": 892,
-      "privateContributions": 560,
-      "publicContributions": 332
+      "totalContributions": 2,
+      "privateContributions": 0,
+      "publicContributions": 2
+    },
+    {
+      "login": "BoloVEVO",
+      "name": "Bolo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/88955176?s=96&u=3fd76a3c997bbf2d4df3f75445684acabb22b6a3&v=4",
+      "location": "Ecuador",
+      "company": "Your mom A.S",
+      "twitterUsername": "BoloVEVO",
+      "followers": 31,
+      "totalContributions": 54,
+      "privateContributions": 35,
+      "publicContributions": 19
+    },
+    {
+      "login": "codediaz",
+      "name": "Sergio Díaz",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/50778384?s=96&u=f9ce99835030e6c523a276a088423ae8f321e1ba&v=4",
+      "location": "Ecuador, Guayaquil",
+      "company": "Monterrey Institute of Technology and Higher Education",
+      "twitterUsername": "codediaz_",
+      "followers": 31,
+      "totalContributions": 913,
+      "privateContributions": 545,
+      "publicContributions": 368
     },
     {
       "login": "DiegoMero",
@@ -2767,9 +2767,21 @@
       "company": "Full-Stack Developer",
       "twitterUsername": null,
       "followers": 31,
-      "totalContributions": 2,
+      "totalContributions": 0,
       "privateContributions": 0,
-      "publicContributions": 2
+      "publicContributions": 0
+    },
+    {
+      "login": "enmanuelmag",
+      "name": "Enmanuel Magallanes Pinargote",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/7991036?s=96&u=d4488f322799746f1e0d8eca0814c459afd62620&v=4",
+      "location": "Guayaquil, Ecuador",
+      "company": "Escuela Superior Politécnica del Litoral",
+      "twitterUsername": null,
+      "followers": 31,
+      "totalContributions": 5318,
+      "privateContributions": 4471,
+      "publicContributions": 847
     },
     {
       "login": "JerickTwO",
@@ -2779,8 +2791,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 31,
-      "totalContributions": 1515,
-      "privateContributions": 1476,
+      "totalContributions": 1494,
+      "privateContributions": 1455,
       "publicContributions": 39
     },
     {
@@ -2791,8 +2803,8 @@
       "company": null,
       "twitterUsername": "joseliont",
       "followers": 31,
-      "totalContributions": 25,
-      "privateContributions": 17,
+      "totalContributions": 24,
+      "privateContributions": 16,
       "publicContributions": 8
     },
     {
@@ -2803,9 +2815,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 31,
-      "totalContributions": 580,
+      "totalContributions": 607,
       "privateContributions": 0,
-      "publicContributions": 580
+      "publicContributions": 607
+    },
+    {
+      "login": "pedrodcsjostrom",
+      "name": "Peter",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/101288216?s=96&u=d2cd700ed2eaf5c2579bb35b9ebde7023e8bd615&v=4",
+      "location": "Quito, Ecuador",
+      "company": "RedPlanetTribe, Multiticketing",
+      "twitterUsername": "peterDev_",
+      "followers": 31,
+      "totalContributions": 10740,
+      "privateContributions": 9941,
+      "publicContributions": 799
     },
     {
       "login": "tavo1987",
@@ -2815,8 +2839,8 @@
       "company": "Evaluar",
       "twitterUsername": null,
       "followers": 31,
-      "totalContributions": 904,
-      "privateContributions": 883,
+      "totalContributions": 944,
+      "privateContributions": 923,
       "publicContributions": 21
     },
     {
@@ -2851,33 +2875,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 30,
-      "totalContributions": 382,
-      "privateContributions": 321,
+      "totalContributions": 378,
+      "privateContributions": 317,
       "publicContributions": 61
     },
     {
-      "login": "enmanuelmag",
-      "name": "Enmanuel Magallanes Pinargote",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/7991036?s=96&u=d4488f322799746f1e0d8eca0814c459afd62620&v=4",
-      "location": "Guayaquil, Ecuador",
-      "company": "Escuela Superior Politécnica del Litoral",
-      "twitterUsername": null,
-      "followers": 30,
-      "totalContributions": 5413,
-      "privateContributions": 4583,
-      "publicContributions": 830
-    },
-    {
-      "login": "JunLovin",
-      "name": "Said Ruíz",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/96802832?s=96&u=a661f1639c0b23e8c88278ecbb606bd33d9111a7&v=4",
+      "login": "CarlosJChileS",
+      "name": "Carlos Chile",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/150838094?s=96&u=80d568d06f0772d16301017ff5d0297dd34959f7&v=4",
       "location": "Ecuador",
-      "company": "Gestiona Sistemas S.L.",
+      "company": null,
       "twitterUsername": null,
       "followers": 30,
-      "totalContributions": 1449,
-      "privateContributions": 926,
-      "publicContributions": 523
+      "totalContributions": 986,
+      "privateContributions": 621,
+      "publicContributions": 365
     },
     {
       "login": "Leninner",
@@ -2899,21 +2911,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 30,
-      "totalContributions": 12,
+      "totalContributions": 79,
       "privateContributions": 0,
-      "publicContributions": 12
-    },
-    {
-      "login": "pedrodcsjostrom",
-      "name": "Peter",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/101288216?s=96&u=d2cd700ed2eaf5c2579bb35b9ebde7023e8bd615&v=4",
-      "location": "Quito, Ecuador",
-      "company": "@ez-donate @ioet @gdg-quito",
-      "twitterUsername": "peterDev_",
-      "followers": 30,
-      "totalContributions": 9190,
-      "privateContributions": 8887,
-      "publicContributions": 303
+      "publicContributions": 79
     },
     {
       "login": "RicharC293",
@@ -2923,8 +2923,8 @@
       "company": "Kamina",
       "twitterUsername": null,
       "followers": 30,
-      "totalContributions": 243,
-      "privateContributions": 67,
+      "totalContributions": 235,
+      "privateContributions": 59,
       "publicContributions": 176
     },
     {
@@ -2935,9 +2935,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 30,
-      "totalContributions": 967,
-      "privateContributions": 353,
-      "publicContributions": 614
+      "totalContributions": 1004,
+      "privateContributions": 401,
+      "publicContributions": 603
     },
     {
       "login": "williamrolando88",
@@ -2947,9 +2947,9 @@
       "company": "Devsu",
       "twitterUsername": "WillyMorales93",
       "followers": 30,
-      "totalContributions": 1067,
-      "privateContributions": 807,
-      "publicContributions": 260
+      "totalContributions": 1219,
+      "privateContributions": 851,
+      "publicContributions": 368
     },
     {
       "login": "wrivera97",
@@ -2964,6 +2964,18 @@
       "publicContributions": 0
     },
     {
+      "login": "Abmint12",
+      "name": "Luis Abraham Zambrano",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/193767879?s=96&u=abda3683f510a7d1d5e48794102c5d40d3a4f022&v=4",
+      "location": "Ecuador",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 29,
+      "totalContributions": 301,
+      "privateContributions": 74,
+      "publicContributions": 227
+    },
+    {
       "login": "enriquezrene",
       "name": "Rene Enriquez",
       "avatarUrl": "https://avatars.githubusercontent.com/u/1638636?s=96&u=8274c234be3cc72309fd8f6017c9dd54dd5ada54&v=4",
@@ -2971,9 +2983,9 @@
       "company": null,
       "twitterUsername": "enriquezrene_ap",
       "followers": 29,
-      "totalContributions": 88,
+      "totalContributions": 89,
       "privateContributions": 0,
-      "publicContributions": 88
+      "publicContributions": 89
     },
     {
       "login": "eriknyk",
@@ -2983,8 +2995,8 @@
       "company": "Towbook LLC",
       "twitterUsername": "eriknyk",
       "followers": 29,
-      "totalContributions": 5845,
-      "privateContributions": 5839,
+      "totalContributions": 6899,
+      "privateContributions": 6893,
       "publicContributions": 6
     },
     {
@@ -2995,21 +3007,9 @@
       "company": null,
       "twitterUsername": "fabricioflores",
       "followers": 29,
-      "totalContributions": 1002,
-      "privateContributions": 999,
+      "totalContributions": 1017,
+      "privateContributions": 1014,
       "publicContributions": 3
-    },
-    {
-      "login": "FaustoCCR",
-      "name": "Fausto Campoverde",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/89821350?s=96&u=44b64faf2fd2232126f1d270ef8b57aded504243&v=4",
-      "location": "Cuenca, Ecuador",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 29,
-      "totalContributions": 3,
-      "privateContributions": 3,
-      "publicContributions": 0
     },
     {
       "login": "JeanRoldanDev",
@@ -3019,9 +3019,9 @@
       "company": "DEUNA",
       "twitterUsername": "JeanRoldanDev",
       "followers": 29,
-      "totalContributions": 749,
-      "privateContributions": 747,
-      "publicContributions": 2
+      "totalContributions": 732,
+      "privateContributions": 716,
+      "publicContributions": 16
     },
     {
       "login": "jplaza",
@@ -3031,8 +3031,8 @@
       "company": "Datil",
       "twitterUsername": "jplazaarguello",
       "followers": 29,
-      "totalContributions": 568,
-      "privateContributions": 567,
+      "totalContributions": 622,
+      "privateContributions": 621,
       "publicContributions": 1
     },
     {
@@ -3043,9 +3043,9 @@
       "company": "JSRAInmob",
       "twitterUsername": "JSRAInmob",
       "followers": 29,
-      "totalContributions": 29,
+      "totalContributions": 24,
       "privateContributions": 0,
-      "publicContributions": 29
+      "publicContributions": 24
     },
     {
       "login": "JuanGuevara90",
@@ -3055,9 +3055,9 @@
       "company": null,
       "twitterUsername": "Juan1990G",
       "followers": 29,
-      "totalContributions": 540,
+      "totalContributions": 610,
       "privateContributions": 0,
-      "publicContributions": 540
+      "publicContributions": 610
     },
     {
       "login": "kokobd",
@@ -3067,21 +3067,9 @@
       "company": "@bellroy",
       "twitterUsername": null,
       "followers": 29,
-      "totalContributions": 2873,
-      "privateContributions": 2709,
-      "publicContributions": 164
-    },
-    {
-      "login": "matardy",
-      "name": "Gutemberg S. Mendoza",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/77752814?s=96&u=73302b5f105d671f1cb81581838f7c31ed43a70e&v=4",
-      "location": "Ecuador",
-      "company": null,
-      "twitterUsername": "steveeeees",
-      "followers": 29,
-      "totalContributions": 137,
-      "privateContributions": 73,
-      "publicContributions": 64
+      "totalContributions": 3061,
+      "privateContributions": 2899,
+      "publicContributions": 162
     },
     {
       "login": "miltonlab",
@@ -3094,18 +3082,6 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
-    },
-    {
-      "login": "PabloT18",
-      "name": "Pablo Torers",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/24401061?s=96&u=8f5d7db6d33843ee4bc489fe5c65d982943e9f57&v=4",
-      "location": "Ecuador",
-      "company": "Universidad Politécnica Salesiana",
-      "twitterUsername": null,
-      "followers": 29,
-      "totalContributions": 556,
-      "privateContributions": 0,
-      "publicContributions": 556
     },
     {
       "login": "soychendo",
@@ -3127,21 +3103,9 @@
       "company": "Universidad Politécnica Salesiana @ViveUPS",
       "twitterUsername": null,
       "followers": 29,
-      "totalContributions": 24,
+      "totalContributions": 22,
       "privateContributions": 0,
-      "publicContributions": 24
-    },
-    {
-      "login": "yhau1989",
-      "name": "Samuel Pilay Muñoz",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/12787927?s=96&u=e334ed41395e3be9a39275d454ef5b73d908cab2&v=4",
-      "location": "Ecuador",
-      "company": "@dynamicdevs",
-      "twitterUsername": "samuelpilay",
-      "followers": 29,
-      "totalContributions": 295,
-      "privateContributions": 244,
-      "publicContributions": 51
+      "publicContributions": 22
     },
     {
       "login": "arkhan",
@@ -3151,9 +3115,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 28,
-      "totalContributions": 1132,
-      "privateContributions": 1038,
-      "publicContributions": 94
+      "totalContributions": 1302,
+      "privateContributions": 1199,
+      "publicContributions": 103
     },
     {
       "login": "aVERA44",
@@ -3199,8 +3163,8 @@
       "company": "Shippify",
       "twitterUsername": "DenkSchuldt",
       "followers": 28,
-      "totalContributions": 125,
-      "privateContributions": 61,
+      "totalContributions": 126,
+      "privateContributions": 62,
       "publicContributions": 64
     },
     {
@@ -3211,8 +3175,8 @@
       "company": "@CometDevs",
       "twitterUsername": "by_nobody2",
       "followers": 28,
-      "totalContributions": 266,
-      "privateContributions": 203,
+      "totalContributions": 252,
+      "privateContributions": 189,
       "publicContributions": 63
     },
     {
@@ -3223,21 +3187,9 @@
       "company": "Universidad De Las Fuerzas Armadas",
       "twitterUsername": null,
       "followers": 28,
-      "totalContributions": 28,
-      "privateContributions": 17,
+      "totalContributions": 29,
+      "privateContributions": 18,
       "publicContributions": 11
-    },
-    {
-      "login": "Jobzi",
-      "name": "Jipson Murillo",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/38593785?s=96&u=83783b43afc5109c06a79b18d21680ee4218b0e1&v=4",
-      "location": "Ecuador, Quito",
-      "company": "ioet",
-      "twitterUsername": null,
-      "followers": 28,
-      "totalContributions": 1396,
-      "privateContributions": 1374,
-      "publicContributions": 22
     },
     {
       "login": "lsantiago",
@@ -3247,9 +3199,21 @@
       "company": "UTPL",
       "twitterUsername": "lsquinones",
       "followers": 28,
-      "totalContributions": 391,
+      "totalContributions": 378,
       "privateContributions": 144,
-      "publicContributions": 247
+      "publicContributions": 234
+    },
+    {
+      "login": "matardy",
+      "name": "Gutemberg S. Mendoza",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/77752814?s=96&u=73302b5f105d671f1cb81581838f7c31ed43a70e&v=4",
+      "location": "Ecuador",
+      "company": null,
+      "twitterUsername": "steveeeees",
+      "followers": 28,
+      "totalContributions": 137,
+      "privateContributions": 73,
+      "publicContributions": 64
     },
     {
       "login": "MigeruDev",
@@ -3259,9 +3223,21 @@
       "company": "Software Engineer at CEDIA",
       "twitterUsername": "migerudev",
       "followers": 28,
-      "totalContributions": 1025,
-      "privateContributions": 950,
+      "totalContributions": 1246,
+      "privateContributions": 1171,
       "publicContributions": 75
+    },
+    {
+      "login": "PabloT18",
+      "name": "Pablo Torers",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/24401061?s=96&u=8f5d7db6d33843ee4bc489fe5c65d982943e9f57&v=4",
+      "location": "Ecuador",
+      "company": "Universidad Politécnica Salesiana",
+      "twitterUsername": null,
+      "followers": 28,
+      "totalContributions": 540,
+      "privateContributions": 0,
+      "publicContributions": 540
     },
     {
       "login": "stacklast",
@@ -3271,33 +3247,33 @@
       "company": null,
       "twitterUsername": null,
       "followers": 28,
-      "totalContributions": 185,
-      "privateContributions": 104,
+      "totalContributions": 170,
+      "privateContributions": 89,
       "publicContributions": 81
     },
     {
-      "login": "yellyoshua",
-      "name": "Yoshua Lopez",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/37986976?s=96&u=5803cd8d5901f3e757b5a3babcd25b647303474b&v=4",
-      "location": "Building software with ♥ from Ecuador",
-      "company": "Yell by Yoshua Lopez",
-      "twitterUsername": "yellyoshua",
-      "followers": 28,
-      "totalContributions": 2060,
-      "privateContributions": 2010,
-      "publicContributions": 50
-    },
-    {
-      "login": "Abmint12",
-      "name": "Luis Abraham Zambrano",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/193767879?s=96&u=942218a89811e7bf215b1f5fde7edaccc75b26c9&v=4",
+      "login": "Tyrone073",
+      "name": "Tyrone Pilay",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/119138414?s=96&v=4",
       "location": "Ecuador",
       "company": null,
       "twitterUsername": null,
-      "followers": 27,
-      "totalContributions": 280,
-      "privateContributions": 73,
-      "publicContributions": 207
+      "followers": 28,
+      "totalContributions": 45,
+      "privateContributions": 0,
+      "publicContributions": 45
+    },
+    {
+      "login": "yhau1989",
+      "name": "Samuel Pilay Muñoz",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/12787927?s=96&u=e334ed41395e3be9a39275d454ef5b73d908cab2&v=4",
+      "location": "Ecuador",
+      "company": "@dynamicdevs",
+      "twitterUsername": "samuelpilay",
+      "followers": 28,
+      "totalContributions": 296,
+      "privateContributions": 242,
+      "publicContributions": 54
     },
     {
       "login": "adriandelgado",
@@ -3307,9 +3283,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 27,
-      "totalContributions": 437,
-      "privateContributions": 235,
+      "totalContributions": 472,
+      "privateContributions": 270,
       "publicContributions": 202
+    },
+    {
+      "login": "Angel17jc",
+      "name": "AngelJC",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/180338976?s=96&u=5c16d5283891c19e6b692f0ccbea0c1f48866257&v=4",
+      "location": "Ecuador, Manta",
+      "company": "ULEAM",
+      "twitterUsername": null,
+      "followers": 27,
+      "totalContributions": 4131,
+      "privateContributions": 3381,
+      "publicContributions": 750
     },
     {
       "login": "atoledo-ec",
@@ -3319,9 +3307,21 @@
       "company": "Globant",
       "twitterUsername": null,
       "followers": 27,
-      "totalContributions": 665,
-      "privateContributions": 654,
+      "totalContributions": 659,
+      "privateContributions": 648,
       "publicContributions": 11
+    },
+    {
+      "login": "celm1990",
+      "name": "Carlos Lopez",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/7775116?s=96&u=e5cf9371c51c738ed984e0735bc7960cb48b6aac&v=4",
+      "location": "Ecuador",
+      "company": "@Blaze-OTP",
+      "twitterUsername": "celm19902013",
+      "followers": 27,
+      "totalContributions": 1473,
+      "privateContributions": 1377,
+      "publicContributions": 96
     },
     {
       "login": "DweskZ",
@@ -3331,9 +3331,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 27,
-      "totalContributions": 6106,
-      "privateContributions": 5354,
-      "publicContributions": 752
+      "totalContributions": 6508,
+      "privateContributions": 5712,
+      "publicContributions": 796
+    },
+    {
+      "login": "FaustoCCR",
+      "name": "Fausto Campoverde",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/89821350?s=96&u=44b64faf2fd2232126f1d270ef8b57aded504243&v=4",
+      "location": "Cuenca, Ecuador",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 27,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
     },
     {
       "login": "FKSAxell",
@@ -3355,9 +3367,9 @@
       "company": "@Nexorf",
       "twitterUsername": "HugoMauricio72",
       "followers": 27,
-      "totalContributions": 602,
-      "privateContributions": 447,
-      "publicContributions": 155
+      "totalContributions": 639,
+      "privateContributions": 480,
+      "publicContributions": 159
     },
     {
       "login": "israel3112",
@@ -3372,16 +3384,16 @@
       "publicContributions": 0
     },
     {
-      "login": "jorgeepc",
-      "name": "Jorge Padilla",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/3879892?s=96&u=147de877635d15979e6cd886067cea58a604509b&v=4",
-      "location": "Ecuador",
-      "company": "@kubeshop",
-      "twitterUsername": "jorgeepc",
+      "login": "Jobzi",
+      "name": "Jipson Murillo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/38593785?s=96&u=83783b43afc5109c06a79b18d21680ee4218b0e1&v=4",
+      "location": "Ecuador, Quito",
+      "company": "ioet",
+      "twitterUsername": null,
       "followers": 27,
-      "totalContributions": 1434,
-      "privateContributions": 1433,
-      "publicContributions": 1
+      "totalContributions": 1481,
+      "privateContributions": 1450,
+      "publicContributions": 31
     },
     {
       "login": "joseandresgavilanes",
@@ -3396,18 +3408,6 @@
       "publicContributions": 62
     },
     {
-      "login": "Josluistanic",
-      "name": "José Luis Tanicuchí Cadena",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/66490180?s=96&u=8ca04ae8b57ee9798188228cec81540803e69cf3&v=4",
-      "location": "Ecuador",
-      "company": "@publicala",
-      "twitterUsername": null,
-      "followers": 27,
-      "totalContributions": 349,
-      "privateContributions": 315,
-      "publicContributions": 34
-    },
-    {
       "login": "jsantos17",
       "name": "Juan Pablo Santos",
       "avatarUrl": "https://avatars.githubusercontent.com/u/677310?s=96&u=495ebd3fd0815a2ea56fc7a606c2b33cbdcc65b1&v=4",
@@ -3415,8 +3415,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 27,
-      "totalContributions": 1141,
-      "privateContributions": 1131,
+      "totalContributions": 1244,
+      "privateContributions": 1234,
       "publicContributions": 10
     },
     {
@@ -3439,21 +3439,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 27,
-      "totalContributions": 1924,
-      "privateContributions": 1924,
+      "totalContributions": 1923,
+      "privateContributions": 1923,
       "publicContributions": 0
-    },
-    {
-      "login": "StevSant",
-      "name": "Bryan Menoscal",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/98051058?s=96&u=93800e1aefdbcf14e670d4ead48875cee6d7f5ff&v=4",
-      "location": "Ecuador, Manabi, Manta",
-      "company": "ULEAM",
-      "twitterUsername": null,
-      "followers": 27,
-      "totalContributions": 7802,
-      "privateContributions": 3729,
-      "publicContributions": 4073
     },
     {
       "login": "velascoandres",
@@ -3463,9 +3451,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 27,
-      "totalContributions": 479,
-      "privateContributions": 427,
-      "publicContributions": 52
+      "totalContributions": 602,
+      "privateContributions": 544,
+      "publicContributions": 58
+    },
+    {
+      "login": "yellyoshua",
+      "name": "Yoshua Lopez",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/37986976?s=96&u=5803cd8d5901f3e757b5a3babcd25b647303474b&v=4",
+      "location": "Building software with ♥ from Ecuador",
+      "company": "Yell by Yoshua Lopez",
+      "twitterUsername": "yellyoshua",
+      "followers": 27,
+      "totalContributions": 2341,
+      "privateContributions": 2288,
+      "publicContributions": 53
     },
     {
       "login": "ZevaGuillo",
@@ -3475,8 +3475,8 @@
       "company": "Sofka",
       "twitterUsername": "ZevaGuillo",
       "followers": 27,
-      "totalContributions": 815,
-      "privateContributions": 136,
+      "totalContributions": 775,
+      "privateContributions": 96,
       "publicContributions": 679
     },
     {
@@ -3490,18 +3490,6 @@
       "totalContributions": 3,
       "privateContributions": 1,
       "publicContributions": 2
-    },
-    {
-      "login": "Angel17jc",
-      "name": "AngelJC",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/180338976?s=96&u=5c16d5283891c19e6b692f0ccbea0c1f48866257&v=4",
-      "location": "Ecuador, Manta",
-      "company": "ULEAM",
-      "twitterUsername": null,
-      "followers": 26,
-      "totalContributions": 3825,
-      "privateContributions": 3346,
-      "publicContributions": 479
     },
     {
       "login": "boceto1",
@@ -3523,21 +3511,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 26,
-      "totalContributions": 353,
-      "privateContributions": 97,
-      "publicContributions": 256
-    },
-    {
-      "login": "celm1990",
-      "name": "Carlos Lopez",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/7775116?s=96&u=e5cf9371c51c738ed984e0735bc7960cb48b6aac&v=4",
-      "location": "Ecuador",
-      "company": "@Blaze-OTP",
-      "twitterUsername": "celm19902013",
-      "followers": 26,
-      "totalContributions": 1226,
-      "privateContributions": 1155,
-      "publicContributions": 71
+      "totalContributions": 373,
+      "privateContributions": 107,
+      "publicContributions": 266
     },
     {
       "login": "cxcarvaj",
@@ -3547,21 +3523,45 @@
       "company": "Globant",
       "twitterUsername": null,
       "followers": 26,
-      "totalContributions": 1420,
-      "privateContributions": 1393,
-      "publicContributions": 27
+      "totalContributions": 1563,
+      "privateContributions": 1537,
+      "publicContributions": 26
     },
     {
       "login": "franperezec",
-      "name": "FRANCISCO ARTURO PEREZ MOGOLLON",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/59151009?s=96&u=584937cb5ac2e3dae604c5ab02ec2545345f0adf&v=4",
-      "location": "Quito - Ecuador",
-      "company": null,
+      "name": "Francisco Pérez Mogollón",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/59151009?s=96&u=78efa3116fda936b22dd47a791ef51ee6fefa1ae&v=4",
+      "location": "Quito, Ecuador",
+      "company": "UCE · FLACSO Ecuador",
       "twitterUsername": null,
       "followers": 26,
-      "totalContributions": 266,
-      "privateContributions": 198,
-      "publicContributions": 68
+      "totalContributions": 372,
+      "privateContributions": 294,
+      "publicContributions": 78
+    },
+    {
+      "login": "jorgeepc",
+      "name": "Jorge Padilla",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/3879892?s=96&u=147de877635d15979e6cd886067cea58a604509b&v=4",
+      "location": "Ecuador",
+      "company": "@kubeshop",
+      "twitterUsername": "jorgeepc",
+      "followers": 26,
+      "totalContributions": 1560,
+      "privateContributions": 1559,
+      "publicContributions": 1
+    },
+    {
+      "login": "Josluistanic",
+      "name": "José Luis Tanicuchí Cadena",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/66490180?s=96&u=8ca04ae8b57ee9798188228cec81540803e69cf3&v=4",
+      "location": "Ecuador",
+      "company": "@publicala",
+      "twitterUsername": null,
+      "followers": 26,
+      "totalContributions": 343,
+      "privateContributions": 313,
+      "publicContributions": 30
     },
     {
       "login": "KarenCalva",
@@ -3576,30 +3576,6 @@
       "publicContributions": 0
     },
     {
-      "login": "krist2357",
-      "name": "Christian Cadena R.",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/75154211?s=96&u=0a7478f20b9284ac684b71c226967c53a654bd22&v=4",
-      "location": "Quito-Ecuador",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 26,
-      "totalContributions": 59,
-      "privateContributions": 0,
-      "publicContributions": 59
-    },
-    {
-      "login": "Lemito66",
-      "name": "Emill Logroño",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/70921576?s=96&u=3a64a56340e956c11548ef10e422698ee9c4380e&v=4",
-      "location": "Ecuador",
-      "company": null,
-      "twitterUsername": "Lemonemill98",
-      "followers": 26,
-      "totalContributions": 100,
-      "privateContributions": 0,
-      "publicContributions": 100
-    },
-    {
       "login": "lmiguelvargasf",
       "name": "M",
       "avatarUrl": "https://avatars.githubusercontent.com/u/6740665?s=96&u=98400b7ced106799c51843c43b53e83c5df061af&v=4",
@@ -3607,8 +3583,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 26,
-      "totalContributions": 1739,
-      "privateContributions": 750,
+      "totalContributions": 1742,
+      "privateContributions": 753,
       "publicContributions": 989
     },
     {
@@ -3624,6 +3600,18 @@
       "publicContributions": 50
     },
     {
+      "login": "StevSant",
+      "name": "Bryan Menoscal",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/98051058?s=96&u=93800e1aefdbcf14e670d4ead48875cee6d7f5ff&v=4",
+      "location": "Ecuador, Manabi, Manta",
+      "company": "ULEAM",
+      "twitterUsername": null,
+      "followers": 26,
+      "totalContributions": 7863,
+      "privateContributions": 3818,
+      "publicContributions": 4045
+    },
+    {
       "login": "walterroseroec",
       "name": "Walter Rosero",
       "avatarUrl": "https://avatars.githubusercontent.com/u/77290477?s=96&u=89cbd35385209bc0856c012279b667a8d4d516ea&v=4",
@@ -3636,28 +3624,52 @@
       "publicContributions": 0
     },
     {
-      "login": "arkeber-23",
-      "name": "Eber Andres Cabezas Valencia",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/61670078?s=96&u=4be630d14fd2bf51ae1ecfc90e97ff7723db7bb3&v=4",
+      "login": "Asuskf",
+      "name": "Kevin David",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/36687747?s=96&u=f8ed5d988512414f80ba6512274d45cf6cbb0f62&v=4",
       "location": "Ecuador",
       "company": null,
-      "twitterUsername": "ever_cabezas",
+      "twitterUsername": "Asuskf1",
       "followers": 25,
-      "totalContributions": 0,
+      "totalContributions": 148,
       "privateContributions": 0,
-      "publicContributions": 0
+      "publicContributions": 148
     },
     {
-      "login": "ElkinDelgado25",
-      "name": "Elkin Delgado",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/217695428?s=96&u=a0df4024f4cea71cfd4d99718b97bd72e7562e03&v=4",
-      "location": "Manta",
-      "company": "Universidad Laica Eloy Alfaro de Manabi",
+      "login": "GandresCoello18",
+      "name": "Andres Coello Goyes",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/45317893?s=96&u=11a8659981b61d79f74c032f3983cc0ee337c88a&v=4",
+      "location": "Ambato, Ecuador",
+      "company": "DevLokos",
+      "twitterUsername": "acoellogoyes",
+      "followers": 25,
+      "totalContributions": 1033,
+      "privateContributions": 856,
+      "publicContributions": 177
+    },
+    {
+      "login": "jpablopachar",
+      "name": "Juan Pablo Pachar Viñan",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/10752972?s=96&u=721323e6913c407d69e60c4c788253e6d8fe9b90&v=4",
+      "location": "Loja, Ecuador",
+      "company": "UTPL",
+      "twitterUsername": "jppachar",
+      "followers": 25,
+      "totalContributions": 296,
+      "privateContributions": 23,
+      "publicContributions": 273
+    },
+    {
+      "login": "krist2357",
+      "name": "Christian Cadena R.",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/75154211?s=96&u=0a7478f20b9284ac684b71c226967c53a654bd22&v=4",
+      "location": "Quito-Ecuador",
+      "company": null,
       "twitterUsername": null,
       "followers": 25,
-      "totalContributions": 1724,
-      "privateContributions": 513,
-      "publicContributions": 1211
+      "totalContributions": 54,
+      "privateContributions": 0,
+      "publicContributions": 54
     },
     {
       "login": "maylonpedroso",
@@ -3667,21 +3679,21 @@
       "company": "detect.com",
       "twitterUsername": "maylonpedroso",
       "followers": 25,
-      "totalContributions": 55,
-      "privateContributions": 55,
+      "totalContributions": 83,
+      "privateContributions": 83,
       "publicContributions": 0
     },
     {
-      "login": "MishelleMenendez",
-      "name": "Mishelle",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/118195194?s=96&u=49b053c7c62b330afe0ad5135ec0f2d190773054&v=4",
-      "location": "Quito",
-      "company": "UPS",
+      "login": "metacris93",
+      "name": "Cristian Pisco",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/7730306?s=96&u=9e8d987267fd720841a0b0b1d45eb2d17757e5dd&v=4",
+      "location": "Guayaquil, Ecuador",
+      "company": null,
       "twitterUsername": null,
       "followers": 25,
-      "totalContributions": 5,
+      "totalContributions": 0,
       "privateContributions": 0,
-      "publicContributions": 5
+      "publicContributions": 0
     },
     {
       "login": "Moncayo1329",
@@ -3691,9 +3703,9 @@
       "company": null,
       "twitterUsername": "MichaelMoncay7",
       "followers": 25,
-      "totalContributions": 207,
+      "totalContributions": 192,
       "privateContributions": 0,
-      "publicContributions": 207
+      "publicContributions": 192
     },
     {
       "login": "palvaradom",
@@ -3715,9 +3727,9 @@
       "company": "@SpiderCode-dev",
       "twitterUsername": "xfirepc",
       "followers": 25,
-      "totalContributions": 968,
-      "privateContributions": 891,
-      "publicContributions": 77
+      "totalContributions": 977,
+      "privateContributions": 912,
+      "publicContributions": 65
     },
     {
       "login": "Zezenta",
@@ -3727,9 +3739,9 @@
       "company": null,
       "twitterUsername": "zezenta0x128",
       "followers": 25,
-      "totalContributions": 787,
-      "privateContributions": 624,
-      "publicContributions": 163
+      "totalContributions": 1138,
+      "privateContributions": 810,
+      "publicContributions": 328
     },
     {
       "login": "aaronpaulgz",
@@ -3744,28 +3756,28 @@
       "publicContributions": 1
     },
     {
-      "login": "ALPullaguariSW",
-      "name": "Axel Lenin Pullaguari Cedeño",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/150882583?s=96&u=9857bca78cdaef7345f692358a05e659286c3dbd&v=4",
-      "location": "Quito",
-      "company": "Universidad de las Fuerzas Armadas",
-      "twitterUsername": null,
-      "followers": 24,
-      "totalContributions": 1099,
-      "privateContributions": 1021,
-      "publicContributions": 78
-    },
-    {
-      "login": "Asuskf",
-      "name": "Kevin David",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/36687747?s=96&u=6c2f7f54689d0c9645b3140f5ddce56ed80e30d2&v=4",
+      "login": "arkeber-23",
+      "name": "Eber Andres Cabezas Valencia",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/61670078?s=96&u=4be630d14fd2bf51ae1ecfc90e97ff7723db7bb3&v=4",
       "location": "Ecuador",
       "company": null,
-      "twitterUsername": "Asuskf1",
+      "twitterUsername": "ever_cabezas",
       "followers": 24,
-      "totalContributions": 123,
+      "totalContributions": 0,
       "privateContributions": 0,
-      "publicContributions": 123
+      "publicContributions": 0
+    },
+    {
+      "login": "BillKG",
+      "name": "Filimoni Naisua",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/21240283?s=96&u=fb64a3560e52a18d3cf039933f101d10cec75c0b&v=4",
+      "location": "Ecuador",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 24,
+      "totalContributions": 233,
+      "privateContributions": 119,
+      "publicContributions": 114
     },
     {
       "login": "bitgandtter",
@@ -3775,9 +3787,9 @@
       "company": "WILDBIT",
       "twitterUsername": null,
       "followers": 24,
-      "totalContributions": 13199,
-      "privateContributions": 12885,
-      "publicContributions": 314
+      "totalContributions": 14058,
+      "privateContributions": 13729,
+      "publicContributions": 329
     },
     {
       "login": "Carlos487",
@@ -3790,18 +3802,6 @@
       "totalContributions": 19,
       "privateContributions": 8,
       "publicContributions": 11
-    },
-    {
-      "login": "davexat",
-      "name": "David Elias Sandoval Bernitta",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/177365591?s=96&u=024fedf3a42e1d53c8fedd84b6ed3fe1ada782f9&v=4",
-      "location": "Ecuador",
-      "company": "ESPOL",
-      "twitterUsername": null,
-      "followers": 24,
-      "totalContributions": 464,
-      "privateContributions": 227,
-      "publicContributions": 237
     },
     {
       "login": "drakecdv",
@@ -3823,21 +3823,21 @@
       "company": "ecloudlab",
       "twitterUsername": null,
       "followers": 24,
-      "totalContributions": 129,
+      "totalContributions": 162,
       "privateContributions": 0,
-      "publicContributions": 129
+      "publicContributions": 162
     },
     {
-      "login": "GandresCoello18",
-      "name": "Andres Coello Goyes",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/45317893?s=96&u=11a8659981b61d79f74c032f3983cc0ee337c88a&v=4",
-      "location": "Ambato, Ecuador",
-      "company": "DevLokos",
-      "twitterUsername": "acoellogoyes",
+      "login": "ElkinDelgado25",
+      "name": "Elkin Delgado",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/217695428?s=96&u=a0df4024f4cea71cfd4d99718b97bd72e7562e03&v=4",
+      "location": "Manta",
+      "company": "Universidad Laica Eloy Alfaro de Manabi",
+      "twitterUsername": null,
       "followers": 24,
-      "totalContributions": 952,
-      "privateContributions": 777,
-      "publicContributions": 175
+      "totalContributions": 1777,
+      "privateContributions": 543,
+      "publicContributions": 1234
     },
     {
       "login": "josemiguel02",
@@ -3852,16 +3852,16 @@
       "publicContributions": 5
     },
     {
-      "login": "jpablopachar",
-      "name": "Juan Pablo Pachar Viñan",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/10752972?s=96&u=721323e6913c407d69e60c4c788253e6d8fe9b90&v=4",
-      "location": "Loja, Ecuador",
-      "company": "UTPL",
-      "twitterUsername": "jppachar",
+      "login": "Lemito66",
+      "name": "Emill Logroño",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/70921576?s=96&u=3a64a56340e956c11548ef10e422698ee9c4380e&v=4",
+      "location": "Ecuador",
+      "company": null,
+      "twitterUsername": "Lemonemill98",
       "followers": 24,
-      "totalContributions": 262,
-      "privateContributions": 68,
-      "publicContributions": 194
+      "totalContributions": 36,
+      "privateContributions": 0,
+      "publicContributions": 36
     },
     {
       "login": "mcelicalderon",
@@ -3876,16 +3876,16 @@
       "publicContributions": 71
     },
     {
-      "login": "metacris93",
-      "name": "Cristian Pisco",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/7730306?s=96&u=9e8d987267fd720841a0b0b1d45eb2d17757e5dd&v=4",
-      "location": "Guayaquil, Ecuador",
-      "company": null,
+      "login": "MishelleMenendez",
+      "name": "Mishelle",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/118195194?s=96&u=49b053c7c62b330afe0ad5135ec0f2d190773054&v=4",
+      "location": "Quito",
+      "company": "UPS",
       "twitterUsername": null,
       "followers": 24,
-      "totalContributions": 0,
+      "totalContributions": 5,
       "privateContributions": 0,
-      "publicContributions": 0
+      "publicContributions": 5
     },
     {
       "login": "StefanieAviles",
@@ -3912,18 +3912,6 @@
       "publicContributions": 0
     },
     {
-      "login": "Tyrone073",
-      "name": "Tyrone Pilay",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/119138414?s=96&v=4",
-      "location": "Ecuador",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 24,
-      "totalContributions": 52,
-      "privateContributions": 0,
-      "publicContributions": 52
-    },
-    {
       "login": "AcirDeveloper",
       "name": "Julio Sevillano",
       "avatarUrl": "https://avatars.githubusercontent.com/u/98625121?s=96&u=e2d2845631297780974d5ca6bff4b2cc22b1851b&v=4",
@@ -3934,6 +3922,18 @@
       "totalContributions": 1,
       "privateContributions": 1,
       "publicContributions": 0
+    },
+    {
+      "login": "ALPullaguariSW",
+      "name": "Axel Lenin Pullaguari Cedeño",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/150882583?s=96&u=9857bca78cdaef7345f692358a05e659286c3dbd&v=4",
+      "location": "Quito",
+      "company": "Universidad de las Fuerzas Armadas",
+      "twitterUsername": null,
+      "followers": 23,
+      "totalContributions": 1255,
+      "privateContributions": 1221,
+      "publicContributions": 34
     },
     {
       "login": "anderson-0812",
@@ -3955,9 +3955,9 @@
       "company": "@alephsub0, @ECFM-PUCE",
       "twitterUsername": null,
       "followers": 23,
-      "totalContributions": 558,
-      "privateContributions": 197,
-      "publicContributions": 361
+      "totalContributions": 545,
+      "privateContributions": 212,
+      "publicContributions": 333
     },
     {
       "login": "AngelAlexQC",
@@ -3967,9 +3967,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 23,
-      "totalContributions": 847,
-      "privateContributions": 767,
-      "publicContributions": 80
+      "totalContributions": 260,
+      "privateContributions": 211,
+      "publicContributions": 49
     },
     {
       "login": "anthonysanlucas",
@@ -3979,21 +3979,9 @@
       "company": "@Tecnova-Sistemas",
       "twitterUsername": null,
       "followers": 23,
-      "totalContributions": 1841,
-      "privateContributions": 1800,
-      "publicContributions": 41
-    },
-    {
-      "login": "BillKG",
-      "name": "Filimoni Naisua",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/21240283?s=96&u=fb64a3560e52a18d3cf039933f101d10cec75c0b&v=4",
-      "location": "Ecuador",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 23,
-      "totalContributions": 233,
-      "privateContributions": 119,
-      "publicContributions": 114
+      "totalContributions": 1957,
+      "privateContributions": 1918,
+      "publicContributions": 39
     },
     {
       "login": "CapiDeveloper",
@@ -4044,28 +4032,16 @@
       "publicContributions": 34
     },
     {
-      "login": "clopezpro",
-      "name": "Christian López C",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/27446663?s=96&u=715432084ef60fa3a363f9084ac654648b6b8f0f&v=4",
+      "login": "davexat",
+      "name": "David Elias Sandoval Bernitta",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/177365591?s=96&u=024fedf3a42e1d53c8fedd84b6ed3fe1ada782f9&v=4",
       "location": "Ecuador",
-      "company": "@clopezpro",
+      "company": "ESPOL",
       "twitterUsername": null,
       "followers": 23,
-      "totalContributions": 2495,
-      "privateContributions": 2316,
-      "publicContributions": 179
-    },
-    {
-      "login": "franksierra",
-      "name": "Frank Sierra",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/4095810?s=96&u=97d98ad1e5c620608b4fd023dba70fd88718245a&v=4",
-      "location": "Ecuador",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 23,
-      "totalContributions": 249,
-      "privateContributions": 232,
-      "publicContributions": 17
+      "totalContributions": 452,
+      "privateContributions": 216,
+      "publicContributions": 236
     },
     {
       "login": "ingridgallegosp",
@@ -4099,9 +4075,9 @@
       "company": null,
       "twitterUsername": "jpmayorgac",
       "followers": 23,
-      "totalContributions": 5251,
-      "privateContributions": 4588,
-      "publicContributions": 663
+      "totalContributions": 6054,
+      "privateContributions": 5356,
+      "publicContributions": 698
     },
     {
       "login": "jeremyjsx",
@@ -4111,9 +4087,9 @@
       "company": "TRD",
       "twitterUsername": "jeremyjsx",
       "followers": 23,
-      "totalContributions": 1854,
-      "privateContributions": 1086,
-      "publicContributions": 768
+      "totalContributions": 1824,
+      "privateContributions": 1053,
+      "publicContributions": 771
     },
     {
       "login": "joelerll",
@@ -4140,28 +4116,16 @@
       "publicContributions": 1
     },
     {
-      "login": "maujin111",
-      "name": "Mauricio Ordoñez",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/25780951?s=96&u=cb30931692c6db928b0021a380c1684dcf3f2d40&v=4",
-      "location": "Ecuador",
-      "company": "Anfibius",
-      "twitterUsername": null,
+      "login": "mdleiton",
+      "name": "Mauricio Leiton Lázaro",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/20630741?s=96&u=940184598e13ac15203bb2f9b502ef40132b8882&v=4",
+      "location": "Guayaquil, Ecuador",
+      "company": "https://gist.github.com/mdleiton",
+      "twitterUsername": "Ldavid21",
       "followers": 23,
-      "totalContributions": 169,
-      "privateContributions": 138,
-      "publicContributions": 31
-    },
-    {
-      "login": "noraazua20",
-      "name": "Nora Azua | AI Software Engineer in Training",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/100675186?s=96&u=350acbedf62f00f157db65121ca277aea5c235b4&v=4",
-      "location": "Ecuador",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 23,
-      "totalContributions": 17,
-      "privateContributions": 0,
-      "publicContributions": 17
+      "totalContributions": 1085,
+      "privateContributions": 1085,
+      "publicContributions": 0
     },
     {
       "login": "olabiniV2",
@@ -4171,21 +4135,9 @@
       "company": "Centro de Autonomía Digital (@digitalautonomy)",
       "twitterUsername": "olabini",
       "followers": 23,
-      "totalContributions": 6,
+      "totalContributions": 4,
       "privateContributions": 0,
-      "publicContributions": 6
-    },
-    {
-      "login": "Savecoders",
-      "name": "Pablo Pincay Alvarez",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/72560306?s=96&u=f0ba5f4b071bdaa454d85dd0056da988d5d92cb9&v=4",
-      "location": "Guayaquil - Ecuador",
-      "company": "EuNutz",
-      "twitterUsername": "Save75_",
-      "followers": 23,
-      "totalContributions": 1232,
-      "privateContributions": 536,
-      "publicContributions": 696
+      "publicContributions": 4
     },
     {
       "login": "skPythonGreaterThanJava",
@@ -4212,6 +4164,18 @@
       "publicContributions": 54
     },
     {
+      "login": "AlexEspinoza2005",
+      "name": "Alex Espinoza",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/184516619?s=96&u=3eced810b16088e0e57265253b04df7e23104b1e&v=4",
+      "location": "Ibarra, Ecuador",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 22,
+      "totalContributions": 122,
+      "privateContributions": 57,
+      "publicContributions": 65
+    },
+    {
       "login": "balechon",
       "name": "Bryan Alexis Lechon",
       "avatarUrl": "https://avatars.githubusercontent.com/u/75377942?s=96&u=343edd8d045fd6b37b54ea17f85a8805e7b0b2ad&v=4",
@@ -4231,9 +4195,9 @@
       "company": null,
       "twitterUsername": "carlosviteridev",
       "followers": 22,
-      "totalContributions": 83,
+      "totalContributions": 85,
       "privateContributions": 0,
-      "publicContributions": 83
+      "publicContributions": 85
     },
     {
       "login": "Codaya007",
@@ -4243,9 +4207,9 @@
       "company": "UNL",
       "twitterUsername": null,
       "followers": 22,
-      "totalContributions": 98,
-      "privateContributions": 87,
-      "publicContributions": 11
+      "totalContributions": 85,
+      "privateContributions": 78,
+      "publicContributions": 7
     },
     {
       "login": "crixodia",
@@ -4255,9 +4219,9 @@
       "company": null,
       "twitterUsername": "crixodia",
       "followers": 22,
-      "totalContributions": 49,
+      "totalContributions": 47,
       "privateContributions": 0,
-      "publicContributions": 49
+      "publicContributions": 47
     },
     {
       "login": "elcuy",
@@ -4282,6 +4246,18 @@
       "totalContributions": 10,
       "privateContributions": 0,
       "publicContributions": 10
+    },
+    {
+      "login": "franksierra",
+      "name": "Frank Sierra",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/4095810?s=96&u=97d98ad1e5c620608b4fd023dba70fd88718245a&v=4",
+      "location": "Ecuador",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 22,
+      "totalContributions": 255,
+      "privateContributions": 238,
+      "publicContributions": 17
     },
     {
       "login": "iGioRojas",
@@ -4339,33 +4315,21 @@
       "company": "Fullstack Software Engineer",
       "twitterUsername": null,
       "followers": 22,
-      "totalContributions": 1537,
+      "totalContributions": 1979,
       "privateContributions": 66,
-      "publicContributions": 1471
+      "publicContributions": 1913
     },
     {
-      "login": "mdleiton",
-      "name": "Mauricio Leiton Lázaro",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/20630741?s=96&u=940184598e13ac15203bb2f9b502ef40132b8882&v=4",
-      "location": "Guayaquil, Ecuador",
-      "company": "https://gist.github.com/mdleiton",
-      "twitterUsername": "Ldavid21",
-      "followers": 22,
-      "totalContributions": 1102,
-      "privateContributions": 1102,
-      "publicContributions": 0
-    },
-    {
-      "login": "recenama",
-      "name": "Paola Cajilema",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/15879158?s=96&u=11e393b683ab4a9eba3acdf82e975c557ebfbc32&v=4",
+      "login": "maujin111",
+      "name": "Mauricio Ordoñez",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/25780951?s=96&u=cb30931692c6db928b0021a380c1684dcf3f2d40&v=4",
       "location": "Ecuador",
-      "company": null,
+      "company": "Anfibius",
       "twitterUsername": null,
       "followers": 22,
-      "totalContributions": 6,
-      "privateContributions": 5,
-      "publicContributions": 1
+      "totalContributions": 163,
+      "privateContributions": 135,
+      "publicContributions": 28
     },
     {
       "login": "ridarlar",
@@ -4387,9 +4351,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 22,
-      "totalContributions": 13567,
-      "privateContributions": 13567,
+      "totalContributions": 14704,
+      "privateContributions": 14704,
       "publicContributions": 0
+    },
+    {
+      "login": "Savecoders",
+      "name": "Pablo Pincay Alvarez",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/72560306?s=96&u=f0ba5f4b071bdaa454d85dd0056da988d5d92cb9&v=4",
+      "location": "Guayaquil - Ecuador",
+      "company": "EuNutz",
+      "twitterUsername": "Save75_",
+      "followers": 22,
+      "totalContributions": 1272,
+      "privateContributions": 531,
+      "publicContributions": 741
     },
     {
       "login": "sk8ware",
@@ -4399,33 +4375,9 @@
       "company": "Hacking ético",
       "twitterUsername": null,
       "followers": 22,
-      "totalContributions": 83,
+      "totalContributions": 90,
       "privateContributions": 0,
-      "publicContributions": 83
-    },
-    {
-      "login": "victand98",
-      "name": "Víctor Andrés Rojas",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/40216597?s=96&u=7220f0ddbf1a1f46c59ad2f1008b69fe877acb87&v=4",
-      "location": "Loja, Ecuador",
-      "company": "@ioet",
-      "twitterUsername": "VictorAndres_R",
-      "followers": 22,
-      "totalContributions": 2067,
-      "privateContributions": 2057,
-      "publicContributions": 10
-    },
-    {
-      "login": "AlexEspinoza2005",
-      "name": "Alex Espinoza",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/184516619?s=96&u=3eced810b16088e0e57265253b04df7e23104b1e&v=4",
-      "location": "Ibarra, Ecuador",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 21,
-      "totalContributions": 91,
-      "privateContributions": 41,
-      "publicContributions": 50
+      "publicContributions": 90
     },
     {
       "login": "aquijanoruiz",
@@ -4435,9 +4387,9 @@
       "company": "Laboratorio LIDE",
       "twitterUsername": "aquijanoruiz",
       "followers": 21,
-      "totalContributions": 40,
+      "totalContributions": 37,
       "privateContributions": 0,
-      "publicContributions": 40
+      "publicContributions": 37
     },
     {
       "login": "bimbaquingoch",
@@ -4471,9 +4423,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 21,
-      "totalContributions": 506,
-      "privateContributions": 3,
-      "publicContributions": 503
+      "totalContributions": 594,
+      "privateContributions": 1,
+      "publicContributions": 593
+    },
+    {
+      "login": "clopezpro",
+      "name": "Christian López C",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/27446663?s=96&u=715432084ef60fa3a363f9084ac654648b6b8f0f&v=4",
+      "location": "Ecuador",
+      "company": "@clopezpro",
+      "twitterUsername": null,
+      "followers": 21,
+      "totalContributions": 2635,
+      "privateContributions": 2428,
+      "publicContributions": 207
     },
     {
       "login": "David-Verde",
@@ -4483,9 +4447,9 @@
       "company": "Freelance.",
       "twitterUsername": "UnyieldingOne",
       "followers": 21,
-      "totalContributions": 1,
+      "totalContributions": 9,
       "privateContributions": 0,
-      "publicContributions": 1
+      "publicContributions": 9
     },
     {
       "login": "giojavi04",
@@ -4495,8 +4459,8 @@
       "company": "@libelulasoft",
       "twitterUsername": "giojavi04",
       "followers": 21,
-      "totalContributions": 974,
-      "privateContributions": 941,
+      "totalContributions": 1612,
+      "privateContributions": 1579,
       "publicContributions": 33
     },
     {
@@ -4519,9 +4483,9 @@
       "company": null,
       "twitterUsername": "insoutt",
       "followers": 21,
-      "totalContributions": 7999,
-      "privateContributions": 7829,
-      "publicContributions": 170
+      "totalContributions": 10760,
+      "privateContributions": 10584,
+      "publicContributions": 176
     },
     {
       "login": "jaimepsayago",
@@ -4555,9 +4519,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 21,
-      "totalContributions": 1202,
-      "privateContributions": 932,
-      "publicContributions": 270
+      "totalContributions": 1224,
+      "privateContributions": 955,
+      "publicContributions": 269
     },
     {
       "login": "jossuema",
@@ -4567,21 +4531,9 @@
       "company": "LarvIA",
       "twitterUsername": null,
       "followers": 21,
-      "totalContributions": 577,
-      "privateContributions": 461,
-      "publicContributions": 116
-    },
-    {
-      "login": "kdcatucuambal",
-      "name": "Kevin Catucuamba",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/65633861?s=96&u=bafb4c201ca45e27f0911263098fea933bf9d49a&v=4",
-      "location": "Ecuador",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 21,
-      "totalContributions": 665,
-      "privateContributions": 662,
-      "publicContributions": 3
+      "totalContributions": 693,
+      "privateContributions": 579,
+      "publicContributions": 114
     },
     {
       "login": "Mcarrobof24",
@@ -4594,6 +4546,18 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
+    },
+    {
+      "login": "noraazua20",
+      "name": "Nora Azua | AI Software Engineer in Training",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/100675186?s=96&u=350acbedf62f00f157db65121ca277aea5c235b4&v=4",
+      "location": "Ecuador",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 21,
+      "totalContributions": 17,
+      "privateContributions": 0,
+      "publicContributions": 17
     },
     {
       "login": "OmarZuritaEC",
@@ -4615,21 +4579,9 @@
       "company": "Personal",
       "twitterUsername": "Paulo_CesarGS",
       "followers": 21,
-      "totalContributions": 1161,
-      "privateContributions": 652,
-      "publicContributions": 509
-    },
-    {
-      "login": "PavoX20",
-      "name": "Pablo Sarzosa",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/75089918?s=96&u=a8ab601c32b9b126f2e9a983cee45c2d9bec863f&v=4",
-      "location": "Quito, Ecuador",
-      "company": "Escuela Politécnica Nacional",
-      "twitterUsername": null,
-      "followers": 21,
-      "totalContributions": 480,
-      "privateContributions": 385,
-      "publicContributions": 95
+      "totalContributions": 1412,
+      "privateContributions": 889,
+      "publicContributions": 523
     },
     {
       "login": "pintoderian",
@@ -4639,9 +4591,21 @@
       "company": null,
       "twitterUsername": "dpintoec",
       "followers": 21,
-      "totalContributions": 3318,
-      "privateContributions": 3206,
-      "publicContributions": 112
+      "totalContributions": 3723,
+      "privateContributions": 3597,
+      "publicContributions": 126
+    },
+    {
+      "login": "recenama",
+      "name": "Paola Cajilema",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/15879158?s=96&u=11e393b683ab4a9eba3acdf82e975c557ebfbc32&v=4",
+      "location": "Ecuador",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 21,
+      "totalContributions": 6,
+      "privateContributions": 5,
+      "publicContributions": 1
     },
     {
       "login": "Rubencho6661",
@@ -4651,9 +4615,9 @@
       "company": "Universidad Yachay Tech",
       "twitterUsername": null,
       "followers": 21,
-      "totalContributions": 25,
+      "totalContributions": 24,
       "privateContributions": 0,
-      "publicContributions": 25
+      "publicContributions": 24
     },
     {
       "login": "shizenymaa",
@@ -4666,6 +4630,18 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
+    },
+    {
+      "login": "victand98",
+      "name": "Víctor Andrés Rojas",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/40216597?s=96&u=7220f0ddbf1a1f46c59ad2f1008b69fe877acb87&v=4",
+      "location": "Loja, Ecuador",
+      "company": "@ioet",
+      "twitterUsername": "VictorAndres_R",
+      "followers": 21,
+      "totalContributions": 2267,
+      "privateContributions": 2228,
+      "publicContributions": 39
     },
     {
       "login": "wongkevinmanuel",
@@ -4687,9 +4663,9 @@
       "company": "Bolt Group",
       "twitterUsername": null,
       "followers": 20,
-      "totalContributions": 1390,
-      "privateContributions": 1284,
-      "publicContributions": 106
+      "totalContributions": 1331,
+      "privateContributions": 1209,
+      "publicContributions": 122
     },
     {
       "login": "BarbDMC",
@@ -4711,9 +4687,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 20,
-      "totalContributions": 234,
+      "totalContributions": 236,
       "privateContributions": 0,
-      "publicContributions": 234
+      "publicContributions": 236
     },
     {
       "login": "BryanCachimuel",
@@ -4723,9 +4699,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 20,
-      "totalContributions": 161,
+      "totalContributions": 101,
       "privateContributions": 0,
-      "publicContributions": 161
+      "publicContributions": 101
     },
     {
       "login": "diegotoala",
@@ -4807,21 +4783,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 20,
-      "totalContributions": 8,
+      "totalContributions": 10,
       "privateContributions": 2,
-      "publicContributions": 6
+      "publicContributions": 8
     },
     {
-      "login": "klebeer",
-      "name": "Kleber Ayala",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1549668?s=96&u=4ac1723b4a0c30f190dc633d3c696a47da2466c3&v=4",
-      "location": "Quito, Ecuador",
+      "login": "kdcatucuambal",
+      "name": "Kevin Catucuamba",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/65633861?s=96&u=bafb4c201ca45e27f0911263098fea933bf9d49a&v=4",
+      "location": "Ecuador",
       "company": null,
       "twitterUsername": null,
       "followers": 20,
-      "totalContributions": 3288,
-      "privateContributions": 3211,
-      "publicContributions": 77
+      "totalContributions": 616,
+      "privateContributions": 614,
+      "publicContributions": 2
     },
     {
       "login": "luilliarcec",
@@ -4831,9 +4807,9 @@
       "company": "@teamq-ec",
       "twitterUsername": null,
       "followers": 20,
-      "totalContributions": 9141,
-      "privateContributions": 9084,
-      "publicContributions": 57
+      "totalContributions": 10693,
+      "privateContributions": 10626,
+      "publicContributions": 67
     },
     {
       "login": "Marcwos",
@@ -4843,9 +4819,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 20,
-      "totalContributions": 703,
+      "totalContributions": 706,
       "privateContributions": 0,
-      "publicContributions": 703
+      "publicContributions": 706
     },
     {
       "login": "MauroVelasco",
@@ -4855,33 +4831,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 20,
-      "totalContributions": 97,
-      "privateContributions": 43,
-      "publicContributions": 54
-    },
-    {
-      "login": "oscrodsol",
-      "name": "Óscar Rodríguez Solera",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/66917963?s=96&u=f008a69d10eece6a77f48b1c8883678f71ff9a50&v=4",
-      "location": "Spain - Cuenca",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 20,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
-      "login": "Rapthalia31-01",
-      "name": "Natalia Macias Mera",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/56410819?s=96&u=0ecda3f0d4e0362154efc1b2ddd5014e8b97eabf&v=4",
-      "location": "Manta-Ecuador",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 20,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
+      "totalContributions": 96,
+      "privateContributions": 44,
+      "publicContributions": 52
     },
     {
       "login": "richiprieto",
@@ -4915,8 +4867,8 @@
       "company": "Stack Builders",
       "twitterUsername": null,
       "followers": 20,
-      "totalContributions": 966,
-      "privateContributions": 866,
+      "totalContributions": 1026,
+      "privateContributions": 926,
       "publicContributions": 100
     },
     {
@@ -4927,8 +4879,8 @@
       "company": "CrossBridge",
       "twitterUsername": "sarasti_seb",
       "followers": 20,
-      "totalContributions": 1285,
-      "privateContributions": 1269,
+      "totalContributions": 1734,
+      "privateContributions": 1718,
       "publicContributions": 16
     },
     {
@@ -4939,9 +4891,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 20,
-      "totalContributions": 327,
-      "privateContributions": 270,
-      "publicContributions": 57
+      "totalContributions": 562,
+      "privateContributions": 306,
+      "publicContributions": 256
     },
     {
       "login": "yahuarkuntur",
@@ -4975,21 +4927,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 428,
-      "privateContributions": 414,
+      "totalContributions": 299,
+      "privateContributions": 285,
       "publicContributions": 14
-    },
-    {
-      "login": "Armando115Tapia",
-      "name": "Armando Tapia",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/15872773?s=96&u=d99f3e34be3e64abbcf10c305bffcff5ae6133f6&v=4",
-      "location": "Quito-Ecuador",
-      "company": "EPN",
-      "twitterUsername": null,
-      "followers": 19,
-      "totalContributions": 8,
-      "privateContributions": 0,
-      "publicContributions": 8
     },
     {
       "login": "bvelastegui",
@@ -4999,9 +4939,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 898,
+      "totalContributions": 884,
       "privateContributions": 241,
-      "publicContributions": 657
+      "publicContributions": 643
     },
     {
       "login": "C0qUX",
@@ -5011,9 +4951,9 @@
       "company": "Universidad Laica Eloy Alfaro De Manabi",
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 432,
+      "totalContributions": 448,
       "privateContributions": 47,
-      "publicContributions": 385
+      "publicContributions": 401
     },
     {
       "login": "Darwinpz",
@@ -5035,8 +4975,8 @@
       "company": null,
       "twitterUsername": "edzznR",
       "followers": 19,
-      "totalContributions": 889,
-      "privateContributions": 855,
+      "totalContributions": 1228,
+      "privateContributions": 1194,
       "publicContributions": 34
     },
     {
@@ -5047,9 +4987,9 @@
       "company": "@marqii",
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 2159,
-      "privateContributions": 2024,
-      "publicContributions": 135
+      "totalContributions": 2278,
+      "privateContributions": 2144,
+      "publicContributions": 134
     },
     {
       "login": "iapazmino",
@@ -5071,9 +5011,9 @@
       "company": "Datatensei",
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 1114,
-      "privateContributions": 829,
-      "publicContributions": 285
+      "totalContributions": 1093,
+      "privateContributions": 796,
+      "publicContributions": 297
     },
     {
       "login": "j-tap",
@@ -5083,9 +5023,9 @@
       "company": "@VR-nine",
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 8163,
-      "privateContributions": 7802,
-      "publicContributions": 361
+      "totalContributions": 9624,
+      "privateContributions": 9251,
+      "publicContributions": 373
     },
     {
       "login": "JloorDev",
@@ -5095,9 +5035,21 @@
       "company": null,
       "twitterUsername": "GamerJloor",
       "followers": 19,
-      "totalContributions": 154,
-      "privateContributions": 88,
-      "publicContributions": 66
+      "totalContributions": 192,
+      "privateContributions": 125,
+      "publicContributions": 67
+    },
+    {
+      "login": "jors2007",
+      "name": "Jordy Andrade",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/166074827?s=96&u=d3ecf7f75c46e9035a933cfc92286ff07bfc50a9&v=4",
+      "location": "Ecuador",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 19,
+      "totalContributions": 202,
+      "privateContributions": 39,
+      "publicContributions": 163
     },
     {
       "login": "jreyesr",
@@ -5107,9 +5059,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 291,
+      "totalContributions": 292,
       "privateContributions": 153,
-      "publicContributions": 138
+      "publicContributions": 139
+    },
+    {
+      "login": "klebeer",
+      "name": "Kleber Ayala",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1549668?s=96&u=4ac1723b4a0c30f190dc633d3c696a47da2466c3&v=4",
+      "location": "Quito, Ecuador",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 19,
+      "totalContributions": 3413,
+      "privateContributions": 3336,
+      "publicContributions": 77
     },
     {
       "login": "krarrobo1",
@@ -5119,21 +5083,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 3,
+      "totalContributions": 7,
       "privateContributions": 0,
-      "publicContributions": 3
-    },
-    {
-      "login": "MarioAvilaSL",
-      "name": "Mario Ávila",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/84487173?s=96&u=bd9edd7fc5536fb019d89e9178f9fb618f77e01a&v=4",
-      "location": "Ecuador",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 19,
-      "totalContributions": 111,
-      "privateContributions": 19,
-      "publicContributions": 92
+      "publicContributions": 7
     },
     {
       "login": "maxawad",
@@ -5143,9 +5095,9 @@
       "company": "xApple",
       "twitterUsername": "maxawad_",
       "followers": 19,
-      "totalContributions": 4882,
+      "totalContributions": 4888,
       "privateContributions": 0,
-      "publicContributions": 4882
+      "publicContributions": 4888
     },
     {
       "login": "NiurkaVane11",
@@ -5155,9 +5107,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 228,
+      "totalContributions": 231,
       "privateContributions": 0,
-      "publicContributions": 228
+      "publicContributions": 231
+    },
+    {
+      "login": "oscrodsol",
+      "name": "Óscar Rodríguez Solera",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/66917963?s=96&u=f008a69d10eece6a77f48b1c8883678f71ff9a50&v=4",
+      "location": "Spain - Cuenca",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 19,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
     },
     {
       "login": "Parterdev",
@@ -5172,6 +5136,18 @@
       "publicContributions": 76
     },
     {
+      "login": "PavoX20",
+      "name": "Pablo Sarzosa",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/75089918?s=96&u=a8ab601c32b9b126f2e9a983cee45c2d9bec863f&v=4",
+      "location": "Quito, Ecuador",
+      "company": "Escuela Politécnica Nacional",
+      "twitterUsername": null,
+      "followers": 19,
+      "totalContributions": 481,
+      "privateContributions": 412,
+      "publicContributions": 69
+    },
+    {
       "login": "prisalvarado18",
       "name": "Priscila Alvarado",
       "avatarUrl": "https://avatars.githubusercontent.com/u/109929834?s=96&u=527b1bb162e5f4403852943e96b31374a79c48ac&v=4",
@@ -5184,16 +5160,16 @@
       "publicContributions": 0
     },
     {
-      "login": "r4vendev",
-      "name": "Kevin Cárdenas",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/83671549?s=96&u=0d6c1c147ecf48ac0da82d196127699bf787816c&v=4",
-      "location": "Quito - Ecuador",
+      "login": "Rapthalia31-01",
+      "name": "Natalia Macias Mera",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/56410819?s=96&u=0ecda3f0d4e0362154efc1b2ddd5014e8b97eabf&v=4",
+      "location": "Manta-Ecuador",
       "company": null,
-      "twitterUsername": "kevin_f11",
+      "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 505,
-      "privateContributions": 504,
-      "publicContributions": 1
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
     },
     {
       "login": "rdparedes",
@@ -5215,8 +5191,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 2248,
-      "privateContributions": 2248,
+      "totalContributions": 2372,
+      "privateContributions": 2372,
       "publicContributions": 0
     },
     {
@@ -5227,9 +5203,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 18,
-      "totalContributions": 242,
+      "totalContributions": 228,
       "privateContributions": 0,
-      "publicContributions": 242
+      "publicContributions": 228
     },
     {
       "login": "ACR1209",
@@ -5239,8 +5215,8 @@
       "company": "@StrideConsulting",
       "twitterUsername": null,
       "followers": 18,
-      "totalContributions": 1974,
-      "privateContributions": 1734,
+      "totalContributions": 1924,
+      "privateContributions": 1684,
       "publicContributions": 240
     },
     {
@@ -5263,9 +5239,21 @@
       "company": "Univerdad Laica Eloy Alfaro",
       "twitterUsername": null,
       "followers": 18,
-      "totalContributions": 1313,
-      "privateContributions": 936,
-      "publicContributions": 377
+      "totalContributions": 1563,
+      "privateContributions": 1031,
+      "publicContributions": 532
+    },
+    {
+      "login": "Armando115Tapia",
+      "name": "Armando Tapia",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/15872773?s=96&u=d99f3e34be3e64abbcf10c305bffcff5ae6133f6&v=4",
+      "location": "Quito-Ecuador",
+      "company": "EPN",
+      "twitterUsername": null,
+      "followers": 18,
+      "totalContributions": 8,
+      "privateContributions": 0,
+      "publicContributions": 8
     },
     {
       "login": "Cristhianbh98",
@@ -5292,18 +5280,6 @@
       "publicContributions": 26
     },
     {
-      "login": "davidPardoC",
-      "name": "David Pardo",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/43886292?s=96&u=8ca2c271f6758e3c8834d0838098a6853c3ea263&v=4",
-      "location": "Cuenca, Ecuador",
-      "company": "Rappi",
-      "twitterUsername": null,
-      "followers": 18,
-      "totalContributions": 1808,
-      "privateContributions": 1785,
-      "publicContributions": 23
-    },
-    {
       "login": "fasaldana",
       "name": "Fernando Saldaña",
       "avatarUrl": "https://avatars.githubusercontent.com/u/27364255?s=96&u=e34a9066ad23522ce0847ea6331a2fedb27106cb&v=4",
@@ -5311,8 +5287,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 18,
-      "totalContributions": 69,
-      "privateContributions": 68,
+      "totalContributions": 73,
+      "privateContributions": 72,
       "publicContributions": 1
     },
     {
@@ -5323,8 +5299,8 @@
       "company": "ESPOL",
       "twitterUsername": "fexadom",
       "followers": 18,
-      "totalContributions": 84,
-      "privateContributions": 84,
+      "totalContributions": 83,
+      "privateContributions": 83,
       "publicContributions": 0
     },
     {
@@ -5359,21 +5335,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 18,
-      "totalContributions": 69,
+      "totalContributions": 54,
       "privateContributions": 0,
-      "publicContributions": 69
-    },
-    {
-      "login": "JeanM1996",
-      "name": "Jean Paul Mosquera",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/12720290?s=96&v=4",
-      "location": "Loja-Ecuador",
-      "company": null,
-      "twitterUsername": "JeanMosquera",
-      "followers": 18,
-      "totalContributions": 32,
-      "privateContributions": 31,
-      "publicContributions": 1
+      "publicContributions": 54
     },
     {
       "login": "jorgaf",
@@ -5395,21 +5359,9 @@
       "company": null,
       "twitterUsername": "Al3x_Argu",
       "followers": 18,
-      "totalContributions": 419,
-      "privateContributions": 44,
-      "publicContributions": 375
-    },
-    {
-      "login": "Litardo-Jardy",
-      "name": "@Jardy",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/122065948?s=96&u=a8cf6819d4bf460049a5409ecf15ac25dd06252e&v=4",
-      "location": "Guayas - Guayaquil",
-      "company": "Sika Ecuador",
-      "twitterUsername": null,
-      "followers": 18,
-      "totalContributions": 81,
-      "privateContributions": 8,
-      "publicContributions": 73
+      "totalContributions": 384,
+      "privateContributions": 47,
+      "publicContributions": 337
     },
     {
       "login": "micopc",
@@ -5431,8 +5383,8 @@
       "company": "Personal",
       "twitterUsername": null,
       "followers": 18,
-      "totalContributions": 4105,
-      "privateContributions": 4105,
+      "totalContributions": 4249,
+      "privateContributions": 4249,
       "publicContributions": 0
     },
     {
@@ -5467,9 +5419,21 @@
       "company": "Escuela Politécnica Nacional",
       "twitterUsername": null,
       "followers": 18,
-      "totalContributions": 1816,
-      "privateContributions": 1813,
-      "publicContributions": 3
+      "totalContributions": 1876,
+      "privateContributions": 1871,
+      "publicContributions": 5
+    },
+    {
+      "login": "pedroguarderas",
+      "name": "Pedro Guarderas",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6667444?s=96&v=4",
+      "location": "Quito, Ecuador",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 18,
+      "totalContributions": 667,
+      "privateContributions": 629,
+      "publicContributions": 38
     },
     {
       "login": "Pina-Josias",
@@ -5482,6 +5446,18 @@
       "totalContributions": 34,
       "privateContributions": 0,
       "publicContributions": 34
+    },
+    {
+      "login": "r4vendev",
+      "name": "Kevin Cárdenas",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/83671549?s=96&u=0d6c1c147ecf48ac0da82d196127699bf787816c&v=4",
+      "location": "Quito - Ecuador",
+      "company": null,
+      "twitterUsername": "kevin_f11",
+      "followers": 18,
+      "totalContributions": 452,
+      "privateContributions": 451,
+      "publicContributions": 1
     },
     {
       "login": "steevened",
@@ -5515,9 +5491,9 @@
       "company": null,
       "twitterUsername": "yeyodev",
       "followers": 18,
-      "totalContributions": 28968,
-      "privateContributions": 8949,
-      "publicContributions": 20019
+      "totalContributions": 11162,
+      "privateContributions": 3083,
+      "publicContributions": 8079
     },
     {
       "login": "Aalzate95",
@@ -5527,8 +5503,8 @@
       "company": null,
       "twitterUsername": "AlexAlzate95",
       "followers": 17,
-      "totalContributions": 1149,
-      "privateContributions": 1149,
+      "totalContributions": 1159,
+      "privateContributions": 1159,
       "publicContributions": 0
     },
     {
@@ -5539,9 +5515,9 @@
       "company": "Freelance",
       "twitterUsername": null,
       "followers": 17,
-      "totalContributions": 1070,
+      "totalContributions": 1179,
       "privateContributions": 0,
-      "publicContributions": 1070
+      "publicContributions": 1179
     },
     {
       "login": "alexarevalo9",
@@ -5551,9 +5527,9 @@
       "company": "@Workers-Benefit-Fund",
       "twitterUsername": "arevaloalex9",
       "followers": 17,
-      "totalContributions": 346,
-      "privateContributions": 229,
-      "publicContributions": 117
+      "totalContributions": 383,
+      "privateContributions": 235,
+      "publicContributions": 148
     },
     {
       "login": "AXEL1988",
@@ -5563,9 +5539,9 @@
       "company": "Nisum Latam",
       "twitterUsername": null,
       "followers": 17,
-      "totalContributions": 3389,
-      "privateContributions": 3330,
-      "publicContributions": 59
+      "totalContributions": 3851,
+      "privateContributions": 3784,
+      "publicContributions": 67
     },
     {
       "login": "carterror",
@@ -5575,9 +5551,21 @@
       "company": "UCI",
       "twitterUsername": null,
       "followers": 17,
-      "totalContributions": 179,
-      "privateContributions": 149,
+      "totalContributions": 188,
+      "privateContributions": 158,
       "publicContributions": 30
+    },
+    {
+      "login": "ChaeMendoza",
+      "name": "Israel Mendoza",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/87026286?s=96&u=7f840b7e64bf06ce5351e6da964562e2036f6a42&v=4",
+      "location": "Quito- Ecuador",
+      "company": "Defensoría del Pueblo de Ecuador",
+      "twitterUsername": null,
+      "followers": 17,
+      "totalContributions": 166,
+      "privateContributions": 0,
+      "publicContributions": 166
     },
     {
       "login": "ciniguez",
@@ -5587,9 +5575,9 @@
       "company": "Escuela Politécnica Nacional",
       "twitterUsername": "carlosiniguez",
       "followers": 17,
-      "totalContributions": 63,
+      "totalContributions": 62,
       "privateContributions": 0,
-      "publicContributions": 63
+      "publicContributions": 62
     },
     {
       "login": "danielriofrio",
@@ -5616,6 +5604,18 @@
       "publicContributions": 0
     },
     {
+      "login": "davidPardoC",
+      "name": "David Pardo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/43886292?s=96&u=8ca2c271f6758e3c8834d0838098a6853c3ea263&v=4",
+      "location": "Cuenca, Ecuador",
+      "company": "Rappi",
+      "twitterUsername": null,
+      "followers": 17,
+      "totalContributions": 1841,
+      "privateContributions": 1815,
+      "publicContributions": 26
+    },
+    {
       "login": "DAVIDS2405",
       "name": "David Basantes",
       "avatarUrl": "https://avatars.githubusercontent.com/u/85196670?s=96&u=278f9e1baa4a3aa1e0b50907f05fd011c0f1d1ab&v=4",
@@ -5623,21 +5623,21 @@
       "company": "Sovos",
       "twitterUsername": null,
       "followers": 17,
-      "totalContributions": 785,
-      "privateContributions": 769,
-      "publicContributions": 16
+      "totalContributions": 801,
+      "privateContributions": 779,
+      "publicContributions": 22
     },
     {
-      "login": "edzamo",
-      "name": "Edwin Zamora",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/16899164?s=96&u=54663e442729f6703549e39e8d52682dc7343faf&v=4",
+      "login": "farliz",
+      "name": "farliz",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/7563577?s=96&u=5ee8d1e192045d95f35de73d9d3776ee6eee1652&v=4",
       "location": "Ecuador",
-      "company": "BP",
-      "twitterUsername": "ed_zamo",
+      "company": "Universidad Técnica de Manabí",
+      "twitterUsername": null,
       "followers": 17,
-      "totalContributions": 579,
-      "privateContributions": 152,
-      "publicContributions": 427
+      "totalContributions": 2,
+      "privateContributions": 0,
+      "publicContributions": 2
     },
     {
       "login": "GioViz88",
@@ -5664,18 +5664,6 @@
       "publicContributions": 0
     },
     {
-      "login": "ieharo1",
-      "name": "Isaac Esteban Haro Torres",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/74152544?s=96&u=d4e42a33b6a1275e483f7e726378d267416ab8f9&v=4",
-      "location": "Ecuador, Quito",
-      "company": "TST SOLUTIONS",
-      "twitterUsername": null,
-      "followers": 17,
-      "totalContributions": 1199,
-      "privateContributions": 0,
-      "publicContributions": 1199
-    },
-    {
       "login": "IvanJijon",
       "name": "ivanjijon",
       "avatarUrl": "https://avatars.githubusercontent.com/u/3328856?s=96&u=e1e3a4c12a15491072df3a6d30e8e411d8931ba5&v=4",
@@ -5683,9 +5671,33 @@
       "company": null,
       "twitterUsername": "JijonIvan",
       "followers": 17,
-      "totalContributions": 307,
+      "totalContributions": 316,
       "privateContributions": 53,
-      "publicContributions": 254
+      "publicContributions": 263
+    },
+    {
+      "login": "JeanM1996",
+      "name": "Jean Paul Mosquera",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/12720290?s=96&v=4",
+      "location": "Loja-Ecuador",
+      "company": null,
+      "twitterUsername": "JeanMosquera",
+      "followers": 17,
+      "totalContributions": 109,
+      "privateContributions": 109,
+      "publicContributions": 0
+    },
+    {
+      "login": "johnnoDev",
+      "name": "JohnnoDev",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/195486038?s=96&u=294807f53db9877b5707d749d755fa9e26943bfa&v=4",
+      "location": "Ecuador",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 17,
+      "totalContributions": 721,
+      "privateContributions": 366,
+      "publicContributions": 355
     },
     {
       "login": "Jord4N-AC",
@@ -5700,18 +5712,6 @@
       "publicContributions": 0
     },
     {
-      "login": "jors2007",
-      "name": "Jordy Andrade",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/166074827?s=96&u=28e7d8f00cc57807fa7fd492582a9843a6a13df6&v=4",
-      "location": "Ecuador",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 17,
-      "totalContributions": 168,
-      "privateContributions": 34,
-      "publicContributions": 134
-    },
-    {
       "login": "joseluis-max",
       "name": "José Luis Valdiviezo Peña",
       "avatarUrl": "https://avatars.githubusercontent.com/u/58832608?s=96&u=9970141c4ab9fea85fec79a76c11f35268c01317&v=4",
@@ -5719,9 +5719,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 17,
-      "totalContributions": 2886,
-      "privateContributions": 2830,
-      "publicContributions": 56
+      "totalContributions": 3186,
+      "privateContributions": 3093,
+      "publicContributions": 93
+    },
+    {
+      "login": "jpmorillom1",
+      "name": "Juan Pablo Morillo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/138503097?s=96&u=82abe3be8e99369516f5d6a936838fe9558db08d&v=4",
+      "location": "Ecuador",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 17,
+      "totalContributions": 810,
+      "privateContributions": 278,
+      "publicContributions": 532
     },
     {
       "login": "juanmisak",
@@ -5743,8 +5755,8 @@
       "company": "Anesis Sensory Hub",
       "twitterUsername": null,
       "followers": 17,
-      "totalContributions": 1535,
-      "privateContributions": 1495,
+      "totalContributions": 1408,
+      "privateContributions": 1368,
       "publicContributions": 40
     },
     {
@@ -5760,16 +5772,16 @@
       "publicContributions": 46
     },
     {
-      "login": "lfsanche",
-      "name": "Leonardo Sanchez-Aragon",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/39008087?s=96&u=b0cfe2913146298627e8770d42ad1c7c205c65dc&v=4",
-      "location": "Guayaquil, Ecuador",
-      "company": "Escuela Superior Politecnica del Litoral",
-      "twitterUsername": "lfsanche",
+      "login": "Litardo-Jardy",
+      "name": "@Jardy",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/122065948?s=96&u=a8cf6819d4bf460049a5409ecf15ac25dd06252e&v=4",
+      "location": "Guayas - Guayaquil",
+      "company": "Sika Ecuador",
+      "twitterUsername": null,
       "followers": 17,
-      "totalContributions": 18,
-      "privateContributions": 0,
-      "publicContributions": 18
+      "totalContributions": 81,
+      "privateContributions": 8,
+      "publicContributions": 73
     },
     {
       "login": "luserv",
@@ -5779,9 +5791,21 @@
       "company": "trace",
       "twitterUsername": null,
       "followers": 17,
-      "totalContributions": 1345,
+      "totalContributions": 1414,
       "privateContributions": 41,
-      "publicContributions": 1304
+      "publicContributions": 1373
+    },
+    {
+      "login": "MarioAvilaSL",
+      "name": "Mario Ávila",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/84487173?s=96&u=bd9edd7fc5536fb019d89e9178f9fb618f77e01a&v=4",
+      "location": "Ecuador",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 17,
+      "totalContributions": 114,
+      "privateContributions": 19,
+      "publicContributions": 95
     },
     {
       "login": "mvinan",
@@ -5803,21 +5827,9 @@
       "company": null,
       "twitterUsername": "diego_marquezEC",
       "followers": 17,
-      "totalContributions": 100,
-      "privateContributions": 95,
+      "totalContributions": 98,
+      "privateContributions": 93,
       "publicContributions": 5
-    },
-    {
-      "login": "pedroguarderas",
-      "name": "Pedro Guarderas",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6667444?s=96&v=4",
-      "location": "Quito, Ecuador",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 17,
-      "totalContributions": 672,
-      "privateContributions": 634,
-      "publicContributions": 38
     },
     {
       "login": "rengarcia",
@@ -5827,8 +5839,8 @@
       "company": "@Verndale",
       "twitterUsername": null,
       "followers": 17,
-      "totalContributions": 404,
-      "privateContributions": 241,
+      "totalContributions": 403,
+      "privateContributions": 240,
       "publicContributions": 163
     },
     {
@@ -5839,8 +5851,8 @@
       "company": null,
       "twitterUsername": "Rikardo816",
       "followers": 17,
-      "totalContributions": 780,
-      "privateContributions": 763,
+      "totalContributions": 605,
+      "privateContributions": 588,
       "publicContributions": 17
     },
     {
@@ -5851,8 +5863,8 @@
       "company": "@Tecnova-Sistemas",
       "twitterUsername": null,
       "followers": 17,
-      "totalContributions": 76,
-      "privateContributions": 76,
+      "totalContributions": 75,
+      "privateContributions": 75,
       "publicContributions": 0
     },
     {
@@ -5863,9 +5875,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 17,
-      "totalContributions": 309,
+      "totalContributions": 327,
       "privateContributions": 0,
-      "publicContributions": 309
+      "publicContributions": 327
     },
     {
       "login": "toninow",
@@ -5887,9 +5899,9 @@
       "company": null,
       "twitterUsername": "xllauca",
       "followers": 17,
-      "totalContributions": 23,
+      "totalContributions": 21,
       "privateContributions": 0,
-      "publicContributions": 23
+      "publicContributions": 21
     },
     {
       "login": "Adevprolatam",
@@ -5899,21 +5911,21 @@
       "company": "Dragon Latam Ec",
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 77,
+      "totalContributions": 78,
       "privateContributions": 0,
-      "publicContributions": 77
+      "publicContributions": 78
     },
     {
-      "login": "CristopherVanegas",
-      "name": "Cristopher Vanegas Santi",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/63480251?s=96&u=e339722f7ee61fa8be67cef539d6efd57d7b7fa0&v=4",
-      "location": "Guayas, Ecuador",
-      "company": "viamatica.com",
-      "twitterUsername": null,
+      "login": "edzamo",
+      "name": "Edwin Zamora",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/16899164?s=96&u=54663e442729f6703549e39e8d52682dc7343faf&v=4",
+      "location": "Ecuador",
+      "company": "BP",
+      "twitterUsername": "ed_zamo",
       "followers": 16,
-      "totalContributions": 143,
-      "privateContributions": 0,
-      "publicContributions": 143
+      "totalContributions": 607,
+      "privateContributions": 155,
+      "publicContributions": 452
     },
     {
       "login": "Ezekiel1349",
@@ -5923,33 +5935,33 @@
       "company": "@tukusito",
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 260,
-      "privateContributions": 235,
-      "publicContributions": 25
+      "totalContributions": 282,
+      "privateContributions": 256,
+      "publicContributions": 26
     },
     {
-      "login": "jcalarcon98",
-      "name": "Jean Carlos Alarcón",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/56373098?s=96&u=585df3e3573fa0824dcf847558f275778951624e&v=4",
-      "location": "Loja - Ecuador",
-      "company": "ioet Inc",
-      "twitterUsername": "jcalarcon98",
+      "login": "ieharo1",
+      "name": "Isaac Esteban Haro Torres",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/74152544?s=96&u=d4e42a33b6a1275e483f7e726378d267416ab8f9&v=4",
+      "location": "Ecuador, Quito",
+      "company": "TST SOLUTIONS",
+      "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 0,
+      "totalContributions": 1197,
       "privateContributions": 0,
-      "publicContributions": 0
+      "publicContributions": 1197
     },
     {
-      "login": "jpmorillom1",
-      "name": "Juan Pablo Morillo",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/138503097?s=96&u=82abe3be8e99369516f5d6a936838fe9558db08d&v=4",
+      "login": "JostynD",
+      "name": "Jostyn Muentes",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/74916685?s=96&u=31c2f1d2f182b0b95fde79917c999a109a4e5cf6&v=4",
       "location": "Ecuador",
       "company": null,
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 819,
-      "privateContributions": 272,
-      "publicContributions": 547
+      "totalContributions": 168,
+      "privateContributions": 0,
+      "publicContributions": 168
     },
     {
       "login": "kloayza23",
@@ -5976,18 +5988,6 @@
       "publicContributions": 102
     },
     {
-      "login": "RResabala2015",
-      "name": "Renato Resabala",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/14989146?s=96&u=19b2f0bd00ff174bb682f46347473f890720b516&v=4",
-      "location": "Ecuador",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 16,
-      "totalContributions": 31,
-      "privateContributions": 30,
-      "publicContributions": 1
-    },
-    {
       "login": "TWulfZ",
       "name": "TWulfZ",
       "avatarUrl": "https://avatars.githubusercontent.com/u/113153057?s=96&u=f1d12ba4a76a9b11a7ed0efb5a601276fe7e1529&v=4",
@@ -5995,9 +5995,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 2842,
-      "privateContributions": 2310,
-      "publicContributions": 532
+      "totalContributions": 3047,
+      "privateContributions": 2511,
+      "publicContributions": 536
     },
     {
       "login": "YuloDev",
@@ -6007,8 +6007,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 18,
-      "privateContributions": 17,
+      "totalContributions": 16,
+      "privateContributions": 15,
       "publicContributions": 1
     }
   ]

@@ -1,6 +1,6 @@
 {
-  "checkpoint": 37,
-  "lastRunAt": "2026-12-17T17:00:37.371Z",
+  "checkpoint": 42,
+  "lastRunAt": "2026-12-17T21:38:05.522Z",
   "countries": {
     "afghanistan": {
       "lastCollectedAt": "2026-12-13T03:13:48.815Z"
@@ -114,19 +114,19 @@
       "lastCollectedAt": "2026-11-20T12:09:49.679Z"
     },
     "denmark": {
-      "lastCollectedAt": "2026-12-14T08:16:29.069Z"
+      "lastCollectedAt": "2026-12-17T21:38:05.522Z"
     },
     "dominican republic": {
-      "lastCollectedAt": "2026-12-03T13:47:33.368Z"
+      "lastCollectedAt": "2026-12-17T21:38:05.522Z"
     },
     "ecuador": {
-      "lastCollectedAt": "2026-12-03T13:47:33.368Z"
+      "lastCollectedAt": "2026-12-17T21:38:05.522Z"
     },
     "egypt": {
-      "lastCollectedAt": "2026-12-15T05:24:45.685Z"
+      "lastCollectedAt": "2026-12-17T21:38:05.522Z"
     },
     "el salvador": {
-      "lastCollectedAt": "2026-12-04T08:59:02.900Z"
+      "lastCollectedAt": "2026-12-17T21:38:05.522Z"
     },
     "estonia": {
       "lastCollectedAt": "2025-12-29T01:19:00.000Z"
@@ -418,7 +418,6 @@
     }
   },
   "requeue": [
-    "greece",
     "hungary",
     "india",
     "indonesia",
@@ -458,6 +457,7 @@
     "germany",
     "croatia",
     "cyprus",
-    "czechia"
+    "czechia",
+    "greece"
   ]
 }
