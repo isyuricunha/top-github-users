@@ -9,7 +9,7 @@
     "mawlamyine",
     "taunggyi"
   ],
-  "collectedAt": "2026-12-07T08:16:01.432Z",
+  "collectedAt": "2026-12-19T22:19:43.933Z",
   "minimumFollowers": 15,
   "users": [
     {
@@ -19,10 +19,10 @@
       "location": "Yangon, Myanmar",
       "company": "Fairway Technology",
       "twitterUsername": null,
-      "followers": 4398,
-      "totalContributions": 1445,
-      "privateContributions": 290,
-      "publicContributions": 1155
+      "followers": 4427,
+      "totalContributions": 1658,
+      "privateContributions": 289,
+      "publicContributions": 1369
     },
     {
       "login": "minlwin",
@@ -43,10 +43,10 @@
       "location": "Yangon, Myanmar",
       "company": "ACE Data Systems, Tech Ka Wi, SupaCart",
       "twitterUsername": "burma_collin",
-      "followers": 1082,
-      "totalContributions": 4958,
-      "privateContributions": 2304,
-      "publicContributions": 2654
+      "followers": 1086,
+      "totalContributions": 5197,
+      "privateContributions": 2474,
+      "publicContributions": 2723
     },
     {
       "login": "ScorpioFento",
@@ -55,7 +55,7 @@
       "location": "Yangon",
       "company": null,
       "twitterUsername": null,
-      "followers": 885,
+      "followers": 883,
       "totalContributions": 195,
       "privateContributions": 0,
       "publicContributions": 195
@@ -68,9 +68,9 @@
       "company": null,
       "twitterUsername": "404death",
       "followers": 758,
-      "totalContributions": 31,
+      "totalContributions": 13,
       "privateContributions": 0,
-      "publicContributions": 31
+      "publicContributions": 13
     },
     {
       "login": "HlaingMinThan",
@@ -79,10 +79,10 @@
       "location": "Yangon,Myanmar",
       "company": "Creative Coder",
       "twitterUsername": "hlaingminthan4",
-      "followers": 696,
-      "totalContributions": 27,
-      "privateContributions": 7,
-      "publicContributions": 20
+      "followers": 698,
+      "totalContributions": 26,
+      "privateContributions": 9,
+      "publicContributions": 17
     },
     {
       "login": "lwinmoepaing",
@@ -91,9 +91,9 @@
       "location": "Yangon",
       "company": "lwinmoepaing.com",
       "twitterUsername": "LwinMoePaingDev",
-      "followers": 689,
-      "totalContributions": 3038,
-      "privateContributions": 2888,
+      "followers": 692,
+      "totalContributions": 3729,
+      "privateContributions": 3579,
       "publicContributions": 150
     },
     {
@@ -103,7 +103,7 @@
       "location": "Myanmar",
       "company": null,
       "twitterUsername": null,
-      "followers": 524,
+      "followers": 521,
       "totalContributions": 9,
       "privateContributions": 0,
       "publicContributions": 9
@@ -115,10 +115,10 @@
       "location": "HsiHseng, Myanmar",
       "company": null,
       "twitterUsername": null,
-      "followers": 420,
-      "totalContributions": 144,
-      "privateContributions": 40,
-      "publicContributions": 104
+      "followers": 421,
+      "totalContributions": 121,
+      "privateContributions": 39,
+      "publicContributions": 82
     },
     {
       "login": "datalandtechnology",
@@ -128,21 +128,9 @@
       "company": "Data Land Technology Co.,Ltd",
       "twitterUsername": null,
       "followers": 406,
-      "totalContributions": 2,
+      "totalContributions": 9,
       "privateContributions": 0,
-      "publicContributions": 2
-    },
-    {
-      "login": "phpcrazy",
-      "name": "THIHA",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/2139919?s=96&v=4",
-      "location": "Yangon",
-      "company": "Myanmar Links",
-      "twitterUsername": null,
-      "followers": 388,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
+      "publicContributions": 9
     },
     {
       "login": "MinKhantNaung",
@@ -152,9 +140,21 @@
       "company": "ConceptX",
       "twitterUsername": null,
       "followers": 387,
-      "totalContributions": 2231,
-      "privateContributions": 1962,
-      "publicContributions": 269
+      "totalContributions": 2415,
+      "privateContributions": 2152,
+      "publicContributions": 263
+    },
+    {
+      "login": "phpcrazy",
+      "name": "THIHA",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2139919?s=96&v=4",
+      "location": "Yangon",
+      "company": "Myanmar Links",
+      "twitterUsername": null,
+      "followers": 387,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
     },
     {
       "login": "myanmarlinks",
@@ -187,22 +187,10 @@
       "location": "Yangon",
       "company": "Codoverse",
       "twitterUsername": null,
-      "followers": 306,
-      "totalContributions": 56,
+      "followers": 305,
+      "totalContributions": 53,
       "privateContributions": 0,
-      "publicContributions": 56
-    },
-    {
-      "login": "arkarmin-gg",
-      "name": "Arkar Min",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/134714087?s=96&u=c71d6d1d438ec8af310953579205cfec1928bdfc&v=4",
-      "location": "Yangon",
-      "company": null,
-      "twitterUsername": "amin_dev_7",
-      "followers": 299,
-      "totalContributions": 2318,
-      "privateContributions": 2040,
-      "publicContributions": 278
+      "publicContributions": 53
     },
     {
       "login": "sanlinhtik3",
@@ -217,6 +205,30 @@
       "publicContributions": 48
     },
     {
+      "login": "arkarmin-gg",
+      "name": "Arkar Min",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/134714087?s=96&u=c71d6d1d438ec8af310953579205cfec1928bdfc&v=4",
+      "location": "Yangon",
+      "company": null,
+      "twitterUsername": "amin_dev_7",
+      "followers": 295,
+      "totalContributions": 2396,
+      "privateContributions": 2121,
+      "publicContributions": 275
+    },
+    {
+      "login": "tharhtetsan",
+      "name": "Thar Htet San",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/25545264?s=96&u=0737dbb11446372c604eea1ac8c35c28c4e10da9&v=4",
+      "location": "Yangon, Myanmar",
+      "company": "University of Computer Studies, Mandalay",
+      "twitterUsername": null,
+      "followers": 264,
+      "totalContributions": 222,
+      "privateContributions": 212,
+      "publicContributions": 10
+    },
+    {
       "login": "trhura",
       "name": "Thura Hlaing",
       "avatarUrl": "https://avatars.githubusercontent.com/u/420541?s=96&u=84e494a330851b3179f760621c4119b4fc5b8f31&v=4",
@@ -229,25 +241,13 @@
       "publicContributions": 0
     },
     {
-      "login": "tharhtetsan",
-      "name": "Thar Htet San",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/25545264?s=96&u=0737dbb11446372c604eea1ac8c35c28c4e10da9&v=4",
-      "location": "Yangon, Myanmar",
-      "company": "University of Computer Studies, Mandalay",
-      "twitterUsername": null,
-      "followers": 260,
-      "totalContributions": 214,
-      "privateContributions": 204,
-      "publicContributions": 10
-    },
-    {
       "login": "Hsuzarnimaung",
       "name": "Hsu Zarni Maung",
       "avatarUrl": "https://avatars.githubusercontent.com/u/34119132?s=96&u=7fb7b69fe79d19be6f1a290e9ae78f8ea0f5fccc&v=4",
       "location": "Tamu, Myanmar",
       "company": "None",
       "twitterUsername": null,
-      "followers": 256,
+      "followers": 263,
       "totalContributions": 15,
       "privateContributions": 0,
       "publicContributions": 15
@@ -259,10 +259,10 @@
       "location": "Yangon, Myanmar",
       "company": "@myanmarcyberyouths",
       "twitterUsername": "aungmyatmoe_",
-      "followers": 234,
-      "totalContributions": 1616,
-      "privateContributions": 1270,
-      "publicContributions": 346
+      "followers": 233,
+      "totalContributions": 1665,
+      "privateContributions": 1321,
+      "publicContributions": 344
     },
     {
       "login": "sawmon71293",
@@ -271,10 +271,10 @@
       "location": "Myanmar",
       "company": "Vithey",
       "twitterUsername": null,
-      "followers": 231,
-      "totalContributions": 128,
+      "followers": 230,
+      "totalContributions": 122,
       "privateContributions": 15,
-      "publicContributions": 113
+      "publicContributions": 107
     },
     {
       "login": "MinSiThu",
@@ -283,10 +283,10 @@
       "location": "Myanmar",
       "company": null,
       "twitterUsername": null,
-      "followers": 213,
-      "totalContributions": 98,
+      "followers": 209,
+      "totalContributions": 116,
       "privateContributions": 79,
-      "publicContributions": 19
+      "publicContributions": 37
     },
     {
       "login": "thit5",
@@ -307,10 +307,10 @@
       "location": "Myanmar, Yangon",
       "company": "Freelance",
       "twitterUsername": null,
-      "followers": 203,
-      "totalContributions": 3692,
-      "privateContributions": 3563,
-      "publicContributions": 129
+      "followers": 200,
+      "totalContributions": 3721,
+      "privateContributions": 3591,
+      "publicContributions": 130
     },
     {
       "login": "thenayjourney",
@@ -320,8 +320,8 @@
       "company": "Pet Sentry",
       "twitterUsername": null,
       "followers": 196,
-      "totalContributions": 326,
-      "privateContributions": 324,
+      "totalContributions": 328,
+      "privateContributions": 326,
       "publicContributions": 2
     },
     {
@@ -331,10 +331,22 @@
       "location": "Tando Bago, Pakistan",
       "company": null,
       "twitterUsername": "i5aaaald",
-      "followers": 184,
+      "followers": 185,
       "totalContributions": 33,
       "privateContributions": 0,
       "publicContributions": 33
+    },
+    {
+      "login": "Zai-52",
+      "name": "Zaw Ye Htet",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/77395208?s=96&u=2c355a4c2d6377e2009ab372dbff353ad8cf30ec&v=4",
+      "location": "Yangon",
+      "company": "DIR-ACE TECHNOLOGY",
+      "twitterUsername": null,
+      "followers": 178,
+      "totalContributions": 7,
+      "privateContributions": 0,
+      "publicContributions": 7
     },
     {
       "login": "stevenay",
@@ -349,18 +361,6 @@
       "publicContributions": 0
     },
     {
-      "login": "Zai-52",
-      "name": "Zaw Ye Htet",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/77395208?s=96&u=2c355a4c2d6377e2009ab372dbff353ad8cf30ec&v=4",
-      "location": "Yangon",
-      "company": "DIR-ACE TECHNOLOGY",
-      "twitterUsername": null,
-      "followers": 174,
-      "totalContributions": 7,
-      "privateContributions": 0,
-      "publicContributions": 7
-    },
-    {
       "login": "ko-htut",
       "name": "Ko Htut",
       "avatarUrl": "https://avatars.githubusercontent.com/u/27004428?s=96&u=32ba1398c6fe63de97e22ac0bc1fade377edd0c4&v=4",
@@ -368,9 +368,9 @@
       "company": "A Bank",
       "twitterUsername": "ko_htutz",
       "followers": 171,
-      "totalContributions": 147,
-      "privateContributions": 115,
-      "publicContributions": 32
+      "totalContributions": 252,
+      "privateContributions": 143,
+      "publicContributions": 109
     },
     {
       "login": "winsandymyint",
@@ -397,6 +397,18 @@
       "publicContributions": 0
     },
     {
+      "login": "KhitMinnyo",
+      "name": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/31130776?s=96&u=d2350fd1e83932903a5b98c99689482c5a977039&v=4",
+      "location": "Myanmar",
+      "company": "AiO",
+      "twitterUsername": null,
+      "followers": 159,
+      "totalContributions": 564,
+      "privateContributions": 0,
+      "publicContributions": 564
+    },
+    {
       "login": "thixpin",
       "name": "Soe Thura  @ thixpin",
       "avatarUrl": "https://avatars.githubusercontent.com/u/6492082?s=96&u=e2dd06b8fa9fb10cc387fe148a407c415ae52010&v=4",
@@ -404,21 +416,9 @@
       "company": "Myanmar Unicode Area",
       "twitterUsername": null,
       "followers": 157,
-      "totalContributions": 2288,
-      "privateContributions": 180,
-      "publicContributions": 2108
-    },
-    {
-      "login": "KhitMinnyo",
-      "name": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/31130776?s=96&u=d2350fd1e83932903a5b98c99689482c5a977039&v=4",
-      "location": "Myanmar",
-      "company": "AiO",
-      "twitterUsername": null,
-      "followers": 155,
-      "totalContributions": 534,
-      "privateContributions": 0,
-      "publicContributions": 534
+      "totalContributions": 2402,
+      "privateContributions": 286,
+      "publicContributions": 2116
     },
     {
       "login": "ROM-robotics",
@@ -428,9 +428,9 @@
       "company": "ROM ROBOTICS",
       "twitterUsername": null,
       "followers": 154,
-      "totalContributions": 2139,
-      "privateContributions": 1512,
-      "publicContributions": 627
+      "totalContributions": 2254,
+      "privateContributions": 1591,
+      "publicContributions": 663
     },
     {
       "login": "SaPhyoThuHtet",
@@ -445,28 +445,16 @@
       "publicContributions": 0
     },
     {
-      "login": "mango-ai-lab",
-      "name": "MANGO AI",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/48912393?s=96&u=45638e891dc62443ca022320d599ed4a9339dd13&v=4",
-      "location": "Myanmar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 151,
-      "totalContributions": 98,
-      "privateContributions": 0,
-      "publicContributions": 98
-    },
-    {
       "login": "mixin27",
       "name": "Kyaw Zayar Tun",
       "avatarUrl": "https://avatars.githubusercontent.com/u/12999232?s=96&u=a65b2d5a1ec4cc1978ca67b20d2b598231f75ae0&v=4",
       "location": "Yangon",
       "company": "@Aetheria-Tech-MM",
       "twitterUsername": "kyawzayartun98",
-      "followers": 151,
-      "totalContributions": 4341,
-      "privateContributions": 2159,
-      "publicContributions": 2182
+      "followers": 152,
+      "totalContributions": 4702,
+      "privateContributions": 2412,
+      "publicContributions": 2290
     },
     {
       "login": "ShoonLeiNaing",
@@ -476,9 +464,21 @@
       "company": "Brillar",
       "twitterUsername": null,
       "followers": 151,
-      "totalContributions": 902,
-      "privateContributions": 901,
+      "totalContributions": 890,
+      "privateContributions": 889,
       "publicContributions": 1
+    },
+    {
+      "login": "mango-ai-lab",
+      "name": "MANGO AI",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/48912393?s=96&u=45638e891dc62443ca022320d599ed4a9339dd13&v=4",
+      "location": "Myanmar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 146,
+      "totalContributions": 95,
+      "privateContributions": 0,
+      "publicContributions": 95
     },
     {
       "login": "kyawthuhtay",
@@ -499,7 +499,7 @@
       "location": "Yangon",
       "company": null,
       "twitterUsername": null,
-      "followers": 133,
+      "followers": 132,
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
@@ -512,8 +512,8 @@
       "company": null,
       "twitterUsername": "phyohtetarkar",
       "followers": 131,
-      "totalContributions": 281,
-      "privateContributions": 269,
+      "totalContributions": 274,
+      "privateContributions": 262,
       "publicContributions": 12
     },
     {
@@ -524,8 +524,8 @@
       "company": null,
       "twitterUsername": "TwizzyIndy",
       "followers": 128,
-      "totalContributions": 1126,
-      "privateContributions": 1106,
+      "totalContributions": 1208,
+      "privateContributions": 1188,
       "publicContributions": 20
     },
     {
@@ -535,22 +535,10 @@
       "location": "Yangon, Myanmar",
       "company": null,
       "twitterUsername": null,
-      "followers": 124,
-      "totalContributions": 191,
-      "privateContributions": 182,
-      "publicContributions": 9
-    },
-    {
-      "login": "BrillianceOsprey",
-      "name": "Brilliance Osprey(MyatSoe)",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/56672040?s=96&u=b44f517c6d89c9930e217f3a14baa3b979b13021&v=4",
-      "location": "Yangon",
-      "company": "Yangon Promes Myanmar",
-      "twitterUsername": null,
       "followers": 120,
-      "totalContributions": 453,
-      "privateContributions": 449,
-      "publicContributions": 4
+      "totalContributions": 199,
+      "privateContributions": 185,
+      "publicContributions": 14
     },
     {
       "login": "nainglinaung",
@@ -563,6 +551,18 @@
       "totalContributions": 19,
       "privateContributions": 2,
       "publicContributions": 17
+    },
+    {
+      "login": "BrillianceOsprey",
+      "name": "Brilliance Osprey(MyatSoe)",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/56672040?s=96&u=b44f517c6d89c9930e217f3a14baa3b979b13021&v=4",
+      "location": "Yangon",
+      "company": "Yangon Promes Myanmar",
+      "twitterUsername": null,
+      "followers": 116,
+      "totalContributions": 451,
+      "privateContributions": 447,
+      "publicContributions": 4
     },
     {
       "login": "Dr-404",
@@ -583,9 +583,9 @@
       "location": "Myanmar",
       "company": "@microverseinc",
       "twitterUsername": null,
-      "followers": 111,
-      "totalContributions": 813,
-      "privateContributions": 739,
+      "followers": 112,
+      "totalContributions": 851,
+      "privateContributions": 777,
       "publicContributions": 74
     },
     {
@@ -595,34 +595,10 @@
       "location": "Myanmar",
       "company": null,
       "twitterUsername": null,
-      "followers": 111,
-      "totalContributions": 162,
+      "followers": 112,
+      "totalContributions": 189,
       "privateContributions": 0,
-      "publicContributions": 162
-    },
-    {
-      "login": "kirankarki",
-      "name": "Aung Kyaw Phyo",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/5351916?s=96&u=b8a6deb2ae4ccb9620b170cbf7605b12057e7802&v=4",
-      "location": "Yangon, Myanmar",
-      "company": "Binary Lab",
-      "twitterUsername": null,
-      "followers": 109,
-      "totalContributions": 440,
-      "privateContributions": 168,
-      "publicContributions": 272
-    },
-    {
-      "login": "wintun-devop",
-      "name": "Win Tun Hlaing",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/71956577?s=96&u=ba8b3a01932a353412f99309a3497abb3408e64d&v=4",
-      "location": "Myanmar(Burma)",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 109,
-      "totalContributions": 240,
-      "privateContributions": 0,
-      "publicContributions": 240
+      "publicContributions": 189
     },
     {
       "login": "jin-kaung-1919",
@@ -631,22 +607,22 @@
       "location": "Yangon, Myanmar",
       "company": null,
       "twitterUsername": null,
-      "followers": 108,
-      "totalContributions": 103,
-      "privateContributions": 103,
+      "followers": 107,
+      "totalContributions": 100,
+      "privateContributions": 100,
       "publicContributions": 0
     },
     {
-      "login": "dtherhtun",
-      "name": "D Ther Htun",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/16239096?s=96&u=3c4822de085481942cd866281358d51c372e079e&v=4",
+      "login": "kirankarki",
+      "name": "Aung Kyaw Phyo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/5351916?s=96&u=b8a6deb2ae4ccb9620b170cbf7605b12057e7802&v=4",
       "location": "Yangon, Myanmar",
-      "company": null,
-      "twitterUsername": "dtherhtun",
+      "company": "Binary Lab",
+      "twitterUsername": null,
       "followers": 107,
-      "totalContributions": 255,
-      "privateContributions": 30,
-      "publicContributions": 225
+      "totalContributions": 514,
+      "privateContributions": 174,
+      "publicContributions": 340
     },
     {
       "login": "rubywai",
@@ -656,9 +632,33 @@
       "company": "SGX Group",
       "twitterUsername": null,
       "followers": 107,
-      "totalContributions": 577,
-      "privateContributions": 406,
-      "publicContributions": 171
+      "totalContributions": 583,
+      "privateContributions": 419,
+      "publicContributions": 164
+    },
+    {
+      "login": "dtherhtun",
+      "name": "D Ther Htun",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/16239096?s=96&u=3c4822de085481942cd866281358d51c372e079e&v=4",
+      "location": "Yangon, Myanmar",
+      "company": null,
+      "twitterUsername": "dtherhtun",
+      "followers": 105,
+      "totalContributions": 22,
+      "privateContributions": 6,
+      "publicContributions": 16
+    },
+    {
+      "login": "wintun-devop",
+      "name": "Win Tun Hlaing",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/71956577?s=96&u=ba8b3a01932a353412f99309a3497abb3408e64d&v=4",
+      "location": "Myanmar(Burma)",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 105,
+      "totalContributions": 209,
+      "privateContributions": 0,
+      "publicContributions": 209
     },
     {
       "login": "kyawswarthwin",
@@ -673,18 +673,6 @@
       "publicContributions": 35
     },
     {
-      "login": "khainghsuthwe",
-      "name": "Khaing Hsu Thwe",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/34401164?s=96&u=309331965cd3cd13f1d989f07791fb7c079ee996&v=4",
-      "location": "Myanmar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 100,
-      "totalContributions": 27,
-      "privateContributions": 8,
-      "publicContributions": 19
-    },
-    {
       "login": "Kaung-Myat-Hun",
       "name": "Bate Thar",
       "avatarUrl": "https://avatars.githubusercontent.com/u/59335945?s=96&u=cd3b9abff9bce9817b675e654a78a57ddd2cc53e&v=4",
@@ -692,9 +680,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 99,
-      "totalContributions": 355,
-      "privateContributions": 349,
+      "totalContributions": 352,
+      "privateContributions": 346,
       "publicContributions": 6
+    },
+    {
+      "login": "khainghsuthwe",
+      "name": "Khaing Hsu Thwe",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/34401164?s=96&u=309331965cd3cd13f1d989f07791fb7c079ee996&v=4",
+      "location": "Myanmar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 97,
+      "totalContributions": 27,
+      "privateContributions": 8,
+      "publicContributions": 19
     },
     {
       "login": "MgZayarNaing",
@@ -704,21 +704,9 @@
       "company": "Ocean Information Technology Limited",
       "twitterUsername": null,
       "followers": 97,
-      "totalContributions": 1000,
-      "privateContributions": 856,
-      "publicContributions": 144
-    },
-    {
-      "login": "naywint3",
-      "name": "Nay Wint",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/221839829?s=96&v=4",
-      "location": "Yangon, Myanmar",
-      "company": "NWHUB",
-      "twitterUsername": "naywintx",
-      "followers": 97,
-      "totalContributions": 45,
-      "privateContributions": 0,
-      "publicContributions": 45
+      "totalContributions": 986,
+      "privateContributions": 843,
+      "publicContributions": 143
     },
     {
       "login": "arkarWebDev",
@@ -728,9 +716,21 @@
       "company": "@indoweb-agency",
       "twitterUsername": null,
       "followers": 94,
-      "totalContributions": 212,
+      "totalContributions": 211,
       "privateContributions": 0,
-      "publicContributions": 212
+      "publicContributions": 211
+    },
+    {
+      "login": "naywint3",
+      "name": "Nay Wint",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/221839829?s=96&v=4",
+      "location": "Yangon, Myanmar",
+      "company": "NWHUB",
+      "twitterUsername": "naywintx",
+      "followers": 94,
+      "totalContributions": 45,
+      "privateContributions": 0,
+      "publicContributions": 45
     },
     {
       "login": "minlaxz",
@@ -739,10 +739,10 @@
       "location": "Myanmar",
       "company": "Next Innovations Ltd.",
       "twitterUsername": "minlaxz",
-      "followers": 93,
-      "totalContributions": 3002,
-      "privateContributions": 1981,
-      "publicContributions": 1021
+      "followers": 92,
+      "totalContributions": 3057,
+      "privateContributions": 2016,
+      "publicContributions": 1041
     },
     {
       "login": "HyatMyat4",
@@ -752,8 +752,8 @@
       "company": "innOrder",
       "twitterUsername": null,
       "followers": 91,
-      "totalContributions": 4230,
-      "privateContributions": 4143,
+      "totalContributions": 4366,
+      "privateContributions": 4279,
       "publicContributions": 87
     },
     {
@@ -764,8 +764,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 89,
-      "totalContributions": 3795,
-      "privateContributions": 3668,
+      "totalContributions": 3924,
+      "privateContributions": 3797,
       "publicContributions": 127
     },
     {
@@ -776,21 +776,9 @@
       "company": "TMK Group",
       "twitterUsername": "SaingHmineTun2",
       "followers": 89,
-      "totalContributions": 1716,
-      "privateContributions": 1416,
+      "totalContributions": 1720,
+      "privateContributions": 1420,
       "publicContributions": 300
-    },
-    {
-      "login": "thetmyoekhaing",
-      "name": "Thet Myoe Khaing",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/108823930?s=96&u=fb3e726c0ab18c8299ee30a0d8359687a33f37df&v=4",
-      "location": "Yangon Myanmar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 89,
-      "totalContributions": 373,
-      "privateContributions": 319,
-      "publicContributions": 54
     },
     {
       "login": "aungzinphyo94",
@@ -800,9 +788,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 88,
-      "totalContributions": 120,
-      "privateContributions": 120,
+      "totalContributions": 118,
+      "privateContributions": 118,
       "publicContributions": 0
+    },
+    {
+      "login": "thetmyoekhaing",
+      "name": "Thet Myoe Khaing",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/108823930?s=96&u=fb3e726c0ab18c8299ee30a0d8359687a33f37df&v=4",
+      "location": "Yangon Myanmar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 88,
+      "totalContributions": 536,
+      "privateContributions": 482,
+      "publicContributions": 54
     },
     {
       "login": "dev-mgkaung",
@@ -823,10 +823,22 @@
       "location": "myanmar,mandalay",
       "company": null,
       "twitterUsername": null,
-      "followers": 85,
-      "totalContributions": 3400,
-      "privateContributions": 3400,
+      "followers": 86,
+      "totalContributions": 3563,
+      "privateContributions": 3563,
       "publicContributions": 0
+    },
+    {
+      "login": "channyeintun",
+      "name": "Chan Nyein Tun",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/29679269?s=96&u=e9d83a49aa9aa560eb9db36b19d02f7442c26f0b&v=4",
+      "location": "Mandalay, Myanmar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 85,
+      "totalContributions": 8203,
+      "privateContributions": 1538,
+      "publicContributions": 6665
     },
     {
       "login": "thetminnhtun",
@@ -853,16 +865,16 @@
       "publicContributions": 0
     },
     {
-      "login": "nyanlynnhtut",
-      "name": "Nyan Lynn Htut",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1456363?s=96&u=d64c11d1589fcb5cf862279b22e054de7c0d13e5&v=4",
-      "location": "Yangon",
-      "company": "Freelance",
+      "login": "Htetaungkyaw71",
+      "name": "Htetaungkyaw",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/67407815?s=96&u=d42faa3598cebc8a503054d1093d42744c171ed8&v=4",
+      "location": "Yangon, Myanmar",
+      "company": "Full-Stack Developer",
       "twitterUsername": null,
       "followers": 83,
-      "totalContributions": 26,
-      "privateContributions": 26,
-      "publicContributions": 0
+      "totalContributions": 520,
+      "privateContributions": 213,
+      "publicContributions": 307
     },
     {
       "login": "Walker-00",
@@ -872,33 +884,21 @@
       "company": "Null Gate",
       "twitterUsername": "rissk_it",
       "followers": 83,
-      "totalContributions": 799,
-      "privateContributions": 729,
+      "totalContributions": 801,
+      "privateContributions": 731,
       "publicContributions": 70
     },
     {
-      "login": "Htetaungkyaw71",
-      "name": "Htetaungkyaw",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/67407815?s=96&u=d42faa3598cebc8a503054d1093d42744c171ed8&v=4",
-      "location": "Yangon, Myanmar",
-      "company": "Full-Stack Developer",
+      "login": "nyanlynnhtut",
+      "name": "Nyan Lynn Htut",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1456363?s=96&u=d64c11d1589fcb5cf862279b22e054de7c0d13e5&v=4",
+      "location": "Yangon",
+      "company": "Freelance",
       "twitterUsername": null,
       "followers": 82,
-      "totalContributions": 519,
-      "privateContributions": 213,
-      "publicContributions": 306
-    },
-    {
-      "login": "Myat-kyawthu",
-      "name": "Myat Kyaw Thu",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/172248357?s=96&u=4b371d76da19023553a94e458a178d6fa00fcc3d&v=4",
-      "location": "Yangon, Myanmar",
-      "company": "Minn Shin Saw",
-      "twitterUsername": null,
-      "followers": 82,
-      "totalContributions": 2,
-      "privateContributions": 0,
-      "publicContributions": 2
+      "totalContributions": 26,
+      "privateContributions": 26,
+      "publicContributions": 0
     },
     {
       "login": "naybala",
@@ -907,10 +907,22 @@
       "location": "Ayayarwady , Myanmar",
       "company": null,
       "twitterUsername": null,
-      "followers": 80,
-      "totalContributions": 566,
-      "privateContributions": 190,
-      "publicContributions": 376
+      "followers": 81,
+      "totalContributions": 564,
+      "privateContributions": 187,
+      "publicContributions": 377
+    },
+    {
+      "login": "Myat-kyawthu",
+      "name": "Myat Kyaw Thu",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/172248357?s=96&u=4b371d76da19023553a94e458a178d6fa00fcc3d&v=4",
+      "location": "Yangon, Myanmar",
+      "company": "Minn Shin Saw",
+      "twitterUsername": null,
+      "followers": 79,
+      "totalContributions": 2,
+      "privateContributions": 0,
+      "publicContributions": 2
     },
     {
       "login": "DragonVirus",
@@ -919,7 +931,7 @@
       "location": "Yangon, Myanmar",
       "company": null,
       "twitterUsername": null,
-      "followers": 78,
+      "followers": 77,
       "totalContributions": 44,
       "privateContributions": 44,
       "publicContributions": 0
@@ -931,34 +943,10 @@
       "location": "Yangon, Myanmar",
       "company": "ConceptX",
       "twitterUsername": null,
-      "followers": 78,
-      "totalContributions": 482,
-      "privateContributions": 381,
-      "publicContributions": 101
-    },
-    {
-      "login": "myat-kyaw-thu",
-      "name": "Myat Kyaw Thu",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/149857208?s=96&u=5e29aa091d01a409d2d773c4b0db8221f58d7428&v=4",
-      "location": "Yangon, Myanmar",
-      "company": null,
-      "twitterUsername": null,
       "followers": 76,
-      "totalContributions": 2523,
-      "privateContributions": 1826,
-      "publicContributions": 697
-    },
-    {
-      "login": "channyeintun",
-      "name": "Chan Nyein Tun",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/29679269?s=96&u=6a94e5a8aebd88e3d866cca3eee062b63b1b1828&v=4",
-      "location": "Mandalay, Myanmar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 75,
-      "totalContributions": 8024,
-      "privateContributions": 1540,
-      "publicContributions": 6484
+      "totalContributions": 462,
+      "privateContributions": 375,
+      "publicContributions": 87
     },
     {
       "login": "yoon-thiri04",
@@ -967,22 +955,22 @@
       "location": "Yangon, Myanmar",
       "company": "Toyohashi Sekkei",
       "twitterUsername": null,
-      "followers": 73,
-      "totalContributions": 491,
+      "followers": 74,
+      "totalContributions": 477,
       "privateContributions": 20,
-      "publicContributions": 471
+      "publicContributions": 457
     },
     {
-      "login": "Kaung-Pyae-Min-Thein",
-      "name": "Kaung Pyae Min Thein",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/66595692?s=96&u=1c34e2ed41ece876d9c86cae31890ba352133b53&v=4",
-      "location": "Yangon,Myanmar",
-      "company": "University of Computer Studies,Yangon",
+      "login": "myat-kyaw-thu",
+      "name": "Myat Kyaw Thu",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/149857208?s=96&u=5e29aa091d01a409d2d773c4b0db8221f58d7428&v=4",
+      "location": "Yangon, Myanmar",
+      "company": null,
       "twitterUsername": null,
-      "followers": 72,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
+      "followers": 73,
+      "totalContributions": 2449,
+      "privateContributions": 1752,
+      "publicContributions": 697
     },
     {
       "login": "Linn-Thit-Htoo",
@@ -992,9 +980,9 @@
       "company": "Tokio Marine",
       "twitterUsername": null,
       "followers": 71,
-      "totalContributions": 389,
-      "privateContributions": 348,
-      "publicContributions": 41
+      "totalContributions": 367,
+      "privateContributions": 336,
+      "publicContributions": 31
     },
     {
       "login": "win-than-htike",
@@ -1004,9 +992,33 @@
       "company": null,
       "twitterUsername": null,
       "followers": 70,
-      "totalContributions": 3503,
-      "privateContributions": 3492,
+      "totalContributions": 3647,
+      "privateContributions": 3636,
       "publicContributions": 11
+    },
+    {
+      "login": "isaaclk91207-oss",
+      "name": "Isaac_CODE",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/259761622?s=96&u=af3be080d715615cbfd4095c0aff231fc0ccee49&v=4",
+      "location": "Yangon,Myanmar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 69,
+      "totalContributions": 390,
+      "privateContributions": 0,
+      "publicContributions": 390
+    },
+    {
+      "login": "Kaung-Pyae-Min-Thein",
+      "name": "Kaung Pyae Min Thein",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/66595692?s=96&u=1c34e2ed41ece876d9c86cae31890ba352133b53&v=4",
+      "location": "Yangon,Myanmar",
+      "company": "University of Computer Studies,Yangon",
+      "twitterUsername": null,
+      "followers": 69,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
     },
     {
       "login": "thanthtooaung-coding",
@@ -1015,10 +1027,10 @@
       "location": "Yangon, Myanmar",
       "company": "Laconic",
       "twitterUsername": "VinnnDev",
-      "followers": 69,
-      "totalContributions": 4422,
-      "privateContributions": 3196,
-      "publicContributions": 1226
+      "followers": 68,
+      "totalContributions": 4657,
+      "privateContributions": 3308,
+      "publicContributions": 1349
     },
     {
       "login": "YeMyoAung",
@@ -1028,21 +1040,9 @@
       "company": "Klink.cloud",
       "twitterUsername": "YeMyoAung994",
       "followers": 68,
-      "totalContributions": 4570,
-      "privateContributions": 4555,
+      "totalContributions": 4583,
+      "privateContributions": 4568,
       "publicContributions": 15
-    },
-    {
-      "login": "isaaclk91207-oss",
-      "name": "Isaac_CODE",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/259761622?s=96&u=af3be080d715615cbfd4095c0aff231fc0ccee49&v=4",
-      "location": "Yangon,Myanmar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 67,
-      "totalContributions": 390,
-      "privateContributions": 0,
-      "publicContributions": 390
     },
     {
       "login": "kotharthar",
@@ -1100,9 +1100,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 64,
-      "totalContributions": 221,
-      "privateContributions": 175,
-      "publicContributions": 46
+      "totalContributions": 217,
+      "privateContributions": 169,
+      "publicContributions": 48
+    },
+    {
+      "login": "pndaza",
+      "name": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/37981688?s=96&u=d17b7e1cef31b7bd73c35bf1d0340fb5ace99d51&v=4",
+      "location": "Mawlamyine, Myanmar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 64,
+      "totalContributions": 729,
+      "privateContributions": 84,
+      "publicContributions": 645
     },
     {
       "login": "NaingAungLuu",
@@ -1112,21 +1124,9 @@
       "company": "Codigo",
       "twitterUsername": "harryluu_96",
       "followers": 63,
-      "totalContributions": 625,
-      "privateContributions": 624,
+      "totalContributions": 1442,
+      "privateContributions": 1441,
       "publicContributions": 1
-    },
-    {
-      "login": "aungkoko-coding",
-      "name": "Aung Ko Ko",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/84788994?s=96&u=73f0f15539985d0cacc3ae37b5b7f4264ef12ffa&v=4",
-      "location": "Yangon, Myanmar",
-      "company": "Dinger",
-      "twitterUsername": null,
-      "followers": 62,
-      "totalContributions": 613,
-      "privateContributions": 602,
-      "publicContributions": 11
     },
     {
       "login": "aungkoman",
@@ -1136,9 +1136,21 @@
       "company": null,
       "twitterUsername": "aungkoman",
       "followers": 62,
-      "totalContributions": 1524,
+      "totalContributions": 1521,
       "privateContributions": 0,
-      "publicContributions": 1524
+      "publicContributions": 1521
+    },
+    {
+      "login": "minzayarmaung",
+      "name": "Min Zayar Maung",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/94619791?s=96&u=89acf49ada45acdac9b3e1e7095cb14bb29e5c04&v=4",
+      "location": "Yangon, Myanmar",
+      "company": "Modus Operandi",
+      "twitterUsername": null,
+      "followers": 61,
+      "totalContributions": 728,
+      "privateContributions": 400,
+      "publicContributions": 328
     },
     {
       "login": "phyuphyuthin-coding",
@@ -1147,34 +1159,22 @@
       "location": "Yangon",
       "company": "ACE Data Systems",
       "twitterUsername": "dabria_2004",
-      "followers": 62,
+      "followers": 61,
       "totalContributions": 4,
       "privateContributions": 4,
       "publicContributions": 0
     },
     {
-      "login": "pndaza",
-      "name": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/37981688?s=96&u=d17b7e1cef31b7bd73c35bf1d0340fb5ace99d51&v=4",
-      "location": "Mawlamyine, Myanmar",
-      "company": null,
+      "login": "aungkoko-coding",
+      "name": "Aung Ko Ko",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/84788994?s=96&u=73f0f15539985d0cacc3ae37b5b7f4264ef12ffa&v=4",
+      "location": "Yangon, Myanmar",
+      "company": "Dinger",
       "twitterUsername": null,
-      "followers": 61,
-      "totalContributions": 728,
-      "privateContributions": 84,
-      "publicContributions": 644
-    },
-    {
-      "login": "sithuaung",
-      "name": "Si Thu Aung",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/5352704?s=96&u=505f62989e2dfec6ae72dbf405ab856236f47ac7&v=4",
-      "location": "Myanmar",
-      "company": "Carro",
-      "twitterUsername": null,
-      "followers": 61,
-      "totalContributions": 3376,
-      "privateContributions": 3299,
-      "publicContributions": 77
+      "followers": 60,
+      "totalContributions": 622,
+      "privateContributions": 611,
+      "publicContributions": 11
     },
     {
       "login": "GmGniap",
@@ -1189,16 +1189,28 @@
       "publicContributions": 64
     },
     {
-      "login": "minzayarmaung",
-      "name": "Min Zayar Maung",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/94619791?s=96&u=89acf49ada45acdac9b3e1e7095cb14bb29e5c04&v=4",
-      "location": "Yangon, Myanmar",
-      "company": "Modus Operandi",
+      "login": "sithuaung",
+      "name": "Si Thu Aung",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/5352704?s=96&u=505f62989e2dfec6ae72dbf405ab856236f47ac7&v=4",
+      "location": "Myanmar",
+      "company": "Carro",
       "twitterUsername": null,
       "followers": 60,
-      "totalContributions": 728,
-      "privateContributions": 400,
-      "publicContributions": 328
+      "totalContributions": 3453,
+      "privateContributions": 3371,
+      "publicContributions": 82
+    },
+    {
+      "login": "Thant998",
+      "name": "Minn Thant",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/95152361?s=96&u=aa5ff65d57152b0575498e6449729852729e77f1&v=4",
+      "location": "Yangon, Myanmar",
+      "company": "DIR-ACE Technology",
+      "twitterUsername": null,
+      "followers": 60,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
     },
     {
       "login": "tingmai",
@@ -1208,9 +1220,9 @@
       "company": "Northern City",
       "twitterUsername": null,
       "followers": 60,
-      "totalContributions": 43,
+      "totalContributions": 39,
       "privateContributions": 2,
-      "publicContributions": 41
+      "publicContributions": 37
     },
     {
       "login": "soeminnminn",
@@ -1225,13 +1237,25 @@
       "publicContributions": 15
     },
     {
-      "login": "Thant998",
-      "name": "Minn Thant",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/95152361?s=96&u=aa5ff65d57152b0575498e6449729852729e77f1&v=4",
-      "location": "Yangon, Myanmar",
-      "company": "DIR-ACE Technology",
+      "login": "lizzy-km",
+      "name": "Kaung Myat Soe | Quix",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/74085442?s=96&u=6ecb0871a028519dda04eff184600a7bd626296f&v=4",
+      "location": "Myanmar",
+      "company": "@GlobalSignIn",
       "twitterUsername": null,
-      "followers": 59,
+      "followers": 58,
+      "totalContributions": 524,
+      "privateContributions": 39,
+      "publicContributions": 485
+    },
+    {
+      "login": "aungnainghtay-kta",
+      "name": "Hann Htay",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/39357864?s=96&u=46209e177457ad80b5bc80a73556bb9a1c00583b&v=4",
+      "location": "Yangon, Myanmar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 56,
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
@@ -1243,58 +1267,10 @@
       "location": "Yangon",
       "company": null,
       "twitterUsername": null,
-      "followers": 58,
-      "totalContributions": 145,
-      "privateContributions": 143,
-      "publicContributions": 2
-    },
-    {
-      "login": "lizzy-km",
-      "name": "Kaung Myat Soe | Quix",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/74085442?s=96&u=6ecb0871a028519dda04eff184600a7bd626296f&v=4",
-      "location": "Myanmar",
-      "company": "@GlobalSignIn",
-      "twitterUsername": null,
-      "followers": 58,
-      "totalContributions": 426,
-      "privateContributions": 41,
-      "publicContributions": 385
-    },
-    {
-      "login": "aungnainghtay-kta",
-      "name": "Hann Htay",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/39357864?s=96&u=46209e177457ad80b5bc80a73556bb9a1c00583b&v=4",
-      "location": "Yangon, Myanmar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 57,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
-      "login": "thafanseid",
-      "name": "Soe Moe Thu",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/34773575?s=96&u=75204b8edb275d24373a7bfe75ff288c1242ba12&v=4",
-      "location": "Yangon,Myanmar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 57,
-      "totalContributions": 13,
-      "privateContributions": 0,
-      "publicContributions": 13
-    },
-    {
-      "login": "mrmyothet",
-      "name": "MyoThet",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/16772482?s=96&u=76940b58569979b766cb82c45d86b6cfdbd96f01&v=4",
-      "location": "Yangon, Myanmar",
-      "company": "@solidplm",
-      "twitterUsername": null,
       "followers": 56,
-      "totalContributions": 1566,
-      "privateContributions": 708,
-      "publicContributions": 858
+      "totalContributions": 140,
+      "privateContributions": 138,
+      "publicContributions": 2
     },
     {
       "login": "myaphoothwe",
@@ -1307,18 +1283,6 @@
       "totalContributions": 1,
       "privateContributions": 0,
       "publicContributions": 1
-    },
-    {
-      "login": "r1skkam",
-      "name": "Kam Khan Sang",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/58542375?s=96&u=a068c5e801cd72efdcc78f9806f9bb7de2c56c59&v=4",
-      "location": "Yangon, Myanmar (Burma)",
-      "company": null,
-      "twitterUsername": "r1skkam",
-      "followers": 56,
-      "totalContributions": 25,
-      "privateContributions": 0,
-      "publicContributions": 25
     },
     {
       "login": "ronaldaug",
@@ -1340,9 +1304,9 @@
       "company": null,
       "twitterUsername": "Uzaki11",
       "followers": 56,
-      "totalContributions": 29,
+      "totalContributions": 30,
       "privateContributions": 0,
-      "publicContributions": 29
+      "publicContributions": 30
     },
     {
       "login": "HanZawNyein",
@@ -1352,9 +1316,9 @@
       "company": "IdeaCode Academy",
       "twitterUsername": null,
       "followers": 55,
-      "totalContributions": 3928,
-      "privateContributions": 3737,
-      "publicContributions": 191
+      "totalContributions": 3940,
+      "privateContributions": 3740,
+      "publicContributions": 200
     },
     {
       "login": "mg-kh",
@@ -1369,6 +1333,54 @@
       "publicContributions": 74
     },
     {
+      "login": "mrmyothet",
+      "name": "MyoThet",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/16772482?s=96&u=76940b58569979b766cb82c45d86b6cfdbd96f01&v=4",
+      "location": "Yangon, Myanmar",
+      "company": "@solidplm",
+      "twitterUsername": null,
+      "followers": 55,
+      "totalContributions": 1546,
+      "privateContributions": 705,
+      "publicContributions": 841
+    },
+    {
+      "login": "r1skkam",
+      "name": "Kam Khan Sang",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/58542375?s=96&u=a068c5e801cd72efdcc78f9806f9bb7de2c56c59&v=4",
+      "location": "Yangon, Myanmar (Burma)",
+      "company": null,
+      "twitterUsername": "r1skkam",
+      "followers": 55,
+      "totalContributions": 25,
+      "privateContributions": 0,
+      "publicContributions": 25
+    },
+    {
+      "login": "seanlin",
+      "name": "Sean Lin",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/139739?s=96&u=2ce7bcfdc4efde4238a918fda4733b8bd44f7746&v=4",
+      "location": "Myanmar",
+      "company": "Myan.IO",
+      "twitterUsername": null,
+      "followers": 55,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
+      "login": "thafanseid",
+      "name": "Soe Moe Thu",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/34773575?s=96&u=75204b8edb275d24373a7bfe75ff288c1242ba12&v=4",
+      "location": "Yangon,Myanmar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 55,
+      "totalContributions": 13,
+      "privateContributions": 0,
+      "publicContributions": 13
+    },
+    {
       "login": "mryeminthu",
       "name": "Ye Min Thu",
       "avatarUrl": "https://avatars.githubusercontent.com/u/125526846?s=96&u=7ca077e4f8798a98bacdb1361fffd5a8a4a3f004&v=4",
@@ -1381,16 +1393,16 @@
       "publicContributions": 0
     },
     {
-      "login": "seanlin",
-      "name": "Sean Lin",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/139739?s=96&u=2ce7bcfdc4efde4238a918fda4733b8bd44f7746&v=4",
+      "login": "nyeinkokoaung404",
+      "name": "i AM 404",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/146018190?s=96&u=80751af4920bf2e73298603de7c2f7a80ef44d38&v=4",
       "location": "Myanmar",
-      "company": "Myan.IO",
+      "company": null,
       "twitterUsername": null,
       "followers": 54,
-      "totalContributions": 0,
+      "totalContributions": 5442,
       "privateContributions": 0,
-      "publicContributions": 0
+      "publicContributions": 5442
     },
     {
       "login": "yemyintsoe",
@@ -1405,6 +1417,18 @@
       "publicContributions": 0
     },
     {
+      "login": "Aung-Pyae-Sone8",
+      "name": "Aung Pyae Sone",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/98427661?s=96&u=c204ec01deaf4dc09cbee5e825a7b2f6a56e7194&v=4",
+      "location": "Taunggyi",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 53,
+      "totalContributions": 27,
+      "privateContributions": 0,
+      "publicContributions": 27
+    },
+    {
       "login": "HeinKoZin",
       "name": "Hein Ko Zin",
       "avatarUrl": "https://avatars.githubusercontent.com/u/28890199?s=96&u=fa4c78543b82ee411f00ff809807b05da19844fc&v=4",
@@ -1412,21 +1436,9 @@
       "company": "@Asxox-Ecommerce @TeamErebor @Clever-Scale",
       "twitterUsername": "HeinKoZin003",
       "followers": 53,
-      "totalContributions": 1574,
-      "privateContributions": 1572,
+      "totalContributions": 1572,
+      "privateContributions": 1570,
       "publicContributions": 2
-    },
-    {
-      "login": "nyeinkokoaung404",
-      "name": "i AM 404",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/146018190?s=96&u=80751af4920bf2e73298603de7c2f7a80ef44d38&v=4",
-      "location": "Myanmar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 53,
-      "totalContributions": 5570,
-      "privateContributions": 0,
-      "publicContributions": 5570
     },
     {
       "login": "WinKoKo91",
@@ -1441,18 +1453,6 @@
       "publicContributions": 0
     },
     {
-      "login": "Aung-Pyae-Sone8",
-      "name": "Aung Pyae Sone",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/98427661?s=96&u=c204ec01deaf4dc09cbee5e825a7b2f6a56e7194&v=4",
-      "location": "Taunggyi",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 51,
-      "totalContributions": 27,
-      "privateContributions": 0,
-      "publicContributions": 27
-    },
-    {
       "login": "K4UNG",
       "name": "Kaung Zin Hein",
       "avatarUrl": "https://avatars.githubusercontent.com/u/96415401?s=96&u=fac3a58f346c8cf16e0f1259e8f41fd637ccb09a&v=4",
@@ -1465,28 +1465,16 @@
       "publicContributions": 1
     },
     {
-      "login": "EthanPeddie",
-      "name": "Kaung Myat Thu",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/132194270?s=96&u=68246a95ef1c4ac881f1c348b002b8c922a62c40&v=4",
+      "login": "yethusoe91",
+      "name": "Ye Thu Soe",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/487033?s=96&u=2ae08e7ca201b7b5838fa92f4b7cf055d98aa703&v=4",
       "location": "Yangon",
       "company": null,
       "twitterUsername": null,
-      "followers": 50,
-      "totalContributions": 308,
-      "privateContributions": 293,
-      "publicContributions": 15
-    },
-    {
-      "login": "MinnThikeTunn",
-      "name": "Minn Thike Tunn",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/166204149?s=96&u=a27cc66db781011c537986e99f214d28a4bad294&v=4",
-      "location": "Yangon",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 50,
-      "totalContributions": 1271,
-      "privateContributions": 0,
-      "publicContributions": 1271
+      "followers": 51,
+      "totalContributions": 1194,
+      "privateContributions": 1084,
+      "publicContributions": 110
     },
     {
       "login": "phonewinttun-dev",
@@ -1496,21 +1484,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 50,
-      "totalContributions": 1975,
-      "privateContributions": 819,
-      "publicContributions": 1156
-    },
-    {
-      "login": "SuThaw",
-      "name": "Thaw Lwin Htun",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/2170333?s=96&v=4",
-      "location": "Yangon, Myanmar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 50,
-      "totalContributions": 612,
-      "privateContributions": 611,
-      "publicContributions": 1
+      "totalContributions": 2166,
+      "privateContributions": 872,
+      "publicContributions": 1294
     },
     {
       "login": "yehtunaung",
@@ -1520,21 +1496,9 @@
       "company": "One For All Software Solutions",
       "twitterUsername": null,
       "followers": 50,
-      "totalContributions": 1061,
+      "totalContributions": 1063,
       "privateContributions": 1053,
-      "publicContributions": 8
-    },
-    {
-      "login": "yethusoe91",
-      "name": "Ye Thu Soe",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/487033?s=96&u=2ae08e7ca201b7b5838fa92f4b7cf055d98aa703&v=4",
-      "location": "Yangon",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 50,
-      "totalContributions": 808,
-      "privateContributions": 575,
-      "publicContributions": 233
+      "publicContributions": 10
     },
     {
       "login": "YoutLone",
@@ -1544,9 +1508,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 50,
-      "totalContributions": 297,
-      "privateContributions": 266,
+      "totalContributions": 302,
+      "privateContributions": 271,
       "publicContributions": 31
+    },
+    {
+      "login": "EthanPeddie",
+      "name": "Kaung Myat Thu",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/132194270?s=96&u=68246a95ef1c4ac881f1c348b002b8c922a62c40&v=4",
+      "location": "Yangon",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 49,
+      "totalContributions": 449,
+      "privateContributions": 434,
+      "publicContributions": 15
     },
     {
       "login": "mgchit-coding",
@@ -1556,8 +1532,8 @@
       "company": "ACE Data Systems",
       "twitterUsername": null,
       "followers": 49,
-      "totalContributions": 10,
-      "privateContributions": 10,
+      "totalContributions": 7,
+      "privateContributions": 7,
       "publicContributions": 0
     },
     {
@@ -1567,10 +1543,34 @@
       "location": "Yangon",
       "company": "@Xsphere-Dev",
       "twitterUsername": null,
-      "followers": 48,
-      "totalContributions": 3078,
-      "privateContributions": 3068,
+      "followers": 49,
+      "totalContributions": 3256,
+      "privateContributions": 3246,
       "publicContributions": 10
+    },
+    {
+      "login": "SuThaw",
+      "name": "Thaw Lwin Htun",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2170333?s=96&v=4",
+      "location": "Yangon, Myanmar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 49,
+      "totalContributions": 627,
+      "privateContributions": 626,
+      "publicContributions": 1
+    },
+    {
+      "login": "MinnThikeTunn",
+      "name": "Minn Thike Tunn",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/166204149?s=96&u=a27cc66db781011c537986e99f214d28a4bad294&v=4",
+      "location": "Yangon",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 48,
+      "totalContributions": 1317,
+      "privateContributions": 0,
+      "publicContributions": 1317
     },
     {
       "login": "SiThuTuntimehacker",
@@ -1585,6 +1585,18 @@
       "publicContributions": 0
     },
     {
+      "login": "htetpyie",
+      "name": "Htet Pyie Phyoe Maung",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/72303651?s=96&u=cfb3c2a09c082591513283b73c1d01d5c1282ca1&v=4",
+      "location": "Yangon, Myanmar",
+      "company": null,
+      "twitterUsername": "HtetPyiephyoe",
+      "followers": 47,
+      "totalContributions": 293,
+      "privateContributions": 242,
+      "publicContributions": 51
+    },
+    {
       "login": "kgk-dev",
       "name": "Kaung Min Htet",
       "avatarUrl": "https://avatars.githubusercontent.com/u/154569432?s=96&u=56659e232bd73e3a16e6d271092c14473457f29c&v=4",
@@ -1597,28 +1609,16 @@
       "publicContributions": 41
     },
     {
-      "login": "MINTHANHTIKE25",
-      "name": "Min Than Htike",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/121080658?s=96&u=17c0259db5bfca00420e15d1fb0b359cbae572e5&v=4",
-      "location": "Mynanmar,yangon",
-      "company": null,
+      "login": "MrZXN777",
+      "name": "zxn",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/182260354?s=96&u=f69fc64ca7f1d3e67f89be6848237292e388846c&v=4",
+      "location": "myanmar",
+      "company": "VENTAL",
       "twitterUsername": null,
       "followers": 47,
-      "totalContributions": 107,
-      "privateContributions": 97,
-      "publicContributions": 10
-    },
-    {
-      "login": "mratnaingoo-coding",
-      "name": "Myat Naing Oo (Rikzil)",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/142309328?s=96&u=3d84b14c09e45c4a3bdda160143b1c015c8f2c05&v=4",
-      "location": "Yangon",
-      "company": "Code Mal",
-      "twitterUsername": null,
-      "followers": 47,
-      "totalContributions": 7,
+      "totalContributions": 139,
       "privateContributions": 0,
-      "publicContributions": 7
+      "publicContributions": 139
     },
     {
       "login": "yaunghein",
@@ -1628,21 +1628,33 @@
       "company": null,
       "twitterUsername": null,
       "followers": 47,
-      "totalContributions": 507,
-      "privateContributions": 462,
-      "publicContributions": 45
+      "totalContributions": 585,
+      "privateContributions": 474,
+      "publicContributions": 111
     },
     {
-      "login": "htetpyie",
-      "name": "Htet Pyie Phyoe Maung",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/72303651?s=96&u=cfb3c2a09c082591513283b73c1d01d5c1282ca1&v=4",
-      "location": "Yangon, Myanmar",
+      "login": "Zayar-12",
+      "name": "Zay Yar Lin Tun",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/155807135?s=96&u=a2156100da6521062998182c7838e0587da92fd6&v=4",
+      "location": "Taunggyi, Shan State , Myanmar",
       "company": null,
-      "twitterUsername": "HtetPyiephyoe",
+      "twitterUsername": null,
+      "followers": 47,
+      "totalContributions": 66,
+      "privateContributions": 0,
+      "publicContributions": 66
+    },
+    {
+      "login": "mratnaingoo-coding",
+      "name": "Myat Naing Oo (Rikzil)",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/142309328?s=96&u=3d84b14c09e45c4a3bdda160143b1c015c8f2c05&v=4",
+      "location": "Yangon",
+      "company": "Code Mal",
+      "twitterUsername": null,
       "followers": 46,
-      "totalContributions": 261,
-      "privateContributions": 222,
-      "publicContributions": 39
+      "totalContributions": 7,
+      "privateContributions": 0,
+      "publicContributions": 7
     },
     {
       "login": "thelapyae",
@@ -1652,9 +1664,21 @@
       "company": null,
       "twitterUsername": "thelapyae",
       "followers": 46,
-      "totalContributions": 179,
+      "totalContributions": 195,
       "privateContributions": 0,
-      "publicContributions": 179
+      "publicContributions": 195
+    },
+    {
+      "login": "gyiptgyipt",
+      "name": "Htet Wai Yan",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/100279699?s=96&u=8b157b267c190f822432d4b8f691287eb96a2189&v=4",
+      "location": "Myanmar",
+      "company": "ROM Dynamics",
+      "twitterUsername": null,
+      "followers": 45,
+      "totalContributions": 313,
+      "privateContributions": 37,
+      "publicContributions": 276
     },
     {
       "login": "kyiwinhtin",
@@ -1669,6 +1693,18 @@
       "publicContributions": 0
     },
     {
+      "login": "MINTHANHTIKE25",
+      "name": "Min Than Htike",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/121080658?s=96&u=17c0259db5bfca00420e15d1fb0b359cbae572e5&v=4",
+      "location": "Mynanmar,yangon",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 45,
+      "totalContributions": 109,
+      "privateContributions": 99,
+      "publicContributions": 10
+    },
+    {
       "login": "RizeKishimaro",
       "name": "Mr.BL43K",
       "avatarUrl": "https://avatars.githubusercontent.com/u/75617768?s=96&u=5f437076cb2920ec65a3bd6c83cee329bbc07313&v=4",
@@ -1676,9 +1712,9 @@
       "company": "Spectrum Connect Telecommunications Myanmar",
       "twitterUsername": "RizeKishimaro",
       "followers": 45,
-      "totalContributions": 858,
-      "privateContributions": 322,
-      "publicContributions": 536
+      "totalContributions": 1040,
+      "privateContributions": 386,
+      "publicContributions": 654
     },
     {
       "login": "thetpainghtut",
@@ -1691,30 +1727,6 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
-    },
-    {
-      "login": "WinPhay",
-      "name": "Asap Money",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/14328752?s=96&v=4",
-      "location": "Yangon, Myanmar",
-      "company": "@StellarTronix",
-      "twitterUsername": null,
-      "followers": 45,
-      "totalContributions": 115,
-      "privateContributions": 0,
-      "publicContributions": 115
-    },
-    {
-      "login": "AungMinKo-tech",
-      "name": "Aung Min Ko",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/195628489?s=96&u=faf374379d0919c6d3bef79a89e248ea4e9888dc&v=4",
-      "location": "Yangon,Myanmar",
-      "company": "Monisoft Development System",
-      "twitterUsername": null,
-      "followers": 44,
-      "totalContributions": 612,
-      "privateContributions": 271,
-      "publicContributions": 341
     },
     {
       "login": "githubzwei",
@@ -1741,28 +1753,40 @@
       "publicContributions": 0
     },
     {
-      "login": "wintwah243",
-      "name": "Wint Wah Kyaw Soe",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/142196738?s=96&u=df9abdb72716b7ce083902efec290afdff995c50&v=4",
-      "location": "Yangon",
-      "company": "uab bank PCL",
+      "login": "WinPhay",
+      "name": "Asap Money",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/14328752?s=96&v=4",
+      "location": "Yangon, Myanmar",
+      "company": "@StellarTronix",
       "twitterUsername": null,
       "followers": 44,
-      "totalContributions": 373,
-      "privateContributions": 123,
-      "publicContributions": 250
+      "totalContributions": 133,
+      "privateContributions": 0,
+      "publicContributions": 133
     },
     {
-      "login": "Zayar-12",
-      "name": "Zay Yar Lin Tun",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/155807135?s=96&u=a2156100da6521062998182c7838e0587da92fd6&v=4",
-      "location": "Taunggyi, Shan State , Myanmar",
-      "company": null,
-      "twitterUsername": null,
+      "login": "yenaingtun-dev",
+      "name": "Ye Naing Tun",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/59411234?s=96&u=1918f9d1016138a608631ee0ee0d5ecbecf7281b&v=4",
+      "location": "Yangon",
+      "company": "GMO Z.com",
+      "twitterUsername": "Sammy_999_",
       "followers": 44,
-      "totalContributions": 64,
-      "privateContributions": 0,
-      "publicContributions": 64
+      "totalContributions": 2211,
+      "privateContributions": 2190,
+      "publicContributions": 21
+    },
+    {
+      "login": "AungMinKo-tech",
+      "name": "Aung Min Ko",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/195628489?s=96&u=faf374379d0919c6d3bef79a89e248ea4e9888dc&v=4",
+      "location": "Yangon,Myanmar",
+      "company": "Monisoft Development System",
+      "twitterUsername": null,
+      "followers": 43,
+      "totalContributions": 605,
+      "privateContributions": 272,
+      "publicContributions": 333
     },
     {
       "login": "AungThuMyint",
@@ -1775,18 +1799,6 @@
       "totalContributions": 95,
       "privateContributions": 0,
       "publicContributions": 95
-    },
-    {
-      "login": "gyiptgyipt",
-      "name": "Htet Wai Yan",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/100279699?s=96&u=8b157b267c190f822432d4b8f691287eb96a2189&v=4",
-      "location": "Myanmar",
-      "company": "ROM Dynamics",
-      "twitterUsername": null,
-      "followers": 43,
-      "totalContributions": 304,
-      "privateContributions": 38,
-      "publicContributions": 266
     },
     {
       "login": "htetwaiyan",
@@ -1808,8 +1820,8 @@
       "company": "Full-Stack Developer",
       "twitterUsername": "devkonyan",
       "followers": 43,
-      "totalContributions": 1498,
-      "privateContributions": 1432,
+      "totalContributions": 1355,
+      "privateContributions": 1289,
       "publicContributions": 66
     },
     {
@@ -1825,6 +1837,18 @@
       "publicContributions": 7
     },
     {
+      "login": "ravichhabra",
+      "name": "Ravi Chhabra",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/20920?s=96&v=4",
+      "location": "Yangon, Myanmar",
+      "company": "NovaSteps Technologies",
+      "twitterUsername": null,
+      "followers": 43,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
       "login": "thethmuu",
       "name": "Thet Hmuu",
       "avatarUrl": "https://avatars.githubusercontent.com/u/34370127?s=96&u=1688f3d3ee0ef0ce9238eda684fb3fa049df5288&v=4",
@@ -1832,9 +1856,45 @@
       "company": "SupaCart",
       "twitterUsername": null,
       "followers": 43,
-      "totalContributions": 758,
-      "privateContributions": 734,
-      "publicContributions": 24
+      "totalContributions": 806,
+      "privateContributions": 793,
+      "publicContributions": 13
+    },
+    {
+      "login": "wintwah243",
+      "name": "Wint Wah Kyaw Soe",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/142196738?s=96&u=df9abdb72716b7ce083902efec290afdff995c50&v=4",
+      "location": "Yangon",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 43,
+      "totalContributions": 426,
+      "privateContributions": 173,
+      "publicContributions": 253
+    },
+    {
+      "login": "zenzue",
+      "name": "Aung Myat Thu",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/19271340?s=96&u=87c29fad1b98dda4a41dffd2f97579c29e299f1e&v=4",
+      "location": "Myanmar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 43,
+      "totalContributions": 129,
+      "privateContributions": 1,
+      "publicContributions": 128
+    },
+    {
+      "login": "AXOM959",
+      "name": "AXOM959",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/148672423?s=96&u=d392ee0499889f18315edf972874377d5cacdad5&v=4",
+      "location": "Myanmar",
+      "company": "@https-github-com-myanmar",
+      "twitterUsername": null,
+      "followers": 42,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
     },
     {
       "login": "brainseedcodelab",
@@ -1868,57 +1928,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 42,
-      "totalContributions": 5,
+      "totalContributions": 4,
       "privateContributions": 0,
-      "publicContributions": 5
-    },
-    {
-      "login": "ravichhabra",
-      "name": "Ravi Chhabra",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/20920?s=96&v=4",
-      "location": "Yangon, Myanmar",
-      "company": "NovaSteps Technologies",
-      "twitterUsername": null,
-      "followers": 42,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
-      "login": "yenaingtun-dev",
-      "name": "Ye Naing Tun",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/59411234?s=96&u=1918f9d1016138a608631ee0ee0d5ecbecf7281b&v=4",
-      "location": "Yangon",
-      "company": "GMO Z.com",
-      "twitterUsername": "Sammy_999_",
-      "followers": 42,
-      "totalContributions": 2169,
-      "privateContributions": 2148,
-      "publicContributions": 21
-    },
-    {
-      "login": "zenzue",
-      "name": "Aung Myat Thu",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/19271340?s=96&u=87c29fad1b98dda4a41dffd2f97579c29e299f1e&v=4",
-      "location": "Myanmar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 42,
-      "totalContributions": 129,
-      "privateContributions": 1,
-      "publicContributions": 128
-    },
-    {
-      "login": "AXOM959",
-      "name": "AXOM959",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/148672423?s=96&u=d392ee0499889f18315edf972874377d5cacdad5&v=4",
-      "location": "Myanmar",
-      "company": "@https-github-com-myanmar",
-      "twitterUsername": null,
-      "followers": 41,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
+      "publicContributions": 4
     },
     {
       "login": "heintayzar-hm",
@@ -1928,21 +1940,9 @@
       "company": null,
       "twitterUsername": "heintayzarhm",
       "followers": 41,
-      "totalContributions": 1060,
-      "privateContributions": 1060,
+      "totalContributions": 1075,
+      "privateContributions": 1075,
       "publicContributions": 0
-    },
-    {
-      "login": "MrZXN777",
-      "name": "zxn",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/182260354?s=96&u=f69fc64ca7f1d3e67f89be6848237292e388846c&v=4",
-      "location": "myanmar",
-      "company": "VENTAL",
-      "twitterUsername": null,
-      "followers": 41,
-      "totalContributions": 139,
-      "privateContributions": 0,
-      "publicContributions": 139
     },
     {
       "login": "pyaephyohein",
@@ -1957,15 +1957,39 @@
       "publicContributions": 64
     },
     {
+      "login": "yankyaw-moe",
+      "name": "Yan Kyaw Moe",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/43349380?s=96&u=7c4dd7e81e2047385f9744e55c2a83a79ed28343&v=4",
+      "location": "Yangon, Myanmar",
+      "company": null,
+      "twitterUsername": "yarnkyaw_dev",
+      "followers": 41,
+      "totalContributions": 810,
+      "privateContributions": 810,
+      "publicContributions": 0
+    },
+    {
+      "login": "Fontzs",
+      "name": "Ingcheon",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/75369477?s=96&u=e51552f5acac6b435db1e9e629de94b31d05484a&v=4",
+      "location": "Northern Myanmar",
+      "company": "StackNeverOverflow!",
+      "twitterUsername": null,
+      "followers": 40,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
       "login": "HtetAungKhant23",
       "name": "Htet Aung Khant",
       "avatarUrl": "https://avatars.githubusercontent.com/u/112607740?s=96&u=73d8390d8611905f9bbbbae69e80108eba1e6145&v=4",
       "location": "Thingangyun, Yangon",
       "company": "@Xsphere-Dev",
       "twitterUsername": null,
-      "followers": 40,
-      "totalContributions": 1641,
-      "privateContributions": 1456,
+      "followers": 39,
+      "totalContributions": 1722,
+      "privateContributions": 1537,
       "publicContributions": 185
     },
     {
@@ -1988,33 +2012,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 39,
-      "totalContributions": 1116,
+      "totalContributions": 1085,
       "privateContributions": 188,
-      "publicContributions": 928
-    },
-    {
-      "login": "yankyaw-moe",
-      "name": "Yan Kyaw Moe",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/43349380?s=96&u=7c4dd7e81e2047385f9744e55c2a83a79ed28343&v=4",
-      "location": "Yangon, Myanmar",
-      "company": null,
-      "twitterUsername": "yarnkyaw_dev",
-      "followers": 39,
-      "totalContributions": 841,
-      "privateContributions": 839,
-      "publicContributions": 2
-    },
-    {
-      "login": "Fontzs",
-      "name": "Ingcheon",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/75369477?s=96&u=e51552f5acac6b435db1e9e629de94b31d05484a&v=4",
-      "location": "Northern Myanmar",
-      "company": "StackNeverOverflow!",
-      "twitterUsername": null,
-      "followers": 38,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
+      "publicContributions": 897
     },
     {
       "login": "htooaungphyolwin",
@@ -2024,8 +2024,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 38,
-      "totalContributions": 2214,
-      "privateContributions": 2187,
+      "totalContributions": 2512,
+      "privateContributions": 2485,
       "publicContributions": 27
     },
     {
@@ -2036,9 +2036,9 @@
       "company": "NIS",
       "twitterUsername": null,
       "followers": 38,
-      "totalContributions": 415,
+      "totalContributions": 413,
       "privateContributions": 0,
-      "publicContributions": 415
+      "publicContributions": 413
     },
     {
       "login": "nnha19",
@@ -2060,8 +2060,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 37,
-      "totalContributions": 1787,
-      "privateContributions": 1785,
+      "totalContributions": 1788,
+      "privateContributions": 1786,
       "publicContributions": 2
     },
     {
@@ -2084,8 +2084,8 @@
       "company": "@RAYHUB-STW @BDATA-YGN @Ray-Hub-Academy",
       "twitterUsername": "moe_kyaw_soe",
       "followers": 37,
-      "totalContributions": 1324,
-      "privateContributions": 1267,
+      "totalContributions": 1343,
+      "privateContributions": 1286,
       "publicContributions": 57
     },
     {
@@ -2108,9 +2108,9 @@
       "company": "Message Spring",
       "twitterUsername": "yanminthwin",
       "followers": 37,
-      "totalContributions": 5427,
-      "privateContributions": 4540,
-      "publicContributions": 887
+      "totalContributions": 5905,
+      "privateContributions": 4911,
+      "publicContributions": 994
     },
     {
       "login": "adpmk112",
@@ -2120,20 +2120,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 36,
-      "totalContributions": 225,
-      "privateContributions": 225,
-      "publicContributions": 0
-    },
-    {
-      "login": "CraziiIvan",
-      "name": "Kaung Thant",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/104026643?s=96&u=475c944e1ade30abd3014e92d0a3284bb6127aa0&v=4",
-      "location": "Mandalay, Myanmar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 36,
-      "totalContributions": 3074,
-      "privateContributions": 3074,
+      "totalContributions": 251,
+      "privateContributions": 251,
       "publicContributions": 0
     },
     {
@@ -2168,9 +2156,9 @@
       "company": "Webhub Myanmar",
       "twitterUsername": "htetmyat",
       "followers": 36,
-      "totalContributions": 4,
+      "totalContributions": 5,
       "privateContributions": 0,
-      "publicContributions": 4
+      "publicContributions": 5
     },
     {
       "login": "khunaungpaing",
@@ -2180,9 +2168,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 36,
-      "totalContributions": 133,
+      "totalContributions": 159,
       "privateContributions": 0,
-      "publicContributions": 133
+      "publicContributions": 159
     },
     {
       "login": "khunzohn",
@@ -2192,8 +2180,8 @@
       "company": "BandLab",
       "twitterUsername": null,
       "followers": 36,
-      "totalContributions": 761,
-      "privateContributions": 761,
+      "totalContributions": 789,
+      "privateContributions": 789,
       "publicContributions": 0
     },
     {
@@ -2204,21 +2192,9 @@
       "company": "ACE Data System",
       "twitterUsername": null,
       "followers": 36,
-      "totalContributions": 155,
-      "privateContributions": 128,
+      "totalContributions": 189,
+      "privateContributions": 162,
       "publicContributions": 27
-    },
-    {
-      "login": "mmktw07",
-      "name": "ZALKO",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/130892450?s=96&u=b1bb48853c673a5cb312eb435933bd2cb25f2448&v=4",
-      "location": "Myanmar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 36,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
     },
     {
       "login": "Pyaesone-Khant",
@@ -2228,9 +2204,9 @@
       "company": "nexcode",
       "twitterUsername": null,
       "followers": 36,
-      "totalContributions": 1385,
-      "privateContributions": 1041,
-      "publicContributions": 344
+      "totalContributions": 1651,
+      "privateContributions": 1313,
+      "publicContributions": 338
     },
     {
       "login": "sithupaing",
@@ -2245,13 +2221,61 @@
       "publicContributions": 0
     },
     {
+      "login": "yellhtetaung",
+      "name": "Ye Htet Aung",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/66383566?s=96&u=7a237ed3b70c6a5f1bc41919185bca7cbe3beaad&v=4",
+      "location": "Yangon, Myanmar",
+      "company": "uab Fintech",
+      "twitterUsername": null,
+      "followers": 36,
+      "totalContributions": 97,
+      "privateContributions": 42,
+      "publicContributions": 55
+    },
+    {
+      "login": "ashein-codethedreams",
+      "name": "Ashein",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/61369149?s=96&u=5ed909a57361fea75c434291043b130bb149ff56&v=4",
+      "location": "Yangon",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 35,
+      "totalContributions": 232,
+      "privateContributions": 67,
+      "publicContributions": 165
+    },
+    {
+      "login": "peterlianpi",
+      "name": "Peter",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/36624809?s=96&u=610fc186b02da91d756f9c94af465ac72eeb464c&v=4",
+      "location": "Myanmar",
+      "company": "Global Technology Group",
+      "twitterUsername": "peterlianpi",
+      "followers": 35,
+      "totalContributions": 17806,
+      "privateContributions": 12987,
+      "publicContributions": 4819
+    },
+    {
+      "login": "quincynyan",
+      "name": "Quincy Nyan",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/65074780?s=96&u=99071e6183301612c67a31e85e0cf9dba9697b3c&v=4",
+      "location": "Myanmar",
+      "company": "@NaughtyLittleGays",
+      "twitterUsername": "QuincyNyan",
+      "followers": 35,
+      "totalContributions": 168,
+      "privateContributions": 13,
+      "publicContributions": 155
+    },
+    {
       "login": "thanhtuaung",
       "name": "Than Htoo Aung",
       "avatarUrl": "https://avatars.githubusercontent.com/u/116297911?s=96&u=6108d2078ca89ec1337c9bb8295434b2518aa599&v=4",
       "location": "Mandalay",
       "company": "GIC-Myanmar",
       "twitterUsername": null,
-      "followers": 36,
+      "followers": 35,
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
@@ -2263,70 +2287,34 @@
       "location": "Yangon",
       "company": "Freelancer",
       "twitterUsername": null,
-      "followers": 36,
+      "followers": 35,
       "totalContributions": 68,
       "privateContributions": 0,
       "publicContributions": 68
     },
     {
-      "login": "yellhtetaung",
-      "name": "Ye Htet Aung",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/66383566?s=96&u=7a237ed3b70c6a5f1bc41919185bca7cbe3beaad&v=4",
-      "location": "Yangon, Myanmar",
-      "company": "uab Fintech",
-      "twitterUsername": null,
-      "followers": 36,
-      "totalContributions": 90,
-      "privateContributions": 35,
-      "publicContributions": 55
-    },
-    {
-      "login": "knwin",
-      "name": "Kyaw Naing Win",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6437533?s=96&v=4",
-      "location": "Myanmar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 35,
-      "totalContributions": 147,
-      "privateContributions": 94,
-      "publicContributions": 53
-    },
-    {
-      "login": "peterlianpi",
-      "name": "Peter",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/36624809?s=96&u=cd1a9d22c517d1d12fa11a0ea25ede3177c2d87a&v=4",
-      "location": "Myanmar",
-      "company": "Global Technology Group",
-      "twitterUsername": "peterlianpi",
-      "followers": 35,
-      "totalContributions": 14640,
-      "privateContributions": 10320,
-      "publicContributions": 4320
-    },
-    {
-      "login": "ashein-codethedreams",
-      "name": "Ashein",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/61369149?s=96&u=5ed909a57361fea75c434291043b130bb149ff56&v=4",
-      "location": "Yangon",
+      "login": "CraziiIvan",
+      "name": "Kaung Thant",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/104026643?s=96&u=475c944e1ade30abd3014e92d0a3284bb6127aa0&v=4",
+      "location": "Mandalay, Myanmar",
       "company": null,
       "twitterUsername": null,
       "followers": 34,
-      "totalContributions": 226,
-      "privateContributions": 67,
-      "publicContributions": 159
-    },
-    {
-      "login": "Code-L0V3R",
-      "name": "0xl0v3r",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/16973826?s=96&u=45948df8cd23ef54dea288dc4009e52e35a02783&v=4",
-      "location": "Myanmar",
-      "company": null,
-      "twitterUsername": "0xl0v3r",
-      "followers": 34,
-      "totalContributions": 0,
-      "privateContributions": 0,
+      "totalContributions": 3492,
+      "privateContributions": 3492,
       "publicContributions": 0
+    },
+    {
+      "login": "farout101",
+      "name": "Mg Pyue",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/94994299?s=96&u=12cbed924f3c22ab717404d3ae185177eca05d0a&v=4",
+      "location": "Yangon, Myanmar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 34,
+      "totalContributions": 622,
+      "privateContributions": 178,
+      "publicContributions": 444
     },
     {
       "login": "felixaung",
@@ -2336,15 +2324,39 @@
       "company": null,
       "twitterUsername": null,
       "followers": 34,
-      "totalContributions": 784,
-      "privateContributions": 742,
+      "totalContributions": 777,
+      "privateContributions": 735,
       "publicContributions": 42
     },
     {
-      "login": "Pyae-Phyo-Lin",
-      "name": "PYAE PHYO",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/38128793?s=96&u=3b8164851f9a61dd25b3b3b538e88dbedd3b5444&v=4",
-      "location": "Myanmar, Yangon.",
+      "login": "jironemo",
+      "name": "Aung Khaing Khant",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/55285418?s=96&u=b470dcf4495b58b59b1a2f929274520f8038c4f9&v=4",
+      "location": "Mandalay, Myanmar",
+      "company": "AdventSoft",
+      "twitterUsername": null,
+      "followers": 34,
+      "totalContributions": 100,
+      "privateContributions": 24,
+      "publicContributions": 76
+    },
+    {
+      "login": "knwin",
+      "name": "Kyaw Naing Win",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6437533?s=96&v=4",
+      "location": "Myanmar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 34,
+      "totalContributions": 156,
+      "privateContributions": 103,
+      "publicContributions": 53
+    },
+    {
+      "login": "mmktw07",
+      "name": "ZALKO",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/130892450?s=96&u=b1bb48853c673a5cb312eb435933bd2cb25f2448&v=4",
+      "location": "Myanmar",
       "company": null,
       "twitterUsername": null,
       "followers": 34,
@@ -2353,28 +2365,16 @@
       "publicContributions": 0
     },
     {
-      "login": "quincynyan",
-      "name": "Quincy Nyan",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/65074780?s=96&u=99071e6183301612c67a31e85e0cf9dba9697b3c&v=4",
+      "login": "Code-L0V3R",
+      "name": "0xl0v3r",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/16973826?s=96&u=45948df8cd23ef54dea288dc4009e52e35a02783&v=4",
       "location": "Myanmar",
-      "company": "@NaughtyLittleGays",
-      "twitterUsername": "QuincyNyan",
-      "followers": 34,
-      "totalContributions": 166,
-      "privateContributions": 13,
-      "publicContributions": 153
-    },
-    {
-      "login": "ThinThinzarHtet",
-      "name": "Thin Thinzar Htet",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/56788855?s=96&u=dde1b8b43c48ec43244293ea9bcfe3a3baef4b78&v=4",
-      "location": "Yangon, Myanmar",
       "company": null,
-      "twitterUsername": null,
-      "followers": 34,
-      "totalContributions": 45,
+      "twitterUsername": "0xl0v3r",
+      "followers": 33,
+      "totalContributions": 0,
       "privateContributions": 0,
-      "publicContributions": 45
+      "publicContributions": 0
     },
     {
       "login": "HAstral",
@@ -2387,30 +2387,6 @@
       "totalContributions": 84,
       "privateContributions": 23,
       "publicContributions": 61
-    },
-    {
-      "login": "jironemo",
-      "name": "Aung Khaing Khant",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/55285418?s=96&u=b470dcf4495b58b59b1a2f929274520f8038c4f9&v=4",
-      "location": "Mandalay, Myanmar",
-      "company": "AdventSoft",
-      "twitterUsername": null,
-      "followers": 33,
-      "totalContributions": 101,
-      "privateContributions": 24,
-      "publicContributions": 77
-    },
-    {
-      "login": "k-4T",
-      "name": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/72242916?s=96&u=118eec893ad841f469d1231d5b3566ee3cd5886e&v=4",
-      "location": "Myanmar, Yangon",
-      "company": "Nanyang @WangLi-15",
-      "twitterUsername": null,
-      "followers": 33,
-      "totalContributions": 1247,
-      "privateContributions": 1245,
-      "publicContributions": 2
     },
     {
       "login": "khuntunlar",
@@ -2432,21 +2408,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 33,
-      "totalContributions": 201,
-      "privateContributions": 16,
-      "publicContributions": 185
-    },
-    {
-      "login": "minsuwai",
-      "name": "Min Su Wai",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/78011657?s=96&u=aecc4b382e87dce25fed1852199d7df8b7b7a72e&v=4",
-      "location": "Yangon",
-      "company": "Web Developer",
-      "twitterUsername": null,
-      "followers": 33,
-      "totalContributions": 14,
-      "privateContributions": 0,
-      "publicContributions": 14
+      "totalContributions": 243,
+      "privateContributions": 35,
+      "publicContributions": 208
     },
     {
       "login": "Phochit",
@@ -2473,52 +2437,52 @@
       "publicContributions": 4
     },
     {
-      "login": "thanhtutzaw",
-      "name": "Than Htut Zaw",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/71011043?s=96&u=cf5013630f8bb371f482a4e0bf3c732b5c64afb2&v=4",
-      "location": "Yangon, Myanmar",
-      "company": null,
-      "twitterUsername": "thanhtutzaw",
-      "followers": 33,
-      "totalContributions": 979,
-      "privateContributions": 976,
-      "publicContributions": 3
-    },
-    {
-      "login": "yelynnpaing",
-      "name": "J Theo",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/99105619?s=96&u=6a612e7fe7700f30a94b709640218f5500e5db44&v=4",
-      "location": "Naypyitaw",
-      "company": "< / >",
-      "twitterUsername": null,
-      "followers": 33,
-      "totalContributions": 1347,
-      "privateContributions": 1296,
-      "publicContributions": 51
-    },
-    {
-      "login": "farout101",
-      "name": "Mg Pyue",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/94994299?s=96&u=12cbed924f3c22ab717404d3ae185177eca05d0a&v=4",
+      "login": "ThinThinzarHtet",
+      "name": "Thin Thinzar Htet",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/56788855?s=96&u=dde1b8b43c48ec43244293ea9bcfe3a3baef4b78&v=4",
       "location": "Yangon, Myanmar",
       "company": null,
       "twitterUsername": null,
-      "followers": 32,
-      "totalContributions": 538,
-      "privateContributions": 189,
-      "publicContributions": 349
-    },
-    {
-      "login": "minkhantthu-developer",
-      "name": "Min Khant Thu",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/154419850?s=96&u=07abbcd140bb8a058542489c86b474e1680a3c3b&v=4",
-      "location": "Yangon,Myanmar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 32,
-      "totalContributions": 0,
+      "followers": 33,
+      "totalContributions": 45,
       "privateContributions": 0,
-      "publicContributions": 0
+      "publicContributions": 45
+    },
+    {
+      "login": "chit-hmue-than-thar",
+      "name": "Chit Hmue Than Thar",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/157205371?s=96&u=2e3ced9c57856a5fecdb6ca338928d1d27258720&v=4",
+      "location": "Mandalay, Myanmar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 32,
+      "totalContributions": 214,
+      "privateContributions": 0,
+      "publicContributions": 214
+    },
+    {
+      "login": "k-4T",
+      "name": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/72242916?s=96&u=118eec893ad841f469d1231d5b3566ee3cd5886e&v=4",
+      "location": "Myanmar, Yangon",
+      "company": "Nanyang @WangLi-15",
+      "twitterUsername": null,
+      "followers": 32,
+      "totalContributions": 1284,
+      "privateContributions": 1282,
+      "publicContributions": 2
+    },
+    {
+      "login": "minsuwai",
+      "name": "Min Su Wai",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/78011657?s=96&u=aecc4b382e87dce25fed1852199d7df8b7b7a72e&v=4",
+      "location": "Yangon",
+      "company": "Web Developer",
+      "twitterUsername": null,
+      "followers": 32,
+      "totalContributions": 14,
+      "privateContributions": 0,
+      "publicContributions": 14
     },
     {
       "login": "myominhtoo",
@@ -2533,60 +2497,72 @@
       "publicContributions": 0
     },
     {
+      "login": "Pyae-Phyo-Lin",
+      "name": "PYAE PHYO",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/38128793?s=96&u=3b8164851f9a61dd25b3b3b538e88dbedd3b5444&v=4",
+      "location": "Myanmar, Yangon.",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 32,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
+      "login": "Ashmoon32",
+      "name": "Ashmoon",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/207898962?s=96&u=89be63b805ef5e947cd2cdc0940f3d430bb5354b&v=4",
+      "location": "Yangon, Myanmar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 31,
+      "totalContributions": 767,
+      "privateContributions": 257,
+      "publicContributions": 510
+    },
+    {
+      "login": "minkhantthu-developer",
+      "name": "Min Khant Thu",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/154419850?s=96&u=07abbcd140bb8a058542489c86b474e1680a3c3b&v=4",
+      "location": "Yangon,Myanmar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 31,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
+      "login": "thanhtutzaw",
+      "name": "Than Htut Zaw",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/71011043?s=96&u=cf5013630f8bb371f482a4e0bf3c732b5c64afb2&v=4",
+      "location": "Yangon, Myanmar",
+      "company": "@docdash-tech",
+      "twitterUsername": "thanhtutzaw",
+      "followers": 31,
+      "totalContributions": 1180,
+      "privateContributions": 1177,
+      "publicContributions": 3
+    },
+    {
       "login": "thisisakn",
       "name": "Aung Kyaw Nyunt (Alex)",
       "avatarUrl": "https://avatars.githubusercontent.com/u/16041510?s=96&u=a6bdde70013c3f453c5f7dbce2356fa6e5ebdba6&v=4",
       "location": "Myanmar",
       "company": null,
       "twitterUsername": null,
-      "followers": 32,
-      "totalContributions": 22,
-      "privateContributions": 20,
-      "publicContributions": 2
-    },
-    {
-      "login": "aungaung99",
-      "name": "Aung Naing Oo",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/57518163?s=96&u=b27bc274f45e1dd5c0a73aa84a2cdb9dcceef9e2&v=4",
-      "location": "Yangon, Myanmar",
-      "company": "@Efficient-Soft",
-      "twitterUsername": null,
       "followers": 31,
-      "totalContributions": 5156,
-      "privateContributions": 5134,
-      "publicContributions": 22
+      "totalContributions": 66,
+      "privateContributions": 21,
+      "publicContributions": 45
     },
     {
-      "login": "chit-hmue-than-thar",
-      "name": "Chit Hmue Than Thar",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/157205371?s=96&u=2e3ced9c57856a5fecdb6ca338928d1d27258720&v=4",
-      "location": "Mandalay, Myanmar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 31,
-      "totalContributions": 234,
-      "privateContributions": 0,
-      "publicContributions": 234
-    },
-    {
-      "login": "empiretylh",
-      "name": "Thura Lin Htut",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/87560915?s=96&u=9ca48c218dd16474c4c39cdd593d13da54f6ccbf&v=4",
+      "login": "thura-aung-dev",
+      "name": "Thura Aung",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/46063089?s=96&u=c3324e980657a78e6d45fa08206d50cf96459b83&v=4",
       "location": "Yangon, Myanmar",
       "company": null,
       "twitterUsername": null,
-      "followers": 31,
-      "totalContributions": 71,
-      "privateContributions": 0,
-      "publicContributions": 71
-    },
-    {
-      "login": "NAXKX11",
-      "name": "NAXKX",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/69805846?s=96&u=dec687f859807571a98caf9b4f974a9ff8e960c6&v=4",
-      "location": "Yangon, Myanmar",
-      "company": "@u/naxkx",
-      "twitterUsername": "naxkx11",
       "followers": 31,
       "totalContributions": 0,
       "privateContributions": 0,
@@ -2600,9 +2576,21 @@
       "company": "IIH/TS/TMM",
       "twitterUsername": null,
       "followers": 31,
-      "totalContributions": 128,
+      "totalContributions": 126,
       "privateContributions": 115,
-      "publicContributions": 13
+      "publicContributions": 11
+    },
+    {
+      "login": "yelynnpaing",
+      "name": "J Theo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/99105619?s=96&u=6a612e7fe7700f30a94b709640218f5500e5db44&v=4",
+      "location": "Naypyitaw",
+      "company": "< / >",
+      "twitterUsername": null,
+      "followers": 31,
+      "totalContributions": 1376,
+      "privateContributions": 1346,
+      "publicContributions": 30
     },
     {
       "login": "yepyaesonetun",
@@ -2617,16 +2605,16 @@
       "publicContributions": 0
     },
     {
-      "login": "Ashmoon32",
-      "name": "Ashmoon",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/207898962?s=96&u=89be63b805ef5e947cd2cdc0940f3d430bb5354b&v=4",
+      "login": "aungaung99",
+      "name": "Aung Naing Oo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/57518163?s=96&u=b27bc274f45e1dd5c0a73aa84a2cdb9dcceef9e2&v=4",
       "location": "Yangon, Myanmar",
-      "company": null,
+      "company": "@Efficient-Soft",
       "twitterUsername": null,
       "followers": 30,
-      "totalContributions": 639,
-      "privateContributions": 117,
-      "publicContributions": 522
+      "totalContributions": 5152,
+      "privateContributions": 5130,
+      "publicContributions": 22
     },
     {
       "login": "DevAdriam",
@@ -2636,9 +2624,33 @@
       "company": null,
       "twitterUsername": null,
       "followers": 30,
-      "totalContributions": 2640,
-      "privateContributions": 2618,
-      "publicContributions": 22
+      "totalContributions": 2829,
+      "privateContributions": 2806,
+      "publicContributions": 23
+    },
+    {
+      "login": "empiretylh",
+      "name": "Thura Lin Htut",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/87560915?s=96&u=9ca48c218dd16474c4c39cdd593d13da54f6ccbf&v=4",
+      "location": "Yangon, Myanmar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 30,
+      "totalContributions": 71,
+      "privateContributions": 0,
+      "publicContributions": 71
+    },
+    {
+      "login": "kyaw-hlaing-soe-dev",
+      "name": "Kyaw Hlaing Soe",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/224587467?s=96&u=8bd48cbc7fbba16773a2c25a0afdbda3dce154f0&v=4",
+      "location": "Yangon, Myanmar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 30,
+      "totalContributions": 1930,
+      "privateContributions": 916,
+      "publicContributions": 1014
     },
     {
       "login": "nainghtetlinn",
@@ -2648,9 +2660,21 @@
       "company": null,
       "twitterUsername": "naingdev",
       "followers": 30,
-      "totalContributions": 1025,
-      "privateContributions": 284,
-      "publicContributions": 741
+      "totalContributions": 1032,
+      "privateContributions": 158,
+      "publicContributions": 874
+    },
+    {
+      "login": "NAXKX11",
+      "name": "NAXKX",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/69805846?s=96&u=dec687f859807571a98caf9b4f974a9ff8e960c6&v=4",
+      "location": "Yangon, Myanmar",
+      "company": "@u/naxkx",
+      "twitterUsername": "naxkx11",
+      "followers": 30,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
     },
     {
       "login": "orcakrilozona",
@@ -2672,9 +2696,9 @@
       "company": "TTA",
       "twitterUsername": "thantoeaungat",
       "followers": 30,
-      "totalContributions": 363,
+      "totalContributions": 379,
       "privateContributions": 0,
-      "publicContributions": 363
+      "publicContributions": 379
     },
     {
       "login": "thetwaiaung-dev",
@@ -2696,33 +2720,21 @@
       "company": "Devpph",
       "twitterUsername": null,
       "followers": 30,
-      "totalContributions": 151,
-      "privateContributions": 75,
-      "publicContributions": 76
+      "totalContributions": 163,
+      "privateContributions": 88,
+      "publicContributions": 75
     },
     {
-      "login": "thura-aung-dev",
-      "name": "Thura Aung",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/46063089?s=96&u=c3324e980657a78e6d45fa08206d50cf96459b83&v=4",
-      "location": "Yangon, Myanmar",
-      "company": null,
+      "login": "thuya-hacktilizer",
+      "name": "Thuya",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/121413208?s=96&u=7ff719c74401f5658a592cccab1d6b3368fdba7d&v=4",
+      "location": "Myanmar",
+      "company": "Hacktilizer",
       "twitterUsername": null,
       "followers": 30,
-      "totalContributions": 0,
+      "totalContributions": 2,
       "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
-      "login": "yellhtet-ux",
-      "name": "Ye Andrew Htet",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/80539872?s=96&u=8b17d33372efd75eba05a6a843ab06b00e62241f&v=4",
-      "location": "Maymyo/Myanmar",
-      "company": "Onenex",
-      "twitterUsername": "theAndrew____",
-      "followers": 30,
-      "totalContributions": 82,
-      "privateContributions": 46,
-      "publicContributions": 36
+      "publicContributions": 2
     },
     {
       "login": "9Shiro9",
@@ -2737,30 +2749,6 @@
       "publicContributions": 50
     },
     {
-      "login": "bhonemyintmyat",
-      "name": "Phone Myint Myat",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/123240736?s=96&u=819489bc7dd6f490395ab124179365d38755ef71&v=4",
-      "location": "Myanmar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 29,
-      "totalContributions": 559,
-      "privateContributions": 227,
-      "publicContributions": 332
-    },
-    {
-      "login": "htetsoemoe",
-      "name": "Soe Moe Htet",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/92364327?s=96&u=6068dc515b85669b5db5a0ea5ff249db740d9936&v=4",
-      "location": "Mandalay, Myanmar.",
-      "company": "Nexa Core IT Solutions Co., Ltd.",
-      "twitterUsername": null,
-      "followers": 29,
-      "totalContributions": 218,
-      "privateContributions": 0,
-      "publicContributions": 218
-    },
-    {
       "login": "kaungkhantlynn",
       "name": "KaungKhantLynn",
       "avatarUrl": "https://avatars.githubusercontent.com/u/11371055?s=96&u=beedbc01e39c017116ac56ae166227337624cc3c&v=4",
@@ -2773,18 +2761,6 @@
       "publicContributions": 0
     },
     {
-      "login": "KraftReport",
-      "name": "Myo Set Paing",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/138693417?s=96&u=5e11517f2ada8caa737d60de1e19f1ca33a68a07&v=4",
-      "location": "Yangon",
-      "company": "AGGA.IO Ltd;",
-      "twitterUsername": null,
-      "followers": 29,
-      "totalContributions": 123,
-      "privateContributions": 103,
-      "publicContributions": 20
-    },
-    {
       "login": "kyawkoko232",
       "name": "Kyaw Ko Ko",
       "avatarUrl": "https://avatars.githubusercontent.com/u/79512731?s=96&u=9897017793e95d5eeb6104e2efcb97bcb844c957&v=4",
@@ -2792,8 +2768,8 @@
       "company": "-",
       "twitterUsername": "kyawkoko232",
       "followers": 29,
-      "totalContributions": 7117,
-      "privateContributions": 7115,
+      "totalContributions": 7719,
+      "privateContributions": 7717,
       "publicContributions": 2
     },
     {
@@ -2809,18 +2785,6 @@
       "publicContributions": 415
     },
     {
-      "login": "myatminag",
-      "name": "Myat Min Aung",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/96657282?s=96&u=5173cefeaf1664202f078f968ca8f344e5d6c2f5&v=4",
-      "location": "Yangon, Myanmar",
-      "company": "AYA Bank (Innovation Labs)",
-      "twitterUsername": null,
-      "followers": 29,
-      "totalContributions": 2666,
-      "privateContributions": 2632,
-      "publicContributions": 34
-    },
-    {
       "login": "myokyawhtun",
       "name": "Myo Kyaw Htun",
       "avatarUrl": "https://avatars.githubusercontent.com/u/295096?s=96&v=4",
@@ -2831,18 +2795,6 @@
       "totalContributions": 20,
       "privateContributions": 20,
       "publicContributions": 0
-    },
-    {
-      "login": "newarjun101",
-      "name": "Arjun",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/62893105?s=96&u=9b26cd3a743b78d99173a07aef205600e4138f46&v=4",
-      "location": "Yangon",
-      "company": "KBZ Bank",
-      "twitterUsername": null,
-      "followers": 29,
-      "totalContributions": 88,
-      "privateContributions": 28,
-      "publicContributions": 60
     },
     {
       "login": "ohnmar-dev",
@@ -2876,8 +2828,8 @@
       "company": "LEARN ROUTER",
       "twitterUsername": null,
       "followers": 29,
-      "totalContributions": 564,
-      "privateContributions": 557,
+      "totalContributions": 572,
+      "privateContributions": 565,
       "publicContributions": 7
     },
     {
@@ -2888,33 +2840,9 @@
       "company": "@Efficient-Soft",
       "twitterUsername": null,
       "followers": 29,
-      "totalContributions": 1371,
-      "privateContributions": 1336,
+      "totalContributions": 1360,
+      "privateContributions": 1325,
       "publicContributions": 35
-    },
-    {
-      "login": "VladZawinski",
-      "name": "Vladimir Zawinski",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/28014750?s=96&u=b93882b06db8642c6ba527d0e2976a26dd9e6ac7&v=4",
-      "location": "Yangon",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 29,
-      "totalContributions": 23,
-      "privateContributions": 20,
-      "publicContributions": 3
-    },
-    {
-      "login": "aelayyuu",
-      "name": "Aung Ye Zaw",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/68589636?s=96&u=994bc5a73035600d1f22bb94ac69fc37fa088f0f&v=4",
-      "location": "Yangon",
-      "company": "thanlar.site",
-      "twitterUsername": "aungyezaw529",
-      "followers": 28,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
     },
     {
       "login": "AungMyoAyeDev",
@@ -2924,9 +2852,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 28,
-      "totalContributions": 703,
-      "privateContributions": 141,
-      "publicContributions": 562
+      "totalContributions": 723,
+      "privateContributions": 176,
+      "publicContributions": 547
+    },
+    {
+      "login": "bhonemyintmyat",
+      "name": "Phone Myint Myat",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/123240736?s=96&u=819489bc7dd6f490395ab124179365d38755ef71&v=4",
+      "location": "Myanmar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 28,
+      "totalContributions": 577,
+      "privateContributions": 227,
+      "publicContributions": 350
     },
     {
       "login": "duckeydev",
@@ -2936,9 +2876,9 @@
       "company": "@netgoat-xyz, Indonesian International School Yangon",
       "twitterUsername": "duckeydev",
       "followers": 28,
-      "totalContributions": 630,
-      "privateContributions": 179,
-      "publicContributions": 451
+      "totalContributions": 578,
+      "privateContributions": 155,
+      "publicContributions": 423
     },
     {
       "login": "hewhounknown",
@@ -2948,9 +2888,33 @@
       "company": null,
       "twitterUsername": null,
       "followers": 28,
-      "totalContributions": 18,
-      "privateContributions": 18,
+      "totalContributions": 16,
+      "privateContributions": 16,
       "publicContributions": 0
+    },
+    {
+      "login": "htetsoemoe",
+      "name": "Soe Moe Htet",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/92364327?s=96&u=6068dc515b85669b5db5a0ea5ff249db740d9936&v=4",
+      "location": "Mandalay, Myanmar.",
+      "company": "Nexa Core IT Solutions Co., Ltd.",
+      "twitterUsername": null,
+      "followers": 28,
+      "totalContributions": 219,
+      "privateContributions": 0,
+      "publicContributions": 219
+    },
+    {
+      "login": "KraftReport",
+      "name": "Myo Set Paing",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/138693417?s=96&u=5e11517f2ada8caa737d60de1e19f1ca33a68a07&v=4",
+      "location": "Yangon",
+      "company": "AGGA.IO Ltd;",
+      "twitterUsername": null,
+      "followers": 28,
+      "totalContributions": 116,
+      "privateContributions": 103,
+      "publicContributions": 13
     },
     {
       "login": "kyawt98",
@@ -2963,18 +2927,6 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
-    },
-    {
-      "login": "KyawZin-boop",
-      "name": "Kyaw Zin Thant",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/74406220?s=96&u=954b2276c0f684b7ee4df5a5a5287993dd3038f2&v=4",
-      "location": "Yangon, Myanmar",
-      "company": "Thetys Software Company",
-      "twitterUsername": null,
-      "followers": 28,
-      "totalContributions": 30,
-      "privateContributions": 0,
-      "publicContributions": 30
     },
     {
       "login": "mm-digital-solutions",
@@ -2996,9 +2948,9 @@
       "company": "Crossworks Myanmar",
       "twitterUsername": null,
       "followers": 28,
-      "totalContributions": 2953,
-      "privateContributions": 1430,
-      "publicContributions": 1523
+      "totalContributions": 3091,
+      "privateContributions": 1486,
+      "publicContributions": 1605
     },
     {
       "login": "Pi1998",
@@ -3020,21 +2972,21 @@
       "company": "Metateam Myanmar",
       "twitterUsername": null,
       "followers": 28,
-      "totalContributions": 146,
-      "privateContributions": 123,
+      "totalContributions": 130,
+      "privateContributions": 107,
       "publicContributions": 23
     },
     {
-      "login": "VijayKumarKTG",
-      "name": "Vijay Kumar",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/50508427?s=96&u=1956d3a70a890019bda088332259a40db087adef&v=4",
-      "location": "Mandalay, Myanmar",
-      "company": "University Of Computer Studies, Mandalay",
+      "login": "VladZawinski",
+      "name": "Vladimir Zawinski",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/28014750?s=96&u=b93882b06db8642c6ba527d0e2976a26dd9e6ac7&v=4",
+      "location": "Yangon",
+      "company": null,
       "twitterUsername": null,
       "followers": 28,
-      "totalContributions": 215,
-      "privateContributions": 211,
-      "publicContributions": 4
+      "totalContributions": 23,
+      "privateContributions": 20,
+      "publicContributions": 3
     },
     {
       "login": "wunnaaung-dev",
@@ -3044,9 +2996,33 @@
       "company": null,
       "twitterUsername": null,
       "followers": 28,
-      "totalContributions": 274,
+      "totalContributions": 283,
       "privateContributions": 0,
-      "publicContributions": 274
+      "publicContributions": 283
+    },
+    {
+      "login": "yellhtet-ux",
+      "name": "Ye Andrew Htet",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/80539872?s=96&u=8b17d33372efd75eba05a6a843ab06b00e62241f&v=4",
+      "location": "Maymyo/Myanmar",
+      "company": "Onenex",
+      "twitterUsername": "theAndrew____",
+      "followers": 28,
+      "totalContributions": 102,
+      "privateContributions": 66,
+      "publicContributions": 36
+    },
+    {
+      "login": "aelayyuu",
+      "name": "Aung Ye Zaw",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/68589636?s=96&u=994bc5a73035600d1f22bb94ac69fc37fa088f0f&v=4",
+      "location": "Yangon",
+      "company": "thanlar.site",
+      "twitterUsername": "aungyezaw529",
+      "followers": 27,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
     },
     {
       "login": "AungPyae-Phyo",
@@ -3061,6 +3037,30 @@
       "publicContributions": 0
     },
     {
+      "login": "AungPyaeSoneUCS",
+      "name": "Aung Pyae Sone",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/72586836?s=96&u=dea07a7a4fd2a2bc98f7ce07c3556b41f31079a2&v=4",
+      "location": "Yangon",
+      "company": "InfinityIT",
+      "twitterUsername": null,
+      "followers": 27,
+      "totalContributions": 4417,
+      "privateContributions": 94,
+      "publicContributions": 4323
+    },
+    {
+      "login": "dr-kaung-khant-ko-ko-han",
+      "name": "Control System Engineering - CSE MM",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/59757564?s=96&v=4",
+      "location": "Yangon",
+      "company": "CSEMM",
+      "twitterUsername": null,
+      "followers": 27,
+      "totalContributions": 206,
+      "privateContributions": 0,
+      "publicContributions": 206
+    },
+    {
       "login": "HlaingHpone1",
       "name": "Hlaing Hpone",
       "avatarUrl": "https://avatars.githubusercontent.com/u/159295732?s=96&u=ceaf67446d420fe94e0f120df6f1a48c3118e5b3&v=4",
@@ -3068,45 +3068,45 @@
       "company": null,
       "twitterUsername": null,
       "followers": 27,
-      "totalContributions": 479,
-      "privateContributions": 320,
-      "publicContributions": 159
+      "totalContributions": 503,
+      "privateContributions": 354,
+      "publicContributions": 149
     },
     {
-      "login": "its-aprilleon",
-      "name": "Thet Htar Yee Maung",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/135531795?s=96&u=cb6739659c48b083ece8fd6ca07b3fb33ea038fe&v=4",
+      "login": "KyawZin-boop",
+      "name": "Kyaw Zin Thant",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/74406220?s=96&u=954b2276c0f684b7ee4df5a5a5287993dd3038f2&v=4",
       "location": "Yangon, Myanmar",
-      "company": null,
+      "company": "Thetys Software Company",
       "twitterUsername": null,
       "followers": 27,
-      "totalContributions": 0,
+      "totalContributions": 30,
       "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
-      "login": "kyawyethu-u",
-      "name": "Kyawye Thu",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/110986082?s=96&u=4226d9379428668fa8e4e2277e3c840c484bc267&v=4",
-      "location": "Myanmar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 27,
-      "totalContributions": 8,
-      "privateContributions": 0,
-      "publicContributions": 8
+      "publicContributions": 30
     },
     {
       "login": "MgThiha-Coding",
       "name": "Min Thiha Aung (James)",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/155175594?s=96&u=52c1274cc472fc4b5d11f00578ed8070bf009c89&v=4",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/155175594?s=96&u=2a11158e9353277f9de7d68db22716f0cae7a9cd&v=4",
       "location": "Mandalay , Burma",
       "company": "NexaLogic",
       "twitterUsername": null,
       "followers": 27,
-      "totalContributions": 326,
-      "privateContributions": 267,
-      "publicContributions": 59
+      "totalContributions": 386,
+      "privateContributions": 315,
+      "publicContributions": 71
+    },
+    {
+      "login": "MoriartyLink",
+      "name": "Min Thu Khaing",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/151455290?s=96&u=821acc6ea6048397dd0c2703945eada9d93814cc&v=4",
+      "location": "Yangon",
+      "company": "myanSEED",
+      "twitterUsername": null,
+      "followers": 27,
+      "totalContributions": 842,
+      "privateContributions": 281,
+      "publicContributions": 561
     },
     {
       "login": "mrlinnth",
@@ -3116,9 +3116,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 27,
-      "totalContributions": 1696,
-      "privateContributions": 1187,
-      "publicContributions": 509
+      "totalContributions": 1735,
+      "privateContributions": 1300,
+      "publicContributions": 435
+    },
+    {
+      "login": "myatminag",
+      "name": "Myat Min Aung",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/96657282?s=96&u=5173cefeaf1664202f078f968ca8f344e5d6c2f5&v=4",
+      "location": "Yangon, Myanmar",
+      "company": "AYA Bank (Innovation Labs)",
+      "twitterUsername": null,
+      "followers": 27,
+      "totalContributions": 2402,
+      "privateContributions": 2371,
+      "publicContributions": 31
     },
     {
       "login": "paingsoekhant-coding",
@@ -3133,18 +3145,6 @@
       "publicContributions": 8
     },
     {
-      "login": "PeterHyperAung",
-      "name": "Min Phone Aung",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/88699874?s=96&u=c9218fcdc18450a9d67f914c94fc892becea994f&v=4",
-      "location": "Yangon,Myanmar",
-      "company": "Startin Point Pte Ltd",
-      "twitterUsername": "PeterHyper_Aung",
-      "followers": 27,
-      "totalContributions": 41,
-      "privateContributions": 35,
-      "publicContributions": 6
-    },
-    {
       "login": "PyaeNyeinChan",
       "name": "Pyae Nyein Chan",
       "avatarUrl": "https://avatars.githubusercontent.com/u/24778055?s=96&u=ffd2831ffc3f3ef5532ac631754190ee2bf28387&v=4",
@@ -3157,28 +3157,16 @@
       "publicContributions": 7
     },
     {
-      "login": "theinhtay-coding",
-      "name": "Thein Htay",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/121240066?s=96&v=4",
-      "location": "Yangon, Myanmar",
-      "company": "AcePlus Solutions Co.Ltd",
+      "login": "VijayKumarKTG",
+      "name": "Vijay Kumar",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/50508427?s=96&u=1956d3a70a890019bda088332259a40db087adef&v=4",
+      "location": "Mandalay, Myanmar",
+      "company": "University Of Computer Studies, Mandalay",
       "twitterUsername": null,
       "followers": 27,
-      "totalContributions": 2,
-      "privateContributions": 0,
-      "publicContributions": 2
-    },
-    {
-      "login": "thuya-hacktilizer",
-      "name": "Thuya",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/121413208?s=96&u=7ff719c74401f5658a592cccab1d6b3368fdba7d&v=4",
-      "location": "Myanmar",
-      "company": "Hacktilizer",
-      "twitterUsername": null,
-      "followers": 27,
-      "totalContributions": 2,
-      "privateContributions": 0,
-      "publicContributions": 2
+      "totalContributions": 213,
+      "privateContributions": 209,
+      "publicContributions": 4
     },
     {
       "login": "Winkyaw96",
@@ -3195,14 +3183,14 @@
     {
       "login": "Z4LHYDR4-EMPIRE",
       "name": "Z4LHYDR4 (ရဋ္ဌပါလ)",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/125865996?s=96&u=75c14541296d9287b178dcb0ac81dd80e209315f&v=4",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/125865996?s=96&u=5504eb93d745c9f95840a152897216d3c542c8a0&v=4",
       "location": "Taunggyi",
       "company": null,
       "twitterUsername": null,
       "followers": 27,
-      "totalContributions": 89,
+      "totalContributions": 97,
       "privateContributions": 0,
-      "publicContributions": 89
+      "publicContributions": 97
     },
     {
       "login": "Delarram",
@@ -3212,9 +3200,21 @@
       "company": "NURA NEXT",
       "twitterUsername": null,
       "followers": 26,
-      "totalContributions": 281,
-      "privateContributions": 275,
+      "totalContributions": 256,
+      "privateContributions": 250,
       "publicContributions": 6
+    },
+    {
+      "login": "hereisamara",
+      "name": "Khin Eaindray Htun",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/91376371?s=96&u=0fb1452b1b0a1ab27b7652e09d11c591fd35ea33&v=4",
+      "location": "Myanmar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 26,
+      "totalContributions": 176,
+      "privateContributions": 33,
+      "publicContributions": 143
     },
     {
       "login": "hsumyatyehtet",
@@ -3224,9 +3224,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 26,
-      "totalContributions": 185,
+      "totalContributions": 184,
       "privateContributions": 113,
-      "publicContributions": 72
+      "publicContributions": 71
     },
     {
       "login": "htetahyan",
@@ -3236,9 +3236,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 26,
-      "totalContributions": 1002,
-      "privateContributions": 955,
-      "publicContributions": 47
+      "totalContributions": 1015,
+      "privateContributions": 964,
+      "publicContributions": 51
     },
     {
       "login": "htoopyaelinn56",
@@ -3248,9 +3248,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 26,
-      "totalContributions": 1193,
-      "privateContributions": 892,
-      "publicContributions": 301
+      "totalContributions": 1127,
+      "privateContributions": 833,
+      "publicContributions": 294
+    },
+    {
+      "login": "its-aprilleon",
+      "name": "Thet Htar Yee Maung",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/135531795?s=96&u=cb6739659c48b083ece8fd6ca07b3fb33ea038fe&v=4",
+      "location": "Yangon, Myanmar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 26,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
     },
     {
       "login": "kimmichDev",
@@ -3265,16 +3277,28 @@
       "publicContributions": 0
     },
     {
-      "login": "MoriartyLink",
-      "name": "Min Thu Khaing",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/151455290?s=96&u=821acc6ea6048397dd0c2703945eada9d93814cc&v=4",
-      "location": "Yangon",
-      "company": "myanSEED",
+      "login": "kyawyethu-u",
+      "name": "Kyawye Thu",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/110986082?s=96&u=4226d9379428668fa8e4e2277e3c840c484bc267&v=4",
+      "location": "Myanmar",
+      "company": null,
       "twitterUsername": null,
       "followers": 26,
-      "totalContributions": 815,
-      "privateContributions": 277,
-      "publicContributions": 538
+      "totalContributions": 8,
+      "privateContributions": 0,
+      "publicContributions": 8
+    },
+    {
+      "login": "naingminkhant16",
+      "name": "Naing Min Khant",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/96859750?s=96&u=d95a6a6d518424b02da004e5c452318bbddd7a8f&v=4",
+      "location": "Yangon,Myanmar",
+      "company": "MSIS",
+      "twitterUsername": null,
+      "followers": 26,
+      "totalContributions": 124,
+      "privateContributions": 15,
+      "publicContributions": 109
     },
     {
       "login": "NanGyeThote",
@@ -3284,9 +3308,33 @@
       "company": "Global Walkers, Inc",
       "twitterUsername": null,
       "followers": 26,
-      "totalContributions": 57,
-      "privateContributions": 50,
-      "publicContributions": 7
+      "totalContributions": 59,
+      "privateContributions": 49,
+      "publicContributions": 10
+    },
+    {
+      "login": "newarjun101",
+      "name": "Arjun",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/62893105?s=96&u=9b26cd3a743b78d99173a07aef205600e4138f46&v=4",
+      "location": "Yangon",
+      "company": "KBZ Bank",
+      "twitterUsername": null,
+      "followers": 26,
+      "totalContributions": 88,
+      "privateContributions": 28,
+      "publicContributions": 60
+    },
+    {
+      "login": "PeterHyperAung",
+      "name": "Min Phone Aung",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/88699874?s=96&u=c9218fcdc18450a9d67f914c94fc892becea994f&v=4",
+      "location": "Yangon,Myanmar",
+      "company": "Startin Point Pte Ltd",
+      "twitterUsername": "PeterHyper_Aung",
+      "followers": 26,
+      "totalContributions": 41,
+      "privateContributions": 35,
+      "publicContributions": 6
     },
     {
       "login": "PhoneMyatPyaeSone",
@@ -3296,21 +3344,9 @@
       "company": null,
       "twitterUsername": "phonemyatpyaes4",
       "followers": 26,
-      "totalContributions": 379,
-      "privateContributions": 373,
+      "totalContributions": 485,
+      "privateContributions": 479,
       "publicContributions": 6
-    },
-    {
-      "login": "thinzarnwe-ai",
-      "name": "Thinzar Nwe",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/71829339?s=96&u=292d045516c72c991b3a289368f6c36f4c5ac3b1&v=4",
-      "location": "Yangon",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 26,
-      "totalContributions": 301,
-      "privateContributions": 203,
-      "publicContributions": 98
     },
     {
       "login": "Aungsittkhaing",
@@ -3320,9 +3356,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 25,
-      "totalContributions": 2,
+      "totalContributions": 4,
       "privateContributions": 0,
-      "publicContributions": 2
+      "publicContributions": 4
     },
     {
       "login": "bominsoedev",
@@ -3332,8 +3368,8 @@
       "company": "Freelancer",
       "twitterUsername": null,
       "followers": 25,
-      "totalContributions": 293,
-      "privateContributions": 173,
+      "totalContributions": 297,
+      "privateContributions": 177,
       "publicContributions": 120
     },
     {
@@ -3344,33 +3380,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 25,
-      "totalContributions": 308,
+      "totalContributions": 304,
       "privateContributions": 0,
-      "publicContributions": 308
+      "publicContributions": 304
     },
     {
-      "login": "hereisamara",
-      "name": "Khin Eaindray Htun",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/91376371?s=96&u=0fb1452b1b0a1ab27b7652e09d11c591fd35ea33&v=4",
-      "location": "Myanmar",
+      "login": "kyawnyein8-sudo",
+      "name": "Kyaw Nyein ( KN Metal Fabrication )",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/324037937?s=96&v=4",
+      "location": "Yangon, Myanmar",
       "company": null,
       "twitterUsername": null,
       "followers": 25,
-      "totalContributions": 168,
-      "privateContributions": 30,
-      "publicContributions": 138
-    },
-    {
-      "login": "kyaw-hlaing-soe-dev",
-      "name": "Kyaw Hlaing Soe",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/224587467?s=96&u=8bd48cbc7fbba16773a2c25a0afdbda3dce154f0&v=4",
-      "location": "Mandalay, Myanmar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 25,
-      "totalContributions": 1648,
-      "privateContributions": 882,
-      "publicContributions": 766
+      "totalContributions": 201,
+      "privateContributions": 0,
+      "publicContributions": 201
     },
     {
       "login": "nainglinnphyo",
@@ -3380,45 +3404,21 @@
       "company": "@Xsphere-Dev",
       "twitterUsername": null,
       "followers": 25,
-      "totalContributions": 4800,
-      "privateContributions": 4766,
-      "publicContributions": 34
+      "totalContributions": 4769,
+      "privateContributions": 4727,
+      "publicContributions": 42
     },
     {
-      "login": "naingminkhant16",
-      "name": "Naing Min Khant",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/96859750?s=96&u=d95a6a6d518424b02da004e5c452318bbddd7a8f&v=4",
-      "location": "Yangon,Myanmar",
-      "company": "MSIS",
-      "twitterUsername": null,
-      "followers": 25,
-      "totalContributions": 122,
-      "privateContributions": 15,
-      "publicContributions": 107
-    },
-    {
-      "login": "retardH",
-      "name": "Htet Zarni",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/97379920?s=96&u=bcfbaef40f50c320be493a650883e6a3c0f61a53&v=4",
+      "login": "theinhtay-coding",
+      "name": "Thein Htay",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/121240066?s=96&v=4",
       "location": "Yangon, Myanmar",
-      "company": "P(You)",
+      "company": "AcePlus Solutions Co.Ltd",
       "twitterUsername": null,
       "followers": 25,
-      "totalContributions": 204,
-      "privateContributions": 197,
-      "publicContributions": 7
-    },
-    {
-      "login": "rgn9536903tun",
-      "name": "rgn4652638rgn9536903rgn5075169",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/90535206?s=96&v=4",
-      "location": "myanmar",
-      "company": "guitar co. ld",
-      "twitterUsername": null,
-      "followers": 25,
-      "totalContributions": 0,
+      "totalContributions": 2,
       "privateContributions": 0,
-      "publicContributions": 0
+      "publicContributions": 2
     },
     {
       "login": "yethuaungptu",
@@ -3428,9 +3428,9 @@
       "company": "Tech House",
       "twitterUsername": null,
       "followers": 25,
-      "totalContributions": 19,
+      "totalContributions": 22,
       "privateContributions": 0,
-      "publicContributions": 19
+      "publicContributions": 22
     },
     {
       "login": "akzedevops",
@@ -3440,9 +3440,9 @@
       "company": null,
       "twitterUsername": "reruganx",
       "followers": 24,
-      "totalContributions": 650,
-      "privateContributions": 55,
-      "publicContributions": 595
+      "totalContributions": 661,
+      "privateContributions": 56,
+      "publicContributions": 605
     },
     {
       "login": "Amoz19",
@@ -3457,16 +3457,16 @@
       "publicContributions": 0
     },
     {
-      "login": "AungPyaeSoneUCS",
-      "name": "Aung Pyae Sone",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/72586836?s=96&u=dea07a7a4fd2a2bc98f7ce07c3556b41f31079a2&v=4",
-      "location": "Yangon",
-      "company": "InfinityIT",
+      "login": "aungaunghtet29",
+      "name": "Aung Aung Htet",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/38067432?s=96&u=265cb32947cc2bc9634741d65fb62d0da7716266&v=4",
+      "location": "Yangon, Myanmar",
+      "company": null,
       "twitterUsername": null,
       "followers": 24,
-      "totalContributions": 971,
-      "privateContributions": 89,
-      "publicContributions": 882
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
     },
     {
       "login": "BurmaJASON",
@@ -3476,21 +3476,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 24,
-      "totalContributions": 563,
-      "privateContributions": 519,
+      "totalContributions": 593,
+      "privateContributions": 549,
       "publicContributions": 44
-    },
-    {
-      "login": "developedBySwan",
-      "name": "Swan Yee Tun",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/43723760?s=96&u=ba033b01d6572590b24e629ed773cd524f397e78&v=4",
-      "location": "Yangon, Myanmar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 24,
-      "totalContributions": 821,
-      "privateContributions": 818,
-      "publicContributions": 3
     },
     {
       "login": "heinzin",
@@ -3524,8 +3512,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 24,
-      "totalContributions": 80,
-      "privateContributions": 80,
+      "totalContributions": 77,
+      "privateContributions": 77,
       "publicContributions": 0
     },
     {
@@ -3560,9 +3548,33 @@
       "company": null,
       "twitterUsername": null,
       "followers": 24,
-      "totalContributions": 5986,
-      "privateContributions": 5985,
+      "totalContributions": 6736,
+      "privateContributions": 6735,
       "publicContributions": 1
+    },
+    {
+      "login": "nyeinminhtet",
+      "name": "Nyein Min Htet",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/95125660?s=96&u=4659adc424b7c824b769352412495141cde8cead&v=4",
+      "location": "Mandalay / Remote",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 24,
+      "totalContributions": 1872,
+      "privateContributions": 1697,
+      "publicContributions": 175
+    },
+    {
+      "login": "retardH",
+      "name": "Htet Zarni",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/97379920?s=96&u=bcfbaef40f50c320be493a650883e6a3c0f61a53&v=4",
+      "location": "Yangon, Myanmar",
+      "company": "P(You)",
+      "twitterUsername": null,
+      "followers": 24,
+      "totalContributions": 238,
+      "privateContributions": 219,
+      "publicContributions": 19
     },
     {
       "login": "retrouser955",
@@ -3572,33 +3584,21 @@
       "company": null,
       "twitterUsername": "Retro_IG231",
       "followers": 24,
-      "totalContributions": 317,
-      "privateContributions": 30,
-      "publicContributions": 287
+      "totalContributions": 396,
+      "privateContributions": 16,
+      "publicContributions": 380
     },
     {
-      "login": "Saichitthae",
-      "name": "Sai ChitThae",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/146020464?s=96&v=4",
-      "location": "Myanmar",
-      "company": "Myanmar",
+      "login": "rgn9536903tun",
+      "name": "rgn4652638rgn9536903rgn5075169",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/90535206?s=96&v=4",
+      "location": "myanmar",
+      "company": "guitar co. ld",
       "twitterUsername": null,
       "followers": 24,
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
-    },
-    {
-      "login": "soethihankyaw",
-      "name": "SoeThiHanKyaw",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/75842390?s=96&u=12e2136d86bfc28691fd69de92ecdb6fd018d3da&v=4",
-      "location": "Myanmar",
-      "company": "Dinger",
-      "twitterUsername": null,
-      "followers": 24,
-      "totalContributions": 959,
-      "privateContributions": 955,
-      "publicContributions": 4
     },
     {
       "login": "thantko20",
@@ -3608,9 +3608,21 @@
       "company": "@KBZBank",
       "twitterUsername": null,
       "followers": 24,
-      "totalContributions": 202,
-      "privateContributions": 122,
-      "publicContributions": 80
+      "totalContributions": 201,
+      "privateContributions": 119,
+      "publicContributions": 82
+    },
+    {
+      "login": "thinzarnwe-ai",
+      "name": "Thinzar Nwe",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/71829339?s=96&u=292d045516c72c991b3a289368f6c36f4c5ac3b1&v=4",
+      "location": "Yangon",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 24,
+      "totalContributions": 301,
+      "privateContributions": 203,
+      "publicContributions": 98
     },
     {
       "login": "Wathon",
@@ -3620,8 +3632,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 24,
-      "totalContributions": 855,
-      "privateContributions": 718,
+      "totalContributions": 797,
+      "privateContributions": 660,
       "publicContributions": 137
     },
     {
@@ -3632,9 +3644,9 @@
       "company": "@Efficient-Soft",
       "twitterUsername": null,
       "followers": 24,
-      "totalContributions": 9956,
-      "privateContributions": 8753,
-      "publicContributions": 1203
+      "totalContributions": 11143,
+      "privateContributions": 9938,
+      "publicContributions": 1205
     },
     {
       "login": "zinkoko-dev",
@@ -3644,33 +3656,9 @@
       "company": "Company",
       "twitterUsername": null,
       "followers": 24,
-      "totalContributions": 17,
-      "privateContributions": 3,
+      "totalContributions": 15,
+      "privateContributions": 1,
       "publicContributions": 14
-    },
-    {
-      "login": "Arkarhein-dev",
-      "name": "dammyorion",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/149932571?s=96&u=ea9c75d64b621fd6824115f643981ad056d9b1f1&v=4",
-      "location": "Yangon,Myanmar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 23,
-      "totalContributions": 207,
-      "privateContributions": 0,
-      "publicContributions": 207
-    },
-    {
-      "login": "aungaunghtet29",
-      "name": "Aung Aung Htet",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/38067432?s=96&u=265cb32947cc2bc9634741d65fb62d0da7716266&v=4",
-      "location": "Yangon, Myanmar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 23,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
     },
     {
       "login": "BDATA-YGN",
@@ -3685,18 +3673,6 @@
       "publicContributions": 2
     },
     {
-      "login": "BroCyclone",
-      "name": "Bro Cyclone",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/95022734?s=96&u=83480f836feef6ac328d1875d711652d13629192&v=4",
-      "location": "Myanmar, Taungoo",
-      "company": null,
-      "twitterUsername": "Bro_Cyclone",
-      "followers": 23,
-      "totalContributions": 55,
-      "privateContributions": 0,
-      "publicContributions": 55
-    },
-    {
       "login": "Curis-lab",
       "name": "Min Nyan Lin",
       "avatarUrl": "https://avatars.githubusercontent.com/u/72118807?s=96&u=846b0e000ef5d41ef9f2406d93319b5e9f663689&v=4",
@@ -3709,28 +3685,16 @@
       "publicContributions": 52
     },
     {
-      "login": "developerNaingTun",
-      "name": "Naing Naing Tun",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/20573953?s=96&u=d4c0bcfa1abefa0ee5514b562b0924576e6dd1f1&v=4",
+      "login": "developedBySwan",
+      "name": "Swan Yee Tun",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/43723760?s=96&u=ba033b01d6572590b24e629ed773cd524f397e78&v=4",
       "location": "Yangon, Myanmar",
       "company": null,
       "twitterUsername": null,
       "followers": 23,
-      "totalContributions": 9,
-      "privateContributions": 3,
-      "publicContributions": 6
-    },
-    {
-      "login": "Hawk0p",
-      "name": "Kam Khan Sang",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/18233903?s=96&u=9aced7b551cab41757c1685eec055e56d41e4302&v=4",
-      "location": "Yangon, Myanmar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 23,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
+      "totalContributions": 799,
+      "privateContributions": 796,
+      "publicContributions": 3
     },
     {
       "login": "hnhtag",
@@ -3740,9 +3704,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 23,
-      "totalContributions": 442,
-      "privateContributions": 425,
-      "publicContributions": 17
+      "totalContributions": 465,
+      "privateContributions": 451,
+      "publicContributions": 14
     },
     {
       "login": "Htain-Linn",
@@ -3757,6 +3721,18 @@
       "publicContributions": 0
     },
     {
+      "login": "JamesCartar",
+      "name": "Hein Htet",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/90121395?s=96&u=08ba305ad17fcd63cf46c1c349aa495f1e284475&v=4",
+      "location": "Taikkyi, Yangon, Myanmar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 23,
+      "totalContributions": 630,
+      "privateContributions": 558,
+      "publicContributions": 72
+    },
+    {
       "login": "K-w-o-n",
       "name": "Kwon",
       "avatarUrl": "https://avatars.githubusercontent.com/u/144373232?s=96&u=bf30bb9f0ce3299bfc886787e801da6816ea1a41&v=4",
@@ -3767,18 +3743,6 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
-    },
-    {
-      "login": "kyawnyein8-sudo",
-      "name": "Kyaw Nyein ( KN Metal Fabrication )",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/324037937?s=96&v=4",
-      "location": "Yangon, Myanmar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 23,
-      "totalContributions": 194,
-      "privateContributions": 0,
-      "publicContributions": 194
     },
     {
       "login": "LukasUnbesiegt",
@@ -3800,21 +3764,9 @@
       "company": "TalentOS",
       "twitterUsername": null,
       "followers": 23,
-      "totalContributions": 3944,
-      "privateContributions": 3715,
-      "publicContributions": 229
-    },
-    {
-      "login": "nyeinminhtet",
-      "name": "Nyein Min Htet",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/95125660?s=96&u=4659adc424b7c824b769352412495141cde8cead&v=4",
-      "location": "Mandalay / Remote",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 23,
-      "totalContributions": 1680,
-      "privateContributions": 1505,
-      "publicContributions": 175
+      "totalContributions": 4342,
+      "privateContributions": 4137,
+      "publicContributions": 205
     },
     {
       "login": "phonethawhtet",
@@ -3829,18 +3781,6 @@
       "publicContributions": 0
     },
     {
-      "login": "phothinmg",
-      "name": "Pho Thin Maung",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/101423229?s=96&u=818245b7eda09351b322f074caa414787d76f1a4&v=4",
-      "location": "Myanmar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 23,
-      "totalContributions": 1109,
-      "privateContributions": 14,
-      "publicContributions": 1095
-    },
-    {
       "login": "Rayy-007",
       "name": "Min Khant",
       "avatarUrl": "https://avatars.githubusercontent.com/u/113674028?s=96&u=6af29794c953ed751d096a9574f5ac239c8c3324&v=4",
@@ -3848,9 +3788,33 @@
       "company": null,
       "twitterUsername": null,
       "followers": 23,
-      "totalContributions": 172,
+      "totalContributions": 173,
       "privateContributions": 60,
-      "publicContributions": 112
+      "publicContributions": 113
+    },
+    {
+      "login": "Saichitthae",
+      "name": "Sai ChitThae",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/146020464?s=96&v=4",
+      "location": "Myanmar",
+      "company": "Myanmar",
+      "twitterUsername": null,
+      "followers": 23,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
+      "login": "SaiYanNaing23",
+      "name": "Sai Yan Naing ( Leon )",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/132048029?s=96&u=dd4e19ac17990d94e8f600128b09f344ac95b754&v=4",
+      "location": "Yangon/Myanmar",
+      "company": "Better Hr",
+      "twitterUsername": null,
+      "followers": 23,
+      "totalContributions": 11,
+      "privateContributions": 0,
+      "publicContributions": 11
     },
     {
       "login": "SiThuTun22",
@@ -3877,6 +3841,18 @@
       "publicContributions": 0
     },
     {
+      "login": "soethihankyaw",
+      "name": "SoeThiHanKyaw",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/75842390?s=96&u=12e2136d86bfc28691fd69de92ecdb6fd018d3da&v=4",
+      "location": "Myanmar",
+      "company": "Dinger",
+      "twitterUsername": null,
+      "followers": 23,
+      "totalContributions": 934,
+      "privateContributions": 930,
+      "publicContributions": 4
+    },
+    {
       "login": "taikkyithar",
       "name": "Thet Htoo San",
       "avatarUrl": "https://avatars.githubusercontent.com/u/11782873?s=96&u=1513cee2e37704e95b6da40544e4964be9192576&v=4",
@@ -3884,9 +3860,9 @@
       "company": "7thcomputing",
       "twitterUsername": "taikkyi_thar",
       "followers": 23,
-      "totalContributions": 141,
-      "privateContributions": 77,
-      "publicContributions": 64
+      "totalContributions": 177,
+      "privateContributions": 88,
+      "publicContributions": 89
     },
     {
       "login": "ThetPaing",
@@ -3901,18 +3877,6 @@
       "publicContributions": 0
     },
     {
-      "login": "waiyanhtun-edoc",
-      "name": "Wai Yan Htun",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/61989589?s=96&u=40e8b45faceda7d3219b0bd0f2d521fff995ecd4&v=4",
-      "location": "Myanmar",
-      "company": "Freeleance",
-      "twitterUsername": "Wai_Yan",
-      "followers": 23,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
       "login": "Yoinami",
       "name": "Thi Han Soe",
       "avatarUrl": "https://avatars.githubusercontent.com/u/108585285?s=96&u=d553579fb346b3d771cec291741fae57d5d56c4d&v=4",
@@ -3920,9 +3884,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 23,
-      "totalContributions": 227,
-      "privateContributions": 59,
-      "publicContributions": 168
+      "totalContributions": 228,
+      "privateContributions": 57,
+      "publicContributions": 171
     },
     {
       "login": "zeroboycoder",
@@ -3949,28 +3913,40 @@
       "publicContributions": 4
     },
     {
-      "login": "aungkkmo",
-      "name": "Aung Ko Ko Myint Oo",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/13251413?s=96&u=f5844da0464054d77df7a826430062071fc27583&v=4",
-      "location": "Yangon, Myanmar",
-      "company": "Seasoft Inc",
+      "login": "Arkarhein-dev",
+      "name": "dammyorion",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/149932571?s=96&u=ea9c75d64b621fd6824115f643981ad056d9b1f1&v=4",
+      "location": "Yangon,Myanmar",
+      "company": null,
       "twitterUsername": null,
       "followers": 22,
-      "totalContributions": 2343,
-      "privateContributions": 2316,
-      "publicContributions": 27
+      "totalContributions": 207,
+      "privateContributions": 0,
+      "publicContributions": 207
     },
     {
-      "login": "dr-kaung-khant-ko-ko-han",
-      "name": "Control System Engineering - CSE MM",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/59757564?s=96&v=4",
-      "location": "Yangon",
-      "company": "CSEMM",
+      "login": "BroCyclone",
+      "name": "Bro Cyclone",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/95022734?s=96&u=83480f836feef6ac328d1875d711652d13629192&v=4",
+      "location": "Myanmar, Taungoo",
+      "company": null,
+      "twitterUsername": "Bro_Cyclone",
+      "followers": 22,
+      "totalContributions": 59,
+      "privateContributions": 0,
+      "publicContributions": 59
+    },
+    {
+      "login": "developerNaingTun",
+      "name": "Naing Naing Tun",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/20573953?s=96&u=d4c0bcfa1abefa0ee5514b562b0924576e6dd1f1&v=4",
+      "location": "Yangon, Myanmar",
+      "company": null,
       "twitterUsername": null,
       "followers": 22,
-      "totalContributions": 204,
-      "privateContributions": 0,
-      "publicContributions": 204
+      "totalContributions": 12,
+      "privateContributions": 3,
+      "publicContributions": 9
     },
     {
       "login": "eiswe",
@@ -3997,16 +3973,16 @@
       "publicContributions": 0
     },
     {
-      "login": "hakhant21",
-      "name": "Htet Aung Khant",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/58629946?s=96&u=28596051c7feb868513d159414c6752f4bfa48dc&v=4",
-      "location": "Myanmar",
+      "login": "Hawk0p",
+      "name": "Kam Khan Sang",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/18233903?s=96&u=9aced7b551cab41757c1685eec055e56d41e4302&v=4",
+      "location": "Yangon, Myanmar",
       "company": null,
       "twitterUsername": null,
       "followers": 22,
-      "totalContributions": 233,
+      "totalContributions": 0,
       "privateContributions": 0,
-      "publicContributions": 233
+      "publicContributions": 0
     },
     {
       "login": "hteinlinaung-t42",
@@ -4021,18 +3997,6 @@
       "publicContributions": 15
     },
     {
-      "login": "JamesCartar",
-      "name": "Hein Htet",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/90121395?s=96&u=08ba305ad17fcd63cf46c1c349aa495f1e284475&v=4",
-      "location": "Taikkyi, Yangon, Myanmar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 22,
-      "totalContributions": 587,
-      "privateContributions": 515,
-      "publicContributions": 72
-    },
-    {
       "login": "khaing17",
       "name": "Aung Thet Khaing",
       "avatarUrl": "https://avatars.githubusercontent.com/u/93468112?s=96&u=4f2e6dbacec32f6b23cb9b8bbafd3c9568a3caca&v=4",
@@ -4040,9 +4004,9 @@
       "company": "Code2LAB",
       "twitterUsername": null,
       "followers": 22,
-      "totalContributions": 255,
-      "privateContributions": 238,
-      "publicContributions": 17
+      "totalContributions": 265,
+      "privateContributions": 249,
+      "publicContributions": 16
     },
     {
       "login": "kksmiles",
@@ -4057,6 +4021,18 @@
       "publicContributions": 10
     },
     {
+      "login": "kokothetswe",
+      "name": "kokothetswe-network",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/158155192?s=96&u=513ff2b0ef33a7e22ac6e9b4c73e32d262955237&v=4",
+      "location": "Myanmar",
+      "company": "TworunningBrothers",
+      "twitterUsername": null,
+      "followers": 22,
+      "totalContributions": 249,
+      "privateContributions": 0,
+      "publicContributions": 249
+    },
+    {
       "login": "MinKhantMg",
       "name": "Min Khant Maung",
       "avatarUrl": "https://avatars.githubusercontent.com/u/71341206?s=96&u=f2a23f30f2e1bd47c32248d625a435b23ee55d6c&v=4",
@@ -4064,8 +4040,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 22,
-      "totalContributions": 98,
-      "privateContributions": 98,
+      "totalContributions": 100,
+      "privateContributions": 100,
       "publicContributions": 0
     },
     {
@@ -4076,9 +4052,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 22,
-      "totalContributions": 247,
-      "privateContributions": 241,
-      "publicContributions": 6
+      "totalContributions": 243,
+      "privateContributions": 242,
+      "publicContributions": 1
     },
     {
       "login": "neew18",
@@ -4091,42 +4067,6 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
-    },
-    {
-      "login": "PhyoKhantKyaw-coding",
-      "name": "Phyo Khant Kyaw",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/161300963?s=96&u=0cd2ca40e6b12c1444ab6f7877a3be899b9b2bca&v=4",
-      "location": "Yangon, Myanmar",
-      "company": "Thetys Software Company",
-      "twitterUsername": null,
-      "followers": 22,
-      "totalContributions": 46,
-      "privateContributions": 0,
-      "publicContributions": 46
-    },
-    {
-      "login": "s1thu",
-      "name": "Sithu Win",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/91058167?s=96&u=5a238cf28fc681b05bbd5f75206a0be0f7c612ce&v=4",
-      "location": "Yangon",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 22,
-      "totalContributions": 60,
-      "privateContributions": 0,
-      "publicContributions": 60
-    },
-    {
-      "login": "SaiYanNaing23",
-      "name": "Sai Yan Naing ( Leon )",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/132048029?s=96&u=dd4e19ac17990d94e8f600128b09f344ac95b754&v=4",
-      "location": "Yangon/Myanmar",
-      "company": "Better Hr",
-      "twitterUsername": null,
-      "followers": 22,
-      "totalContributions": 9,
-      "privateContributions": 0,
-      "publicContributions": 9
     },
     {
       "login": "ThihaZaw-MM",
@@ -4148,8 +4088,8 @@
       "company": "Remote",
       "twitterUsername": null,
       "followers": 22,
-      "totalContributions": 8408,
-      "privateContributions": 8329,
+      "totalContributions": 9280,
+      "privateContributions": 9201,
       "publicContributions": 79
     },
     {
@@ -4159,6 +4099,18 @@
       "location": "Myanmar",
       "company": "UCSM",
       "twitterUsername": null,
+      "followers": 22,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
+      "login": "waiyanhtun-edoc",
+      "name": "Wai Yan Htun",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/61989589?s=96&u=40e8b45faceda7d3219b0bd0f2d521fff995ecd4&v=4",
+      "location": "Myanmar",
+      "company": "Freeleance",
+      "twitterUsername": "Wai_Yan",
       "followers": 22,
       "totalContributions": 0,
       "privateContributions": 0,
@@ -4189,6 +4141,18 @@
       "publicContributions": 219
     },
     {
+      "login": "aungkkmo",
+      "name": "Aung Ko Ko Myint Oo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/13251413?s=96&u=f5844da0464054d77df7a826430062071fc27583&v=4",
+      "location": "Yangon, Myanmar",
+      "company": "Seasoft Inc",
+      "twitterUsername": null,
+      "followers": 21,
+      "totalContributions": 2421,
+      "privateContributions": 2394,
+      "publicContributions": 27
+    },
+    {
       "login": "aungthuoo",
       "name": "Aung Thu Oo @ Andrew Maung",
       "avatarUrl": "https://avatars.githubusercontent.com/u/6800568?s=96&u=120a7f3bcc2c0d9f6060ce8c41ea67ac8daea450&v=4",
@@ -4196,9 +4160,33 @@
       "company": "aungthuoo.github.io",
       "twitterUsername": null,
       "followers": 21,
-      "totalContributions": 351,
-      "privateContributions": 321,
-      "publicContributions": 30
+      "totalContributions": 446,
+      "privateContributions": 415,
+      "publicContributions": 31
+    },
+    {
+      "login": "hakhant21",
+      "name": "Htet Aung Khant",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/58629946?s=96&u=28596051c7feb868513d159414c6752f4bfa48dc&v=4",
+      "location": "Myanmar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 21,
+      "totalContributions": 202,
+      "privateContributions": 0,
+      "publicContributions": 202
+    },
+    {
+      "login": "inhibitor255",
+      "name": "Kaung Myat Kyaw",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/134770799?s=96&u=483f04eba98648f7f52e55d9c82dc48f935bec7e&v=4",
+      "location": "Myanmar/Yangon",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 21,
+      "totalContributions": 8,
+      "privateContributions": 0,
+      "publicContributions": 8
     },
     {
       "login": "KhinThandarTun",
@@ -4211,18 +4199,6 @@
       "totalContributions": 15,
       "privateContributions": 2,
       "publicContributions": 13
-    },
-    {
-      "login": "kokothetswe",
-      "name": "kokothetswe-network",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/158155192?s=96&u=513ff2b0ef33a7e22ac6e9b4c73e32d262955237&v=4",
-      "location": "Myanmar",
-      "company": "TworunningBrothers",
-      "twitterUsername": null,
-      "followers": 21,
-      "totalContributions": 249,
-      "privateContributions": 0,
-      "publicContributions": 249
     },
     {
       "login": "Kyaw-San-Maung",
@@ -4244,9 +4220,9 @@
       "company": "Developer Kyaw Gyi",
       "twitterUsername": null,
       "followers": 21,
-      "totalContributions": 76,
+      "totalContributions": 80,
       "privateContributions": 0,
-      "publicContributions": 76
+      "publicContributions": 80
     },
     {
       "login": "maymonhnin",
@@ -4268,9 +4244,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 21,
-      "totalContributions": 6931,
-      "privateContributions": 5709,
-      "publicContributions": 1222
+      "totalContributions": 7203,
+      "privateContributions": 6067,
+      "publicContributions": 1136
     },
     {
       "login": "nayhtet117711",
@@ -4280,8 +4256,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 21,
-      "totalContributions": 69,
-      "privateContributions": 69,
+      "totalContributions": 64,
+      "privateContributions": 64,
       "publicContributions": 0
     },
     {
@@ -4297,6 +4273,42 @@
       "publicContributions": 0
     },
     {
+      "login": "phothinmg",
+      "name": "Pho Thin Maung",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/101423229?s=96&u=818245b7eda09351b322f074caa414787d76f1a4&v=4",
+      "location": "Myanmar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 21,
+      "totalContributions": 1140,
+      "privateContributions": 16,
+      "publicContributions": 1124
+    },
+    {
+      "login": "PhyoKhantKyaw-coding",
+      "name": "Phyo Khant Kyaw",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/161300963?s=96&u=0cd2ca40e6b12c1444ab6f7877a3be899b9b2bca&v=4",
+      "location": "Yangon, Myanmar",
+      "company": "Thetys Software Company",
+      "twitterUsername": null,
+      "followers": 21,
+      "totalContributions": 50,
+      "privateContributions": 0,
+      "publicContributions": 50
+    },
+    {
+      "login": "s1thu",
+      "name": "Sithu Win",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/91058167?s=96&u=5a238cf28fc681b05bbd5f75206a0be0f7c612ce&v=4",
+      "location": "Yangon",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 21,
+      "totalContributions": 54,
+      "privateContributions": 0,
+      "publicContributions": 54
+    },
+    {
       "login": "sawissac",
       "name": "waux",
       "avatarUrl": "https://avatars.githubusercontent.com/u/102011525?s=96&u=3d40c4c6959c44fb8277993121e0c5910fe4e394&v=4",
@@ -4304,9 +4316,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 21,
-      "totalContributions": 274,
-      "privateContributions": 25,
-      "publicContributions": 249
+      "totalContributions": 285,
+      "privateContributions": 26,
+      "publicContributions": 259
     },
     {
       "login": "SiThuKyawTint-GuGu",
@@ -4316,8 +4328,8 @@
       "company": "@helloello.co",
       "twitterUsername": null,
       "followers": 21,
-      "totalContributions": 1812,
-      "privateContributions": 1783,
+      "totalContributions": 1835,
+      "privateContributions": 1806,
       "publicContributions": 29
     },
     {
@@ -4345,6 +4357,18 @@
       "publicContributions": 66
     },
     {
+      "login": "yoonpyae",
+      "name": "Yoon Pyae Eain",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/125905917?s=96&u=5cb2cbccaf195d67e9238179829e5e19faa8eec4&v=4",
+      "location": "Yangon, Myanmar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 21,
+      "totalContributions": 1522,
+      "privateContributions": 282,
+      "publicContributions": 1240
+    },
+    {
       "login": "chitthaenaing",
       "name": "Chit Thae Naing",
       "avatarUrl": "https://avatars.githubusercontent.com/u/17522537?s=96&u=41d75212c20414d88fdaa3dd3fb2c9876ef92293&v=4",
@@ -4352,8 +4376,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 20,
-      "totalContributions": 2824,
-      "privateContributions": 2822,
+      "totalContributions": 2857,
+      "privateContributions": 2855,
       "publicContributions": 2
     },
     {
@@ -4376,21 +4400,21 @@
       "company": "@Lomtech-Global",
       "twitterUsername": null,
       "followers": 20,
-      "totalContributions": 498,
-      "privateContributions": 100,
+      "totalContributions": 499,
+      "privateContributions": 101,
       "publicContributions": 398
     },
     {
-      "login": "inhibitor255",
-      "name": "Kaung Myat Kyaw",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/134770799?s=96&u=483f04eba98648f7f52e55d9c82dc48f935bec7e&v=4",
-      "location": "Myanmar/Yangon",
+      "login": "kaungpainghein-dev",
+      "name": "Kaung Paing Hein",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/169125309?s=96&u=cb0325a12f1efb0a470387b41dda3d036c22e857&v=4",
+      "location": "Myanmar",
       "company": null,
       "twitterUsername": null,
       "followers": 20,
-      "totalContributions": 8,
-      "privateContributions": 0,
-      "publicContributions": 8
+      "totalContributions": 849,
+      "privateContributions": 436,
+      "publicContributions": 413
     },
     {
       "login": "khaingmyel",
@@ -4400,9 +4424,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 20,
-      "totalContributions": 2239,
-      "privateContributions": 2132,
-      "publicContributions": 107
+      "totalContributions": 2650,
+      "privateContributions": 2258,
+      "publicContributions": 392
     },
     {
       "login": "kyawlinnthant",
@@ -4424,8 +4448,8 @@
       "company": "uabbank",
       "twitterUsername": null,
       "followers": 20,
-      "totalContributions": 23,
-      "privateContributions": 18,
+      "totalContributions": 26,
+      "privateContributions": 21,
       "publicContributions": 5
     },
     {
@@ -4460,8 +4484,8 @@
       "company": "W.A.B",
       "twitterUsername": null,
       "followers": 20,
-      "totalContributions": 501,
-      "privateContributions": 494,
+      "totalContributions": 465,
+      "privateContributions": 458,
       "publicContributions": 7
     },
     {
@@ -4472,8 +4496,8 @@
       "company": "@efficient-soft",
       "twitterUsername": null,
       "followers": 20,
-      "totalContributions": 1838,
-      "privateContributions": 1628,
+      "totalContributions": 1720,
+      "privateContributions": 1510,
       "publicContributions": 210
     },
     {
@@ -4484,9 +4508,9 @@
       "company": "Highway 65",
       "twitterUsername": "isaachome",
       "followers": 20,
-      "totalContributions": 206,
-      "privateContributions": 88,
-      "publicContributions": 118
+      "totalContributions": 200,
+      "privateContributions": 81,
+      "publicContributions": 119
     },
     {
       "login": "thuyein96",
@@ -4496,21 +4520,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 20,
-      "totalContributions": 269,
+      "totalContributions": 223,
       "privateContributions": 1,
-      "publicContributions": 268
-    },
-    {
-      "login": "tunspecial",
-      "name": "KTT",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/5153773?s=96&u=8280804e4e5b33b8a121b10187bd66221802e283&v=4",
-      "location": "Yangon",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 20,
-      "totalContributions": 49,
-      "privateContributions": 0,
-      "publicContributions": 49
+      "publicContributions": 222
     },
     {
       "login": "waiphyo285",
@@ -4520,33 +4532,9 @@
       "company": null,
       "twitterUsername": "waiphyo285",
       "followers": 20,
-      "totalContributions": 2581,
-      "privateContributions": 2478,
-      "publicContributions": 103
-    },
-    {
-      "login": "yoonpyae",
-      "name": "Yoon Pyae Eain",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/125905917?s=96&u=5cb2cbccaf195d67e9238179829e5e19faa8eec4&v=4",
-      "location": "Yangon, Myanmar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 20,
-      "totalContributions": 1506,
-      "privateContributions": 266,
-      "publicContributions": 1240
-    },
-    {
-      "login": "7Nora",
-      "name": "Nyein",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/105164113?s=96&v=4",
-      "location": "Yangon, Myanmar",
-      "company": "Efficient Soft Co.,Ltd",
-      "twitterUsername": null,
-      "followers": 19,
-      "totalContributions": 518,
-      "privateContributions": 518,
-      "publicContributions": 0
+      "totalContributions": 2696,
+      "privateContributions": 2459,
+      "publicContributions": 237
     },
     {
       "login": "aaaung",
@@ -4568,9 +4556,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 2092,
-      "privateContributions": 953,
-      "publicContributions": 1139
+      "totalContributions": 2146,
+      "privateContributions": 980,
+      "publicContributions": 1166
     },
     {
       "login": "ahrkar864",
@@ -4609,18 +4597,6 @@
       "publicContributions": 13
     },
     {
-      "login": "htetaunglin-coder",
-      "name": "Htet Aung Lin (Kelvin)",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/113810462?s=96&u=f6de95213ec975f806e99b2fd2f556380a7f970e&v=4",
-      "location": "Myanmar, Yangon",
-      "company": null,
-      "twitterUsername": "htetaunglin_cdr",
-      "followers": 19,
-      "totalContributions": 5147,
-      "privateContributions": 4914,
-      "publicContributions": 233
-    },
-    {
       "login": "htinlinnzaw",
       "name": "Htin Linn Zaw",
       "avatarUrl": "https://avatars.githubusercontent.com/u/60797633?s=96&u=c0b2b95e32b7af9d93ffd66d24546b3986fe028a&v=4",
@@ -4652,8 +4628,8 @@
       "company": "Freelance",
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 1008,
-      "privateContributions": 1006,
+      "totalContributions": 991,
+      "privateContributions": 989,
       "publicContributions": 2
     },
     {
@@ -4664,9 +4640,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 334,
+      "totalContributions": 312,
       "privateContributions": 0,
-      "publicContributions": 334
+      "publicContributions": 312
     },
     {
       "login": "KyawLwinSoe27",
@@ -4688,8 +4664,8 @@
       "company": "Bagan Innovation",
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 52,
-      "privateContributions": 48,
+      "totalContributions": 57,
+      "privateContributions": 53,
       "publicContributions": 4
     },
     {
@@ -4705,18 +4681,6 @@
       "publicContributions": 0
     },
     {
-      "login": "paingthetko11",
-      "name": "Paing Thet Ko",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/170022797?s=96&u=3663dc07e03d4098aaf08de75f67931daf00ed39&v=4",
-      "location": "Yangon Myanmar",
-      "company": "@Efficient-Soft",
-      "twitterUsername": null,
-      "followers": 19,
-      "totalContributions": 8465,
-      "privateContributions": 8158,
-      "publicContributions": 307
-    },
-    {
       "login": "phyothihawin",
       "name": "Phyo Thiha Win",
       "avatarUrl": "https://avatars.githubusercontent.com/u/32776030?s=96&u=1c11ade112fb7a4fbf2623e098561317f3f75463&v=4",
@@ -4724,8 +4688,8 @@
       "company": "Onenex",
       "twitterUsername": "phyothihawin",
       "followers": 19,
-      "totalContributions": 1635,
-      "privateContributions": 1610,
+      "totalContributions": 1688,
+      "privateContributions": 1663,
       "publicContributions": 25
     },
     {
@@ -4733,18 +4697,6 @@
       "name": "Pyae Nyein Chan",
       "avatarUrl": "https://avatars.githubusercontent.com/u/26062244?s=96&u=45c2ebccab10bf8d343cc23e2b9d64c38276cbc7&v=4",
       "location": "Yangon",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 19,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
-      "login": "riceRiver",
-      "name": "🌬️ !      🍀 Tape .",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/199707848?s=96&u=a26aa0fcd9547906267abf018f413cc383785902&v=4",
-      "location": "Mandalay !  🕞🌾",
       "company": null,
       "twitterUsername": null,
       "followers": 19,
@@ -4784,9 +4736,9 @@
       "company": "Innosoft Company",
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 2,
+      "totalContributions": 9,
       "privateContributions": 0,
-      "publicContributions": 2
+      "publicContributions": 9
     },
     {
       "login": "yoloxsta",
@@ -4796,9 +4748,21 @@
       "company": "AIA",
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 743,
+      "totalContributions": 749,
       "privateContributions": 0,
-      "publicContributions": 743
+      "publicContributions": 749
+    },
+    {
+      "login": "7Nora",
+      "name": "Nyein",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/105164113?s=96&v=4",
+      "location": "Yangon, Myanmar",
+      "company": "Efficient Soft Co.,Ltd",
+      "twitterUsername": null,
+      "followers": 18,
+      "totalContributions": 502,
+      "privateContributions": 502,
+      "publicContributions": 0
     },
     {
       "login": "alt332",
@@ -4856,20 +4820,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 18,
-      "totalContributions": 105,
-      "privateContributions": 105,
-      "publicContributions": 0
-    },
-    {
-      "login": "florject",
-      "name": "nyi lynn htwe",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/26655762?s=96&v=4",
-      "location": "Myanmar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 18,
-      "totalContributions": 2,
-      "privateContributions": 2,
+      "totalContributions": 124,
+      "privateContributions": 124,
       "publicContributions": 0
     },
     {
@@ -4897,40 +4849,28 @@
       "publicContributions": 3
     },
     {
-      "login": "kaungpainghein-dev",
-      "name": "Kaung Paing Hein",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/169125309?s=96&u=cb0325a12f1efb0a470387b41dda3d036c22e857&v=4",
-      "location": "Myanmar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 18,
-      "totalContributions": 780,
-      "privateContributions": 369,
-      "publicContributions": 411
-    },
-    {
-      "login": "ko2in",
-      "name": "Ko Ko Zin",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/930315?s=96&u=c7153f266a70a37d7714cc356f42272137f8c738&v=4",
-      "location": "Yangon, Myanmar",
-      "company": "mvhnetworks",
-      "twitterUsername": null,
-      "followers": 18,
-      "totalContributions": 4,
-      "privateContributions": 0,
-      "publicContributions": 4
-    },
-    {
-      "login": "MinKhantMaw",
-      "name": "Min Khant Maw",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/75172765?s=96&u=61fddb8f7bb79ef45e137715ec5f97400aec7e68&v=4",
+      "login": "LayaungHtut",
+      "name": "La Yaung Htut",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/180440958?s=96&u=554910978f991559ea4c5547f45842bc849019c5&v=4",
       "location": "Yangon",
-      "company": "onenex",
+      "company": "YOUTHs",
       "twitterUsername": null,
       "followers": 18,
-      "totalContributions": 83,
-      "privateContributions": 22,
-      "publicContributions": 61
+      "totalContributions": 245,
+      "privateContributions": 0,
+      "publicContributions": 245
+    },
+    {
+      "login": "paingthetko11",
+      "name": "Paing Thet Ko",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/170022797?s=96&u=3663dc07e03d4098aaf08de75f67931daf00ed39&v=4",
+      "location": "Yangon Myanmar",
+      "company": "@Efficient-Soft",
+      "twitterUsername": null,
+      "followers": 18,
+      "totalContributions": 9087,
+      "privateContributions": 8780,
+      "publicContributions": 307
     },
     {
       "login": "plpmyanmar",
@@ -4945,6 +4885,18 @@
       "publicContributions": 3
     },
     {
+      "login": "riceRiver",
+      "name": "🌬️ !      🍀 Tape .",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/199707848?s=96&u=a26aa0fcd9547906267abf018f413cc383785902&v=4",
+      "location": "Mandalay !  🕞🌾",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 18,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
       "login": "robinglory",
       "name": "Robin Glory",
       "avatarUrl": "https://avatars.githubusercontent.com/u/80534929?s=96&u=bd370279cf3ab0af3cfd3a72721c9f93d7c5a716&v=4",
@@ -4952,9 +4904,9 @@
       "company": "Yangon Press",
       "twitterUsername": "RobinYN1",
       "followers": 18,
-      "totalContributions": 109,
+      "totalContributions": 131,
       "privateContributions": 1,
-      "publicContributions": 108
+      "publicContributions": 130
     },
     {
       "login": "sanmaraye280",
@@ -4964,8 +4916,8 @@
       "company": "aya",
       "twitterUsername": null,
       "followers": 18,
-      "totalContributions": 485,
-      "privateContributions": 485,
+      "totalContributions": 448,
+      "privateContributions": 448,
       "publicContributions": 0
     },
     {
@@ -4988,9 +4940,9 @@
       "company": "Duwon Data",
       "twitterUsername": null,
       "followers": 18,
-      "totalContributions": 193,
+      "totalContributions": 201,
       "privateContributions": 0,
-      "publicContributions": 193
+      "publicContributions": 201
     },
     {
       "login": "travthegoat",
@@ -5000,9 +4952,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 18,
-      "totalContributions": 91,
-      "privateContributions": 66,
+      "totalContributions": 86,
+      "privateContributions": 61,
       "publicContributions": 25
+    },
+    {
+      "login": "tunspecial",
+      "name": "KTT",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/5153773?s=96&u=8280804e4e5b33b8a121b10187bd66221802e283&v=4",
+      "location": "Yangon",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 18,
+      "totalContributions": 48,
+      "privateContributions": 0,
+      "publicContributions": 48
     },
     {
       "login": "zawlinnhtet03",
@@ -5012,9 +4976,9 @@
       "company": "atenxion.ai",
       "twitterUsername": "jxrlin_z",
       "followers": 18,
-      "totalContributions": 128,
-      "privateContributions": 41,
-      "publicContributions": 87
+      "totalContributions": 138,
+      "privateContributions": 44,
+      "publicContributions": 94
     },
     {
       "login": "zinlinphyo",
@@ -5036,9 +5000,21 @@
       "company": "@thuriyaace_technology TAT",
       "twitterUsername": null,
       "followers": 17,
-      "totalContributions": 392,
-      "privateContributions": 384,
+      "totalContributions": 393,
+      "privateContributions": 385,
       "publicContributions": 8
+    },
+    {
+      "login": "florject",
+      "name": "nyi lynn htwe",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/26655762?s=96&v=4",
+      "location": "Myanmar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 17,
+      "totalContributions": 2,
+      "privateContributions": 2,
+      "publicContributions": 0
     },
     {
       "login": "herorelative",
@@ -5089,6 +5065,18 @@
       "publicContributions": 0
     },
     {
+      "login": "ko2in",
+      "name": "Ko Ko Zin",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/930315?s=96&u=c7153f266a70a37d7714cc356f42272137f8c738&v=4",
+      "location": "Yangon, Myanmar",
+      "company": "mvhnetworks",
+      "twitterUsername": null,
+      "followers": 17,
+      "totalContributions": 6,
+      "privateContributions": 0,
+      "publicContributions": 6
+    },
+    {
       "login": "KSHDestiny",
       "name": "Kaung Sat Hein",
       "avatarUrl": "https://avatars.githubusercontent.com/u/94864809?s=96&u=00bf0bfee763de4702d8817e6a38ce4d19007ca1&v=4",
@@ -5101,30 +5089,6 @@
       "publicContributions": 74
     },
     {
-      "login": "KyawShein-ai",
-      "name": "Kyaw Shein",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/235516480?s=96&u=cd956c3cacebb655c97b1805267f22a0e8053659&v=4",
-      "location": "Myanmar",
-      "company": "University of Computer Studies Monywa",
-      "twitterUsername": null,
-      "followers": 17,
-      "totalContributions": 44,
-      "privateContributions": 0,
-      "publicContributions": 44
-    },
-    {
-      "login": "LayaungHtut",
-      "name": "La Yaung Htut",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/180440958?s=96&u=554910978f991559ea4c5547f45842bc849019c5&v=4",
-      "location": "Yangon",
-      "company": "YOUTHs",
-      "twitterUsername": null,
-      "followers": 17,
-      "totalContributions": 201,
-      "privateContributions": 0,
-      "publicContributions": 201
-    },
-    {
       "login": "MayPhooPyaeSan",
       "name": "May Phoo Pyae San",
       "avatarUrl": "https://avatars.githubusercontent.com/u/84230749?s=96&u=d7afaead86ee8acfb24aaa0d564519676806df69&v=4",
@@ -5135,6 +5099,18 @@
       "totalContributions": 32,
       "privateContributions": 0,
       "publicContributions": 32
+    },
+    {
+      "login": "MinKhantMaw",
+      "name": "Min Khant Maw",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/75172765?s=96&u=61fddb8f7bb79ef45e137715ec5f97400aec7e68&v=4",
+      "location": "Yangon",
+      "company": "onenex",
+      "twitterUsername": null,
+      "followers": 17,
+      "totalContributions": 88,
+      "privateContributions": 21,
+      "publicContributions": 67
     },
     {
       "login": "MyoSetPaing",
@@ -5168,9 +5144,9 @@
       "company": "Freelance developer, Former App developer",
       "twitterUsername": null,
       "followers": 17,
-      "totalContributions": 87,
+      "totalContributions": 88,
       "privateContributions": 0,
-      "publicContributions": 87
+      "publicContributions": 88
     },
     {
       "login": "suenwe",
@@ -5180,9 +5156,9 @@
       "company": "Za Information Technology Co.,Ltd.",
       "twitterUsername": null,
       "followers": 17,
-      "totalContributions": 6,
+      "totalContributions": 11,
       "privateContributions": 3,
-      "publicContributions": 3
+      "publicContributions": 8
     },
     {
       "login": "theto1172",
@@ -5216,8 +5192,8 @@
       "company": "Apex MM Web",
       "twitterUsername": null,
       "followers": 17,
-      "totalContributions": 305,
-      "privateContributions": 288,
+      "totalContributions": 302,
+      "privateContributions": 285,
       "publicContributions": 17
     },
     {
@@ -5225,12 +5201,12 @@
       "name": "WinWinMaw",
       "avatarUrl": "https://avatars.githubusercontent.com/u/76782215?s=96&u=1c46ba173ef93b8feb46fd0093b3e0354a90199b&v=4",
       "location": "Yangon",
-      "company": "@Axle-Tech",
+      "company": "@DigitalInsects",
       "twitterUsername": null,
       "followers": 17,
-      "totalContributions": 1313,
-      "privateContributions": 1297,
-      "publicContributions": 16
+      "totalContributions": 1293,
+      "privateContributions": 1274,
+      "publicContributions": 19
     },
     {
       "login": "yairhtet1000",
@@ -5264,9 +5240,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 0,
+      "totalContributions": 4,
       "privateContributions": 0,
-      "publicContributions": 0
+      "publicContributions": 4
     },
     {
       "login": "Antony4ung",
@@ -5300,9 +5276,9 @@
       "company": "K-Link",
       "twitterUsername": "AungKO88990293",
       "followers": 16,
-      "totalContributions": 68,
+      "totalContributions": 67,
       "privateContributions": 42,
-      "publicContributions": 26
+      "publicContributions": 25
     },
     {
       "login": "AungMyintMyat-30",
@@ -5336,9 +5312,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 56,
+      "totalContributions": 51,
       "privateContributions": 0,
-      "publicContributions": 56
+      "publicContributions": 51
     },
     {
       "login": "hmuethetpaingkyaw",
@@ -5348,8 +5324,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 1255,
-      "privateContributions": 1177,
+      "totalContributions": 1262,
+      "privateContributions": 1184,
       "publicContributions": 78
     },
     {
@@ -5372,9 +5348,9 @@
       "company": "Atenxion",
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 103,
+      "totalContributions": 99,
       "privateContributions": 3,
-      "publicContributions": 100
+      "publicContributions": 96
     },
     {
       "login": "kaung-khant-ko-ko-han",
@@ -5408,8 +5384,8 @@
       "company": "IT Apex Group",
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 2355,
-      "privateContributions": 2355,
+      "totalContributions": 2399,
+      "privateContributions": 2399,
       "publicContributions": 0
     },
     {
@@ -5420,21 +5396,21 @@
       "company": "FRONTIIR (MYANMAR)",
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 43,
+      "totalContributions": 44,
       "privateContributions": 0,
-      "publicContributions": 43
+      "publicContributions": 44
     },
     {
-      "login": "khamenkhai",
-      "name": "Kham En Khai",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/140176852?s=96&u=f0fa02916c3c9a376a3454cb420f3f10f43e7e7c&v=4",
-      "location": "Yangon",
-      "company": "Developer",
+      "login": "KyawShein-ai",
+      "name": "Kyaw Shein",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/235516480?s=96&u=0000c961089e5e344a07a8b90605a9eb344110df&v=4",
+      "location": "Myanmar",
+      "company": "University of Computer Studies Monywa",
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 117,
+      "totalContributions": 102,
       "privateContributions": 0,
-      "publicContributions": 117
+      "publicContributions": 102
     },
     {
       "login": "kyawswartinwin",
@@ -5444,8 +5420,8 @@
       "company": "Novify",
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 72,
-      "privateContributions": 72,
+      "totalContributions": 74,
+      "privateContributions": 74,
       "publicContributions": 0
     },
     {
@@ -5480,9 +5456,9 @@
       "company": "Codibyte Technology",
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 26,
+      "totalContributions": 23,
       "privateContributions": 0,
-      "publicContributions": 26
+      "publicContributions": 23
     },
     {
       "login": "LuCiFeR7238",
@@ -5521,6 +5497,18 @@
       "publicContributions": 15
     },
     {
+      "login": "nyinyiminthant-dev",
+      "name": "Nyi Nyi Min Thant",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/92414194?s=96&u=410f48dbbfce83e2a7fb25e54ba7866351296a16&v=4",
+      "location": "Yangon, Myanmar",
+      "company": "Thetys Software Company",
+      "twitterUsername": null,
+      "followers": 16,
+      "totalContributions": 42,
+      "privateContributions": 0,
+      "publicContributions": 42
+    },
+    {
       "login": "phonehtut",
       "name": "Phone Htut Khaung",
       "avatarUrl": "https://avatars.githubusercontent.com/u/163448120?s=96&u=1ea6dc0ac9fdb3b07821a68281dad11f326b949b&v=4",
@@ -5528,9 +5516,9 @@
       "company": "New Way Solutions",
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 776,
-      "privateContributions": 709,
-      "publicContributions": 67
+      "totalContributions": 849,
+      "privateContributions": 781,
+      "publicContributions": 68
     },
     {
       "login": "PhyoMinHein123",
@@ -5564,9 +5552,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 95,
+      "totalContributions": 94,
       "privateContributions": 2,
-      "publicContributions": 93
+      "publicContributions": 92
     },
     {
       "login": "sanpyaelin",
@@ -5588,9 +5576,9 @@
       "company": "onenex",
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 515,
-      "privateContributions": 127,
-      "publicContributions": 388
+      "totalContributions": 421,
+      "privateContributions": 48,
+      "publicContributions": 373
     },
     {
       "login": "thurahtetaung",
@@ -5600,9 +5588,9 @@
       "company": "@onenex",
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 2045,
-      "privateContributions": 1260,
-      "publicContributions": 785
+      "totalContributions": 3296,
+      "privateContributions": 2509,
+      "publicContributions": 787
     },
     {
       "login": "thurasittnaing-dev",
@@ -5648,9 +5636,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 570,
+      "totalContributions": 581,
       "privateContributions": 0,
-      "publicContributions": 570
+      "publicContributions": 581
     },
     {
       "login": "wintkhantlin",
@@ -5660,9 +5648,9 @@
       "company": null,
       "twitterUsername": "Happer64Bit",
       "followers": 16,
-      "totalContributions": 1504,
-      "privateContributions": 288,
-      "publicContributions": 1216
+      "totalContributions": 1505,
+      "privateContributions": 301,
+      "publicContributions": 1204
     },
     {
       "login": "09768065",
@@ -5671,18 +5659,6 @@
       "location": "Myanmar",
       "company": "Google play",
       "twitterUsername": "WhiteGold",
-      "followers": 15,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
-      "login": "cammi500",
-      "name": "Thiri Aung",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/104716337?s=96&u=91554975de809962df2bf316cded347e4bcf5afc&v=4",
-      "location": "Yangon,Myanmar",
-      "company": null,
-      "twitterUsername": null,
       "followers": 15,
       "totalContributions": 0,
       "privateContributions": 0,
@@ -5708,9 +5684,9 @@
       "company": "laconic",
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 258,
+      "totalContributions": 259,
       "privateContributions": 0,
-      "publicContributions": 258
+      "publicContributions": 259
     },
     {
       "login": "Flip404",
@@ -5720,8 +5696,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 907,
-      "privateContributions": 907,
+      "totalContributions": 889,
+      "privateContributions": 889,
       "publicContributions": 0
     },
     {
@@ -5732,9 +5708,33 @@
       "company": null,
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 19,
+      "totalContributions": 118,
       "privateContributions": 0,
-      "publicContributions": 19
+      "publicContributions": 118
+    },
+    {
+      "login": "KaungHtet21",
+      "name": "Kaung Htet",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/60212483?s=96&u=ed137289303a19828ffefe2ecea9eccbe692f4f1&v=4",
+      "location": "Myanmar",
+      "company": "Rezerv",
+      "twitterUsername": null,
+      "followers": 15,
+      "totalContributions": 215,
+      "privateContributions": 189,
+      "publicContributions": 26
+    },
+    {
+      "login": "khamenkhai",
+      "name": "Kham En Khai",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/140176852?s=96&u=f0fa02916c3c9a376a3454cb420f3f10f43e7e7c&v=4",
+      "location": "Yangon",
+      "company": "Developer",
+      "twitterUsername": null,
+      "followers": 15,
+      "totalContributions": 117,
+      "privateContributions": 0,
+      "publicContributions": 117
     },
     {
       "login": "khin-thandar-nwet",
@@ -5780,9 +5780,9 @@
       "company": "W.A.B(MGY)",
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 46,
+      "totalContributions": 47,
       "privateContributions": 0,
-      "publicContributions": 46
+      "publicContributions": 47
     },
     {
       "login": "kokim2022",
@@ -5792,9 +5792,21 @@
       "company": "Klink Myanmar, Oakhouse Technology",
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 5520,
-      "privateContributions": 5505,
+      "totalContributions": 5578,
+      "privateContributions": 5563,
       "publicContributions": 15
+    },
+    {
+      "login": "KokoHtikeaung",
+      "name": "Ko Ko Htike Aung",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/99080765?s=96&u=886369272fb7f6ebe58bb3580e6ba7fa478d4c7e&v=4",
+      "location": "Yangon, Myanmar",
+      "company": "Moonhub  & The Recruiter Myanmar",
+      "twitterUsername": "kokohtikeaung1",
+      "followers": 15,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
     },
     {
       "login": "kyawminnkhant",
@@ -5816,8 +5828,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 88,
-      "privateContributions": 88,
+      "totalContributions": 109,
+      "privateContributions": 109,
       "publicContributions": 0
     },
     {
@@ -5828,8 +5840,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 355,
-      "privateContributions": 166,
+      "totalContributions": 352,
+      "privateContributions": 163,
       "publicContributions": 189
     },
     {
@@ -5852,9 +5864,9 @@
       "company": "Co-founder of KOS DigiCare",
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 1119,
-      "privateContributions": 1105,
-      "publicContributions": 14
+      "totalContributions": 1148,
+      "privateContributions": 1135,
+      "publicContributions": 13
     },
     {
       "login": "MinThwayKhaing",
@@ -5888,9 +5900,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 2,
+      "totalContributions": 3,
       "privateContributions": 0,
-      "publicContributions": 2
+      "publicContributions": 3
     },
     {
       "login": "NaingMinThant77",
@@ -5903,18 +5915,6 @@
       "totalContributions": 212,
       "privateContributions": 42,
       "publicContributions": 170
-    },
-    {
-      "login": "nyinyiminthant-dev",
-      "name": "Nyi Nyi Min Thant",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/92414194?s=96&u=410f48dbbfce83e2a7fb25e54ba7866351296a16&v=4",
-      "location": "Yangon, Myanmar",
-      "company": "Thetys Software Company",
-      "twitterUsername": null,
-      "followers": 15,
-      "totalContributions": 30,
-      "privateContributions": 0,
-      "publicContributions": 30
     },
     {
       "login": "ppkpp",
@@ -5936,9 +5936,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 1408,
-      "privateContributions": 1244,
+      "totalContributions": 1509,
+      "privateContributions": 1345,
       "publicContributions": 164
+    },
+    {
+      "login": "sc3p73r-it",
+      "name": "Htet Oo Wai Yan",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/140035139?s=96&u=8887462f5077478496c993dae9e03d544a9048c1&v=4",
+      "location": "Myanmar",
+      "company": "@yomastrategic",
+      "twitterUsername": null,
+      "followers": 15,
+      "totalContributions": 866,
+      "privateContributions": 367,
+      "publicContributions": 499
     },
     {
       "login": "SweSwe-Nyein",
@@ -5948,9 +5960,21 @@
       "company": "https://github.com/moegoldshop",
       "twitterUsername": "Nyein10Swe",
       "followers": 15,
-      "totalContributions": 14,
+      "totalContributions": 23,
       "privateContributions": 0,
-      "publicContributions": 14
+      "publicContributions": 23
+    },
+    {
+      "login": "thanhtutoo",
+      "name": "Than Htut",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/16178522?s=96&v=4",
+      "location": "yangon",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 15,
+      "totalContributions": 4,
+      "privateContributions": 0,
+      "publicContributions": 4
     },
     {
       "login": "Thet-Htar-Thu-Zar",
@@ -5972,21 +5996,9 @@
       "company": "COMQUAS",
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 586,
-      "privateContributions": 525,
-      "publicContributions": 61
-    },
-    {
-      "login": "VenuxAK",
-      "name": "ArKar Minn",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/66933647?s=96&u=e616d88d0ba3a943f78e21edffd67b40d3e2ada4&v=4",
-      "location": "Myanmar, Yangon",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 15,
-      "totalContributions": 319,
-      "privateContributions": 0,
-      "publicContributions": 319
+      "totalContributions": 609,
+      "privateContributions": 542,
+      "publicContributions": 67
     },
     {
       "login": "zarnilinhtet",
@@ -5999,18 +6011,6 @@
       "totalContributions": 2,
       "privateContributions": 0,
       "publicContributions": 2
-    },
-    {
-      "login": "zin-wai-aung",
-      "name": "Zin Wai Aung",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/74811259?s=96&u=f1cb6ab92b9c37c53065badfa3256ce019d91da5&v=4",
-      "location": "Myanmar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 15,
-      "totalContributions": 10,
-      "privateContributions": 0,
-      "publicContributions": 10
     }
   ]
 }
