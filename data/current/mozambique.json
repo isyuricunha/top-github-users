@@ -9,20 +9,20 @@
     "matola",
     "nacala"
   ],
-  "collectedAt": "2026-12-06T23:42:18.469Z",
+  "collectedAt": "2026-12-19T18:46:26.726Z",
   "minimumFollowers": 6,
   "users": [
     {
       "login": "JoneBulande",
       "name": "Jone",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/40224762?s=96&u=2af8031091dcb69e67fd00c6fc999bafbfccdd9d&v=4",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/40224762?s=96&u=ba35ba1091935a29c544ee2bc285545af5ce7919&v=4",
       "location": "Maputo, Mozambique",
       "company": null,
       "twitterUsername": "JoneBulande",
-      "followers": 449,
-      "totalContributions": 6127,
-      "privateContributions": 6091,
-      "publicContributions": 36
+      "followers": 450,
+      "totalContributions": 6485,
+      "privateContributions": 6445,
+      "publicContributions": 40
     },
     {
       "login": "gmahota",
@@ -31,10 +31,10 @@
       "location": "Maputo, Mozambique",
       "company": null,
       "twitterUsername": "mahota_g",
-      "followers": 316,
-      "totalContributions": 3868,
-      "privateContributions": 3624,
-      "publicContributions": 244
+      "followers": 315,
+      "totalContributions": 4072,
+      "privateContributions": 3793,
+      "publicContributions": 279
     },
     {
       "login": "EdgarJFA",
@@ -43,7 +43,7 @@
       "location": "Mozambique",
       "company": "FastTeam",
       "twitterUsername": "edgarfeliciano",
-      "followers": 299,
+      "followers": 297,
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
@@ -56,9 +56,9 @@
       "company": "Explicador Inc, LDA.",
       "twitterUsername": null,
       "followers": 283,
-      "totalContributions": 1061,
-      "privateContributions": 785,
-      "publicContributions": 276
+      "totalContributions": 1063,
+      "privateContributions": 788,
+      "publicContributions": 275
     },
     {
       "login": "gabrielmjr",
@@ -67,9 +67,9 @@
       "location": "Maputo/Mozambique",
       "company": null,
       "twitterUsername": "GabrielMJ_2005",
-      "followers": 223,
-      "totalContributions": 597,
-      "privateContributions": 584,
+      "followers": 220,
+      "totalContributions": 702,
+      "privateContributions": 689,
       "publicContributions": 13
     },
     {
@@ -79,10 +79,10 @@
       "location": "Mozambique",
       "company": null,
       "twitterUsername": null,
-      "followers": 198,
-      "totalContributions": 303,
+      "followers": 194,
+      "totalContributions": 314,
       "privateContributions": 0,
-      "publicContributions": 303
+      "publicContributions": 314
     },
     {
       "login": "arnaldo-tomo",
@@ -91,9 +91,9 @@
       "location": "Mozambique",
       "company": "Dintell",
       "twitterUsername": "Arnaldo_j_tomo",
-      "followers": 194,
-      "totalContributions": 11369,
-      "privateContributions": 11194,
+      "followers": 193,
+      "totalContributions": 11739,
+      "privateContributions": 11564,
       "publicContributions": 175
     },
     {
@@ -103,10 +103,10 @@
       "location": "Mozambique, Maputo",
       "company": null,
       "twitterUsername": null,
-      "followers": 188,
-      "totalContributions": 602,
-      "privateContributions": 581,
-      "publicContributions": 21
+      "followers": 187,
+      "totalContributions": 1092,
+      "privateContributions": 1068,
+      "publicContributions": 24
     },
     {
       "login": "jose-bone",
@@ -115,22 +115,10 @@
       "location": "Quelimane, Mozambique",
       "company": null,
       "twitterUsername": "jose_bonejr",
-      "followers": 187,
-      "totalContributions": 138,
-      "privateContributions": 51,
+      "followers": 185,
+      "totalContributions": 109,
+      "privateContributions": 22,
       "publicContributions": 87
-    },
-    {
-      "login": "kelven939",
-      "name": "Kelven Bruno Carlos Lopes Bulha (KB)",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/112175768?s=96&u=e895d4c909420bf0b3b6fb0d9bb34b64e00c91b0&v=4",
-      "location": "Beira, Sofala, Mozambique",
-      "company": "@centauralfa34 (Centaur (Design & Code))",
-      "twitterUsername": "KBulha",
-      "followers": 163,
-      "totalContributions": 31,
-      "privateContributions": 0,
-      "publicContributions": 31
     },
     {
       "login": "albrtinoaugusto",
@@ -139,10 +127,22 @@
       "location": "Mozambique, Maputo",
       "company": "CEG Microsystems",
       "twitterUsername": "albrtinoaugusto",
-      "followers": 160,
-      "totalContributions": 253,
-      "privateContributions": 253,
+      "followers": 161,
+      "totalContributions": 258,
+      "privateContributions": 258,
       "publicContributions": 0
+    },
+    {
+      "login": "kelven939",
+      "name": "Kelven Bruno Carlos Lopes Bulha (KB)",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/112175768?s=96&u=e895d4c909420bf0b3b6fb0d9bb34b64e00c91b0&v=4",
+      "location": "Beira, Sofala, Mozambique",
+      "company": "@centauralfa34 (Centaur (Design & Code))",
+      "twitterUsername": "KBulha",
+      "followers": 160,
+      "totalContributions": 31,
+      "privateContributions": 0,
+      "publicContributions": 31
     },
     {
       "login": "estevaosimao",
@@ -151,7 +151,7 @@
       "location": "Mozambique",
       "company": "ESBM",
       "twitterUsername": null,
-      "followers": 153,
+      "followers": 156,
       "totalContributions": 93,
       "privateContributions": 34,
       "publicContributions": 59
@@ -163,9 +163,9 @@
       "location": "Mozambique",
       "company": null,
       "twitterUsername": "americosmjr",
-      "followers": 152,
-      "totalContributions": 3804,
-      "privateContributions": 3764,
+      "followers": 153,
+      "totalContributions": 3921,
+      "privateContributions": 3881,
       "publicContributions": 40
     },
     {
@@ -175,9 +175,9 @@
       "location": "Matola, Maputo, Mozambique",
       "company": null,
       "twitterUsername": "ltsaiete",
-      "followers": 141,
-      "totalContributions": 153,
-      "privateContributions": 131,
+      "followers": 142,
+      "totalContributions": 150,
+      "privateContributions": 128,
       "publicContributions": 22
     },
     {
@@ -187,9 +187,9 @@
       "location": "Maputo, Mozambique",
       "company": "@bazara",
       "twitterUsername": null,
-      "followers": 138,
-      "totalContributions": 4023,
-      "privateContributions": 4013,
+      "followers": 135,
+      "totalContributions": 4015,
+      "privateContributions": 4005,
       "publicContributions": 10
     },
     {
@@ -200,21 +200,9 @@
       "company": "Vodacom Mozambique",
       "twitterUsername": null,
       "followers": 132,
-      "totalContributions": 280,
-      "privateContributions": 252,
-      "publicContributions": 28
-    },
-    {
-      "login": "Machaieie",
-      "name": "Edwin Machaieie",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/90422313?s=96&u=358df14f1d0e424329656b3c584245a51a469f5b&v=4",
-      "location": "Maputo, Mozambique",
-      "company": "Ologa-Sistemas informaticos",
-      "twitterUsername": null,
-      "followers": 117,
-      "totalContributions": 440,
-      "privateContributions": 391,
-      "publicContributions": 49
+      "totalContributions": 473,
+      "privateContributions": 446,
+      "publicContributions": 27
     },
     {
       "login": "luisjeremias",
@@ -223,10 +211,22 @@
       "location": "Mozambique",
       "company": null,
       "twitterUsername": "luisgeremias_",
-      "followers": 116,
+      "followers": 115,
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
+    },
+    {
+      "login": "Machaieie",
+      "name": "Edwin Machaieie",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/90422313?s=96&u=358df14f1d0e424329656b3c584245a51a469f5b&v=4",
+      "location": "Maputo, Mozambique",
+      "company": "Ologa-Sistemas informaticos",
+      "twitterUsername": null,
+      "followers": 115,
+      "totalContributions": 439,
+      "privateContributions": 389,
+      "publicContributions": 50
     },
     {
       "login": "enoquetembe",
@@ -235,22 +235,10 @@
       "location": "Maputo, Mozambique",
       "company": null,
       "twitterUsername": null,
-      "followers": 112,
-      "totalContributions": 1377,
-      "privateContributions": 1362,
+      "followers": 111,
+      "totalContributions": 1389,
+      "privateContributions": 1374,
       "publicContributions": 15
-    },
-    {
-      "login": "Antonio-Sitoe",
-      "name": "Antonio Sitoe",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/72309855?s=96&u=a9987f31d1b9ae305d01b810834b45d58510977d&v=4",
-      "location": "Mozambique",
-      "company": "First Capital Bank",
-      "twitterUsername": "AntonioSitoe533",
-      "followers": 93,
-      "totalContributions": 768,
-      "privateContributions": 312,
-      "publicContributions": 456
     },
     {
       "login": "osvaldoM",
@@ -260,21 +248,45 @@
       "company": "@factorialco",
       "twitterUsername": "impurefunction",
       "followers": 93,
-      "totalContributions": 1163,
-      "privateContributions": 1161,
+      "totalContributions": 1178,
+      "privateContributions": 1176,
       "publicContributions": 2
+    },
+    {
+      "login": "Antonio-Sitoe",
+      "name": "Antonio Sitoe",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/72309855?s=96&u=a9987f31d1b9ae305d01b810834b45d58510977d&v=4",
+      "location": "Mozambique",
+      "company": "First Capital Bank",
+      "twitterUsername": "AntonioSitoe533",
+      "followers": 92,
+      "totalContributions": 777,
+      "privateContributions": 318,
+      "publicContributions": 459
     },
     {
       "login": "mariomthree",
       "name": "Mário M. Mabande",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/54041357?s=96&u=fd32188e7fb22891f12f9de29d0658c07cb9d3be&v=4",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/54041357?s=96&v=4",
       "location": "Maputo, Mozambique",
       "company": "First Capital Bank",
       "twitterUsername": "mariomthree",
-      "followers": 92,
-      "totalContributions": 723,
-      "privateContributions": 717,
+      "followers": 90,
+      "totalContributions": 707,
+      "privateContributions": 701,
       "publicContributions": 6
+    },
+    {
+      "login": "isaiasnhantumbo",
+      "name": "Isaias Nhantumbo Junior",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/71522302?s=96&u=586c3674bc087347e5a58c2dc1a101aaedd61bed&v=4",
+      "location": "Mozambique, Maputo",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 89,
+      "totalContributions": 172,
+      "privateContributions": 167,
+      "publicContributions": 5
     },
     {
       "login": "realkevinbrian",
@@ -283,7 +295,7 @@
       "location": "Mozambique",
       "company": "InfinityCode",
       "twitterUsername": "realKevinBrian",
-      "followers": 90,
+      "followers": 88,
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
@@ -295,22 +307,10 @@
       "location": "Nampula/Mozambique",
       "company": null,
       "twitterUsername": null,
-      "followers": 89,
+      "followers": 87,
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
-    },
-    {
-      "login": "isaiasnhantumbo",
-      "name": "Isaias Nhantumbo Junior",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/71522302?s=96&u=586c3674bc087347e5a58c2dc1a101aaedd61bed&v=4",
-      "location": "Mozambique, Maputo",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 89,
-      "totalContributions": 175,
-      "privateContributions": 170,
-      "publicContributions": 5
     },
     {
       "login": "paulocuambe",
@@ -319,9 +319,9 @@
       "location": "Maputo, Mozambique",
       "company": "Vodacom SA",
       "twitterUsername": null,
-      "followers": 87,
-      "totalContributions": 620,
-      "privateContributions": 585,
+      "followers": 86,
+      "totalContributions": 592,
+      "privateContributions": 557,
       "publicContributions": 35
     },
     {
@@ -331,10 +331,10 @@
       "location": "Beira, Sofala, Mozambique",
       "company": "Technoplus Lda",
       "twitterUsername": null,
-      "followers": 87,
-      "totalContributions": 6169,
-      "privateContributions": 2574,
-      "publicContributions": 3595
+      "followers": 85,
+      "totalContributions": 6218,
+      "privateContributions": 2695,
+      "publicContributions": 3523
     },
     {
       "login": "herquiloidehele",
@@ -344,8 +344,8 @@
       "company": "Wit Software",
       "twitterUsername": null,
       "followers": 83,
-      "totalContributions": 1433,
-      "privateContributions": 1332,
+      "totalContributions": 1440,
+      "privateContributions": 1339,
       "publicContributions": 101
     },
     {
@@ -356,9 +356,9 @@
       "company": "@factorialco",
       "twitterUsername": null,
       "followers": 79,
-      "totalContributions": 2658,
-      "privateContributions": 2590,
-      "publicContributions": 68
+      "totalContributions": 2745,
+      "privateContributions": 2696,
+      "publicContributions": 49
     },
     {
       "login": "SweydManaf",
@@ -367,9 +367,9 @@
       "location": "Maputo, Mozambique",
       "company": null,
       "twitterUsername": "Sweyd_Manaf",
-      "followers": 74,
-      "totalContributions": 851,
-      "privateContributions": 851,
+      "followers": 73,
+      "totalContributions": 807,
+      "privateContributions": 807,
       "publicContributions": 0
     },
     {
@@ -379,10 +379,10 @@
       "location": "Maputo, Mozambique",
       "company": "Eduardo Mondlane University",
       "twitterUsername": null,
-      "followers": 73,
-      "totalContributions": 1714,
-      "privateContributions": 1434,
-      "publicContributions": 280
+      "followers": 72,
+      "totalContributions": 1688,
+      "privateContributions": 1424,
+      "publicContributions": 264
     },
     {
       "login": "bernardoaa",
@@ -391,7 +391,7 @@
       "location": "Maputo - Mozambique",
       "company": "Tambala Cloud",
       "twitterUsername": null,
-      "followers": 71,
+      "followers": 69,
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
@@ -403,10 +403,10 @@
       "location": "Mozambique",
       "company": "Vodacom Mocambique",
       "twitterUsername": "Eu_sou_sincero_",
-      "followers": 70,
-      "totalContributions": 514,
-      "privateContributions": 467,
-      "publicContributions": 47
+      "followers": 69,
+      "totalContributions": 517,
+      "privateContributions": 469,
+      "publicContributions": 48
     },
     {
       "login": "vybraan",
@@ -415,10 +415,10 @@
       "location": "Maputo",
       "company": null,
       "twitterUsername": "vybraan",
-      "followers": 70,
-      "totalContributions": 1092,
-      "privateContributions": 860,
-      "publicContributions": 232
+      "followers": 68,
+      "totalContributions": 1130,
+      "privateContributions": 927,
+      "publicContributions": 203
     },
     {
       "login": "calvinchiulele",
@@ -427,21 +427,9 @@
       "location": "Mozambique",
       "company": null,
       "twitterUsername": null,
-      "followers": 66,
+      "followers": 64,
       "totalContributions": 2,
       "privateContributions": 2,
-      "publicContributions": 0
-    },
-    {
-      "login": "fernandogomesfg",
-      "name": "Fernando Gomes",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/59961857?s=96&u=5384e435caa322ad89db357e2605deb2216c6076&v=4",
-      "location": "Mozambique, Maputo",
-      "company": "UEM",
-      "twitterUsername": null,
-      "followers": 65,
-      "totalContributions": 231,
-      "privateContributions": 231,
       "publicContributions": 0
     },
     {
@@ -451,10 +439,22 @@
       "location": "Mozambique",
       "company": null,
       "twitterUsername": "armandomabju",
-      "followers": 64,
-      "totalContributions": 74,
-      "privateContributions": 50,
+      "followers": 63,
+      "totalContributions": 52,
+      "privateContributions": 28,
       "publicContributions": 24
+    },
+    {
+      "login": "fernandogomesfg",
+      "name": "Fernando Gomes",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/59961857?s=96&u=5384e435caa322ad89db357e2605deb2216c6076&v=4",
+      "location": "Mozambique, Maputo",
+      "company": "UEM",
+      "twitterUsername": null,
+      "followers": 63,
+      "totalContributions": 231,
+      "privateContributions": 231,
+      "publicContributions": 0
     },
     {
       "login": "HercoZauZau",
@@ -464,9 +464,21 @@
       "company": "BCI",
       "twitterUsername": null,
       "followers": 62,
-      "totalContributions": 188,
-      "privateContributions": 54,
-      "publicContributions": 134
+      "totalContributions": 181,
+      "privateContributions": 49,
+      "publicContributions": 132
+    },
+    {
+      "login": "rafael-the-dev",
+      "name": "Rafael Tivane",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/80123646?s=96&u=b66ce312ecb5854c0917b253dc5684ece00a26f9&v=4",
+      "location": "Mozambique",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 61,
+      "totalContributions": 2720,
+      "privateContributions": 2494,
+      "publicContributions": 226
     },
     {
       "login": "ErnestoArgentina",
@@ -476,21 +488,9 @@
       "company": "Rumuka, INC",
       "twitterUsername": null,
       "followers": 60,
-      "totalContributions": 689,
-      "privateContributions": 683,
-      "publicContributions": 6
-    },
-    {
-      "login": "rafael-the-dev",
-      "name": "Rafael Tivane",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/80123646?s=96&u=b66ce312ecb5854c0917b253dc5684ece00a26f9&v=4",
-      "location": "Mozambique",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 60,
-      "totalContributions": 2563,
-      "privateContributions": 2337,
-      "publicContributions": 226
+      "totalContributions": 823,
+      "privateContributions": 816,
+      "publicContributions": 7
     },
     {
       "login": "AyrtonPereira1996",
@@ -512,8 +512,8 @@
       "company": "@Maputo-Frontenders",
       "twitterUsername": "rnrnshn",
       "followers": 59,
-      "totalContributions": 3135,
-      "privateContributions": 2401,
+      "totalContributions": 2923,
+      "privateContributions": 2189,
       "publicContributions": 734
     },
     {
@@ -529,18 +529,6 @@
       "publicContributions": 0
     },
     {
-      "login": "HenkBeula",
-      "name": "Henk Beula",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/57590260?s=96&u=5c7e4bb63911d7b2e9801a74e0e4e739ec02ed42&v=4",
-      "location": "Maputo, Mozambique",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 57,
-      "totalContributions": 10,
-      "privateContributions": 0,
-      "publicContributions": 10
-    },
-    {
       "login": "edilsonmatola",
       "name": "Edilson Matola",
       "avatarUrl": "https://avatars.githubusercontent.com/u/85250817?s=96&u=b22e1402e75994def09d67d56202a3c21ac7ad00&v=4",
@@ -548,9 +536,21 @@
       "company": null,
       "twitterUsername": "ediilsonmatola",
       "followers": 56,
-      "totalContributions": 1747,
-      "privateContributions": 1726,
-      "publicContributions": 21
+      "totalContributions": 1738,
+      "privateContributions": 1718,
+      "publicContributions": 20
+    },
+    {
+      "login": "HenkBeula",
+      "name": "Henk Beula",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/57590260?s=96&u=5c7e4bb63911d7b2e9801a74e0e4e739ec02ed42&v=4",
+      "location": "Maputo, Mozambique",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 56,
+      "totalContributions": 397,
+      "privateContributions": 384,
+      "publicContributions": 13
     },
     {
       "login": "MelvinNunes",
@@ -560,8 +560,8 @@
       "company": null,
       "twitterUsername": "melvin__nunes",
       "followers": 56,
-      "totalContributions": 2662,
-      "privateContributions": 2661,
+      "totalContributions": 2541,
+      "privateContributions": 2540,
       "publicContributions": 1
     },
     {
@@ -571,7 +571,7 @@
       "location": "Maputo, Mozambique",
       "company": null,
       "twitterUsername": null,
-      "followers": 56,
+      "followers": 55,
       "totalContributions": 58,
       "privateContributions": 58,
       "publicContributions": 0
@@ -601,6 +601,30 @@
       "publicContributions": 0
     },
     {
+      "login": "AghastyGD",
+      "name": "Augusto Domingos",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/95558305?s=96&u=b5a5a905da99ec80a60229a3249ac7a59ee5b2bc&v=4",
+      "location": "Beira, Sofala, Mozambique",
+      "company": "Grupo Mesquita, SA.",
+      "twitterUsername": null,
+      "followers": 51,
+      "totalContributions": 1986,
+      "privateContributions": 1539,
+      "publicContributions": 447
+    },
+    {
+      "login": "edsonmichaque",
+      "name": "Edson Michaque",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6823987?s=96&u=de372bf5345bf2d4b4795bd5a40586094573494f&v=4",
+      "location": "Mozambique",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 51,
+      "totalContributions": 254,
+      "privateContributions": 0,
+      "publicContributions": 254
+    },
+    {
       "login": "emagombe",
       "name": "Edson Magombe",
       "avatarUrl": "https://avatars.githubusercontent.com/u/33861085?s=96&u=71bab82ce304b72d2d2af0ee17e760ee33fa1254&v=4",
@@ -608,8 +632,8 @@
       "company": "@stackmeteor",
       "twitterUsername": null,
       "followers": 51,
-      "totalContributions": 7515,
-      "privateContributions": 7513,
+      "totalContributions": 8022,
+      "privateContributions": 8020,
       "publicContributions": 2
     },
     {
@@ -625,18 +649,6 @@
       "publicContributions": 0
     },
     {
-      "login": "AghastyGD",
-      "name": "Augusto Domingos",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/95558305?s=96&u=b5a5a905da99ec80a60229a3249ac7a59ee5b2bc&v=4",
-      "location": "Beira, Sofala, Mozambique",
-      "company": "Grupo Mesquita, SA.",
-      "twitterUsername": null,
-      "followers": 50,
-      "totalContributions": 2013,
-      "privateContributions": 1585,
-      "publicContributions": 428
-    },
-    {
       "login": "cmassavanhanejr",
       "name": "Carlos Alberto Massavanhane Júnior",
       "avatarUrl": "https://avatars.githubusercontent.com/u/33702490?s=96&u=c99fb74f198c3f94772399de0e8f2e985c4c37fc&v=4",
@@ -647,30 +659,6 @@
       "totalContributions": 2,
       "privateContributions": 1,
       "publicContributions": 1
-    },
-    {
-      "login": "edsonmichaque",
-      "name": "Edson Michaque",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6823987?s=96&u=de372bf5345bf2d4b4795bd5a40586094573494f&v=4",
-      "location": "Mozambique",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 50,
-      "totalContributions": 239,
-      "privateContributions": 0,
-      "publicContributions": 239
-    },
-    {
-      "login": "Nelzio",
-      "name": "Nélzio Sitoe",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/23185608?s=96&u=9d3d9aa214c8a282b650f3d7252e43373e96abbe&v=4",
-      "location": "Maputo, Mozambique",
-      "company": "@Python-Maputo",
-      "twitterUsername": "SitoeNelzio",
-      "followers": 50,
-      "totalContributions": 338,
-      "privateContributions": 327,
-      "publicContributions": 11
     },
     {
       "login": "corteisjr",
@@ -685,13 +673,37 @@
       "publicContributions": 21
     },
     {
+      "login": "Nelzio",
+      "name": "Nélzio Sitoe",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/23185608?s=96&u=9d3d9aa214c8a282b650f3d7252e43373e96abbe&v=4",
+      "location": "Maputo, Mozambique",
+      "company": "@Python-Maputo",
+      "twitterUsername": "SitoeNelzio",
+      "followers": 49,
+      "totalContributions": 411,
+      "privateContributions": 400,
+      "publicContributions": 11
+    },
+    {
+      "login": "ram-ismael",
+      "name": "Ramadan Ismael",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/306510469?s=96&u=985401f659a2bad4d3bc6756667cf80793f2719c&v=4",
+      "location": "Maputo",
+      "company": null,
+      "twitterUsername": "ramadan_isml",
+      "followers": 48,
+      "totalContributions": 2425,
+      "privateContributions": 2285,
+      "publicContributions": 140
+    },
+    {
       "login": "isneezy",
       "name": "Ivan Vilanculo",
       "avatarUrl": "https://avatars.githubusercontent.com/u/8999039?s=96&u=c19c40134fe683cad245200d2ac4ed15c5cca046&v=4",
       "location": "Maputo, Mozambique",
       "company": "Vodacom",
       "twitterUsername": "isneezy",
-      "followers": 48,
+      "followers": 47,
       "totalContributions": 77,
       "privateContributions": 75,
       "publicContributions": 2
@@ -707,42 +719,6 @@
       "totalContributions": 1,
       "privateContributions": 0,
       "publicContributions": 1
-    },
-    {
-      "login": "ram-ismael",
-      "name": "Ramadan Ismael",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/306510469?s=96&u=985401f659a2bad4d3bc6756667cf80793f2719c&v=4",
-      "location": "Maputo",
-      "company": null,
-      "twitterUsername": "ramadan_isml",
-      "followers": 46,
-      "totalContributions": 2375,
-      "privateContributions": 2235,
-      "publicContributions": 140
-    },
-    {
-      "login": "Jay-Ubisse",
-      "name": "Jay Ubisse",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/80850402?s=96&u=c447102d0476a44ac37909fbb5086d923fd67e77&v=4",
-      "location": "Maputo-Mozambique",
-      "company": "Binario",
-      "twitterUsername": "Jay_Ubisse",
-      "followers": 45,
-      "totalContributions": 1671,
-      "privateContributions": 1586,
-      "publicContributions": 85
-    },
-    {
-      "login": "Ofice0313",
-      "name": "Marcelo Caleb Júlio Ofice",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/136549988?s=96&u=affb0c92b09703097a31bded33d60b45d562f0e0&v=4",
-      "location": "Mozambique, Maputo",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 44,
-      "totalContributions": 294,
-      "privateContributions": 0,
-      "publicContributions": 294
     },
     {
       "login": "deniodev",
@@ -764,21 +740,33 @@
       "company": "Consultant",
       "twitterUsername": "Fbraimo",
       "followers": 43,
-      "totalContributions": 1268,
-      "privateContributions": 1268,
+      "totalContributions": 1312,
+      "privateContributions": 1312,
       "publicContributions": 0
     },
     {
-      "login": "nairo-mudumane",
-      "name": "Nairo Mudumane",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/83153592?s=96&u=ea40ab49a7958bab79ee3ada5966d9b3332d2083&v=4",
+      "login": "Jay-Ubisse",
+      "name": "Jay Ubisse",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/80850402?s=96&u=c447102d0476a44ac37909fbb5086d923fd67e77&v=4",
+      "location": "Maputo-Mozambique",
+      "company": "Binario",
+      "twitterUsername": "Jay_Ubisse",
+      "followers": 43,
+      "totalContributions": 1714,
+      "privateContributions": 1629,
+      "publicContributions": 85
+    },
+    {
+      "login": "Ofice0313",
+      "name": "Marcelo Caleb Júlio Ofice",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/136549988?s=96&u=affb0c92b09703097a31bded33d60b45d562f0e0&v=4",
       "location": "Mozambique, Maputo",
-      "company": "Standard Bank Mozambique",
+      "company": null,
       "twitterUsername": null,
-      "followers": 42,
-      "totalContributions": 223,
-      "privateContributions": 207,
-      "publicContributions": 16
+      "followers": 43,
+      "totalContributions": 274,
+      "privateContributions": 0,
+      "publicContributions": 274
     },
     {
       "login": "Wilson-Bila",
@@ -793,6 +781,30 @@
       "publicContributions": 14
     },
     {
+      "login": "EusebioSimango",
+      "name": "Eusebio Simango",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/56705157?s=96&u=9c412045361776d777550a559837d574b1f517e2&v=4",
+      "location": "Matola City, Mozambique",
+      "company": null,
+      "twitterUsername": "eusebiodotpy",
+      "followers": 41,
+      "totalContributions": 110,
+      "privateContributions": 4,
+      "publicContributions": 106
+    },
+    {
+      "login": "nairo-mudumane",
+      "name": "Nairo Mudumane",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/83153592?s=96&u=ea40ab49a7958bab79ee3ada5966d9b3332d2083&v=4",
+      "location": "Mozambique, Maputo",
+      "company": "Standard Bank Mozambique",
+      "twitterUsername": null,
+      "followers": 41,
+      "totalContributions": 225,
+      "privateContributions": 209,
+      "publicContributions": 16
+    },
+    {
       "login": "Quirson",
       "name": "Ngale Junior",
       "avatarUrl": "https://avatars.githubusercontent.com/u/205078274?s=96&u=524f7e130dbd1dc20554e573c35ff50919ddf8de&v=4",
@@ -800,33 +812,9 @@
       "company": "Developers",
       "twitterUsername": null,
       "followers": 41,
-      "totalContributions": 197,
-      "privateContributions": 157,
+      "totalContributions": 204,
+      "privateContributions": 164,
       "publicContributions": 40
-    },
-    {
-      "login": "EACUAMBA",
-      "name": "Edilson Alexandre Cuamba",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/68120258?s=96&u=b545ce735daa69d532dddd8d0e4ad0e63e0fa5b2&v=4",
-      "location": "Maputo",
-      "company": "EACUAMBA",
-      "twitterUsername": "eacuamba",
-      "followers": 40,
-      "totalContributions": 713,
-      "privateContributions": 607,
-      "publicContributions": 106
-    },
-    {
-      "login": "EusebioSimango",
-      "name": "Eusebio Simango",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/56705157?s=96&u=9c412045361776d777550a559837d574b1f517e2&v=4",
-      "location": "Matola City, Mozambique",
-      "company": null,
-      "twitterUsername": "eusebiodotpy",
-      "followers": 40,
-      "totalContributions": 107,
-      "privateContributions": 4,
-      "publicContributions": 103
     },
     {
       "login": "ataidechilaule",
@@ -836,9 +824,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 39,
-      "totalContributions": 132,
-      "privateContributions": 121,
+      "totalContributions": 184,
+      "privateContributions": 173,
       "publicContributions": 11
+    },
+    {
+      "login": "EACUAMBA",
+      "name": "Edilson Alexandre Cuamba",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/68120258?s=96&u=b545ce735daa69d532dddd8d0e4ad0e63e0fa5b2&v=4",
+      "location": "Maputo",
+      "company": "EACUAMBA",
+      "twitterUsername": "eacuamba",
+      "followers": 39,
+      "totalContributions": 1159,
+      "privateContributions": 1053,
+      "publicContributions": 106
     },
     {
       "login": "Cardoso-Matine",
@@ -847,22 +847,10 @@
       "location": "Mozambique",
       "company": null,
       "twitterUsername": null,
-      "followers": 38,
+      "followers": 37,
       "totalContributions": 34,
       "privateContributions": 0,
       "publicContributions": 34
-    },
-    {
-      "login": "anchaapedro",
-      "name": "Ancha Pedro",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/125027659?s=96&u=c1c1492a9fba65a5e4424c567e934641a5cf53e1&v=4",
-      "location": "Maputo, Mozambique",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 37,
-      "totalContributions": 31,
-      "privateContributions": 0,
-      "publicContributions": 31
     },
     {
       "login": "Diucla",
@@ -884,8 +872,8 @@
       "company": null,
       "twitterUsername": "edilsonthehackr",
       "followers": 37,
-      "totalContributions": 119,
-      "privateContributions": 91,
+      "totalContributions": 114,
+      "privateContributions": 86,
       "publicContributions": 28
     },
     {
@@ -896,9 +884,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 37,
-      "totalContributions": 481,
-      "privateContributions": 405,
-      "publicContributions": 76
+      "totalContributions": 478,
+      "privateContributions": 401,
+      "publicContributions": 77
+    },
+    {
+      "login": "anchaapedro",
+      "name": "Ancha Pedro",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/125027659?s=96&u=c1c1492a9fba65a5e4424c567e934641a5cf53e1&v=4",
+      "location": "Maputo, Mozambique",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 36,
+      "totalContributions": 31,
+      "privateContributions": 0,
+      "publicContributions": 31
     },
     {
       "login": "luis-seia",
@@ -937,16 +937,16 @@
       "publicContributions": 0
     },
     {
-      "login": "Edsonjorgef1",
-      "name": "Edson Jorge Francisco",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/22245869?s=96&u=aac13a2e042acc0eaf2930c915199700ccdea1ad&v=4",
-      "location": "Mozambique, Sofala, Beira",
-      "company": "@equip-mozambique",
+      "login": "EltonBata",
+      "name": "Elton Bata",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/89780712?s=96&u=40d01161f9e20d1dc0fa2bced8b7786317e9acf3&v=4",
+      "location": "Maputo/Matola",
+      "company": null,
       "twitterUsername": null,
       "followers": 35,
-      "totalContributions": 3582,
-      "privateContributions": 3490,
-      "publicContributions": 92
+      "totalContributions": 1033,
+      "privateContributions": 1021,
+      "publicContributions": 12
     },
     {
       "login": "ToniMaunde",
@@ -956,8 +956,8 @@
       "company": "Standard Bank Mozambique",
       "twitterUsername": "tonimaunde",
       "followers": 35,
-      "totalContributions": 73,
-      "privateContributions": 58,
+      "totalContributions": 47,
+      "privateContributions": 32,
       "publicContributions": 15
     },
     {
@@ -968,33 +968,21 @@
       "company": "Hostmoz",
       "twitterUsername": null,
       "followers": 34,
-      "totalContributions": 3135,
-      "privateContributions": 3119,
+      "totalContributions": 3143,
+      "privateContributions": 3127,
       "publicContributions": 16
     },
     {
-      "login": "EltonBata",
-      "name": "Elton Bata",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/89780712?s=96&u=40d01161f9e20d1dc0fa2bced8b7786317e9acf3&v=4",
-      "location": "Maputo/Matola",
-      "company": null,
+      "login": "Edsonjorgef1",
+      "name": "Edson Jorge Francisco",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/22245869?s=96&u=aac13a2e042acc0eaf2930c915199700ccdea1ad&v=4",
+      "location": "Mozambique, Sofala, Beira",
+      "company": "@equip-mozambique",
       "twitterUsername": null,
       "followers": 34,
-      "totalContributions": 1044,
-      "privateContributions": 1032,
-      "publicContributions": 12
-    },
-    {
-      "login": "inkomomutane",
-      "name": "Nelson Alexandre Mutane",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/57417802?s=96&u=ecda1e5902e5c2bd761c5792ed6ab9521d05506c&v=4",
-      "location": "Mozambique",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 34,
-      "totalContributions": 854,
-      "privateContributions": 767,
-      "publicContributions": 87
+      "totalContributions": 3681,
+      "privateContributions": 3582,
+      "publicContributions": 99
     },
     {
       "login": "romoaldodoliz",
@@ -1004,9 +992,9 @@
       "company": "Conexar Management",
       "twitterUsername": "mrhopeful27",
       "followers": 34,
-      "totalContributions": 1307,
-      "privateContributions": 1267,
-      "publicContributions": 40
+      "totalContributions": 1304,
+      "privateContributions": 1269,
+      "publicContributions": 35
     },
     {
       "login": "Rubalaine",
@@ -1016,9 +1004,9 @@
       "company": null,
       "twitterUsername": "kelven55554701",
       "followers": 34,
-      "totalContributions": 784,
-      "privateContributions": 762,
-      "publicContributions": 22
+      "totalContributions": 929,
+      "privateContributions": 895,
+      "publicContributions": 34
     },
     {
       "login": "Eltonnjulio",
@@ -1028,8 +1016,8 @@
       "company": "@CEDSIF",
       "twitterUsername": "eltonnjulio",
       "followers": 33,
-      "totalContributions": 51,
-      "privateContributions": 46,
+      "totalContributions": 71,
+      "privateContributions": 66,
       "publicContributions": 5
     },
     {
@@ -1057,6 +1045,18 @@
       "publicContributions": 0
     },
     {
+      "login": "inkomomutane",
+      "name": "Nelson Alexandre Mutane",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/57417802?s=96&u=ecda1e5902e5c2bd761c5792ed6ab9521d05506c&v=4",
+      "location": "Mozambique",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 33,
+      "totalContributions": 864,
+      "privateContributions": 775,
+      "publicContributions": 89
+    },
+    {
       "login": "Jeronimo-MZ",
       "name": "Jerónimo Matavel",
       "avatarUrl": "https://avatars.githubusercontent.com/u/49800473?s=96&v=4",
@@ -1064,9 +1064,21 @@
       "company": "archTECH",
       "twitterUsername": null,
       "followers": 33,
-      "totalContributions": 49,
-      "privateContributions": 49,
+      "totalContributions": 46,
+      "privateContributions": 46,
       "publicContributions": 0
+    },
+    {
+      "login": "Keviin725",
+      "name": "Kevin Machava",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/72518473?s=96&u=8dacdd545aad610609cbf558207bc42bb420c126&v=4",
+      "location": "Maputo, Mozambique",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 33,
+      "totalContributions": 399,
+      "privateContributions": 391,
+      "publicContributions": 8
     },
     {
       "login": "emjunior258",
@@ -1081,16 +1093,16 @@
       "publicContributions": 24
     },
     {
-      "login": "Keviin725",
-      "name": "Kevin Machava",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/72518473?s=96&u=8dacdd545aad610609cbf558207bc42bb420c126&v=4",
-      "location": "Maputo, Mozambique",
+      "login": "KevenGoncalves",
+      "name": "Keven Gonçalves",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/80492657?s=96&u=200ea408de43484114f9d2a9e9570002d32d4add&v=4",
+      "location": "Beira, Sofala, Mozambique",
       "company": null,
       "twitterUsername": null,
       "followers": 32,
-      "totalContributions": 425,
-      "privateContributions": 417,
-      "publicContributions": 8
+      "totalContributions": 1108,
+      "privateContributions": 696,
+      "publicContributions": 412
     },
     {
       "login": "Mirona-96",
@@ -1112,21 +1124,9 @@
       "company": "Vodacom",
       "twitterUsername": null,
       "followers": 32,
-      "totalContributions": 36,
-      "privateContributions": 29,
+      "totalContributions": 30,
+      "privateContributions": 23,
       "publicContributions": 7
-    },
-    {
-      "login": "Uss-Momas",
-      "name": "Ussumane Momade",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/89344441?s=96&u=7f4898b80525579605ee567cbbf33c80227c9646&v=4",
-      "location": "Maputo, Mozambique",
-      "company": null,
-      "twitterUsername": "UssumaneMomade",
-      "followers": 32,
-      "totalContributions": 13,
-      "privateContributions": 0,
-      "publicContributions": 13
     },
     {
       "login": "alfredosebastiao",
@@ -1141,18 +1141,6 @@
       "publicContributions": 0
     },
     {
-      "login": "ArsenioLanga",
-      "name": "Arsénio Langa",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/54285917?s=96&u=69b2cf3c1fe2ee97bfb126447c14d802e46c3eae&v=4",
-      "location": "Maputo",
-      "company": "BCI",
-      "twitterUsername": "ArsnioLanga",
-      "followers": 31,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
       "login": "denilson-dxt",
       "name": "Denilson Tivane",
       "avatarUrl": "https://avatars.githubusercontent.com/u/67790866?s=96&u=c991a5bd2f809d13592f47fb167c1eeed514d5ad&v=4",
@@ -1160,21 +1148,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 31,
-      "totalContributions": 1541,
-      "privateContributions": 1541,
+      "totalContributions": 1540,
+      "privateContributions": 1540,
       "publicContributions": 0
-    },
-    {
-      "login": "KevenGoncalves",
-      "name": "Keven Gonçalves",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/80492657?s=96&u=200ea408de43484114f9d2a9e9570002d32d4add&v=4",
-      "location": "Beira, Sofala, Mozambique",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 31,
-      "totalContributions": 1073,
-      "privateContributions": 693,
-      "publicContributions": 380
     },
     {
       "login": "ReneMuala",
@@ -1184,9 +1160,33 @@
       "company": "Landia",
       "twitterUsername": null,
       "followers": 31,
-      "totalContributions": 308,
-      "privateContributions": 132,
-      "publicContributions": 176
+      "totalContributions": 334,
+      "privateContributions": 163,
+      "publicContributions": 171
+    },
+    {
+      "login": "Uss-Momas",
+      "name": "Ussumane Momade",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/89344441?s=96&u=7f4898b80525579605ee567cbbf33c80227c9646&v=4",
+      "location": "Maputo, Mozambique",
+      "company": null,
+      "twitterUsername": "UssumaneMomade",
+      "followers": 31,
+      "totalContributions": 13,
+      "privateContributions": 0,
+      "publicContributions": 13
+    },
+    {
+      "login": "ctivir",
+      "name": "@jaguar",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/14822477?s=96&u=d16a75b77380a4556e3cb728c98d89b9f66643fb&v=4",
+      "location": "Matola, Mozambique",
+      "company": "@Wansati Lab",
+      "twitterUsername": "ctivir",
+      "followers": 30,
+      "totalContributions": 36,
+      "privateContributions": 7,
+      "publicContributions": 29
     },
     {
       "login": "ErcilioMarques",
@@ -1196,8 +1196,8 @@
       "company": "Promote",
       "twitterUsername": null,
       "followers": 30,
-      "totalContributions": 269,
-      "privateContributions": 266,
+      "totalContributions": 264,
+      "privateContributions": 261,
       "publicContributions": 3
     },
     {
@@ -1208,8 +1208,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 30,
-      "totalContributions": 845,
-      "privateContributions": 806,
+      "totalContributions": 748,
+      "privateContributions": 709,
       "publicContributions": 39
     },
     {
@@ -1220,21 +1220,9 @@
       "company": "Independent Software",
       "twitterUsername": null,
       "followers": 30,
-      "totalContributions": 506,
+      "totalContributions": 973,
       "privateContributions": 324,
-      "publicContributions": 182
-    },
-    {
-      "login": "imildositoe",
-      "name": "Imildo Sitoe",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/31238878?s=96&u=2b2ae62ac6b137339688f7e7ce14717e2a4631f0&v=4",
-      "location": "Maputo, Mozambique",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 30,
-      "totalContributions": 23,
-      "privateContributions": 12,
-      "publicContributions": 11
+      "publicContributions": 649
     },
     {
       "login": "inaciosacataria",
@@ -1249,6 +1237,18 @@
       "publicContributions": 28
     },
     {
+      "login": "alexarlindo",
+      "name": "Hagade",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/91519924?s=96&u=52894db62dd8843abe0acb38f3f11c5cc792878d&v=4",
+      "location": "Moçambique, Maputo",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 29,
+      "totalContributions": 2692,
+      "privateContributions": 2605,
+      "publicContributions": 87
+    },
+    {
       "login": "allanShady",
       "name": "Allan Camilo",
       "avatarUrl": "https://avatars.githubusercontent.com/u/18285082?s=96&u=3a3e04d795e7c6de5245b4b2e128389b1ac22d4c&v=4",
@@ -1258,6 +1258,18 @@
       "followers": 29,
       "totalContributions": 115,
       "privateContributions": 115,
+      "publicContributions": 0
+    },
+    {
+      "login": "ArsenioLanga",
+      "name": "Arsénio Langa",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/54285917?s=96&u=69b2cf3c1fe2ee97bfb126447c14d802e46c3eae&v=4",
+      "location": "Maputo",
+      "company": "BCI",
+      "twitterUsername": "ArsnioLanga",
+      "followers": 29,
+      "totalContributions": 0,
+      "privateContributions": 0,
       "publicContributions": 0
     },
     {
@@ -1273,18 +1285,6 @@
       "publicContributions": 0
     },
     {
-      "login": "ctivir",
-      "name": "@jaguar",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/14822477?s=96&u=d16a75b77380a4556e3cb728c98d89b9f66643fb&v=4",
-      "location": "Matola, Mozambique",
-      "company": "@Wansati Lab",
-      "twitterUsername": "ctivir",
-      "followers": 29,
-      "totalContributions": 33,
-      "privateContributions": 7,
-      "publicContributions": 26
-    },
-    {
       "login": "Eleuterio258",
       "name": "Eleuterio Fulaho Notico",
       "avatarUrl": "https://avatars.githubusercontent.com/u/7691358?s=96&v=4",
@@ -1292,9 +1292,9 @@
       "company": "En4XD",
       "twitterUsername": "eleuterio942",
       "followers": 29,
-      "totalContributions": 109,
+      "totalContributions": 115,
       "privateContributions": 0,
-      "publicContributions": 109
+      "publicContributions": 115
     },
     {
       "login": "HorchaChambule",
@@ -1309,6 +1309,18 @@
       "publicContributions": 0
     },
     {
+      "login": "imildositoe",
+      "name": "Imildo Sitoe",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/31238878?s=96&u=2b2ae62ac6b137339688f7e7ce14717e2a4631f0&v=4",
+      "location": "Maputo, Mozambique",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 29,
+      "totalContributions": 19,
+      "privateContributions": 8,
+      "publicContributions": 11
+    },
+    {
       "login": "karson",
       "name": "Karson",
       "avatarUrl": "https://avatars.githubusercontent.com/u/755840?s=96&u=c8f27d53573384c08892181c55f1a4891f55f868&v=4",
@@ -1316,33 +1328,9 @@
       "company": "TurboHost",
       "twitterUsername": null,
       "followers": 29,
-      "totalContributions": 395,
-      "privateContributions": 368,
-      "publicContributions": 27
-    },
-    {
-      "login": "mohammadfaizalabdul",
-      "name": "Mohammad Madjide",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/97970232?s=96&u=44ed53645cfb2cbf469fd4fce9f0099e07924ee8&v=4",
-      "location": "Maputo, Mozambique",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 29,
-      "totalContributions": 59,
-      "privateContributions": 58,
-      "publicContributions": 1
-    },
-    {
-      "login": "OSVALDOJEQUE",
-      "name": "Osvaldo Jeque",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/44497540?s=96&u=0873f0c9dbd0673a9e81d684ec5d926434092486&v=4",
-      "location": "Maputo, Mozambique",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 29,
-      "totalContributions": 23,
-      "privateContributions": 23,
-      "publicContributions": 0
+      "totalContributions": 375,
+      "privateContributions": 356,
+      "publicContributions": 19
     },
     {
       "login": "wakmaia",
@@ -1357,18 +1345,6 @@
       "publicContributions": 3
     },
     {
-      "login": "alexarlindo",
-      "name": "Hagade",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/91519924?s=96&u=52894db62dd8843abe0acb38f3f11c5cc792878d&v=4",
-      "location": "Moçambique, Maputo",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 28,
-      "totalContributions": 2547,
-      "privateContributions": 2459,
-      "publicContributions": 88
-    },
-    {
       "login": "FranciscoJunior12",
       "name": "Francisco Manuel Domingos Júnior",
       "avatarUrl": "https://avatars.githubusercontent.com/u/105241871?s=96&u=a746ae08fb70da31b944209784226976b80b2317&v=4",
@@ -1381,6 +1357,18 @@
       "publicContributions": 0
     },
     {
+      "login": "itsgaspr",
+      "name": "Gaspar Mario Chichava",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/145218296?s=96&u=1c04a07785fd00d39b630fc9ee9748c8df740060&v=4",
+      "location": "Maputo, Mozambique",
+      "company": "@Plyrius",
+      "twitterUsername": "itsgaspr",
+      "followers": 28,
+      "totalContributions": 652,
+      "privateContributions": 186,
+      "publicContributions": 466
+    },
+    {
       "login": "KelvenCassamo",
       "name": "Kelven Cassamo",
       "avatarUrl": "https://avatars.githubusercontent.com/u/86805513?s=96&u=4f5cf81182b4c43fa5a05ac02c424b52ffcb8a78&v=4",
@@ -1388,21 +1376,21 @@
       "company": "Bivdev, LDA",
       "twitterUsername": null,
       "followers": 28,
-      "totalContributions": 2185,
-      "privateContributions": 2185,
+      "totalContributions": 2137,
+      "privateContributions": 2137,
       "publicContributions": 0
     },
     {
-      "login": "Ada-Mustafa",
-      "name": "Adaíma Mustafa",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/50020723?s=96&u=05c38ac62a32e0f2c3d1a1e08ab5eef787172886&v=4",
-      "location": "Maputo,Mozambique",
+      "login": "mohammadfaizalabdul",
+      "name": "Mohammad Madjide",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/97970232?s=96&u=44ed53645cfb2cbf469fd4fce9f0099e07924ee8&v=4",
+      "location": "Maputo, Mozambique",
       "company": null,
-      "twitterUsername": "AdaimaMustafa",
-      "followers": 27,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
+      "twitterUsername": null,
+      "followers": 28,
+      "totalContributions": 45,
+      "privateContributions": 44,
+      "publicContributions": 1
     },
     {
       "login": "fjoshuajr",
@@ -1429,18 +1417,6 @@
       "publicContributions": 1
     },
     {
-      "login": "itsgaspr",
-      "name": "Gaspar Mario Chichava",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/145218296?s=96&u=1c04a07785fd00d39b630fc9ee9748c8df740060&v=4",
-      "location": "Maputo, Mozambique",
-      "company": "@Plyrius",
-      "twitterUsername": "itsgaspr",
-      "followers": 27,
-      "totalContributions": 663,
-      "privateContributions": 185,
-      "publicContributions": 478
-    },
-    {
       "login": "jrdimande",
       "name": "Timóteo Dimande júnior",
       "avatarUrl": "https://avatars.githubusercontent.com/u/178732161?s=96&u=b668dec237ba42126dd69537643d16872ef0a29f&v=4",
@@ -1448,9 +1424,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 27,
-      "totalContributions": 153,
+      "totalContributions": 155,
       "privateContributions": 0,
-      "publicContributions": 153
+      "publicContributions": 155
     },
     {
       "login": "kesparleo",
@@ -1460,8 +1436,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 27,
-      "totalContributions": 2306,
-      "privateContributions": 2298,
+      "totalContributions": 2346,
+      "privateContributions": 2338,
       "publicContributions": 8
     },
     {
@@ -1472,9 +1448,21 @@
       "company": "MKTECH",
       "twitterUsername": null,
       "followers": 27,
-      "totalContributions": 237,
-      "privateContributions": 220,
+      "totalContributions": 251,
+      "privateContributions": 234,
       "publicContributions": 17
+    },
+    {
+      "login": "OSVALDOJEQUE",
+      "name": "Osvaldo Jeque",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/44497540?s=96&u=0873f0c9dbd0673a9e81d684ec5d926434092486&v=4",
+      "location": "Maputo, Mozambique",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 27,
+      "totalContributions": 23,
+      "privateContributions": 23,
+      "publicContributions": 0
     },
     {
       "login": "reizen-desu",
@@ -1484,20 +1472,20 @@
       "company": null,
       "twitterUsername": "reizen_desu",
       "followers": 27,
-      "totalContributions": 8371,
-      "privateContributions": 8369,
+      "totalContributions": 8715,
+      "privateContributions": 8713,
       "publicContributions": 2
     },
     {
-      "login": "albertoazinar",
-      "name": "Alberto Azinar",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/49291509?s=96&u=51532c7c0f74a5d025d6ae8467eea6e203727219&v=4",
-      "location": "Maputo, Mozambique",
+      "login": "Ada-Mustafa",
+      "name": "Adaíma Mustafa",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/50020723?s=96&u=05c38ac62a32e0f2c3d1a1e08ab5eef787172886&v=4",
+      "location": "Maputo,Mozambique",
       "company": null,
-      "twitterUsername": "a_azinar",
+      "twitterUsername": "AdaimaMustafa",
       "followers": 26,
-      "totalContributions": 2,
-      "privateContributions": 2,
+      "totalContributions": 0,
+      "privateContributions": 0,
       "publicContributions": 0
     },
     {
@@ -1520,8 +1508,8 @@
       "company": "@ChampierLda",
       "twitterUsername": "elio_muculo",
       "followers": 26,
-      "totalContributions": 968,
-      "privateContributions": 962,
+      "totalContributions": 936,
+      "privateContributions": 930,
       "publicContributions": 6
     },
     {
@@ -1537,6 +1525,18 @@
       "publicContributions": 0
     },
     {
+      "login": "gul-amd",
+      "name": "Gulamo Amade",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/58557000?s=96&u=1ce4bba43970e0c601fb43cd12da32a8c756fe68&v=4",
+      "location": "Intaka 2, Matola",
+      "company": "@Kazulo-Digital",
+      "twitterUsername": null,
+      "followers": 26,
+      "totalContributions": 280,
+      "privateContributions": 255,
+      "publicContributions": 25
+    },
+    {
       "login": "joelfombe",
       "name": "Joel Junior Manuel Fombe",
       "avatarUrl": "https://avatars.githubusercontent.com/u/94588285?s=96&u=2e17ae5a667c094c3d98e36568e06d7f228affd3&v=4",
@@ -1544,9 +1544,9 @@
       "company": "Grupo Mesquita SA",
       "twitterUsername": "Joeljuniormanu1",
       "followers": 26,
-      "totalContributions": 570,
-      "privateContributions": 561,
-      "publicContributions": 9
+      "totalContributions": 626,
+      "privateContributions": 500,
+      "publicContributions": 126
     },
     {
       "login": "MalingasCumbane",
@@ -1556,9 +1556,21 @@
       "company": null,
       "twitterUsername": "MalingasCumbane",
       "followers": 26,
-      "totalContributions": 2286,
-      "privateContributions": 2260,
+      "totalContributions": 2300,
+      "privateContributions": 2274,
       "publicContributions": 26
+    },
+    {
+      "login": "AloneBasilio",
+      "name": "Alone Basilio",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/95770422?s=96&u=09043af8e879ae3dc633dfac4b43bff1fc52639d&v=4",
+      "location": "Mozambique, Maputo",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 25,
+      "totalContributions": 1865,
+      "privateContributions": 1855,
+      "publicContributions": 10
     },
     {
       "login": "caf-3",
@@ -1568,8 +1580,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 25,
-      "totalContributions": 6411,
-      "privateContributions": 6410,
+      "totalContributions": 6395,
+      "privateContributions": 6394,
       "publicContributions": 1
     },
     {
@@ -1597,30 +1609,6 @@
       "publicContributions": 0
     },
     {
-      "login": "josesmachava",
-      "name": "Jose Machava",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/4808798?s=96&u=edb05beb2323038815f5a3386773b0e970d37665&v=4",
-      "location": "Mozambique",
-      "company": "93interactions",
-      "twitterUsername": null,
-      "followers": 25,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
-      "login": "kiddingmz",
-      "name": "Isidro Bata",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/72521774?s=96&u=6056e8b84dc04ca2f647935772ea0234a2314004&v=4",
-      "location": "Maputo, Moçambique",
-      "company": "Edinte, Lda",
-      "twitterUsername": "isidroBata",
-      "followers": 25,
-      "totalContributions": 868,
-      "privateContributions": 863,
-      "publicContributions": 5
-    },
-    {
       "login": "MarcoCangela",
       "name": "Marco Cangela Garujo",
       "avatarUrl": "https://avatars.githubusercontent.com/u/31242188?s=96&v=4",
@@ -1645,18 +1633,6 @@
       "publicContributions": 32
     },
     {
-      "login": "ProlificCoder17",
-      "name": "Tatenda",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/31260297?s=96&u=e4cccd48e151e8c2bb11f67211f67d55e9849e70&v=4",
-      "location": "Maputo, Mozambique",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 25,
-      "totalContributions": 20,
-      "privateContributions": 0,
-      "publicContributions": 20
-    },
-    {
       "login": "PSigauque",
       "name": "Paula de Nilza Sigauque",
       "avatarUrl": "https://avatars.githubusercontent.com/u/50044807?s=96&u=3c2759c080ce312f5419b67949434e285ee9bed2&v=4",
@@ -1669,6 +1645,18 @@
       "publicContributions": 0
     },
     {
+      "login": "albertoazinar",
+      "name": "Alberto Azinar",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/49291509?s=96&u=51532c7c0f74a5d025d6ae8467eea6e203727219&v=4",
+      "location": "Maputo, Mozambique",
+      "company": null,
+      "twitterUsername": "a_azinar",
+      "followers": 24,
+      "totalContributions": 2,
+      "privateContributions": 2,
+      "publicContributions": 0
+    },
+    {
       "login": "CesarinoNhabangue",
       "name": "Cesarino Teodoro Nhabangue Júnior",
       "avatarUrl": "https://avatars.githubusercontent.com/u/145037953?s=96&u=c18d57385edde5d1816d10a2d6f00abea618228b&v=4",
@@ -1676,9 +1664,9 @@
       "company": "MKTECH",
       "twitterUsername": null,
       "followers": 24,
-      "totalContributions": 644,
-      "privateContributions": 524,
-      "publicContributions": 120
+      "totalContributions": 653,
+      "privateContributions": 530,
+      "publicContributions": 123
     },
     {
       "login": "eacassecasse",
@@ -1693,18 +1681,6 @@
       "publicContributions": 43
     },
     {
-      "login": "gul-amd",
-      "name": "Gulamo Amade",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/58557000?s=96&u=1ce4bba43970e0c601fb43cd12da32a8c756fe68&v=4",
-      "location": "Intaka 2, Matola",
-      "company": "@Kazulo-Digital",
-      "twitterUsername": null,
-      "followers": 24,
-      "totalContributions": 284,
-      "privateContributions": 254,
-      "publicContributions": 30
-    },
-    {
       "login": "iamzjohn",
       "name": "zJohn",
       "avatarUrl": "https://avatars.githubusercontent.com/u/20513587?s=96&v=4",
@@ -1717,6 +1693,18 @@
       "publicContributions": 77
     },
     {
+      "login": "kiddingmz",
+      "name": "Isidro Bata",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/72521774?s=96&u=6056e8b84dc04ca2f647935772ea0234a2314004&v=4",
+      "location": "Maputo, Moçambique",
+      "company": "Edinte, Lda",
+      "twitterUsername": "isidroBata",
+      "followers": 24,
+      "totalContributions": 864,
+      "privateContributions": 859,
+      "publicContributions": 5
+    },
+    {
       "login": "Valente6305",
       "name": "Valente Cuambe",
       "avatarUrl": "https://avatars.githubusercontent.com/u/20662186?s=96&u=e47c77ad54c5880aaa5c7c43646e88e872a610f0&v=4",
@@ -1724,9 +1712,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 24,
-      "totalContributions": 102,
+      "totalContributions": 161,
       "privateContributions": 0,
-      "publicContributions": 102
+      "publicContributions": 161
     },
     {
       "login": "AnisioMandlate",
@@ -1736,9 +1724,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 23,
-      "totalContributions": 28,
+      "totalContributions": 25,
       "privateContributions": 0,
-      "publicContributions": 28
+      "publicContributions": 25
     },
     {
       "login": "belarminojunior",
@@ -1748,9 +1736,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 23,
-      "totalContributions": 94,
-      "privateContributions": 47,
-      "publicContributions": 47
+      "totalContributions": 109,
+      "privateContributions": 58,
+      "publicContributions": 51
     },
     {
       "login": "BioteIN",
@@ -1784,20 +1772,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 23,
-      "totalContributions": 1327,
-      "privateContributions": 1327,
-      "publicContributions": 0
-    },
-    {
-      "login": "EdsonMacamo",
-      "name": "Edson Macamo",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/18603314?s=96&u=0dd325aae11e5bd7745d4f796172bd90d832339d&v=4",
-      "location": "Maputo, Mozambique",
-      "company": "Moz Digital",
-      "twitterUsername": null,
-      "followers": 23,
-      "totalContributions": 8,
-      "privateContributions": 8,
+      "totalContributions": 1291,
+      "privateContributions": 1291,
       "publicContributions": 0
     },
     {
@@ -1808,9 +1784,9 @@
       "company": "Microverse",
       "twitterUsername": "enoque_jonas",
       "followers": 23,
-      "totalContributions": 4761,
-      "privateContributions": 203,
-      "publicContributions": 4558
+      "totalContributions": 4838,
+      "privateContributions": 210,
+      "publicContributions": 4628
     },
     {
       "login": "IvoBrainstorm",
@@ -1823,6 +1799,30 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
+    },
+    {
+      "login": "josesmachava",
+      "name": "Jose Machava",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/4808798?s=96&u=edb05beb2323038815f5a3386773b0e970d37665&v=4",
+      "location": "Mozambique",
+      "company": "93interactions",
+      "twitterUsername": null,
+      "followers": 23,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
+      "login": "ProlificCoder17",
+      "name": "Tatenda",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/31260297?s=96&u=e4cccd48e151e8c2bb11f67211f67d55e9849e70&v=4",
+      "location": "Maputo, Mozambique",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 23,
+      "totalContributions": 20,
+      "privateContributions": 0,
+      "publicContributions": 20
     },
     {
       "login": "realrgt",
@@ -1849,40 +1849,16 @@
       "publicContributions": 1
     },
     {
-      "login": "AloneBasilio",
-      "name": "Alone Basilio",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/95770422?s=96&u=09043af8e879ae3dc633dfac4b43bff1fc52639d&v=4",
-      "location": "Mozambique, Maputo",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 22,
-      "totalContributions": 1873,
-      "privateContributions": 1863,
-      "publicContributions": 10
-    },
-    {
-      "login": "antonio-macave",
-      "name": "António Macave",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/18216969?s=96&u=11fe9bcebab94ccc7f8f556b14d7e0f6807cc5ff&v=4",
+      "login": "EdsonMacamo",
+      "name": "Edson Macamo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/18603314?s=96&u=0dd325aae11e5bd7745d4f796172bd90d832339d&v=4",
       "location": "Maputo, Mozambique",
-      "company": null,
-      "twitterUsername": "antonio_macave",
-      "followers": 22,
-      "totalContributions": 552,
-      "privateContributions": 23,
-      "publicContributions": 529
-    },
-    {
-      "login": "Ekoko-Clesh",
-      "name": "Ekoko Clesh",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/36325257?s=96&u=1682cec0683fc8f2649c1336e7b703ef39a675ba&v=4",
-      "location": "Mozambique",
-      "company": "h2n",
+      "company": "Moz Digital",
       "twitterUsername": null,
       "followers": 22,
-      "totalContributions": 1687,
-      "privateContributions": 1629,
-      "publicContributions": 58
+      "totalContributions": 8,
+      "privateContributions": 8,
+      "publicContributions": 0
     },
     {
       "login": "juliomrafael",
@@ -1892,8 +1868,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 22,
-      "totalContributions": 542,
-      "privateContributions": 532,
+      "totalContributions": 638,
+      "privateContributions": 628,
       "publicContributions": 10
     },
     {
@@ -1909,6 +1885,18 @@
       "publicContributions": 2
     },
     {
+      "login": "M1ngos",
+      "name": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/69311875?s=96&u=f0afdd0cc3fe275d2325589ce149944679bd3b61&v=4",
+      "location": "Maputo, Mozambique",
+      "company": "@Foss-Labs-Service",
+      "twitterUsername": null,
+      "followers": 22,
+      "totalContributions": 352,
+      "privateContributions": 274,
+      "publicContributions": 78
+    },
+    {
       "login": "MardelJ",
       "name": "Mardel J. Juma",
       "avatarUrl": "https://avatars.githubusercontent.com/u/86366723?s=96&u=bd2d16f5bce2665a38cd64272566c6652c1ef54a&v=4",
@@ -1916,9 +1904,9 @@
       "company": null,
       "twitterUsername": "Mardel__",
       "followers": 22,
-      "totalContributions": 1650,
-      "privateContributions": 1643,
-      "publicContributions": 7
+      "totalContributions": 1696,
+      "privateContributions": 1692,
+      "publicContributions": 4
     },
     {
       "login": "Uamusse",
@@ -1933,16 +1921,16 @@
       "publicContributions": 0
     },
     {
-      "login": "allen-21",
-      "name": "Anibal Valter Muchanga",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/77080274?s=96&u=e4a61182091c288e7c4fb514f8d2090b6e6d0cf0&v=4",
+      "login": "Ekoko-Clesh",
+      "name": "Ekoko Clesh",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/36325257?s=96&u=1682cec0683fc8f2649c1336e7b703ef39a675ba&v=4",
       "location": "Mozambique",
-      "company": "Maputo",
+      "company": "h2n",
       "twitterUsername": null,
       "followers": 21,
-      "totalContributions": 60,
-      "privateContributions": 0,
-      "publicContributions": 60
+      "totalContributions": 1676,
+      "privateContributions": 1618,
+      "publicContributions": 58
     },
     {
       "login": "fausto-machava",
@@ -1952,21 +1940,9 @@
       "company": null,
       "twitterUsername": "Fasthy3",
       "followers": 21,
-      "totalContributions": 101,
+      "totalContributions": 105,
       "privateContributions": 87,
-      "publicContributions": 14
-    },
-    {
-      "login": "M1ngos",
-      "name": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/69311875?s=96&u=f0afdd0cc3fe275d2325589ce149944679bd3b61&v=4",
-      "location": "Maputo, Mozambique",
-      "company": "@Foss-Labs-Service",
-      "twitterUsername": null,
-      "followers": 21,
-      "totalContributions": 352,
-      "privateContributions": 274,
-      "publicContributions": 78
+      "publicContributions": 18
     },
     {
       "login": "Mario-mutondo",
@@ -2005,6 +1981,30 @@
       "publicContributions": 0
     },
     {
+      "login": "allen-21",
+      "name": "Anibal Valter Muchanga",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/77080274?s=96&u=e4a61182091c288e7c4fb514f8d2090b6e6d0cf0&v=4",
+      "location": "Mozambique",
+      "company": "Maputo",
+      "twitterUsername": null,
+      "followers": 20,
+      "totalContributions": 61,
+      "privateContributions": 0,
+      "publicContributions": 61
+    },
+    {
+      "login": "antonio-macave",
+      "name": "António Macave",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/18216969?s=96&u=11fe9bcebab94ccc7f8f556b14d7e0f6807cc5ff&v=4",
+      "location": "Maputo, Mozambique",
+      "company": null,
+      "twitterUsername": "antonio_macave",
+      "followers": 20,
+      "totalContributions": 552,
+      "privateContributions": 23,
+      "publicContributions": 529
+    },
+    {
       "login": "baltonCome",
       "name": "BaltonCome",
       "avatarUrl": "https://avatars.githubusercontent.com/u/64668677?s=96&u=ad27f53d36900c0acdf99bb1dd0f5e4382e5a8fd&v=4",
@@ -2015,6 +2015,18 @@
       "totalContributions": 19,
       "privateContributions": 19,
       "publicContributions": 0
+    },
+    {
+      "login": "HTAJnr",
+      "name": "Hélder Vuca Junior",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/108238845?s=96&v=4",
+      "location": "Maputo",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 20,
+      "totalContributions": 1013,
+      "privateContributions": 803,
+      "publicContributions": 210
     },
     {
       "login": "LaylowZCL",
@@ -2036,9 +2048,9 @@
       "company": "Technoplus, Lda",
       "twitterUsername": null,
       "followers": 20,
-      "totalContributions": 22,
-      "privateContributions": 16,
-      "publicContributions": 6
+      "totalContributions": 20,
+      "privateContributions": 15,
+      "publicContributions": 5
     },
     {
       "login": "AshKetshup",
@@ -2072,8 +2084,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 1232,
-      "privateContributions": 1205,
+      "totalContributions": 1227,
+      "privateContributions": 1200,
       "publicContributions": 27
     },
     {
@@ -2084,21 +2096,9 @@
       "company": "Eduardo Mondlane University",
       "twitterUsername": "FilipeMangue2",
       "followers": 19,
-      "totalContributions": 1471,
-      "privateContributions": 1407,
-      "publicContributions": 64
-    },
-    {
-      "login": "HTAJnr",
-      "name": "Hélder Vuca Junior",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/108238845?s=96&v=4",
-      "location": "Maputo",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 19,
-      "totalContributions": 999,
-      "privateContributions": 789,
-      "publicContributions": 210
+      "totalContributions": 1433,
+      "privateContributions": 1370,
+      "publicContributions": 63
     },
     {
       "login": "KainNhantumbo",
@@ -2108,9 +2108,21 @@
       "company": null,
       "twitterUsername": "ubelloch",
       "followers": 19,
-      "totalContributions": 2192,
-      "privateContributions": 1194,
-      "publicContributions": 998
+      "totalContributions": 2234,
+      "privateContributions": 1253,
+      "publicContributions": 981
+    },
+    {
+      "login": "Michelle-Tembe",
+      "name": "Michelle Tembe",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/253946944?s=96&u=a141df04ceb966e09069274a8743ef32469e1d3c&v=4",
+      "location": "Mozambique",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 19,
+      "totalContributions": 33,
+      "privateContributions": 0,
+      "publicContributions": 33
     },
     {
       "login": "SamuelMaculuve",
@@ -2120,21 +2132,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 1181,
-      "privateContributions": 1094,
-      "publicContributions": 87
-    },
-    {
-      "login": "tantofaznem",
-      "name": "Abd Domingos",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6969148?s=96&u=4134456e18df84a35869c84d7c5de2c07c2041c2&v=4",
-      "location": "Beira, Moçambique",
-      "company": "Grupo FixIt LDA.",
-      "twitterUsername": "AbdDomingos",
-      "followers": 19,
-      "totalContributions": 44,
-      "privateContributions": 40,
-      "publicContributions": 4
+      "totalContributions": 1170,
+      "privateContributions": 1084,
+      "publicContributions": 86
     },
     {
       "login": "zilefc",
@@ -2161,18 +2161,6 @@
       "publicContributions": 0
     },
     {
-      "login": "7adans",
-      "name": "Ladino Anselmo",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/56450813?s=96&v=4",
-      "location": "Maputo, Mozambique",
-      "company": "Oderço",
-      "twitterUsername": null,
-      "followers": 18,
-      "totalContributions": 720,
-      "privateContributions": 621,
-      "publicContributions": 99
-    },
-    {
       "login": "adildulobu",
       "name": "Sérgio Adil Dulobu",
       "avatarUrl": "https://avatars.githubusercontent.com/u/38291490?s=96&u=3cf8c7d19e2854ba8acec5b1d6ccc0e5132a48f4&v=4",
@@ -2192,8 +2180,8 @@
       "company": null,
       "twitterUsername": "adilsonmandlate",
       "followers": 18,
-      "totalContributions": 384,
-      "privateContributions": 371,
+      "totalContributions": 362,
+      "privateContributions": 349,
       "publicContributions": 13
     },
     {
@@ -2240,8 +2228,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 18,
-      "totalContributions": 791,
-      "privateContributions": 791,
+      "totalContributions": 794,
+      "privateContributions": 794,
       "publicContributions": 0
     },
     {
@@ -2255,18 +2243,6 @@
       "totalContributions": 5,
       "privateContributions": 0,
       "publicContributions": 5
-    },
-    {
-      "login": "ernestoalberto301-hash",
-      "name": "Ernesto Alberto Matine",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/229764553?s=96&u=238053a25cea9bb26a0a224251d89050d511aed4&v=4",
-      "location": "Maputo",
-      "company": "brandifysolutionsmz",
-      "twitterUsername": null,
-      "followers": 18,
-      "totalContributions": 39,
-      "privateContributions": 31,
-      "publicContributions": 8
     },
     {
       "login": "Jeremias-Tivane",
@@ -2329,6 +2305,18 @@
       "publicContributions": 5
     },
     {
+      "login": "tantofaznem",
+      "name": "Abd Domingos",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6969148?s=96&u=4134456e18df84a35869c84d7c5de2c07c2041c2&v=4",
+      "location": "Beira, Moçambique",
+      "company": "Grupo FixIt LDA.",
+      "twitterUsername": "AbdDomingos",
+      "followers": 18,
+      "totalContributions": 66,
+      "privateContributions": 60,
+      "publicContributions": 6
+    },
+    {
       "login": "Ytsixx",
       "name": "SixxHxRx.js",
       "avatarUrl": "https://avatars.githubusercontent.com/u/138830763?s=96&u=1213ab5cdaaec91497e06b2626b3410ffdbc3c02&v=4",
@@ -2336,9 +2324,21 @@
       "company": null,
       "twitterUsername": "ssiixx_666",
       "followers": 18,
-      "totalContributions": 61,
+      "totalContributions": 60,
       "privateContributions": 0,
-      "publicContributions": 61
+      "publicContributions": 60
+    },
+    {
+      "login": "7adans",
+      "name": "Ladino Anselmo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/56450813?s=96&v=4",
+      "location": "Maputo, Mozambique",
+      "company": "Oderço",
+      "twitterUsername": null,
+      "followers": 17,
+      "totalContributions": 708,
+      "privateContributions": 613,
+      "publicContributions": 95
     },
     {
       "login": "Agostinhodossantos",
@@ -2348,8 +2348,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 17,
-      "totalContributions": 414,
-      "privateContributions": 412,
+      "totalContributions": 450,
+      "privateContributions": 448,
       "publicContributions": 2
     },
     {
@@ -2365,18 +2365,6 @@
       "publicContributions": 0
     },
     {
-      "login": "bboa3",
-      "name": "Arlindo Boa",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/63426852?s=96&u=102d6ea1cbbf8032aedce8521db1e96fb8446084&v=4",
-      "location": "Moçambique/Maputo",
-      "company": "@cym3",
-      "twitterUsername": null,
-      "followers": 17,
-      "totalContributions": 510,
-      "privateContributions": 436,
-      "publicContributions": 74
-    },
-    {
       "login": "dalinezequiel",
       "name": "Dalin Ezequiel",
       "avatarUrl": "https://avatars.githubusercontent.com/u/102650891?s=96&u=3bd4c6061d038598610445bf8406dcb20262fdf1&v=4",
@@ -2384,21 +2372,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 17,
-      "totalContributions": 806,
-      "privateContributions": 806,
+      "totalContributions": 712,
+      "privateContributions": 712,
       "publicContributions": 0
     },
     {
-      "login": "gelsonmatavela",
-      "name": "gelsonmatavela",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/151793134?s=96&u=1048dcf7c143a8487638e0810d4beb94abb0ee71&v=4",
-      "location": "Beira - Sofala: Mozambique",
-      "company": "Grupo Mesquita, mz",
+      "login": "ernestoalberto301-hash",
+      "name": "Ernesto Alberto Matine",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/229764553?s=96&u=238053a25cea9bb26a0a224251d89050d511aed4&v=4",
+      "location": "Maputo",
+      "company": "brandifysolutionsmz",
       "twitterUsername": null,
       "followers": 17,
-      "totalContributions": 1145,
-      "privateContributions": 1070,
-      "publicContributions": 75
+      "totalContributions": 39,
+      "privateContributions": 31,
+      "publicContributions": 8
     },
     {
       "login": "Hunchovan",
@@ -2408,9 +2396,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 17,
-      "totalContributions": 31,
+      "totalContributions": 38,
       "privateContributions": 0,
-      "publicContributions": 31
+      "publicContributions": 38
     },
     {
       "login": "madadejr",
@@ -2485,18 +2473,6 @@
       "publicContributions": 0
     },
     {
-      "login": "singelodux",
-      "name": "Singelo Dux",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/39244010?s=96&u=175c006e70681a437e778fa04043393eea3972e0&v=4",
-      "location": "Maputo, Moçambique",
-      "company": "Geek Verso",
-      "twitterUsername": null,
-      "followers": 17,
-      "totalContributions": 3518,
-      "privateContributions": 3504,
-      "publicContributions": 14
-    },
-    {
       "login": "Urassamx7",
       "name": "Marvin Mussacate",
       "avatarUrl": "https://avatars.githubusercontent.com/u/128416567?s=96&u=1fde163f536137d5e65986d4ef446ef8628b75c9&v=4",
@@ -2504,9 +2480,9 @@
       "company": null,
       "twitterUsername": "bkp_da",
       "followers": 17,
-      "totalContributions": 1024,
-      "privateContributions": 724,
-      "publicContributions": 300
+      "totalContributions": 1049,
+      "privateContributions": 750,
+      "publicContributions": 299
     },
     {
       "login": "ztorrezao",
@@ -2516,21 +2492,21 @@
       "company": "@wamkulu @zamera @theafricaiknow @unisced",
       "twitterUsername": "ztorrezao",
       "followers": 17,
-      "totalContributions": 2406,
-      "privateContributions": 2400,
+      "totalContributions": 2491,
+      "privateContributions": 2485,
       "publicContributions": 6
     },
     {
-      "login": "Augusto-Chissano",
-      "name": "August Chissano",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/93434626?s=96&u=c3da1ae52bfa62b1ab00e6d88861eba48115e37e&v=4",
-      "location": "Maputo",
-      "company": null,
+      "login": "bboa3",
+      "name": "Arlindo Boa",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/63426852?s=96&u=102d6ea1cbbf8032aedce8521db1e96fb8446084&v=4",
+      "location": "Moçambique/Maputo",
+      "company": "@cym3",
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 2,
-      "privateContributions": 2,
-      "publicContributions": 0
+      "totalContributions": 505,
+      "privateContributions": 430,
+      "publicContributions": 75
     },
     {
       "login": "Delfimarime",
@@ -2540,8 +2516,8 @@
       "company": "Vodacom Mozambique",
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 382,
-      "privateContributions": 370,
+      "totalContributions": 651,
+      "privateContributions": 639,
       "publicContributions": 12
     },
     {
@@ -2552,8 +2528,8 @@
       "company": "Ethale Publishing",
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 548,
-      "privateContributions": 548,
+      "totalContributions": 545,
+      "privateContributions": 545,
       "publicContributions": 0
     },
     {
@@ -2564,9 +2540,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 2107,
-      "privateContributions": 2057,
-      "publicContributions": 50
+      "totalContributions": 2007,
+      "privateContributions": 1962,
+      "publicContributions": 45
     },
     {
       "login": "FirminoMassango",
@@ -2576,9 +2552,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 236,
-      "privateContributions": 232,
+      "totalContributions": 235,
+      "privateContributions": 231,
       "publicContributions": 4
+    },
+    {
+      "login": "gelsonmatavela",
+      "name": "gelsonmatavela",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/151793134?s=96&u=1048dcf7c143a8487638e0810d4beb94abb0ee71&v=4",
+      "location": "Beira - Sofala: Mozambique",
+      "company": "Grupo Mesquita, mz",
+      "twitterUsername": null,
+      "followers": 16,
+      "totalContributions": 1150,
+      "privateContributions": 1078,
+      "publicContributions": 72
     },
     {
       "login": "Gledse",
@@ -2593,18 +2581,6 @@
       "publicContributions": 8
     },
     {
-      "login": "iniohd",
-      "name": "Herminio Machava",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/22657992?s=96&u=7bb10c39b27cc5ba77e0d4163f6f2ace56604791&v=4",
-      "location": "Mozambique (Maputo)",
-      "company": null,
-      "twitterUsername": "iniohd",
-      "followers": 16,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
       "login": "marinoricardo",
       "name": "Marino Ricardo",
       "avatarUrl": "https://avatars.githubusercontent.com/u/74591655?s=96&u=a40c5a2eee9e9be79be607aa4613f6e847942bba&v=4",
@@ -2615,18 +2591,6 @@
       "totalContributions": 69,
       "privateContributions": 0,
       "publicContributions": 69
-    },
-    {
-      "login": "Michelle-Tembe",
-      "name": "Michelle Tembe",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/253946944?s=96&u=a141df04ceb966e09069274a8743ef32469e1d3c&v=4",
-      "location": "Mozambique",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 16,
-      "totalContributions": 33,
-      "privateContributions": 0,
-      "publicContributions": 33
     },
     {
       "login": "penasNipute",
@@ -2653,6 +2617,42 @@
       "publicContributions": 32
     },
     {
+      "login": "singelodux",
+      "name": "Singelo Dux",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/39244010?s=96&u=175c006e70681a437e778fa04043393eea3972e0&v=4",
+      "location": "Maputo, Moçambique",
+      "company": "Geek Verso",
+      "twitterUsername": null,
+      "followers": 16,
+      "totalContributions": 4079,
+      "privateContributions": 4066,
+      "publicContributions": 13
+    },
+    {
+      "login": "anselmonhamage",
+      "name": "Anselmo Nhamage",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/161167335?s=96&u=0cce1c88e81b37a3594fe827733de9a37e3da341&v=4",
+      "location": "Maputo, Mozambique",
+      "company": "@Nexel002",
+      "twitterUsername": null,
+      "followers": 15,
+      "totalContributions": 918,
+      "privateContributions": 857,
+      "publicContributions": 61
+    },
+    {
+      "login": "Augusto-Chissano",
+      "name": "August Chissano",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/93434626?s=96&u=c3da1ae52bfa62b1ab00e6d88861eba48115e37e&v=4",
+      "location": "Maputo",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 15,
+      "totalContributions": 2,
+      "privateContributions": 2,
+      "publicContributions": 0
+    },
+    {
       "login": "eric-antonio",
       "name": "Éric  António",
       "avatarUrl": "https://avatars.githubusercontent.com/u/108551667?s=96&u=251e4e6012e2e668bb07b7a91cbd5ba6a56bafa9&v=4",
@@ -2660,8 +2660,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 64,
-      "privateContributions": 28,
+      "totalContributions": 76,
+      "privateContributions": 40,
       "publicContributions": 36
     },
     {
@@ -2696,9 +2696,9 @@
       "company": "Pivot",
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 543,
-      "privateContributions": 211,
-      "publicContributions": 332
+      "totalContributions": 570,
+      "privateContributions": 216,
+      "publicContributions": 354
     },
     {
       "login": "nielsero",
@@ -2749,30 +2749,6 @@
       "publicContributions": 0
     },
     {
-      "login": "anselmonhamage",
-      "name": "Anselmo Nhamage",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/161167335?s=96&u=0cce1c88e81b37a3594fe827733de9a37e3da341&v=4",
-      "location": "Maputo, Mozambique",
-      "company": "@Nexel002",
-      "twitterUsername": null,
-      "followers": 14,
-      "totalContributions": 838,
-      "privateContributions": 777,
-      "publicContributions": 61
-    },
-    {
-      "login": "Brightness-Balidy",
-      "name": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/80226121?s=96&u=e62d34fa611d5a33e42d6e1d33b78c9c00e38cfe&v=4",
-      "location": "Maputo, Mozambique",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 14,
-      "totalContributions": 83,
-      "privateContributions": 73,
-      "publicContributions": 10
-    },
-    {
       "login": "DanikOfficial",
       "name": "Jack The Ripper",
       "avatarUrl": "https://avatars.githubusercontent.com/u/18194047?s=96&u=d15cab42869d5a92c872cefba73bd51b01d26ec4&v=4",
@@ -2780,9 +2756,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 14,
-      "totalContributions": 99,
+      "totalContributions": 95,
       "privateContributions": 32,
-      "publicContributions": 67
+      "publicContributions": 63
     },
     {
       "login": "Delson24",
@@ -2804,8 +2780,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 14,
-      "totalContributions": 1462,
-      "privateContributions": 1442,
+      "totalContributions": 1459,
+      "privateContributions": 1439,
       "publicContributions": 20
     },
     {
@@ -2819,18 +2795,6 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
-    },
-    {
-      "login": "Gui0343",
-      "name": "Ana Margarida Mondlane",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/64279855?s=96&u=a314e748d158324304296d611c0315f0fcd4ba09&v=4",
-      "location": "Maputo, Mozambique",
-      "company": "CIUEM",
-      "twitterUsername": null,
-      "followers": 14,
-      "totalContributions": 80,
-      "privateContributions": 66,
-      "publicContributions": 14
     },
     {
       "login": "GutoAS",
@@ -2857,6 +2821,18 @@
       "publicContributions": 3
     },
     {
+      "login": "iniohd",
+      "name": "Herminio Machava",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/22657992?s=96&u=7bb10c39b27cc5ba77e0d4163f6f2ace56604791&v=4",
+      "location": "Mozambique (Maputo)",
+      "company": null,
+      "twitterUsername": "iniohd",
+      "followers": 14,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
       "login": "JoaquimMagode",
       "name": "Joaquim Magode",
       "avatarUrl": "https://avatars.githubusercontent.com/u/135075390?s=96&u=0c2ffcdd4f46bccf48e25f359f9cd911f92f04ab&v=4",
@@ -2864,8 +2840,8 @@
       "company": "CEO @Kernup",
       "twitterUsername": "JoaquimMagode",
       "followers": 14,
-      "totalContributions": 1863,
-      "privateContributions": 1480,
+      "totalContributions": 1991,
+      "privateContributions": 1608,
       "publicContributions": 383
     },
     {
@@ -2912,9 +2888,9 @@
       "company": "@eGov Global",
       "twitterUsername": "nozotrox",
       "followers": 14,
-      "totalContributions": 509,
+      "totalContributions": 540,
       "privateContributions": 424,
-      "publicContributions": 85
+      "publicContributions": 116
     },
     {
       "login": "PedroMadabula",
@@ -2960,9 +2936,9 @@
       "company": "Kodeza",
       "twitterUsername": "WenXuan_D",
       "followers": 14,
-      "totalContributions": 1177,
-      "privateContributions": 1024,
-      "publicContributions": 153
+      "totalContributions": 1168,
+      "privateContributions": 1019,
+      "publicContributions": 149
     },
     {
       "login": "abubacar-dev",
@@ -2996,21 +2972,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 13,
-      "totalContributions": 447,
-      "privateContributions": 254,
-      "publicContributions": 193
+      "totalContributions": 436,
+      "privateContributions": 255,
+      "publicContributions": 181
     },
     {
-      "login": "Edgencio",
+      "login": "Brightness-Balidy",
       "name": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/12033296?s=96&u=78760144a91a6486ffeabb7655a8bd6477cd56ec&v=4",
-      "location": "Maputo",
-      "company": "Passi",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/80226121?s=96&u=e62d34fa611d5a33e42d6e1d33b78c9c00e38cfe&v=4",
+      "location": "Maputo, Mozambique",
+      "company": null,
       "twitterUsername": null,
       "followers": 13,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
+      "totalContributions": 83,
+      "privateContributions": 73,
+      "publicContributions": 10
     },
     {
       "login": "euclidesmoiane",
@@ -3049,6 +3025,18 @@
       "publicContributions": 3
     },
     {
+      "login": "Gui0343",
+      "name": "Ana Margarida Mondlane",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/64279855?s=96&u=a314e748d158324304296d611c0315f0fcd4ba09&v=4",
+      "location": "Maputo, Mozambique",
+      "company": "CIUEM",
+      "twitterUsername": null,
+      "followers": 13,
+      "totalContributions": 76,
+      "privateContributions": 66,
+      "publicContributions": 10
+    },
+    {
       "login": "hamzahbraimo",
       "name": "Hamzah Braimo",
       "avatarUrl": "https://avatars.githubusercontent.com/u/170962640?s=96&v=4",
@@ -3056,9 +3044,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 13,
-      "totalContributions": 193,
+      "totalContributions": 194,
       "privateContributions": 0,
-      "publicContributions": 193
+      "publicContributions": 194
     },
     {
       "login": "HarrisonMunguambe",
@@ -3104,8 +3092,8 @@
       "company": "Bazara",
       "twitterUsername": "kelvin_euclides",
       "followers": 13,
-      "totalContributions": 689,
-      "privateContributions": 576,
+      "totalContributions": 673,
+      "privateContributions": 560,
       "publicContributions": 113
     },
     {
@@ -3116,21 +3104,9 @@
       "company": "@champiermz @LegocodeMz @Nedbank",
       "twitterUsername": "nakatsinho",
       "followers": 13,
-      "totalContributions": 222,
-      "privateContributions": 219,
+      "totalContributions": 223,
+      "privateContributions": 220,
       "publicContributions": 3
-    },
-    {
-      "login": "nelsonluismussa",
-      "name": "Nelson L.Mussa",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/74419469?s=96&u=87dc74a3a14e82117dbc0ff0148877bcffb06806&v=4",
-      "location": "Mozambique/Nampula",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 13,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
     },
     {
       "login": "andremorientes",
@@ -3140,21 +3116,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 506,
-      "privateContributions": 500,
-      "publicContributions": 6
-    },
-    {
-      "login": "Devmassalane08",
-      "name": "Fernão Massalane",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/95737858?s=96&u=4f033cbf753cf873ee81143ab760033b97e960d6&v=4",
-      "location": "Mozambique - Maputo city",
-      "company": "Águas da Região Metropolitana de Maputo, SA – @AdRMM",
-      "twitterUsername": "FernaoMassalane",
-      "followers": 12,
-      "totalContributions": 246,
-      "privateContributions": 246,
-      "publicContributions": 0
+      "totalContributions": 517,
+      "privateContributions": 515,
+      "publicContributions": 2
     },
     {
       "login": "dmanueljo",
@@ -3163,6 +3127,18 @@
       "location": "Maputo",
       "company": "moHitek, inc",
       "twitterUsername": "dmanueljo",
+      "followers": 12,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
+      "login": "Edgencio",
+      "name": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/12033296?s=96&u=78760144a91a6486ffeabb7655a8bd6477cd56ec&v=4",
+      "location": "Maputo",
+      "company": "Passi",
+      "twitterUsername": null,
       "followers": 12,
       "totalContributions": 0,
       "privateContributions": 0,
@@ -3182,15 +3158,15 @@
     },
     {
       "login": "Fausio",
-      "name": "Fáusio Luís",
+      "name": "Fáusio Matsinhe",
       "avatarUrl": "https://avatars.githubusercontent.com/u/40181269?s=96&u=144df2a5d5b5019da820c6d8964347ecaa36c50a&v=4",
-      "location": "MAPUTO",
-      "company": "OLOGA - Sistemas Informáticos",
+      "location": "Maputo, Mozambique",
+      "company": "Logic Systems",
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 836,
-      "privateContributions": 832,
-      "publicContributions": 4
+      "totalContributions": 1030,
+      "privateContributions": 1017,
+      "publicContributions": 13
     },
     {
       "login": "FranciscoTamele",
@@ -3212,8 +3188,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 79,
-      "privateContributions": 78,
+      "totalContributions": 63,
+      "privateContributions": 62,
       "publicContributions": 1
     },
     {
@@ -3236,9 +3212,9 @@
       "company": "Instituto Superior de Comunicação e Imagem de Moçambique (ISCIM)",
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 1126,
-      "privateContributions": 1116,
-      "publicContributions": 10
+      "totalContributions": 940,
+      "privateContributions": 940,
+      "publicContributions": 0
     },
     {
       "login": "IsmenioPaulo",
@@ -3308,8 +3284,8 @@
       "company": "@saudigitus, @PaytekAfrica",
       "twitterUsername": "MiguelVascoMaca",
       "followers": 12,
-      "totalContributions": 855,
-      "privateContributions": 830,
+      "totalContributions": 867,
+      "privateContributions": 842,
       "publicContributions": 25
     },
     {
@@ -3320,9 +3296,21 @@
       "company": "PAYtek Africa",
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 214,
-      "privateContributions": 212,
+      "totalContributions": 150,
+      "privateContributions": 148,
       "publicContributions": 2
+    },
+    {
+      "login": "nelsonluismussa",
+      "name": "Nelson L.Mussa",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/74419469?s=96&u=87dc74a3a14e82117dbc0ff0148877bcffb06806&v=4",
+      "location": "Mozambique/Nampula",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 12,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
     },
     {
       "login": "nes-xiof11",
@@ -3332,9 +3320,9 @@
       "company": null,
       "twitterUsername": "eloide_novela",
       "followers": 12,
-      "totalContributions": 12,
-      "privateContributions": 10,
-      "publicContributions": 2
+      "totalContributions": 1,
+      "privateContributions": 1,
+      "publicContributions": 0
     },
     {
       "login": "Nunofonsecaflorencio",
@@ -3356,9 +3344,21 @@
       "company": "Peniel_Multi-Services",
       "twitterUsername": "mauropeniel",
       "followers": 12,
-      "totalContributions": 364,
+      "totalContributions": 403,
       "privateContributions": 105,
-      "publicContributions": 259
+      "publicContributions": 298
+    },
+    {
+      "login": "tomaszaba",
+      "name": "Tomás Zaba",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/153927231?s=96&u=39f6586755b3e89b7c5a988b6af93020ca2e7b84&v=4",
+      "location": "Maputo",
+      "company": "IPC Global Support Unit - FAO",
+      "twitterUsername": null,
+      "followers": 12,
+      "totalContributions": 777,
+      "privateContributions": 0,
+      "publicContributions": 777
     },
     {
       "login": "CatiaPortimao",
@@ -3380,9 +3380,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 11,
-      "totalContributions": 1031,
-      "privateContributions": 540,
-      "publicContributions": 491
+      "totalContributions": 997,
+      "privateContributions": 533,
+      "publicContributions": 464
     },
     {
       "login": "EdsonMilisse",
@@ -3440,8 +3440,8 @@
       "company": "Grindrod Mozambique",
       "twitterUsername": null,
       "followers": 11,
-      "totalContributions": 184,
-      "privateContributions": 184,
+      "totalContributions": 181,
+      "privateContributions": 181,
       "publicContributions": 0
     },
     {
@@ -3464,8 +3464,8 @@
       "company": "@TxintxaPro e Serviços",
       "twitterUsername": "simango_helio",
       "followers": 11,
-      "totalContributions": 425,
-      "privateContributions": 295,
+      "totalContributions": 434,
+      "privateContributions": 304,
       "publicContributions": 130
     },
     {
@@ -3512,8 +3512,8 @@
       "company": "Millennium bim",
       "twitterUsername": null,
       "followers": 11,
-      "totalContributions": 185,
-      "privateContributions": 122,
+      "totalContributions": 343,
+      "privateContributions": 280,
       "publicContributions": 63
     },
     {
@@ -3524,8 +3524,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 11,
-      "totalContributions": 329,
-      "privateContributions": 105,
+      "totalContributions": 330,
+      "privateContributions": 106,
       "publicContributions": 224
     },
     {
@@ -3572,21 +3572,9 @@
       "company": "Kripton Tech Lda",
       "twitterUsername": "ShaznilSulemane",
       "followers": 11,
-      "totalContributions": 313,
-      "privateContributions": 218,
+      "totalContributions": 310,
+      "privateContributions": 215,
       "publicContributions": 95
-    },
-    {
-      "login": "tomaszaba",
-      "name": "Tomás Zaba",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/153927231?s=96&u=39f6586755b3e89b7c5a988b6af93020ca2e7b84&v=4",
-      "location": "Maputo",
-      "company": "IPC Global Support Unit - FAO",
-      "twitterUsername": null,
-      "followers": 11,
-      "totalContributions": 1006,
-      "privateContributions": 0,
-      "publicContributions": 1006
     },
     {
       "login": "wilsxnjr",
@@ -3596,8 +3584,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 11,
-      "totalContributions": 68,
-      "privateContributions": 54,
+      "totalContributions": 53,
+      "privateContributions": 39,
       "publicContributions": 14
     },
     {
@@ -3608,8 +3596,8 @@
       "company": "@csaude",
       "twitterUsername": null,
       "followers": 11,
-      "totalContributions": 1656,
-      "privateContributions": 1656,
+      "totalContributions": 1644,
+      "privateContributions": 1644,
       "publicContributions": 0
     },
     {
@@ -3620,21 +3608,9 @@
       "company": "@dcode-mz",
       "twitterUsername": "adolforicardo5",
       "followers": 10,
-      "totalContributions": 489,
-      "privateContributions": 468,
+      "totalContributions": 518,
+      "privateContributions": 497,
       "publicContributions": 21
-    },
-    {
-      "login": "armandopaulodev",
-      "name": "Armando Paulo",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/51958179?s=96&u=8e94f5e63d0271cd7149856c3a970e58bfed9b12&v=4",
-      "location": "Av. Correia de Brito, Bairo Chaimite 2100 Beira, Moçambique",
-      "company": "Netware cyberSecurity",
-      "twitterUsername": null,
-      "followers": 10,
-      "totalContributions": 3,
-      "privateContributions": 0,
-      "publicContributions": 3
     },
     {
       "login": "Badfox16",
@@ -3644,9 +3620,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 556,
-      "privateContributions": 461,
-      "publicContributions": 95
+      "totalContributions": 602,
+      "privateContributions": 492,
+      "publicContributions": 110
     },
     {
       "login": "benjamimjunior",
@@ -3656,9 +3632,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 85,
+      "totalContributions": 91,
       "privateContributions": 23,
-      "publicContributions": 62
+      "publicContributions": 68
     },
     {
       "login": "Blaze380",
@@ -3668,9 +3644,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 1843,
-      "privateContributions": 1802,
-      "publicContributions": 41
+      "totalContributions": 1810,
+      "privateContributions": 1770,
+      "publicContributions": 40
     },
     {
       "login": "ConceicaoD10",
@@ -3683,6 +3659,18 @@
       "totalContributions": 29,
       "privateContributions": 0,
       "publicContributions": 29
+    },
+    {
+      "login": "Devmassalane08",
+      "name": "Fernão Massalane",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/95737858?s=96&u=4f033cbf753cf873ee81143ab760033b97e960d6&v=4",
+      "location": "Mozambique - Maputo city",
+      "company": "Águas da Região Metropolitana de Maputo, SA – @AdRMM",
+      "twitterUsername": "FernaoMassalane",
+      "followers": 10,
+      "totalContributions": 247,
+      "privateContributions": 247,
+      "publicContributions": 0
     },
     {
       "login": "domingosbento",
@@ -3704,9 +3692,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 7,
-      "privateContributions": 7,
+      "totalContributions": 5,
+      "privateContributions": 5,
       "publicContributions": 0
+    },
+    {
+      "login": "edwin-Marrima",
+      "name": "Edwin Marrima",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/58696746?s=96&v=4",
+      "location": "Maputo, Mozambique",
+      "company": null,
+      "twitterUsername": "EdwinMarrima",
+      "followers": 10,
+      "totalContributions": 525,
+      "privateContributions": 0,
+      "publicContributions": 525
     },
     {
       "login": "euclidesrosario",
@@ -3716,21 +3716,9 @@
       "company": "Khuma",
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 106,
-      "privateContributions": 106,
+      "totalContributions": 108,
+      "privateContributions": 108,
       "publicContributions": 0
-    },
-    {
-      "login": "hc12r",
-      "name": "Pitch dev",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/66696838?s=96&u=7207b31ade5d9158c2f113d244b688b6cfaf40f4&v=4",
-      "location": "Maputo, Mozambique",
-      "company": "Vodacom Mozambique",
-      "twitterUsername": null,
-      "followers": 10,
-      "totalContributions": 6138,
-      "privateContributions": 3159,
-      "publicContributions": 2979
     },
     {
       "login": "ivana-chipeja",
@@ -3752,9 +3740,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 1117,
-      "privateContributions": 1104,
-      "publicContributions": 13
+      "totalContributions": 1131,
+      "privateContributions": 1119,
+      "publicContributions": 12
     },
     {
       "login": "JorgeLanga",
@@ -3788,8 +3776,8 @@
       "company": "SDBCo",
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 384,
-      "privateContributions": 384,
+      "totalContributions": 191,
+      "privateContributions": 191,
       "publicContributions": 0
     },
     {
@@ -3836,9 +3824,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 482,
-      "privateContributions": 430,
-      "publicContributions": 52
+      "totalContributions": 651,
+      "privateContributions": 576,
+      "publicContributions": 75
     },
     {
       "login": "luissitoe",
@@ -3896,8 +3884,8 @@
       "company": "@mozdomains",
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 1243,
-      "privateContributions": 1243,
+      "totalContributions": 1323,
+      "privateContributions": 1323,
       "publicContributions": 0
     },
     {
@@ -3908,9 +3896,9 @@
       "company": "@Build-Learn-TI",
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 20,
+      "totalContributions": 22,
       "privateContributions": 1,
-      "publicContributions": 19
+      "publicContributions": 21
     },
     {
       "login": "nmmuchate",
@@ -3932,9 +3920,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 30,
+      "totalContributions": 31,
       "privateContributions": 0,
-      "publicContributions": 30
+      "publicContributions": 31
     },
     {
       "login": "Tsamansumbane",
@@ -3944,9 +3932,9 @@
       "company": null,
       "twitterUsername": "tsamansumbane_",
       "followers": 10,
-      "totalContributions": 30,
+      "totalContributions": 29,
       "privateContributions": 22,
-      "publicContributions": 8
+      "publicContributions": 7
     },
     {
       "login": "ussenematato",
@@ -3956,9 +3944,9 @@
       "company": "Seven Networks",
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 342,
+      "totalContributions": 336,
       "privateContributions": 286,
-      "publicContributions": 56
+      "publicContributions": 50
     },
     {
       "login": "abel-banze",
@@ -3968,9 +3956,21 @@
       "company": "MatComp ERP",
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 885,
-      "privateContributions": 645,
+      "totalContributions": 816,
+      "privateContributions": 576,
       "publicContributions": 240
+    },
+    {
+      "login": "aderitomarrime",
+      "name": "Adérito Marrime",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/153687419?s=96&u=49d0e305c00d6899fb5c8ed875a3aea8d40f3534&v=4",
+      "location": "Maputo, Mozambique",
+      "company": null,
+      "twitterUsername": "aderitomarrime_",
+      "followers": 9,
+      "totalContributions": 495,
+      "privateContributions": 175,
+      "publicContributions": 320
     },
     {
       "login": "albertomandlate",
@@ -3980,9 +3980,9 @@
       "company": "Simansoft",
       "twitterUsername": "albertomandlate",
       "followers": 9,
-      "totalContributions": 3128,
-      "privateContributions": 2957,
-      "publicContributions": 171
+      "totalContributions": 3985,
+      "privateContributions": 3680,
+      "publicContributions": 305
     },
     {
       "login": "Amarilda-Chihepe",
@@ -4021,6 +4021,18 @@
       "publicContributions": 0
     },
     {
+      "login": "armandopaulodev",
+      "name": "Armando Paulo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/51958179?s=96&u=8e94f5e63d0271cd7149856c3a970e58bfed9b12&v=4",
+      "location": "Av. Correia de Brito, Bairo Chaimite 2100 Beira, Moçambique",
+      "company": "Netware cyberSecurity",
+      "twitterUsername": null,
+      "followers": 9,
+      "totalContributions": 12,
+      "privateContributions": 0,
+      "publicContributions": 12
+    },
+    {
       "login": "AyroTI",
       "name": "Salésio Airo Conge",
       "avatarUrl": "https://avatars.githubusercontent.com/u/61561058?s=96&u=ff9471a69ece04c528e74766308c119c917b35a1&v=4",
@@ -4040,9 +4052,21 @@
       "company": "@CarlosDev",
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 50,
-      "privateContributions": 12,
-      "publicContributions": 38
+      "totalContributions": 48,
+      "privateContributions": 15,
+      "publicContributions": 33
+    },
+    {
+      "login": "carsaimz",
+      "name": "Carsai Mozambique",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/192987196?s=96&v=4",
+      "location": "Mozambique",
+      "company": "Carsai Mozambique",
+      "twitterUsername": null,
+      "followers": 9,
+      "totalContributions": 2659,
+      "privateContributions": 1938,
+      "publicContributions": 721
     },
     {
       "login": "coalo",
@@ -4052,9 +4076,9 @@
       "company": "Cassin-Gottlieb",
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 6,
+      "totalContributions": 3,
       "privateContributions": 0,
-      "publicContributions": 6
+      "publicContributions": 3
     },
     {
       "login": "Cumbemoz",
@@ -4064,9 +4088,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 53,
-      "privateContributions": 53,
+      "totalContributions": 51,
+      "privateContributions": 51,
       "publicContributions": 0
+    },
+    {
+      "login": "DanielDarsamo",
+      "name": "Daniel Darsamo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/28514526?s=96&u=b757f5e0d115f923c4d0203016522ba4a7600c09&v=4",
+      "location": "Mozambique",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 9,
+      "totalContributions": 450,
+      "privateContributions": 348,
+      "publicContributions": 102
     },
     {
       "login": "darsonnjauala",
@@ -4100,8 +4136,8 @@
       "company": "Pixel Software",
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 182,
-      "privateContributions": 153,
+      "totalContributions": 137,
+      "privateContributions": 108,
       "publicContributions": 29
     },
     {
@@ -4129,30 +4165,6 @@
       "publicContributions": 3
     },
     {
-      "login": "edwin-Marrima",
-      "name": "Edwin Marrima",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/58696746?s=96&v=4",
-      "location": "Maputo, Mozambique",
-      "company": null,
-      "twitterUsername": "EdwinMarrima",
-      "followers": 9,
-      "totalContributions": 517,
-      "privateContributions": 0,
-      "publicContributions": 517
-    },
-    {
-      "login": "Ermenn",
-      "name": "Ermenegildo Covele",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/64646425?s=96&u=687b2a86c9b5afcb4caad11764bf0f4154d1e6b5&v=4",
-      "location": "Maputo-Mozambique",
-      "company": "PhamulaneServices",
-      "twitterUsername": null,
-      "followers": 9,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
       "login": "EuricoMazivila",
       "name": "Eurico Mazivila",
       "avatarUrl": "https://avatars.githubusercontent.com/u/50259548?s=96&u=aae0a11361f3d47a52ca49bc44251ecaad4e19b9&v=4",
@@ -4160,9 +4172,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 0,
+      "totalContributions": 1,
       "privateContributions": 0,
-      "publicContributions": 0
+      "publicContributions": 1
     },
     {
       "login": "Ga-Qui",
@@ -4201,28 +4213,16 @@
       "publicContributions": 0
     },
     {
-      "login": "heleniolucas0420",
-      "name": "Helénio Lucas",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/67378869?s=96&v=4",
-      "location": "Maputo",
-      "company": null,
+      "login": "hc12r",
+      "name": "Pitch dev",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/66696838?s=96&u=7207b31ade5d9158c2f113d244b688b6cfaf40f4&v=4",
+      "location": "Maputo, Mozambique",
+      "company": "Vodacom Mozambique",
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 2,
-      "privateContributions": 1,
-      "publicContributions": 1
-    },
-    {
-      "login": "iradoweck",
-      "name": "Edmilson Muacigarro",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/38217572?s=96&u=1f20169e968b41aa00241a38e0cd57f416545965&v=4",
-      "location": "Mozambique",
-      "company": "@zedecks",
-      "twitterUsername": null,
-      "followers": 9,
-      "totalContributions": 2371,
-      "privateContributions": 1595,
-      "publicContributions": 776
+      "totalContributions": 6748,
+      "privateContributions": 3652,
+      "publicContributions": 3096
     },
     {
       "login": "KelvenBango",
@@ -4235,18 +4235,6 @@
       "totalContributions": 5,
       "privateContributions": 0,
       "publicContributions": 5
-    },
-    {
-      "login": "latifosacur",
-      "name": "Latifo Sacur",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/136167052?s=96&u=a93a0bbd939c9f2a7abea252e57435cb6737c5f7&v=4",
-      "location": "Maputo",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 9,
-      "totalContributions": 4,
-      "privateContributions": 0,
-      "publicContributions": 4
     },
     {
       "login": "manuelmatsinhe",
@@ -4292,9 +4280,9 @@
       "company": "Universidade Católica de Moçambique",
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 11,
+      "totalContributions": 10,
       "privateContributions": 0,
-      "publicContributions": 11
+      "publicContributions": 10
     },
     {
       "login": "PedroDava",
@@ -4303,30 +4291,6 @@
       "location": "Maputo, Mozambique",
       "company": null,
       "twitterUsername": "josepedrodava",
-      "followers": 9,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
-      "login": "ruicesarbernardo",
-      "name": "Cesar Bernardo",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/127599128?s=96&u=6281c36715c6bde523e06a264f372a9fbbceb860&v=4",
-      "location": "Moimenta da Beira",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 9,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
-      "login": "yazdejesus",
-      "name": "Yazald Vicente",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/70918025?s=96&u=3f159331163ba2902dbbd37496fe62e656f216a3&v=4",
-      "location": "Maputo, Moçambique",
-      "company": null,
-      "twitterUsername": null,
       "followers": 9,
       "totalContributions": 0,
       "privateContributions": 0,
@@ -4364,21 +4328,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 274,
+      "totalContributions": 244,
       "privateContributions": 0,
-      "publicContributions": 274
-    },
-    {
-      "login": "carsaimz",
-      "name": "CarsaiMz",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/192987196?s=96&v=4",
-      "location": "Mozambique",
-      "company": "CarsaiMz",
-      "twitterUsername": null,
-      "followers": 8,
-      "totalContributions": 2454,
-      "privateContributions": 1782,
-      "publicContributions": 672
+      "publicContributions": 244
     },
     {
       "login": "d3Jesus",
@@ -4388,9 +4340,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 2,
+      "totalContributions": 1,
       "privateContributions": 0,
-      "publicContributions": 2
+      "publicContributions": 1
     },
     {
       "login": "DanielAntonioSitoe",
@@ -4405,16 +4357,16 @@
       "publicContributions": 0
     },
     {
-      "login": "DanielDarsamo",
-      "name": "Daniel Darsamo",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/28514526?s=96&u=b757f5e0d115f923c4d0203016522ba4a7600c09&v=4",
+      "login": "djafta",
+      "name": "Djafta",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/83244925?s=96&u=f08e5bd7e23f2580ff23a070170b41dcc42ea61b&v=4",
       "location": "Mozambique",
-      "company": null,
+      "company": "@Aervel",
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 470,
-      "privateContributions": 351,
-      "publicContributions": 119
+      "totalContributions": 1770,
+      "privateContributions": 1278,
+      "publicContributions": 492
     },
     {
       "login": "Dnhatsave",
@@ -4424,8 +4376,8 @@
       "company": "RUCA",
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 159,
-      "privateContributions": 159,
+      "totalContributions": 160,
+      "privateContributions": 160,
       "publicContributions": 0
     },
     {
@@ -4436,8 +4388,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 2759,
-      "privateContributions": 2603,
+      "totalContributions": 2773,
+      "privateContributions": 2617,
       "publicContributions": 156
     },
     {
@@ -4477,16 +4429,16 @@
       "publicContributions": 23
     },
     {
-      "login": "Edson-Mambo",
-      "name": "Edson Mambo",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/137262257?s=96&u=58c5449a1b3bf5c99e148e1e229498ee7694e3db&v=4",
-      "location": "Maputo, Mozambique",
-      "company": "Explicador Inc",
+      "login": "Elton-Donca",
+      "name": "Elton Donça",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/172770353?s=96&v=4",
+      "location": "Maputo - Moçambique",
+      "company": null,
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 423,
+      "totalContributions": 0,
       "privateContributions": 0,
-      "publicContributions": 423
+      "publicContributions": 0
     },
     {
       "login": "Elyceo",
@@ -4513,6 +4465,18 @@
       "publicContributions": 0
     },
     {
+      "login": "Ermenn",
+      "name": "Ermenegildo Covele",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/64646425?s=96&u=687b2a86c9b5afcb4caad11764bf0f4154d1e6b5&v=4",
+      "location": "Maputo-Mozambique",
+      "company": "PhamulaneServices",
+      "twitterUsername": null,
+      "followers": 8,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
       "login": "EufrasioJoao",
       "name": "Eufrásio Jaime",
       "avatarUrl": "https://avatars.githubusercontent.com/u/93527357?s=96&u=6fa18e60b6d05bd259b3ced92d1f3841ea21d8ad&v=4",
@@ -4532,9 +4496,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 0,
+      "totalContributions": 1,
       "privateContributions": 0,
-      "publicContributions": 0
+      "publicContributions": 1
     },
     {
       "login": "FanyChau",
@@ -4549,18 +4513,6 @@
       "publicContributions": 11
     },
     {
-      "login": "Farhanagigi",
-      "name": "Farhan Agigi",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/88557261?s=96&u=fd3a17325c0d4ac3414753c90591e7829986d0a9&v=4",
-      "location": "Mozambique",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 8,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
       "login": "franciscofijamo",
       "name": "Francisco Caetano",
       "avatarUrl": "https://avatars.githubusercontent.com/u/63910629?s=96&u=c3360740592a9fa14e8d6ce04aba8e60e313f87b&v=4",
@@ -4568,8 +4520,8 @@
       "company": "Valuu",
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 455,
-      "privateContributions": 432,
+      "totalContributions": 845,
+      "privateContributions": 822,
       "publicContributions": 23
     },
     {
@@ -4592,8 +4544,8 @@
       "company": "Nedbank Mozambique",
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 564,
-      "privateContributions": 526,
+      "totalContributions": 594,
+      "privateContributions": 556,
       "publicContributions": 38
     },
     {
@@ -4609,16 +4561,16 @@
       "publicContributions": 0
     },
     {
-      "login": "Hamza-Age-Daudo",
-      "name": "Hamza Age Daudo",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/175847059?s=96&u=d28e5d3f7d8de5fb81fde7d1005927cf1b234b64&v=4",
-      "location": "Mozambique",
+      "login": "heleniolucas0420",
+      "name": "Helénio Lucas",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/67378869?s=96&v=4",
+      "location": "Maputo",
       "company": null,
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 13,
+      "totalContributions": 4,
       "privateContributions": 3,
-      "publicContributions": 10
+      "publicContributions": 1
     },
     {
       "login": "Helio023",
@@ -4628,9 +4580,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 250,
-      "privateContributions": 250,
+      "totalContributions": 245,
+      "privateContributions": 245,
       "publicContributions": 0
+    },
+    {
+      "login": "IassineIahaia",
+      "name": "Iassine Iahaia",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/105536106?s=96&u=1c70d614ed007b6198654cb3200cc7075da4f929&v=4",
+      "location": "Nampula, Mozambique",
+      "company": "Growskills",
+      "twitterUsername": null,
+      "followers": 8,
+      "totalContributions": 1003,
+      "privateContributions": 870,
+      "publicContributions": 133
     },
     {
       "login": "IbenEnky",
@@ -4657,6 +4621,18 @@
       "publicContributions": 8
     },
     {
+      "login": "iradoweck",
+      "name": "Edmilson Muacigarro",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/38217572?s=96&u=1f20169e968b41aa00241a38e0cd57f416545965&v=4",
+      "location": "Mozambique",
+      "company": "@zedecks",
+      "twitterUsername": null,
+      "followers": 8,
+      "totalContributions": 2522,
+      "privateContributions": 1925,
+      "publicContributions": 597
+    },
+    {
       "login": "IsaltinaPepete",
       "name": "Isaltina Brizito José Francisco Pepete",
       "avatarUrl": "https://avatars.githubusercontent.com/u/116559992?s=96&u=7258d61abaf6b5395081e294d7fc28c19a4d5bad&v=4",
@@ -4664,9 +4640,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 28,
+      "totalContributions": 29,
       "privateContributions": 0,
-      "publicContributions": 28
+      "publicContributions": 29
     },
     {
       "login": "Ivo-Antonio",
@@ -4705,6 +4681,18 @@
       "publicContributions": 15
     },
     {
+      "login": "latifosacur",
+      "name": "Latifo Sacur",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/136167052?s=96&u=a93a0bbd939c9f2a7abea252e57435cb6737c5f7&v=4",
+      "location": "Maputo",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 8,
+      "totalContributions": 4,
+      "privateContributions": 0,
+      "publicContributions": 4
+    },
+    {
       "login": "leonelmulocha",
       "name": "Leonel Mulocha",
       "avatarUrl": "https://avatars.githubusercontent.com/u/17267747?s=96&u=f2639bab454fdfbe898fdb14999fcb9f67cb037c&v=4",
@@ -4724,8 +4712,8 @@
       "company": "@Setimotechnology",
       "twitterUsername": "linder_junior",
       "followers": 8,
-      "totalContributions": 231,
-      "privateContributions": 230,
+      "totalContributions": 194,
+      "privateContributions": 193,
       "publicContributions": 1
     },
     {
@@ -4748,9 +4736,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 449,
-      "privateContributions": 407,
-      "publicContributions": 42
+      "totalContributions": 441,
+      "privateContributions": 395,
+      "publicContributions": 46
     },
     {
       "login": "manuujunior",
@@ -4772,9 +4760,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 711,
-      "privateContributions": 677,
-      "publicContributions": 34
+      "totalContributions": 781,
+      "privateContributions": 750,
+      "publicContributions": 31
     },
     {
       "login": "Nhabomba",
@@ -4784,9 +4772,9 @@
       "company": "Transcom",
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 46,
-      "privateContributions": 41,
-      "publicContributions": 5
+      "totalContributions": 42,
+      "privateContributions": 38,
+      "publicContributions": 4
     },
     {
       "login": "nobbru",
@@ -4801,16 +4789,40 @@
       "publicContributions": 2
     },
     {
-      "login": "renzi-fidele-frontend",
-      "name": "Renzi Fidele",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/101146092?s=96&u=e399d729b68d91ec5db7b8b99cad70a104ddef90&v=4",
-      "location": "maputo, Mozambique",
-      "company": "ANOVAFASE",
+      "login": "rafaabm-dev",
+      "name": "Rafa",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/344307304?s=96&u=1a9577843668b6e7fdafc48ef17d15854502ff57&v=4",
+      "location": "Mozambique",
+      "company": null,
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 1257,
+      "totalContributions": 29,
+      "privateContributions": 0,
+      "publicContributions": 29
+    },
+    {
+      "login": "renzi-fidele-frontend",
+      "name": "Renzi Fidele",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/101146092?s=96&u=df106d1077ffba4e3aebaa67b7f0fc7d6c6b18a8&v=4",
+      "location": "maputo, Mozambique",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 8,
+      "totalContributions": 1286,
       "privateContributions": 525,
-      "publicContributions": 732
+      "publicContributions": 761
+    },
+    {
+      "login": "ruicesarbernardo",
+      "name": "Cesar Bernardo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/127599128?s=96&u=6281c36715c6bde523e06a264f372a9fbbceb860&v=4",
+      "location": "Moimenta da Beira",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 8,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
     },
     {
       "login": "salmento",
@@ -4849,6 +4861,18 @@
       "publicContributions": 16
     },
     {
+      "login": "yazdejesus",
+      "name": "Yazald Vicente",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/70918025?s=96&u=3f159331163ba2902dbbd37496fe62e656f216a3&v=4",
+      "location": "Maputo, Moçambique",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 8,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
       "login": "Yus0n",
       "name": "Guto",
       "avatarUrl": "https://avatars.githubusercontent.com/u/77617315?s=96&u=53d6d90e65115787bc5cd3ed30d0838e3aa12d15&v=4",
@@ -4868,8 +4892,8 @@
       "company": "Muffins Corp.",
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 3964,
-      "privateContributions": 3956,
+      "totalContributions": 4503,
+      "privateContributions": 4495,
       "publicContributions": 8
     },
     {
@@ -4892,9 +4916,9 @@
       "company": null,
       "twitterUsername": "aleecinu",
       "followers": 7,
-      "totalContributions": 32,
+      "totalContributions": 33,
       "privateContributions": 0,
-      "publicContributions": 32
+      "publicContributions": 33
     },
     {
       "login": "alexandreamado",
@@ -4907,6 +4931,18 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
+    },
+    {
+      "login": "Anibal-code79",
+      "name": "Anibal_CODE",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/329824906?s=96&u=79539cec7f742bbe45ffd3d6221f942a7a60a841&v=4",
+      "location": "Matola",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 7,
+      "totalContributions": 155,
+      "privateContributions": 0,
+      "publicContributions": 155
     },
     {
       "login": "AugustoCmbi",
@@ -4933,6 +4969,18 @@
       "publicContributions": 73
     },
     {
+      "login": "ayrton-nhaguaga",
+      "name": "Ayrton Nhaguaga",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/174242907?s=96&v=4",
+      "location": "Maputo",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 7,
+      "totalContributions": 1252,
+      "privateContributions": 1212,
+      "publicContributions": 40
+    },
+    {
       "login": "benyAlves",
       "name": "Bernardo Alves Maluleque",
       "avatarUrl": "https://avatars.githubusercontent.com/u/13836260?s=96&u=c128347c32d970f19c319dfaa0a0d7b1288890ec&v=4",
@@ -4940,9 +4988,21 @@
       "company": "Invillia",
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 328,
-      "privateContributions": 328,
+      "totalContributions": 314,
+      "privateContributions": 314,
       "publicContributions": 0
+    },
+    {
+      "login": "CarmoSambo",
+      "name": "Carmo Sambo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/148999669?s=96&u=41fd25d4cafc1ebf045dddfc9564a358247b7f9a&v=4",
+      "location": "Mozambique",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 7,
+      "totalContributions": 48,
+      "privateContributions": 0,
+      "publicContributions": 48
     },
     {
       "login": "claivemonteza",
@@ -4964,9 +5024,9 @@
       "company": "Forge",
       "twitterUsername": "DCelestino_258",
       "followers": 7,
-      "totalContributions": 10,
+      "totalContributions": 4,
       "privateContributions": 0,
-      "publicContributions": 10
+      "publicContributions": 4
     },
     {
       "login": "DenyCelestino",
@@ -4981,18 +5041,6 @@
       "publicContributions": 0
     },
     {
-      "login": "djafta",
-      "name": "Djafta",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/83244925?s=96&u=f08e5bd7e23f2580ff23a070170b41dcc42ea61b&v=4",
-      "location": "Mozambique",
-      "company": "@Aervel",
-      "twitterUsername": null,
-      "followers": 7,
-      "totalContributions": 1527,
-      "privateContributions": 837,
-      "publicContributions": 690
-    },
-    {
       "login": "edineladelso",
       "name": "Edinel Mário Adelso",
       "avatarUrl": "https://avatars.githubusercontent.com/u/156546865?s=96&u=08f663a5a03e2a068a1d626e7b4bccb16af1bf3b&v=4",
@@ -5000,9 +5048,9 @@
       "company": "Star B",
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 16,
+      "totalContributions": 13,
       "privateContributions": 0,
-      "publicContributions": 16
+      "publicContributions": 13
     },
     {
       "login": "edsonconjo89-collab",
@@ -5015,18 +5063,6 @@
       "totalContributions": 19,
       "privateContributions": 0,
       "publicContributions": 19
-    },
-    {
-      "login": "Elton-Donca",
-      "name": "Elton Donça",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/172770353?s=96&v=4",
-      "location": "Maputo - Moçambique",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 7,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
     },
     {
       "login": "emiltonnhampossa",
@@ -5048,8 +5084,8 @@
       "company": null,
       "twitterUsername": "eniomarcosm",
       "followers": 7,
-      "totalContributions": 2902,
-      "privateContributions": 2881,
+      "totalContributions": 2935,
+      "privateContributions": 2914,
       "publicContributions": 21
     },
     {
@@ -5084,9 +5120,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 155,
-      "privateContributions": 125,
-      "publicContributions": 30
+      "totalContributions": 176,
+      "privateContributions": 143,
+      "publicContributions": 33
+    },
+    {
+      "login": "Farhanagigi",
+      "name": "Farhan Agigi",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/88557261?s=96&u=fd3a17325c0d4ac3414753c90591e7829986d0a9&v=4",
+      "location": "Mozambique",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 7,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
     },
     {
       "login": "fernandongana",
@@ -5173,6 +5221,18 @@
       "publicContributions": 0
     },
     {
+      "login": "Hamza-Age-Daudo",
+      "name": "Hamza Age Daudo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/175847059?s=96&u=d28e5d3f7d8de5fb81fde7d1005927cf1b234b64&v=4",
+      "location": "Mozambique",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 7,
+      "totalContributions": 13,
+      "privateContributions": 3,
+      "publicContributions": 10
+    },
+    {
       "login": "helderjosue",
       "name": "Hélder Josué",
       "avatarUrl": "https://avatars.githubusercontent.com/u/55550145?s=96&u=be8ebf05f5d7d32a3850083a9c81faaa21854daa&v=4",
@@ -5180,33 +5240,9 @@
       "company": "Jembi Health Systems / Dvision Consulting",
       "twitterUsername": "helderbonekoo",
       "followers": 7,
-      "totalContributions": 523,
-      "privateContributions": 511,
+      "totalContributions": 539,
+      "privateContributions": 527,
       "publicContributions": 12
-    },
-    {
-      "login": "IassineIahaia",
-      "name": "Iassine Iahaia",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/105536106?s=96&u=1c70d614ed007b6198654cb3200cc7075da4f929&v=4",
-      "location": "Nampula, Mozambique",
-      "company": "Growskills",
-      "twitterUsername": null,
-      "followers": 7,
-      "totalContributions": 879,
-      "privateContributions": 744,
-      "publicContributions": 135
-    },
-    {
-      "login": "IassineItuiriua",
-      "name": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/111966243?s=96&u=c5972b2d92a400911dfd3d458f74f773ba2a7681&v=4",
-      "location": "Maputo, Mozambique",
-      "company": "ISCTEM",
-      "twitterUsername": null,
-      "followers": 7,
-      "totalContributions": 10,
-      "privateContributions": 0,
-      "publicContributions": 10
     },
     {
       "login": "joninmoz",
@@ -5216,9 +5252,9 @@
       "company": "Equip Mozambique",
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 2284,
-      "privateContributions": 2245,
-      "publicContributions": 39
+      "totalContributions": 2240,
+      "privateContributions": 2202,
+      "publicContributions": 38
     },
     {
       "login": "JoschaPMaliem",
@@ -5250,18 +5286,6 @@
       "avatarUrl": "https://avatars.githubusercontent.com/u/43994481?s=96&u=ffdb5065c3916cbded9530bcfd792339861985d6&v=4",
       "location": "Maputo",
       "company": null,
-      "twitterUsername": null,
-      "followers": 7,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
-      "login": "KleyserSteytler",
-      "name": "Kleyzer Steytler",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/36283094?s=96&v=4",
-      "location": "Mozambique, Maputo",
-      "company": "Ksystems Lda",
       "twitterUsername": null,
       "followers": 7,
       "totalContributions": 0,
@@ -5312,9 +5336,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 94,
+      "totalContributions": 105,
       "privateContributions": 0,
-      "publicContributions": 94
+      "publicContributions": 105
     },
     {
       "login": "Marlon200530",
@@ -5360,9 +5384,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 1344,
-      "privateContributions": 1025,
-      "publicContributions": 319
+      "totalContributions": 1317,
+      "privateContributions": 1001,
+      "publicContributions": 316
     },
     {
       "login": "NeideSouto",
@@ -5396,8 +5420,8 @@
       "company": "@Entretech-lda",
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 1029,
-      "privateContributions": 928,
+      "totalContributions": 1031,
+      "privateContributions": 930,
       "publicContributions": 101
     },
     {
@@ -5413,30 +5437,6 @@
       "publicContributions": 10
     },
     {
-      "login": "PauloMassingue",
-      "name": "PauloMassingue",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/111643971?s=96&u=db09ced84396f5319ebceee5d9a0b20312e58e15&v=4",
-      "location": "Maputo",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 7,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
-      "login": "paulphilimone",
-      "name": "Paulo Filimone",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6688438?s=96&u=0acf394c7ff28a63fbafc8dc3eae780191874a4b&v=4",
-      "location": "Mozambique, Maputo",
-      "company": "Philimone's Group",
-      "twitterUsername": null,
-      "followers": 7,
-      "totalContributions": 222,
-      "privateContributions": 72,
-      "publicContributions": 150
-    },
-    {
       "login": "pedronhamirre",
       "name": "Pedro Nhamirre",
       "avatarUrl": "https://avatars.githubusercontent.com/u/101422045?s=96&u=bbf3250754b38d6bb1a04098541d5ae70b055d9b&v=4",
@@ -5444,21 +5444,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 431,
-      "privateContributions": 414,
-      "publicContributions": 17
-    },
-    {
-      "login": "rafaabm-dev",
-      "name": "RafaBM",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/344307304?s=96&u=1a9577843668b6e7fdafc48ef17d15854502ff57&v=4",
-      "location": "Mozambique",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 7,
-      "totalContributions": 29,
-      "privateContributions": 0,
-      "publicContributions": 29
+      "totalContributions": 602,
+      "privateContributions": 571,
+      "publicContributions": 31
     },
     {
       "login": "samuellangajr",
@@ -5564,9 +5552,9 @@
       "company": "Seja Criativo",
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 273,
-      "privateContributions": 147,
-      "publicContributions": 126
+      "totalContributions": 268,
+      "privateContributions": 152,
+      "publicContributions": 116
     },
     {
       "login": "aderitodebarros",
@@ -5581,28 +5569,16 @@
       "publicContributions": 11
     },
     {
-      "login": "aderitomarrime",
-      "name": "Adérito Marrime",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/153687419?s=96&u=49d0e305c00d6899fb5c8ed875a3aea8d40f3534&v=4",
-      "location": "Maputo, Mozambique",
-      "company": null,
-      "twitterUsername": "aderitomarrime_",
-      "followers": 6,
-      "totalContributions": 472,
-      "privateContributions": 173,
-      "publicContributions": 299
-    },
-    {
-      "login": "Anibal-code79",
-      "name": "Anibal_CODE",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/329824906?s=96&u=79539cec7f742bbe45ffd3d6221f942a7a60a841&v=4",
-      "location": "Matola",
+      "login": "amilcarbg",
+      "name": "Amilcar Borrás González",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/20599605?s=96&u=82b8ee26bde0293f775cf67bb21c0b16142f8b55&v=4",
+      "location": "Matola, Maputo, Mozambique",
       "company": null,
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 151,
+      "totalContributions": 3,
       "privateContributions": 0,
-      "publicContributions": 151
+      "publicContributions": 3
     },
     {
       "login": "Archiel-San",
@@ -5612,21 +5588,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 324,
-      "privateContributions": 157,
+      "totalContributions": 325,
+      "privateContributions": 158,
       "publicContributions": 167
-    },
-    {
-      "login": "ayrton-nhaguaga",
-      "name": "Ayrton Nhaguaga",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/174242907?s=96&v=4",
-      "location": "Maputo",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 6,
-      "totalContributions": 1260,
-      "privateContributions": 1204,
-      "publicContributions": 56
     },
     {
       "login": "BB-831",
@@ -5660,21 +5624,9 @@
       "company": "Start Space",
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 1208,
-      "privateContributions": 1193,
+      "totalContributions": 1178,
+      "privateContributions": 1163,
       "publicContributions": 15
-    },
-    {
-      "login": "cjroseta",
-      "name": "Cláudio Roseta",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/70985406?s=96&v=4",
-      "location": "Maputo, Moçambique",
-      "company": "Rostech",
-      "twitterUsername": null,
-      "followers": 6,
-      "totalContributions": 36,
-      "privateContributions": 0,
-      "publicContributions": 36
     },
     {
       "login": "creative-nam",
@@ -5696,9 +5648,45 @@
       "company": "Aervel",
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 218,
-      "privateContributions": 81,
-      "publicContributions": 137
+      "totalContributions": 194,
+      "privateContributions": 79,
+      "publicContributions": 115
+    },
+    {
+      "login": "Edson-Mambo",
+      "name": "Edson Mambo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/137262257?s=96&u=58c5449a1b3bf5c99e148e1e229498ee7694e3db&v=4",
+      "location": "Maputo, Mozambique",
+      "company": "Explicador Inc",
+      "twitterUsername": null,
+      "followers": 6,
+      "totalContributions": 423,
+      "privateContributions": 0,
+      "publicContributions": 423
+    },
+    {
+      "login": "EdsonNhancale",
+      "name": "Edson Nhancale",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/54271761?s=96&u=8d44927e116deef76f8f55b3fd5cf3f6e3c3ba50&v=4",
+      "location": "Maputo",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 6,
+      "totalContributions": 472,
+      "privateContributions": 0,
+      "publicContributions": 472
+    },
+    {
+      "login": "enhacudima",
+      "name": "Emidio Nhacudima",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/31217604?s=96&u=3bdf4d46b18719570ed63bb675092247b2a3951a&v=4",
+      "location": "Mozambique",
+      "company": "@evidevi",
+      "twitterUsername": "kalibredj",
+      "followers": 6,
+      "totalContributions": 9,
+      "privateContributions": 0,
+      "publicContributions": 9
     },
     {
       "login": "hanicamunguambe",
@@ -5711,6 +5699,18 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
+    },
+    {
+      "login": "IassineItuiriua",
+      "name": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/111966243?s=96&u=c5972b2d92a400911dfd3d458f74f773ba2a7681&v=4",
+      "location": "Maputo, Mozambique",
+      "company": "ISCTEM",
+      "twitterUsername": null,
+      "followers": 6,
+      "totalContributions": 10,
+      "privateContributions": 0,
+      "publicContributions": 10
     },
     {
       "login": "Imidio",
@@ -5792,8 +5792,8 @@
       "company": "Seven Networks",
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 112,
-      "privateContributions": 81,
+      "totalContributions": 118,
+      "privateContributions": 87,
       "publicContributions": 31
     },
     {
@@ -5804,9 +5804,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 5,
+      "totalContributions": 3,
       "privateContributions": 0,
-      "publicContributions": 5
+      "publicContributions": 3
     },
     {
       "login": "LucoVilanculos",
@@ -5828,8 +5828,8 @@
       "company": "Aervel",
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 207,
-      "privateContributions": 182,
+      "totalContributions": 222,
+      "privateContributions": 197,
       "publicContributions": 25
     },
     {
@@ -5893,16 +5893,16 @@
       "publicContributions": 0
     },
     {
-      "login": "NiltonMatias",
-      "name": "Nilton Matias",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/86890739?s=96&u=0c203b04439d377de6cbecd4c5b295acb567555e&v=4",
-      "location": "Mozambique",
-      "company": "Adote um Dev",
+      "login": "obadiaspelembe",
+      "name": "Obadias Pelembe",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/52324498?s=96&u=47ccb0d46fae242636c7658a220a8aea6932b861&v=4",
+      "location": "Maputo",
+      "company": "Vodacom Mozambique",
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 0,
+      "totalContributions": 5,
       "privateContributions": 0,
-      "publicContributions": 0
+      "publicContributions": 5
     },
     {
       "login": "Onnys",
@@ -5912,15 +5912,15 @@
       "company": null,
       "twitterUsername": "OnnysMenete",
       "followers": 6,
-      "totalContributions": 609,
-      "privateContributions": 605,
+      "totalContributions": 652,
+      "privateContributions": 648,
       "publicContributions": 4
     },
     {
-      "login": "Orlamzx",
-      "name": "Orlando Canivete",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/87189308?s=96&u=ed9c404679c0741978dc5484715720a92f56efac&v=4",
-      "location": "Mozambique",
+      "login": "PauloMassingue",
+      "name": "PauloMassingue",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/111643971?s=96&u=db09ced84396f5319ebceee5d9a0b20312e58e15&v=4",
+      "location": "Maputo",
       "company": null,
       "twitterUsername": null,
       "followers": 6,
@@ -5960,9 +5960,9 @@
       "company": "Eduardo Mondlane University",
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 100,
+      "totalContributions": 104,
       "privateContributions": 16,
-      "publicContributions": 84
+      "publicContributions": 88
     },
     {
       "login": "rzezela77",
