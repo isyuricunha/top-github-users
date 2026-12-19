@@ -1,6 +1,6 @@
 {
-  "checkpoint": 64,
-  "lastRunAt": "2026-12-18T23:04:01.276Z",
+  "checkpoint": 70,
+  "lastRunAt": "2026-12-19T02:32:10.276Z",
   "countries": {
     "afghanistan": {
       "lastCollectedAt": "2026-12-13T03:13:48.815Z"
@@ -195,22 +195,22 @@
       "lastCollectedAt": "2026-11-22T20:02:08.270Z"
     },
     "kazakhstan": {
-      "lastCollectedAt": "2026-11-22T20:02:08.270Z"
+      "lastCollectedAt": "2026-12-19T02:32:10.276Z"
     },
     "kenya": {
-      "lastCollectedAt": "2026-12-06T00:23:17.890Z"
+      "lastCollectedAt": "2026-12-19T02:32:10.276Z"
     },
     "kuwait": {
-      "lastCollectedAt": "2026-12-06T00:23:17.890Z"
+      "lastCollectedAt": "2026-12-19T02:32:10.276Z"
     },
     "laos": {
-      "lastCollectedAt": "2026-12-06T00:23:17.890Z"
+      "lastCollectedAt": "2026-12-19T02:32:10.276Z"
     },
     "latvia": {
-      "lastCollectedAt": "2026-12-06T00:23:17.890Z"
+      "lastCollectedAt": "2026-12-19T02:32:10.276Z"
     },
     "lithuania": {
-      "lastCollectedAt": "2026-12-06T00:23:17.890Z"
+      "lastCollectedAt": "2026-12-19T02:32:10.276Z"
     },
     "luxembourg": {
       "lastCollectedAt": "2026-12-06T07:49:27.456Z"
@@ -418,7 +418,6 @@
     }
   },
   "requeue": [
-    "kazakhstan",
     "netherlands",
     "new zealand",
     "nigeria",
