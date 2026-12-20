@@ -1,6 +1,6 @@
 {
-  "checkpoint": 100,
-  "lastRunAt": "2026-12-20T06:38:17.798Z",
+  "checkpoint": 106,
+  "lastRunAt": "2026-12-20T12:59:36.574Z",
   "countries": {
     "afghanistan": {
       "lastCollectedAt": "2026-12-13T03:13:48.815Z"
@@ -306,16 +306,16 @@
       "lastCollectedAt": "2026-11-15T22:10:11.924Z"
     },
     "qatar": {
-      "lastCollectedAt": "2026-12-08T20:45:07.650Z"
+      "lastCollectedAt": "2026-12-20T12:59:36.574Z"
     },
     "romania": {
-      "lastCollectedAt": "2026-12-08T20:45:07.650Z"
+      "lastCollectedAt": "2026-12-20T12:59:36.574Z"
     },
     "russia": {
-      "lastCollectedAt": "2026-12-08T20:45:07.650Z"
+      "lastCollectedAt": "2026-12-20T12:59:36.574Z"
     },
     "rwanda": {
-      "lastCollectedAt": "2026-12-09T06:02:50.632Z"
+      "lastCollectedAt": "2026-12-20T12:59:36.574Z"
     },
     "san marino": {
       "lastCollectedAt": "2026-12-09T06:02:50.632Z"
@@ -418,7 +418,6 @@
     }
   },
   "requeue": [
-    "portugal",
     "serbia",
     "singapore",
     "south korea",
@@ -452,7 +451,8 @@
     "netherlands",
     "new zealand",
     "norway",
-    "poland",
-    "panama"
+    "panama",
+    "portugal",
+    "poland"
   ]
 }
