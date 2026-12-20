@@ -8,8 +8,8 @@
     "hebron",
     "nablus"
   ],
-  "collectedAt": "2026-12-08T07:46:25.368Z",
-  "minimumFollowers": 17,
+  "collectedAt": "2026-12-20T06:22:11.588Z",
+  "minimumFollowers": 18,
   "users": [
     {
       "login": "shadeed",
@@ -18,9 +18,9 @@
       "location": "Tulkarm, Palestine",
       "company": null,
       "twitterUsername": "shadeed9",
-      "followers": 1862,
-      "totalContributions": 1585,
-      "privateContributions": 1583,
+      "followers": 1861,
+      "totalContributions": 1568,
+      "privateContributions": 1566,
       "publicContributions": 2
     },
     {
@@ -30,7 +30,7 @@
       "location": "Code for Palestine, Al-Bireh",
       "company": null,
       "twitterUsername": null,
-      "followers": 813,
+      "followers": 819,
       "totalContributions": 273,
       "privateContributions": 5,
       "publicContributions": 268
@@ -42,9 +42,9 @@
       "location": "Palestine-Ramallah-Kufor-Malik",
       "company": "Student at BZU",
       "twitterUsername": null,
-      "followers": 504,
-      "totalContributions": 245,
-      "privateContributions": 245,
+      "followers": 507,
+      "totalContributions": 248,
+      "privateContributions": 248,
       "publicContributions": 0
     },
     {
@@ -55,9 +55,21 @@
       "company": null,
       "twitterUsername": "msafadi",
       "followers": 494,
-      "totalContributions": 273,
-      "privateContributions": 236,
+      "totalContributions": 265,
+      "privateContributions": 228,
       "publicContributions": 37
+    },
+    {
+      "login": "malak-sisar",
+      "name": "malak abu al roos 🇵🇸",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/213843759?s=96&u=aab86d89d20354585bd604da340c8765e02a6540&v=4",
+      "location": "Gaza ,PalestineI currently live in Cairo, Egypt",
+      "company": "University engineering student-ptcdb",
+      "twitterUsername": null,
+      "followers": 437,
+      "totalContributions": 9,
+      "privateContributions": 0,
+      "publicContributions": 9
     },
     {
       "login": "qamarelsafadi",
@@ -67,21 +79,9 @@
       "company": "@YAtechnologies",
       "twitterUsername": null,
       "followers": 437,
-      "totalContributions": 1094,
-      "privateContributions": 1069,
-      "publicContributions": 25
-    },
-    {
-      "login": "malak-sisar",
-      "name": "malak abu al roos 🇵🇸",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/213843759?s=96&u=aab86d89d20354585bd604da340c8765e02a6540&v=4",
-      "location": "Gaza ,PalestineI currently live in Cairo, Egypt",
-      "company": "University engineering student-ptcdb",
-      "twitterUsername": null,
-      "followers": 428,
-      "totalContributions": 9,
-      "privateContributions": 0,
-      "publicContributions": 9
+      "totalContributions": 1103,
+      "privateContributions": 1081,
+      "publicContributions": 22
     },
     {
       "login": "mohammed4122002",
@@ -90,10 +90,10 @@
       "location": "Gaza",
       "company": null,
       "twitterUsername": null,
-      "followers": 401,
-      "totalContributions": 1629,
-      "privateContributions": 1043,
-      "publicContributions": 586
+      "followers": 409,
+      "totalContributions": 2038,
+      "privateContributions": 1458,
+      "publicContributions": 580
     },
     {
       "login": "izadoesdev",
@@ -102,10 +102,10 @@
       "location": "Palestine",
       "company": "Databuddy",
       "twitterUsername": "izadoesdev",
-      "followers": 272,
-      "totalContributions": 11761,
-      "privateContributions": 11118,
-      "publicContributions": 643
+      "followers": 276,
+      "totalContributions": 15450,
+      "privateContributions": 12512,
+      "publicContributions": 2938
     },
     {
       "login": "Hadi-Badran",
@@ -120,28 +120,28 @@
       "publicContributions": 0
     },
     {
-      "login": "hayasam",
-      "name": "Haya Samaana",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/7658783?s=96&u=0e93151c5f160e56c65c491b5ab1080069e152ab&v=4",
-      "location": "Palestine",
-      "company": "An Najah National University",
-      "twitterUsername": null,
-      "followers": 225,
-      "totalContributions": 733,
-      "privateContributions": 0,
-      "publicContributions": 733
-    },
-    {
       "login": "MariamHasanat",
       "name": "Mariam Hasanat",
       "avatarUrl": "https://avatars.githubusercontent.com/u/103320980?s=96&v=4",
       "location": "Dura, Palestine",
       "company": null,
       "twitterUsername": null,
-      "followers": 219,
+      "followers": 225,
       "totalContributions": 39,
       "privateContributions": 38,
       "publicContributions": 1
+    },
+    {
+      "login": "hayasam",
+      "name": "Haya Samaana",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/7658783?s=96&u=0e93151c5f160e56c65c491b5ab1080069e152ab&v=4",
+      "location": "Palestine",
+      "company": "An Najah National University",
+      "twitterUsername": null,
+      "followers": 224,
+      "totalContributions": 662,
+      "privateContributions": 0,
+      "publicContributions": 662
     },
     {
       "login": "ibrahim-sisar",
@@ -150,7 +150,7 @@
       "location": "Gaza,Palestine",
       "company": null,
       "twitterUsername": null,
-      "followers": 208,
+      "followers": 206,
       "totalContributions": 26,
       "privateContributions": 0,
       "publicContributions": 26
@@ -162,10 +162,22 @@
       "location": "Palestine",
       "company": "Palestine Polytechnic University (PPU)",
       "twitterUsername": null,
-      "followers": 205,
-      "totalContributions": 567,
-      "privateContributions": 510,
+      "followers": 202,
+      "totalContributions": 602,
+      "privateContributions": 545,
       "publicContributions": 57
+    },
+    {
+      "login": "eyalroz",
+      "name": "Eyal Rozenberg",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/8672255?s=96&v=4",
+      "location": "Haifa, Israel/Palestine",
+      "company": "GE Healthcare & Independent",
+      "twitterUsername": null,
+      "followers": 180,
+      "totalContributions": 894,
+      "privateContributions": 0,
+      "publicContributions": 894
     },
     {
       "login": "mohammed-naji",
@@ -175,21 +187,9 @@
       "company": null,
       "twitterUsername": "mohnaji94",
       "followers": 180,
-      "totalContributions": 295,
+      "totalContributions": 297,
       "privateContributions": 0,
-      "publicContributions": 295
-    },
-    {
-      "login": "eyalroz",
-      "name": "Eyal Rozenberg",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/8672255?s=96&v=4",
-      "location": "Haifa, Israel/Palestine",
-      "company": "GE Healthcare & Independent",
-      "twitterUsername": null,
-      "followers": 179,
-      "totalContributions": 892,
-      "privateContributions": 0,
-      "publicContributions": 892
+      "publicContributions": 297
     },
     {
       "login": "hetslop",
@@ -222,22 +222,10 @@
       "location": "Jenin, Palestine",
       "company": "@Apple",
       "twitterUsername": null,
-      "followers": 170,
+      "followers": 168,
       "totalContributions": 92,
       "privateContributions": 68,
       "publicContributions": 24
-    },
-    {
-      "login": "MrM8BRH",
-      "name": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/34133187?s=96&u=00fb5c3d57d3ad08e02e86b816b184d56e94f792&v=4",
-      "location": "Palestine",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 166,
-      "totalContributions": 298,
-      "privateContributions": 0,
-      "publicContributions": 298
     },
     {
       "login": "MKhasib",
@@ -252,13 +240,25 @@
       "publicContributions": 2
     },
     {
+      "login": "MrM8BRH",
+      "name": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/34133187?s=96&u=00fb5c3d57d3ad08e02e86b816b184d56e94f792&v=4",
+      "location": "Palestine",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 165,
+      "totalContributions": 299,
+      "privateContributions": 0,
+      "publicContributions": 299
+    },
+    {
       "login": "wafa200099",
       "name": "wafa alomour",
       "avatarUrl": "https://avatars.githubusercontent.com/u/79041670?s=96&u=a4373a514dde66415a531fd2b9d693ec6871789e&v=4",
       "location": "nablus",
       "company": "foothill",
       "twitterUsername": null,
-      "followers": 162,
+      "followers": 160,
       "totalContributions": 2,
       "privateContributions": 0,
       "publicContributions": 2
@@ -271,9 +271,9 @@
       "company": "@elastic",
       "twitterUsername": "AhmadBamieh",
       "followers": 152,
-      "totalContributions": 2804,
-      "privateContributions": 2533,
-      "publicContributions": 271
+      "totalContributions": 3051,
+      "privateContributions": 2770,
+      "publicContributions": 281
     },
     {
       "login": "DiaeddinTahboub",
@@ -282,7 +282,7 @@
       "location": "Palestine - Ramallah",
       "company": null,
       "twitterUsername": null,
-      "followers": 150,
+      "followers": 148,
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
@@ -294,9 +294,9 @@
       "location": "Al Quds, Palestine",
       "company": "Freelance",
       "twitterUsername": null,
-      "followers": 148,
-      "totalContributions": 13,
-      "privateContributions": 12,
+      "followers": 146,
+      "totalContributions": 14,
+      "privateContributions": 13,
       "publicContributions": 1
     },
     {
@@ -307,9 +307,21 @@
       "company": "Bakkoura",
       "twitterUsername": null,
       "followers": 144,
-      "totalContributions": 8041,
-      "privateContributions": 7420,
+      "totalContributions": 8325,
+      "privateContributions": 7704,
       "publicContributions": 621
+    },
+    {
+      "login": "raghad-murad",
+      "name": "Raghad Murad",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/189636173?s=96&u=6ffa29286a8a5bd32004857cea0cd1c584675c47&v=4",
+      "location": "Salfeet, Palestine",
+      "company": "Birzeit University",
+      "twitterUsername": null,
+      "followers": 138,
+      "totalContributions": 110,
+      "privateContributions": 0,
+      "publicContributions": 110
     },
     {
       "login": "ShakerAlshurafa",
@@ -319,32 +331,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 135,
-      "totalContributions": 268,
-      "privateContributions": 268,
-      "publicContributions": 0
-    },
-    {
-      "login": "raghad-murad",
-      "name": "Raghad Murad",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/189636173?s=96&u=6ffa29286a8a5bd32004857cea0cd1c584675c47&v=4",
-      "location": "Salfeet, Palestine",
-      "company": "Birzeit University",
-      "twitterUsername": null,
-      "followers": 133,
-      "totalContributions": 101,
-      "privateContributions": 0,
-      "publicContributions": 101
-    },
-    {
-      "login": "dalia2323",
-      "name": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/104034156?s=96&u=f1f265a21b99b09305bc8255361b2e17aa015e41&v=4",
-      "location": "Qalqilya, Palestine",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 127,
-      "totalContributions": 0,
-      "privateContributions": 0,
+      "totalContributions": 271,
+      "privateContributions": 271,
       "publicContributions": 0
     },
     {
@@ -355,9 +343,9 @@
       "company": "Palestine Technical University - Kadoorie",
       "twitterUsername": null,
       "followers": 127,
-      "totalContributions": 1063,
+      "totalContributions": 1056,
       "privateContributions": 864,
-      "publicContributions": 199
+      "publicContributions": 192
     },
     {
       "login": "Seraj-Omar",
@@ -372,16 +360,28 @@
       "publicContributions": 254
     },
     {
+      "login": "dalia2323",
+      "name": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/104034156?s=96&u=f1f265a21b99b09305bc8255361b2e17aa015e41&v=4",
+      "location": "Qalqilya, Palestine",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 125,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
       "login": "mhmdio",
       "name": "Mohammed Almusaddar",
       "avatarUrl": "https://avatars.githubusercontent.com/u/11231023?s=96&u=51f4b32d1539c1442100886a476d77dab63539e8&v=4",
       "location": "Gaza, Palestine",
       "company": "@SchematicHQ",
       "twitterUsername": null,
-      "followers": 125,
-      "totalContributions": 1976,
-      "privateContributions": 1603,
-      "publicContributions": 373
+      "followers": 124,
+      "totalContributions": 2011,
+      "privateContributions": 1611,
+      "publicContributions": 400
     },
     {
       "login": "Mohammed-Alhams",
@@ -403,8 +403,8 @@
       "company": null,
       "twitterUsername": "SolaimanKmail",
       "followers": 107,
-      "totalContributions": 9886,
-      "privateContributions": 9510,
+      "totalContributions": 10311,
+      "privateContributions": 9935,
       "publicContributions": 376
     },
     {
@@ -414,22 +414,10 @@
       "location": "Ramallah, Palestine",
       "company": "Birzeit University - Computer Engineering (AI Specialization)",
       "twitterUsername": null,
-      "followers": 105,
+      "followers": 104,
       "totalContributions": 235,
       "privateContributions": 0,
       "publicContributions": 235
-    },
-    {
-      "login": "AsselAlAssel",
-      "name": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/77459566?s=96&u=18bd3a56ac7035d0740661f1006d5df5f7ca6df8&v=4",
-      "location": "Jenin, Palestine",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 103,
-      "totalContributions": 140,
-      "privateContributions": 19,
-      "publicContributions": 121
     },
     {
       "login": "salahamassi",
@@ -439,8 +427,8 @@
       "company": "WINCH - Logistics Solutions",
       "twitterUsername": null,
       "followers": 103,
-      "totalContributions": 977,
-      "privateContributions": 953,
+      "totalContributions": 1004,
+      "privateContributions": 980,
       "publicContributions": 24
     },
     {
@@ -468,16 +456,28 @@
       "publicContributions": 0
     },
     {
+      "login": "AsselAlAssel",
+      "name": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/77459566?s=96&u=18bd3a56ac7035d0740661f1006d5df5f7ca6df8&v=4",
+      "location": "Jenin, Palestine",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 100,
+      "totalContributions": 143,
+      "privateContributions": 19,
+      "publicContributions": 124
+    },
+    {
       "login": "ameendababat",
       "name": "Ameen Dababat",
       "avatarUrl": "https://avatars.githubusercontent.com/u/61556082?s=96&u=2bb20cfff55db15bded12a1e655cea63149fc600&v=4",
       "location": "Tulkurm,Palestine",
       "company": "Palestine Technical University - Kadoorie",
       "twitterUsername": null,
-      "followers": 101,
-      "totalContributions": 79,
+      "followers": 99,
+      "totalContributions": 75,
       "privateContributions": 0,
-      "publicContributions": 79
+      "publicContributions": 75
     },
     {
       "login": "Eyab0",
@@ -486,7 +486,7 @@
       "location": "Ramallah, Palestine.",
       "company": "Birzeit University",
       "twitterUsername": "Eyab0",
-      "followers": 100,
+      "followers": 99,
       "totalContributions": 7,
       "privateContributions": 0,
       "publicContributions": 7
@@ -499,8 +499,8 @@
       "company": "Kisoft",
       "twitterUsername": null,
       "followers": 98,
-      "totalContributions": 85040,
-      "privateContributions": 85021,
+      "totalContributions": 86928,
+      "privateContributions": 86909,
       "publicContributions": 19
     },
     {
@@ -510,22 +510,10 @@
       "location": "Gaza",
       "company": null,
       "twitterUsername": null,
-      "followers": 95,
+      "followers": 94,
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
-    },
-    {
-      "login": "HalaMadi",
-      "name": "Hala Madi",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/32974204?s=96&u=05636e2c70e54e11201436a97faa95caa0ce5dcc&v=4",
-      "location": "Palestine - Salfit",
-      "company": "PTUK",
-      "twitterUsername": null,
-      "followers": 94,
-      "totalContributions": 240,
-      "privateContributions": 195,
-      "publicContributions": 45
     },
     {
       "login": "A7mad-PSE",
@@ -534,10 +522,22 @@
       "location": "Palestine",
       "company": null,
       "twitterUsername": null,
-      "followers": 91,
-      "totalContributions": 46,
+      "followers": 92,
+      "totalContributions": 50,
       "privateContributions": 0,
-      "publicContributions": 46
+      "publicContributions": 50
+    },
+    {
+      "login": "HalaMadi",
+      "name": "Hala Madi",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/32974204?s=96&u=05636e2c70e54e11201436a97faa95caa0ce5dcc&v=4",
+      "location": "Palestine - Salfit",
+      "company": "PTUK",
+      "twitterUsername": null,
+      "followers": 92,
+      "totalContributions": 232,
+      "privateContributions": 187,
+      "publicContributions": 45
     },
     {
       "login": "Mo7ammadAbuSafat",
@@ -552,16 +552,16 @@
       "publicContributions": 8
     },
     {
-      "login": "baitcenter",
-      "name": "Basel Ajarmeh",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/48670895?s=96&u=a003267d1d42198e246496c7df35aa8beb66827c&v=4",
-      "location": "Palestine",
-      "company": "Baay",
+      "login": "ahmedfarani",
+      "name": "Ahmed Farani",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/209498514?s=96&u=509b64ba8c6ddc522ccc39654fab75a4564715c7&v=4",
+      "location": "Gaza City",
+      "company": "Al-Aqsa University",
       "twitterUsername": null,
-      "followers": 89,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
+      "followers": 87,
+      "totalContributions": 1102,
+      "privateContributions": 35,
+      "publicContributions": 1067
     },
     {
       "login": "AyaAbukharma",
@@ -576,16 +576,16 @@
       "publicContributions": 15
     },
     {
-      "login": "ahmedfarani",
-      "name": "Ahmed Farani",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/209498514?s=96&u=509b64ba8c6ddc522ccc39654fab75a4564715c7&v=4",
-      "location": "Gaza City",
-      "company": "Al-Aqsa University",
+      "login": "baitcenter",
+      "name": "Basel Ajarmeh",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/48670895?s=96&u=a003267d1d42198e246496c7df35aa8beb66827c&v=4",
+      "location": "Palestine",
+      "company": "Baay",
       "twitterUsername": null,
-      "followers": 86,
-      "totalContributions": 1083,
-      "privateContributions": 35,
-      "publicContributions": 1048
+      "followers": 87,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
     },
     {
       "login": "Huthaifa-Dev",
@@ -595,8 +595,8 @@
       "company": "@FoothillSolutions",
       "twitterUsername": "huthaifa_salman",
       "followers": 86,
-      "totalContributions": 209,
-      "privateContributions": 209,
+      "totalContributions": 208,
+      "privateContributions": 208,
       "publicContributions": 0
     },
     {
@@ -607,21 +607,9 @@
       "company": "Axsos Academy GmbH",
       "twitterUsername": null,
       "followers": 83,
-      "totalContributions": 14,
+      "totalContributions": 13,
       "privateContributions": 0,
-      "publicContributions": 14
-    },
-    {
-      "login": "JamilaHajAhmad",
-      "name": "Jamila HajAhmad",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/124258273?s=96&u=e9d6359d73e45d692a10d53f6c853fcfc667f731&v=4",
-      "location": "Palestine",
-      "company": "Senior at Palestine Technical University - Kadoorie",
-      "twitterUsername": null,
-      "followers": 80,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
+      "publicContributions": 13
     },
     {
       "login": "mohammed-akkad",
@@ -631,8 +619,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 80,
-      "totalContributions": 39,
-      "privateContributions": 39,
+      "totalContributions": 40,
+      "privateContributions": 40,
       "publicContributions": 0
     },
     {
@@ -648,40 +636,28 @@
       "publicContributions": 0
     },
     {
-      "login": "abdalazeezS",
-      "name": "Abdalazeez Shahateet",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/78351407?s=96&u=b23f81981d2d8a4638eccd2f285446ed50e05fe8&v=4",
-      "location": "Palestine",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 79,
-      "totalContributions": 1660,
-      "privateContributions": 1651,
-      "publicContributions": 9
-    },
-    {
       "login": "DoaaOsamaK",
       "name": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/147305995?s=96&u=0bca8c8b798ac935d9302f0accd4de015d0ab0f8&v=4",
       "location": "Palestine-Tulkarm",
       "company": "Palestine Technical University - Kadoorie",
       "twitterUsername": null,
-      "followers": 78,
+      "followers": 79,
       "totalContributions": 7,
       "privateContributions": 0,
       "publicContributions": 7
     },
     {
-      "login": "ahmadRagheb",
-      "name": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/23044675?s=96&u=26274c3a563668ec9fabf3aa7b3da7d80eab0385&v=4",
+      "login": "abdalazeezS",
+      "name": "Abdalazeez Shahateet",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/78351407?s=96&u=b23f81981d2d8a4638eccd2f285446ed50e05fe8&v=4",
       "location": "Palestine",
-      "company": "Anvil",
+      "company": null,
       "twitterUsername": null,
-      "followers": 77,
-      "totalContributions": 1858,
-      "privateContributions": 1853,
-      "publicContributions": 5
+      "followers": 78,
+      "totalContributions": 1712,
+      "privateContributions": 1703,
+      "publicContributions": 9
     },
     {
       "login": "Amid68",
@@ -690,9 +666,9 @@
       "location": "Nablus, Palestine",
       "company": "othman@ameed.de",
       "twitterUsername": null,
-      "followers": 77,
-      "totalContributions": 105,
-      "privateContributions": 68,
+      "followers": 78,
+      "totalContributions": 106,
+      "privateContributions": 69,
       "publicContributions": 37
     },
     {
@@ -702,10 +678,34 @@
       "location": "Tulkarm-Palestine",
       "company": null,
       "twitterUsername": null,
-      "followers": 77,
-      "totalContributions": 131,
+      "followers": 78,
+      "totalContributions": 116,
       "privateContributions": 0,
-      "publicContributions": 131
+      "publicContributions": 116
+    },
+    {
+      "login": "JamilaHajAhmad",
+      "name": "Jamila HajAhmad",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/124258273?s=96&u=e9d6359d73e45d692a10d53f6c853fcfc667f731&v=4",
+      "location": "Palestine",
+      "company": "Senior at Palestine Technical University - Kadoorie",
+      "twitterUsername": null,
+      "followers": 78,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
+      "login": "ahmadRagheb",
+      "name": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/23044675?s=96&u=26274c3a563668ec9fabf3aa7b3da7d80eab0385&v=4",
+      "location": "Palestine",
+      "company": "Anvil",
+      "twitterUsername": null,
+      "followers": 77,
+      "totalContributions": 1936,
+      "privateContributions": 1925,
+      "publicContributions": 11
     },
     {
       "login": "MohamedAbuAmira",
@@ -714,7 +714,7 @@
       "location": "Gaza Strip",
       "company": null,
       "twitterUsername": null,
-      "followers": 76,
+      "followers": 77,
       "totalContributions": 6,
       "privateContributions": 0,
       "publicContributions": 6
@@ -730,30 +730,6 @@
       "totalContributions": 3,
       "privateContributions": 0,
       "publicContributions": 3
-    },
-    {
-      "login": "Jacob11Q1",
-      "name": "Jacob Qumsiyeh",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/38016471?s=96&u=a61cce7766a99e89f574ed702d6b07129965c73f&v=4",
-      "location": "Palestine - West Bank - Beit Sahour",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 74,
-      "totalContributions": 164,
-      "privateContributions": 0,
-      "publicContributions": 164
-    },
-    {
-      "login": "Abdalrhman-Abuwarda",
-      "name": "Abdalrhman Abuwarda",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/114994888?s=96&u=c1406a0f61db9feec955a2c5f49637562de31af4&v=4",
-      "location": "Palestine - Gaza",
-      "company": "Talents_Valley",
-      "twitterUsername": null,
-      "followers": 73,
-      "totalContributions": 82,
-      "privateContributions": 68,
-      "publicContributions": 14
     },
     {
       "login": "DarkGuardsman",
@@ -786,34 +762,10 @@
       "location": "Palestine",
       "company": "Bunyan Flow & Purpose",
       "twitterUsername": "MeqdadDev",
-      "followers": 72,
-      "totalContributions": 1770,
-      "privateContributions": 1597,
-      "publicContributions": 173
-    },
-    {
-      "login": "mohammedsalah7",
-      "name": "Mohammed M. Salah",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/28189827?s=96&u=b069fb33b235ea931422a4fc02b318b82f9527dd&v=4",
-      "location": "Gaza - Palestine",
-      "company": null,
-      "twitterUsername": "mohamadmsalah",
       "followers": 71,
-      "totalContributions": 40,
-      "privateContributions": 0,
-      "publicContributions": 40
-    },
-    {
-      "login": "abdhalees",
-      "name": "Abdallah AlHalees",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/26231211?s=96&u=8456ab5c0511893cd8e631662123d56d18255af1&v=4",
-      "location": "Berlin/Gaza",
-      "company": "@aws",
-      "twitterUsername": null,
-      "followers": 70,
-      "totalContributions": 4,
-      "privateContributions": 0,
-      "publicContributions": 4
+      "totalContributions": 2136,
+      "privateContributions": 1963,
+      "publicContributions": 173
     },
     {
       "login": "AmanSalman",
@@ -823,8 +775,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 70,
-      "totalContributions": 173,
-      "privateContributions": 173,
+      "totalContributions": 156,
+      "privateContributions": 156,
       "publicContributions": 0
     },
     {
@@ -835,9 +787,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 70,
-      "totalContributions": 898,
-      "privateContributions": 676,
-      "publicContributions": 222
+      "totalContributions": 936,
+      "privateContributions": 717,
+      "publicContributions": 219
     },
     {
       "login": "ibraghada",
@@ -859,21 +811,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 70,
-      "totalContributions": 49,
+      "totalContributions": 51,
       "privateContributions": 31,
-      "publicContributions": 18
+      "publicContributions": 20
     },
     {
-      "login": "lameesbassam05",
-      "name": "Lamees Bassam Saleh",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/228563588?s=96&u=4e2a6c404e6113e7dca1377fc2ec54637fc161fa&v=4",
-      "location": "Salfeet, Palestine",
-      "company": "Student at Palestine Technical University - Kadoorie",
-      "twitterUsername": null,
+      "login": "mohammedsalah7",
+      "name": "Mohammed M. Salah",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/28189827?s=96&u=b069fb33b235ea931422a4fc02b318b82f9527dd&v=4",
+      "location": "Gaza - Palestine",
+      "company": null,
+      "twitterUsername": "mohamadmsalah",
       "followers": 70,
-      "totalContributions": 45,
+      "totalContributions": 40,
       "privateContributions": 0,
-      "publicContributions": 45
+      "publicContributions": 40
     },
     {
       "login": "YasmeenOthman",
@@ -883,9 +835,33 @@
       "company": null,
       "twitterUsername": null,
       "followers": 70,
-      "totalContributions": 44,
-      "privateContributions": 2,
-      "publicContributions": 42
+      "totalContributions": 94,
+      "privateContributions": 9,
+      "publicContributions": 85
+    },
+    {
+      "login": "Abdalrhman-Abuwarda",
+      "name": "Abdalrhman Abuwarda",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/114994888?s=96&u=c1406a0f61db9feec955a2c5f49637562de31af4&v=4",
+      "location": "Palestine - Gaza",
+      "company": "Talents_Valley",
+      "twitterUsername": null,
+      "followers": 69,
+      "totalContributions": 68,
+      "privateContributions": 54,
+      "publicContributions": 14
+    },
+    {
+      "login": "abdhalees",
+      "name": "Abdallah AlHalees",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/26231211?s=96&u=8456ab5c0511893cd8e631662123d56d18255af1&v=4",
+      "location": "Berlin/Gaza",
+      "company": "@aws",
+      "twitterUsername": null,
+      "followers": 69,
+      "totalContributions": 4,
+      "privateContributions": 0,
+      "publicContributions": 4
     },
     {
       "login": "alaa-alsalehi",
@@ -895,9 +871,45 @@
       "company": "RUKN",
       "twitterUsername": null,
       "followers": 69,
-      "totalContributions": 1487,
-      "privateContributions": 1409,
-      "publicContributions": 78
+      "totalContributions": 1495,
+      "privateContributions": 1418,
+      "publicContributions": 77
+    },
+    {
+      "login": "Jacob11Q1",
+      "name": "Jacob Qumsiyeh",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/38016471?s=96&u=a61cce7766a99e89f574ed702d6b07129965c73f&v=4",
+      "location": "Palestine - West Bank - Beit Sahour",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 69,
+      "totalContributions": 155,
+      "privateContributions": 0,
+      "publicContributions": 155
+    },
+    {
+      "login": "SalehJalhoom",
+      "name": "Saleh Jalhoom",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/207504626?s=96&u=940e81936d46592e918225c5155bd8899476d80d&v=4",
+      "location": "Gaza, Palestine",
+      "company": "TAQAT",
+      "twitterUsername": null,
+      "followers": 69,
+      "totalContributions": 4,
+      "privateContributions": 0,
+      "publicContributions": 4
+    },
+    {
+      "login": "lameesbassam05",
+      "name": "Lamees Bassam Saleh",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/228563588?s=96&u=4e2a6c404e6113e7dca1377fc2ec54637fc161fa&v=4",
+      "location": "Salfeet, Palestine",
+      "company": "Student at Palestine Technical University - Kadoorie",
+      "twitterUsername": null,
+      "followers": 68,
+      "totalContributions": 45,
+      "privateContributions": 0,
+      "publicContributions": 45
     },
     {
       "login": "suzanalamassi",
@@ -912,28 +924,28 @@
       "publicContributions": 0
     },
     {
+      "login": "Hadeel-Abdaljalil",
+      "name": "Hadeel-Abdaljalil",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/125190059?s=96&u=c700da2a5d787794b9402e5de4a75b6947c98511&v=4",
+      "location": "Salfit, Palestine.",
+      "company": "Noqta - نُقطة",
+      "twitterUsername": null,
+      "followers": 66,
+      "totalContributions": 6,
+      "privateContributions": 2,
+      "publicContributions": 4
+    },
+    {
       "login": "zaqoutabed",
       "name": "Abdallah A. Zaqout",
       "avatarUrl": "https://avatars.githubusercontent.com/u/26047413?s=96&u=0cb946ffc621cc511af47a3413181375b3a144f8&v=4",
       "location": "Gaza, Palestine",
       "company": null,
       "twitterUsername": "abdallahzaqout0",
-      "followers": 68,
-      "totalContributions": 6331,
-      "privateContributions": 6094,
-      "publicContributions": 237
-    },
-    {
-      "login": "razannael",
-      "name": "Razan Tohimer",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/127951072?s=96&u=cc42d6cafdad183c4fcf57bf8596564c015f80af&v=4",
-      "location": "Palestine",
-      "company": null,
-      "twitterUsername": null,
       "followers": 66,
-      "totalContributions": 1517,
-      "privateContributions": 134,
-      "publicContributions": 1383
+      "totalContributions": 7099,
+      "privateContributions": 6882,
+      "publicContributions": 217
     },
     {
       "login": "Abdalrhman-Mohammad",
@@ -948,16 +960,16 @@
       "publicContributions": 0
     },
     {
-      "login": "Hadeel-Abdaljalil",
-      "name": "Hadeel-Abdaljalil",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/125190059?s=96&u=c700da2a5d787794b9402e5de4a75b6947c98511&v=4",
-      "location": "Salfit, Palestine.",
-      "company": "Noqta - نُقطة",
+      "login": "razannael",
+      "name": "Razan Tohimer",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/127951072?s=96&u=cc42d6cafdad183c4fcf57bf8596564c015f80af&v=4",
+      "location": "Palestine",
+      "company": null,
       "twitterUsername": null,
       "followers": 65,
-      "totalContributions": 8,
-      "privateContributions": 2,
-      "publicContributions": 6
+      "totalContributions": 1655,
+      "privateContributions": 122,
+      "publicContributions": 1533
     },
     {
       "login": "SalahQerem",
@@ -967,33 +979,9 @@
       "company": "Foothill Technology Solutions, LLC",
       "twitterUsername": null,
       "followers": 65,
-      "totalContributions": 1,
+      "totalContributions": 0,
       "privateContributions": 0,
-      "publicContributions": 1
-    },
-    {
-      "login": "safety-crew",
-      "name": "Aman Abuelayyan",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/153456442?s=96&u=cdff661e9bf70e2fa66ff146f68b7487824cfdb3&v=4",
-      "location": "Tulkarm, Palestine",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 62,
-      "totalContributions": 96,
-      "privateContributions": 15,
-      "publicContributions": 81
-    },
-    {
-      "login": "abd-alaziz-almufti",
-      "name": "Abdalaziz Almufti",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/251867674?s=96&u=3ee2eeb91e59c6b444a9d3ff16b1502fed5377a4&v=4",
-      "location": "Gaza, Palestine",
-      "company": "@HealthyLife-AI",
-      "twitterUsername": null,
-      "followers": 61,
-      "totalContributions": 717,
-      "privateContributions": 8,
-      "publicContributions": 709
+      "publicContributions": 0
     },
     {
       "login": "Ismael-Safadi",
@@ -1006,6 +994,30 @@
       "totalContributions": 1,
       "privateContributions": 0,
       "publicContributions": 1
+    },
+    {
+      "login": "safety-crew",
+      "name": "Aman Abuelayyan",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/153456442?s=96&u=cdff661e9bf70e2fa66ff146f68b7487824cfdb3&v=4",
+      "location": "Tulkarm, Palestine",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 61,
+      "totalContributions": 98,
+      "privateContributions": 17,
+      "publicContributions": 81
+    },
+    {
+      "login": "abd-alaziz-almufti",
+      "name": "Abdalaziz Almufti",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/251867674?s=96&u=3ee2eeb91e59c6b444a9d3ff16b1502fed5377a4&v=4",
+      "location": "Gaza, Palestine",
+      "company": "@HealthyLife-AI",
+      "twitterUsername": null,
+      "followers": 60,
+      "totalContributions": 883,
+      "privateContributions": 8,
+      "publicContributions": 875
     },
     {
       "login": "AhmedSafi97",
@@ -1039,8 +1051,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 60,
-      "totalContributions": 3036,
-      "privateContributions": 2983,
+      "totalContributions": 3073,
+      "privateContributions": 3020,
       "publicContributions": 53
     },
     {
@@ -1063,9 +1075,9 @@
       "company": "Palestine Technical University - Kadoorie",
       "twitterUsername": null,
       "followers": 59,
-      "totalContributions": 1,
+      "totalContributions": 0,
       "privateContributions": 0,
-      "publicContributions": 1
+      "publicContributions": 0
     },
     {
       "login": "aya-alharazin",
@@ -1075,9 +1087,9 @@
       "company": "Islamic University of Gaza",
       "twitterUsername": null,
       "followers": 58,
-      "totalContributions": 630,
+      "totalContributions": 629,
       "privateContributions": 0,
-      "publicContributions": 630
+      "publicContributions": 629
     },
     {
       "login": "MotasemZiad",
@@ -1087,21 +1099,9 @@
       "company": "Logicteca Solutions",
       "twitterUsername": "motasemabunima",
       "followers": 58,
-      "totalContributions": 54,
+      "totalContributions": 55,
       "privateContributions": 2,
-      "publicContributions": 52
-    },
-    {
-      "login": "nadajaradat",
-      "name": "Nada Jaradat",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/86928581?s=96&u=0c393bd181ef8890e2c86f8ed6f8ed4aca877410&v=4",
-      "location": "palestine",
-      "company": "PTUK",
-      "twitterUsername": null,
-      "followers": 58,
-      "totalContributions": 3,
-      "privateContributions": 0,
-      "publicContributions": 3
+      "publicContributions": 53
     },
     {
       "login": "aajour",
@@ -1114,6 +1114,30 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
+    },
+    {
+      "login": "Mai-Elhajeen",
+      "name": "Mai Elhajeen | مي الهجين",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/79872538?s=96&u=53718728ea9db9f3b1007642faab565273150103&v=4",
+      "location": "Gaza City, Palestinian Territory",
+      "company": "UNRWA & Gaza Sky Geeks",
+      "twitterUsername": "mai_elhajeen",
+      "followers": 57,
+      "totalContributions": 192,
+      "privateContributions": 0,
+      "publicContributions": 192
+    },
+    {
+      "login": "nadajaradat",
+      "name": "Nada Jaradat",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/86928581?s=96&u=0c393bd181ef8890e2c86f8ed6f8ed4aca877410&v=4",
+      "location": "palestine",
+      "company": "PTUK",
+      "twitterUsername": null,
+      "followers": 57,
+      "totalContributions": 3,
+      "privateContributions": 0,
+      "publicContributions": 3
     },
     {
       "login": "abedkhooli",
@@ -1135,45 +1159,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 56,
-      "totalContributions": 61,
+      "totalContributions": 73,
       "privateContributions": 0,
-      "publicContributions": 61
-    },
-    {
-      "login": "AmeerEleyan",
-      "name": "Ameer_M_Eleyan",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/73916563?s=96&u=0e97317912495e2c28b199a7b89e063b6eab3117&v=4",
-      "location": "Ramallah,Palestine",
-      "company": "Birzeit University",
-      "twitterUsername": null,
-      "followers": 56,
-      "totalContributions": 333,
-      "privateContributions": 322,
-      "publicContributions": 11
-    },
-    {
-      "login": "ehab-qadah",
-      "name": "Ehab Qadah",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/2879613?s=96&u=c29c48001a66b6042f361cbe953721d36d88e3e1&v=4",
-      "location": "UAE & Palestine.",
-      "company": "Lean Tech",
-      "twitterUsername": null,
-      "followers": 56,
-      "totalContributions": 7,
-      "privateContributions": 0,
-      "publicContributions": 7
-    },
-    {
-      "login": "Mai-Elhajeen",
-      "name": "Mai Elhajeen | مي الهجين",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/79872538?s=96&u=8d2b1f17604cda47010ea1ef66bfc2779ee40236&v=4",
-      "location": "Gaza City, Palestinian Territory",
-      "company": "UNRWA & Gaza Sky Geeks",
-      "twitterUsername": "mai_elhajeen",
-      "followers": 56,
-      "totalContributions": 230,
-      "privateContributions": 0,
-      "publicContributions": 230
+      "publicContributions": 73
     },
     {
       "login": "mo7mad4",
@@ -1195,9 +1183,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 56,
-      "totalContributions": 151,
+      "totalContributions": 147,
       "privateContributions": 0,
-      "publicContributions": 151
+      "publicContributions": 147
     },
     {
       "login": "AbedAlqaderSwedan1",
@@ -1212,6 +1200,30 @@
       "publicContributions": 0
     },
     {
+      "login": "AlaaMousa05",
+      "name": "Alaa Mousa",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/173834285?s=96&u=e6d375b961e38d205decb47cb2f52e14c721b69e&v=4",
+      "location": "Tulkarem, Palestine",
+      "company": "PTUK",
+      "twitterUsername": null,
+      "followers": 55,
+      "totalContributions": 557,
+      "privateContributions": 234,
+      "publicContributions": 323
+    },
+    {
+      "login": "ehab-qadah",
+      "name": "Ehab Qadah",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2879613?s=96&u=c29c48001a66b6042f361cbe953721d36d88e3e1&v=4",
+      "location": "UAE & Palestine.",
+      "company": "Lean Tech",
+      "twitterUsername": null,
+      "followers": 55,
+      "totalContributions": 7,
+      "privateContributions": 0,
+      "publicContributions": 7
+    },
+    {
       "login": "Mohammad-Nayef",
       "name": "Mohammad Nayef",
       "avatarUrl": "https://avatars.githubusercontent.com/u/116375439?s=96&u=7b894e9146de400b4f3beaa43939eefa3621c5f2&v=4",
@@ -1219,21 +1231,9 @@
       "company": "Foothill Technology Solutions",
       "twitterUsername": null,
       "followers": 55,
-      "totalContributions": 145,
-      "privateContributions": 137,
+      "totalContributions": 152,
+      "privateContributions": 144,
       "publicContributions": 8
-    },
-    {
-      "login": "saedyousef",
-      "name": "Saed Yousef",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/11349715?s=96&u=a1927626fe27cc8fefaf7a64290263688929bca8&v=4",
-      "location": "Palestine 🇵🇸 | Jordan | Germany",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 55,
-      "totalContributions": 3006,
-      "privateContributions": 1929,
-      "publicContributions": 1077
     },
     {
       "login": "Yosef-AlSabbah",
@@ -1243,9 +1243,21 @@
       "company": "OdooTec",
       "twitterUsername": null,
       "followers": 55,
-      "totalContributions": 3662,
-      "privateContributions": 2252,
-      "publicContributions": 1410
+      "totalContributions": 4273,
+      "privateContributions": 2359,
+      "publicContributions": 1914
+    },
+    {
+      "login": "AmeerEleyan",
+      "name": "Ameer_M_Eleyan",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/73916563?s=96&u=0e97317912495e2c28b199a7b89e063b6eab3117&v=4",
+      "location": "Ramallah,Palestine",
+      "company": "Birzeit University",
+      "twitterUsername": null,
+      "followers": 54,
+      "totalContributions": 335,
+      "privateContributions": 324,
+      "publicContributions": 11
     },
     {
       "login": "aqsharef",
@@ -1260,6 +1272,18 @@
       "publicContributions": 2
     },
     {
+      "login": "saedyousef",
+      "name": "Saed Yousef",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/11349715?s=96&u=a1927626fe27cc8fefaf7a64290263688929bca8&v=4",
+      "location": "Palestine 🇵🇸 | Jordan | Germany",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 54,
+      "totalContributions": 3081,
+      "privateContributions": 1979,
+      "publicContributions": 1102
+    },
+    {
       "login": "Saeed99Madi",
       "name": "Said Madi",
       "avatarUrl": "https://avatars.githubusercontent.com/u/55745678?s=96&u=680c3476718edbaf8ee59e92718289c6dd30d1e7&v=4",
@@ -1267,45 +1291,9 @@
       "company": "Metafore",
       "twitterUsername": null,
       "followers": 54,
-      "totalContributions": 34,
+      "totalContributions": 36,
       "privateContributions": 0,
-      "publicContributions": 34
-    },
-    {
-      "login": "AlaaMousa05",
-      "name": "Alaa Mousa",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/173834285?s=96&u=e6d375b961e38d205decb47cb2f52e14c721b69e&v=4",
-      "location": "Tulkarem, Palestine",
-      "company": "PTUK",
-      "twitterUsername": null,
-      "followers": 53,
-      "totalContributions": 496,
-      "privateContributions": 166,
-      "publicContributions": 330
-    },
-    {
-      "login": "dee2323",
-      "name": "Deema Isleem",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/67292105?s=96&u=774d9fb6fe86c24c62d4a2587523162c116b4799&v=4",
-      "location": "Qaliqlia,Palestine",
-      "company": "Foothill Solutions",
-      "twitterUsername": null,
-      "followers": 53,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
-      "login": "karamzomlot",
-      "name": "Karam Zomlot",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/63299107?s=96&u=e86f7e39d3b48100379120613bd29ac3062d79f1&v=4",
-      "location": "Gaza",
-      "company": "@Rentoor",
-      "twitterUsername": "karamzomlot",
-      "followers": 53,
-      "totalContributions": 2262,
-      "privateContributions": 1973,
-      "publicContributions": 289
+      "publicContributions": 36
     },
     {
       "login": "mabushelbaia",
@@ -1315,21 +1303,9 @@
       "company": "Birzeit University",
       "twitterUsername": null,
       "followers": 53,
-      "totalContributions": 756,
-      "privateContributions": 154,
-      "publicContributions": 602
-    },
-    {
-      "login": "nabeelkayed",
-      "name": "Nabeel Kayed",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/54063987?s=96&u=0e688cb9971bbc7d5f616e00b68bac9e9e6fb8c5&v=4",
-      "location": "Remote | Based in Nablus, Palestine",
-      "company": "@HarriLLC",
-      "twitterUsername": "nabeelkayed_",
-      "followers": 53,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
+      "totalContributions": 914,
+      "privateContributions": 213,
+      "publicContributions": 701
     },
     {
       "login": "RawanFarakhnah",
@@ -1351,33 +1327,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 53,
-      "totalContributions": 72,
-      "privateContributions": 70,
+      "totalContributions": 76,
+      "privateContributions": 74,
       "publicContributions": 2
-    },
-    {
-      "login": "wesamhamed",
-      "name": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/19163652?s=96&u=27622929238a11bbb07d3d9692ce831d3583c049&v=4",
-      "location": "palestine-gaza",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 53,
-      "totalContributions": 1,
-      "privateContributions": 0,
-      "publicContributions": 1
-    },
-    {
-      "login": "Farah315",
-      "name": "Fara7",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/188452489?s=96&u=4e137c23a0f29dcab98a22c2a9f4b57afeae7077&v=4",
-      "location": "khan Younis , Palestine",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 52,
-      "totalContributions": 209,
-      "privateContributions": 0,
-      "publicContributions": 209
     },
     {
       "login": "hshahwan",
@@ -1392,16 +1344,76 @@
       "publicContributions": 0
     },
     {
-      "login": "MaysHroub",
-      "name": "Mays Al-Reem",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/81022188?s=96&u=430b87c3b3577c6098e53c119b2ffae96617d7fe&v=4",
-      "location": "Birzeit, Palestine",
-      "company": "Birzeit University",
+      "login": "karamzomlot",
+      "name": "Karam Zomlot",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/63299107?s=96&u=e86f7e39d3b48100379120613bd29ac3062d79f1&v=4",
+      "location": "Gaza",
+      "company": "@Rentoor",
+      "twitterUsername": "karamzomlot",
+      "followers": 52,
+      "totalContributions": 2375,
+      "privateContributions": 2086,
+      "publicContributions": 289
+    },
+    {
+      "login": "nabeelkayed",
+      "name": "Nabeel Kayed",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/54063987?s=96&u=0e688cb9971bbc7d5f616e00b68bac9e9e6fb8c5&v=4",
+      "location": "Remote | Based in Nablus, Palestine",
+      "company": "@HarriLLC",
+      "twitterUsername": "nabeelkayed_",
+      "followers": 52,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
+      "login": "wesamhamed",
+      "name": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/19163652?s=96&u=27622929238a11bbb07d3d9692ce831d3583c049&v=4",
+      "location": "palestine-gaza",
+      "company": null,
       "twitterUsername": null,
       "followers": 52,
-      "totalContributions": 99,
-      "privateContributions": 32,
-      "publicContributions": 67
+      "totalContributions": 1,
+      "privateContributions": 0,
+      "publicContributions": 1
+    },
+    {
+      "login": "Ahmad-IR122",
+      "name": "Ahmad Irshaid",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/145376048?s=96&u=ba8e069319c950ad8667b0d6cfe2b822f84a2e13&v=4",
+      "location": "Palestine",
+      "company": "KayanHR",
+      "twitterUsername": null,
+      "followers": 51,
+      "totalContributions": 891,
+      "privateContributions": 223,
+      "publicContributions": 668
+    },
+    {
+      "login": "dee2323",
+      "name": "Deema Isleem",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/67292105?s=96&u=774d9fb6fe86c24c62d4a2587523162c116b4799&v=4",
+      "location": "Qaliqlia,Palestine",
+      "company": "Foothill Solutions",
+      "twitterUsername": null,
+      "followers": 51,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
+      "login": "Farah315",
+      "name": "Fara7",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/188452489?s=96&u=4e137c23a0f29dcab98a22c2a9f4b57afeae7077&v=4",
+      "location": "khan Younis , Palestine",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 51,
+      "totalContributions": 203,
+      "privateContributions": 0,
+      "publicContributions": 203
     },
     {
       "login": "abozanona",
@@ -1411,21 +1423,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 50,
-      "totalContributions": 115,
+      "totalContributions": 119,
       "privateContributions": 10,
-      "publicContributions": 105
-    },
-    {
-      "login": "AhmadSaleh22",
-      "name": "Ahmad Saleh",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/30163094?s=96&u=b4e4788b09a8c63f0d6e83300149f81ef99275da&v=4",
-      "location": "palestine",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 50,
-      "totalContributions": 304,
-      "privateContributions": 274,
-      "publicContributions": 30
+      "publicContributions": 109
     },
     {
       "login": "eslamalbaik",
@@ -1435,9 +1435,9 @@
       "company": "@Mental-Care",
       "twitterUsername": "eslam_D7",
       "followers": 50,
-      "totalContributions": 1586,
-      "privateContributions": 558,
-      "publicContributions": 1028
+      "totalContributions": 1666,
+      "privateContributions": 601,
+      "publicContributions": 1065
     },
     {
       "login": "Foo-Manroot",
@@ -1452,6 +1452,18 @@
       "publicContributions": 25
     },
     {
+      "login": "MaysHroub",
+      "name": "Mays Al-Reem",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/81022188?s=96&u=430b87c3b3577c6098e53c119b2ffae96617d7fe&v=4",
+      "location": "Birzeit, Palestine",
+      "company": "Birzeit University",
+      "twitterUsername": null,
+      "followers": 50,
+      "totalContributions": 98,
+      "privateContributions": 31,
+      "publicContributions": 67
+    },
+    {
       "login": "OsaidHamza7",
       "name": "Osaid Hamza",
       "avatarUrl": "https://avatars.githubusercontent.com/u/108472343?s=96&u=0a1312efcc8bedf39184bfad37610afe3a89c5cc&v=4",
@@ -1459,8 +1471,8 @@
       "company": "birzeit university",
       "twitterUsername": null,
       "followers": 50,
-      "totalContributions": 921,
-      "privateContributions": 921,
+      "totalContributions": 941,
+      "privateContributions": 941,
       "publicContributions": 0
     },
     {
@@ -1476,28 +1488,40 @@
       "publicContributions": 0
     },
     {
-      "login": "Ali-Ghanme",
-      "name": "Ali Ghanem",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/79597045?s=96&u=d507259f6de619ed5ddd46542e9c539660e42544&v=4",
-      "location": "Gaza Stripe",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 49,
-      "totalContributions": 211,
-      "privateContributions": 148,
-      "publicContributions": 63
-    },
-    {
       "login": "zainasaadeddin",
       "name": "ZainaSaadeddin",
       "avatarUrl": "https://avatars.githubusercontent.com/u/64072872?s=96&u=ac9f7c6dd3c79f18244a9b28d055493c010710c2&v=4",
       "location": "Palestine",
       "company": "Fatima Fellowship 2022",
       "twitterUsername": "zainasaadeddin",
-      "followers": 49,
+      "followers": 50,
       "totalContributions": 30,
       "privateContributions": 24,
       "publicContributions": 6
+    },
+    {
+      "login": "AhmadSaleh22",
+      "name": "Ahmad Saleh",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/30163094?s=96&u=b4e4788b09a8c63f0d6e83300149f81ef99275da&v=4",
+      "location": "palestine",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 48,
+      "totalContributions": 304,
+      "privateContributions": 274,
+      "publicContributions": 30
+    },
+    {
+      "login": "Alaa-Hijazi7",
+      "name": "Alaa Hijazi",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/63877442?s=96&u=81f319e8baef8a9a93a5a4049644444377f81dd3&v=4",
+      "location": "Palestine",
+      "company": null,
+      "twitterUsername": "devalaadeen",
+      "followers": 48,
+      "totalContributions": 3290,
+      "privateContributions": 3289,
+      "publicContributions": 1
     },
     {
       "login": "Bader-Idris",
@@ -1507,9 +1531,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 48,
-      "totalContributions": 360,
-      "privateContributions": 58,
-      "publicContributions": 302
+      "totalContributions": 373,
+      "privateContributions": 73,
+      "publicContributions": 300
     },
     {
       "login": "mo-dallal",
@@ -1531,33 +1555,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 48,
-      "totalContributions": 933,
-      "privateContributions": 926,
-      "publicContributions": 7
+      "totalContributions": 948,
+      "privateContributions": 942,
+      "publicContributions": 6
     },
     {
-      "login": "Ahmad-IR122",
-      "name": "Ahmad Irshaid",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/145376048?s=96&u=ba8e069319c950ad8667b0d6cfe2b822f84a2e13&v=4",
-      "location": "Palestine",
-      "company": "KayanHR",
+      "login": "Ali-Ghanme",
+      "name": "Ali Ghanem",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/79597045?s=96&u=d507259f6de619ed5ddd46542e9c539660e42544&v=4",
+      "location": "Gaza Stripe",
+      "company": null,
       "twitterUsername": null,
       "followers": 47,
-      "totalContributions": 892,
-      "privateContributions": 223,
-      "publicContributions": 669
-    },
-    {
-      "login": "Alaa-Hijazi7",
-      "name": "Alaa Hijazi",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/63877442?s=96&u=81f319e8baef8a9a93a5a4049644444377f81dd3&v=4",
-      "location": "Palestine",
-      "company": null,
-      "twitterUsername": "devalaadeen",
-      "followers": 47,
-      "totalContributions": 3188,
-      "privateContributions": 3187,
-      "publicContributions": 1
+      "totalContributions": 211,
+      "privateContributions": 148,
+      "publicContributions": 63
     },
     {
       "login": "duhajarrar",
@@ -1591,8 +1603,8 @@
       "company": "One Studio",
       "twitterUsername": null,
       "followers": 47,
-      "totalContributions": 2293,
-      "privateContributions": 2258,
+      "totalContributions": 2298,
+      "privateContributions": 2263,
       "publicContributions": 35
     },
     {
@@ -1603,9 +1615,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 47,
-      "totalContributions": 63,
+      "totalContributions": 66,
       "privateContributions": 0,
-      "publicContributions": 63
+      "publicContributions": 66
+    },
+    {
+      "login": "mohammedalsharif",
+      "name": "mohammed al sharif",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/77464024?s=96&u=84b3fe750e319d7fadb43eed093f2ccc4751a240&v=4",
+      "location": "Gaza, Palestine",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 47,
+      "totalContributions": 118,
+      "privateContributions": 108,
+      "publicContributions": 10
     },
     {
       "login": "mohjaps",
@@ -1615,8 +1639,8 @@
       "company": "UNRWA / Gaza Sky Geeks",
       "twitterUsername": "moh_ja_ps",
       "followers": 47,
-      "totalContributions": 332,
-      "privateContributions": 315,
+      "totalContributions": 324,
+      "privateContributions": 307,
       "publicContributions": 17
     },
     {
@@ -1627,9 +1651,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 47,
-      "totalContributions": 198,
+      "totalContributions": 185,
       "privateContributions": 0,
-      "publicContributions": 198
+      "publicContributions": 185
     },
     {
       "login": "fayez-nazzal",
@@ -1639,9 +1663,9 @@
       "company": "fayez.io",
       "twitterUsername": "_fayeznazzal",
       "followers": 46,
-      "totalContributions": 2142,
-      "privateContributions": 1602,
-      "publicContributions": 540
+      "totalContributions": 2319,
+      "privateContributions": 1777,
+      "publicContributions": 542
     },
     {
       "login": "mkhoudary",
@@ -1651,21 +1675,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 46,
-      "totalContributions": 1888,
-      "privateContributions": 1841,
+      "totalContributions": 1945,
+      "privateContributions": 1898,
       "publicContributions": 47
-    },
-    {
-      "login": "mohammedalsharif",
-      "name": "mohammed al sharif",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/77464024?s=96&u=84b3fe750e319d7fadb43eed093f2ccc4751a240&v=4",
-      "location": "Gaza, Palestine",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 46,
-      "totalContributions": 118,
-      "privateContributions": 108,
-      "publicContributions": 10
     },
     {
       "login": "MohammedYehia",
@@ -1687,9 +1699,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 46,
-      "totalContributions": 670,
-      "privateContributions": 646,
-      "publicContributions": 24
+      "totalContributions": 743,
+      "privateContributions": 713,
+      "publicContributions": 30
     },
     {
       "login": "momen-sisalem92",
@@ -1752,18 +1764,6 @@
       "publicContributions": 68
     },
     {
-      "login": "IsraaMoqbel",
-      "name": "Israa Mo",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/28726665?s=96&u=9c9462a1fa96e37b50f0e508b17385ca1c01a0d9&v=4",
-      "location": "Palestine",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 45,
-      "totalContributions": 1001,
-      "privateContributions": 1001,
-      "publicContributions": 0
-    },
-    {
       "login": "MohammadYAmmar",
       "name": "Mohammad Yaser Ammar",
       "avatarUrl": "https://avatars.githubusercontent.com/u/46596472?s=96&u=8c7987f8e6f9796b02ad9ab439540fcc15bd0883&v=4",
@@ -1771,21 +1771,9 @@
       "company": "ACES",
       "twitterUsername": "mohammad_yammar",
       "followers": 45,
-      "totalContributions": 198,
-      "privateContributions": 194,
+      "totalContributions": 207,
+      "privateContributions": 203,
       "publicContributions": 4
-    },
-    {
-      "login": "ahmedaabuwarda",
-      "name": "Ahmed Abuwarda",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/26503370?s=96&u=f689c5cc98b4ad6e20b215ba8a4230af9c75e1e5&v=4",
-      "location": "Palestine",
-      "company": "Islamic University",
-      "twitterUsername": "ahmedaabuwarda",
-      "followers": 44,
-      "totalContributions": 145,
-      "privateContributions": 0,
-      "publicContributions": 145
     },
     {
       "login": "v1rushb",
@@ -1794,34 +1782,22 @@
       "location": "Palestine, West Bank",
       "company": "Foothill Technology Solutions",
       "twitterUsername": null,
-      "followers": 44,
-      "totalContributions": 124,
-      "privateContributions": 100,
+      "followers": 45,
+      "totalContributions": 120,
+      "privateContributions": 96,
       "publicContributions": 24
     },
     {
-      "login": "YazeedHamdan1201133",
-      "name": "Yazeed Hamdan",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/123559254?s=96&u=11d348130762e9040b2d65622af7ee8f9b70fbc9&v=4",
-      "location": "Palestine",
-      "company": "BZU",
-      "twitterUsername": null,
-      "followers": 44,
-      "totalContributions": 5,
-      "privateContributions": 0,
-      "publicContributions": 5
-    },
-    {
-      "login": "abuS0ltan",
-      "name": "Ahmad Sultan",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/123867511?s=96&v=4",
+      "login": "IsraaMoqbel",
+      "name": "Israa Mo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/28726665?s=96&u=9c9462a1fa96e37b50f0e508b17385ca1c01a0d9&v=4",
       "location": "Palestine",
       "company": null,
       "twitterUsername": null,
-      "followers": 43,
-      "totalContributions": 580,
-      "privateContributions": 537,
-      "publicContributions": 43
+      "followers": 44,
+      "totalContributions": 1066,
+      "privateContributions": 966,
+      "publicContributions": 100
     },
     {
       "login": "IsmaelMousa",
@@ -1831,21 +1807,9 @@
       "company": "Vexu",
       "twitterUsername": null,
       "followers": 43,
-      "totalContributions": 364,
-      "privateContributions": 136,
-      "publicContributions": 228
-    },
-    {
-      "login": "khetamHamdy",
-      "name": "Back‑end Developer – Laravel / PHP",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/89257196?s=96&u=5d8da696a3a879df121e969463f3db20344754d5&v=4",
-      "location": "Palestine Gaza",
-      "company": "Upwprk",
-      "twitterUsername": null,
-      "followers": 43,
-      "totalContributions": 23,
-      "privateContributions": 0,
-      "publicContributions": 23
+      "totalContributions": 301,
+      "privateContributions": 111,
+      "publicContributions": 190
     },
     {
       "login": "MMortaga",
@@ -1867,9 +1831,9 @@
       "company": "@CodebuffAI",
       "twitterUsername": "obadakhalili",
       "followers": 43,
-      "totalContributions": 2422,
-      "privateContributions": 2204,
-      "publicContributions": 218
+      "totalContributions": 2444,
+      "privateContributions": 2229,
+      "publicContributions": 215
     },
     {
       "login": "Rasheed-Al-Qobbaj",
@@ -1879,9 +1843,45 @@
       "company": "Birzeit University",
       "twitterUsername": null,
       "followers": 43,
-      "totalContributions": 499,
-      "privateContributions": 477,
+      "totalContributions": 624,
+      "privateContributions": 602,
       "publicContributions": 22
+    },
+    {
+      "login": "YazeedHamdan1201133",
+      "name": "Yazeed Hamdan",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/123559254?s=96&u=11d348130762e9040b2d65622af7ee8f9b70fbc9&v=4",
+      "location": "Palestine",
+      "company": "BZU",
+      "twitterUsername": null,
+      "followers": 43,
+      "totalContributions": 5,
+      "privateContributions": 0,
+      "publicContributions": 5
+    },
+    {
+      "login": "ahmedaabuwarda",
+      "name": "Ahmed Abuwarda",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/26503370?s=96&u=f689c5cc98b4ad6e20b215ba8a4230af9c75e1e5&v=4",
+      "location": "Palestine",
+      "company": "Islamic University",
+      "twitterUsername": "ahmedaabuwarda",
+      "followers": 42,
+      "totalContributions": 145,
+      "privateContributions": 0,
+      "publicContributions": 145
+    },
+    {
+      "login": "mahmoudrdawoud",
+      "name": "Mahmoud Dawoud",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/179612254?s=96&u=87c75db8241645f373856817cec65447cb969926&v=4",
+      "location": "Palestine",
+      "company": null,
+      "twitterUsername": "mahmoudrdawoud",
+      "followers": 42,
+      "totalContributions": 5,
+      "privateContributions": 0,
+      "publicContributions": 5
     },
     {
       "login": "mo7amedehab97",
@@ -1891,9 +1891,21 @@
       "company": null,
       "twitterUsername": "mo7amedehab17",
       "followers": 42,
-      "totalContributions": 117,
-      "privateContributions": 92,
-      "publicContributions": 25
+      "totalContributions": 113,
+      "privateContributions": 97,
+      "publicContributions": 16
+    },
+    {
+      "login": "mohammedabusamra04",
+      "name": "Mohammed Abu Samra",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/239293308?s=96&u=09d182025f0ecb092f13a4e1b1ad919a0e93b805&v=4",
+      "location": "Palestine - Gaza Strip",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 42,
+      "totalContributions": 1478,
+      "privateContributions": 0,
+      "publicContributions": 1478
     },
     {
       "login": "MustafaHasan1",
@@ -1903,9 +1915,9 @@
       "company": "Mustafa",
       "twitterUsername": null,
       "followers": 42,
-      "totalContributions": 3,
+      "totalContributions": 0,
       "privateContributions": 0,
-      "publicContributions": 3
+      "publicContributions": 0
     },
     {
       "login": "nada-Qedan",
@@ -1920,18 +1932,6 @@
       "publicContributions": 0
     },
     {
-      "login": "Rahaf-Mansour",
-      "name": "Rahaf Mansour",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/109438456?s=96&u=f41475395168839b458bbbb764a40dc615b7166a&v=4",
-      "location": "Nablus, Palestine",
-      "company": "Foothill Technology Solutions",
-      "twitterUsername": null,
-      "followers": 42,
-      "totalContributions": 82,
-      "privateContributions": 16,
-      "publicContributions": 66
-    },
-    {
       "login": "shaaa4t",
       "name": "Ahmed M. Shaat",
       "avatarUrl": "https://avatars.githubusercontent.com/u/42294395?s=96&u=b618d8aa44b1a2fb5d0e0011abed9b2f44c3c9ef&v=4",
@@ -1939,9 +1939,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 42,
-      "totalContributions": 22,
+      "totalContributions": 30,
       "privateContributions": 0,
-      "publicContributions": 22
+      "publicContributions": 30
+    },
+    {
+      "login": "Tojan-Naiem",
+      "name": "Tojan",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/131993607?s=96&u=e4cf8f1ee2b8e75faad3380f714ef53fefd05645&v=4",
+      "location": "Palestine",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 42,
+      "totalContributions": 2343,
+      "privateContributions": 1144,
+      "publicContributions": 1199
     },
     {
       "login": "AbualiYousef",
@@ -1951,21 +1963,33 @@
       "company": "Foothill Technology Solutions, LLC",
       "twitterUsername": null,
       "followers": 41,
-      "totalContributions": 2183,
-      "privateContributions": 2183,
+      "totalContributions": 2185,
+      "privateContributions": 2185,
       "publicContributions": 0
     },
     {
-      "login": "mahmoudrdawoud",
-      "name": "Mahmoud Dawoud",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/179612254?s=96&u=87c75db8241645f373856817cec65447cb969926&v=4",
+      "login": "abuS0ltan",
+      "name": "Ahmad Sultan",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/123867511?s=96&v=4",
       "location": "Palestine",
       "company": null,
-      "twitterUsername": "mahmoudrdawoud",
+      "twitterUsername": null,
       "followers": 41,
-      "totalContributions": 5,
+      "totalContributions": 567,
+      "privateContributions": 532,
+      "publicContributions": 35
+    },
+    {
+      "login": "khetamHamdy",
+      "name": "Back‑end Developer – Laravel / PHP",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/89257196?s=96&u=5d8da696a3a879df121e969463f3db20344754d5&v=4",
+      "location": "Palestine Gaza",
+      "company": "Upwprk",
+      "twitterUsername": null,
+      "followers": 41,
+      "totalContributions": 23,
       "privateContributions": 0,
-      "publicContributions": 5
+      "publicContributions": 23
     },
     {
       "login": "MaysaM-M-Mousa",
@@ -1975,21 +1999,9 @@
       "company": "Helal",
       "twitterUsername": null,
       "followers": 41,
-      "totalContributions": 9,
+      "totalContributions": 8,
       "privateContributions": 0,
-      "publicContributions": 9
-    },
-    {
-      "login": "mohammedabusamra04",
-      "name": "Mohammed Abu Samra",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/239293308?s=96&u=09d182025f0ecb092f13a4e1b1ad919a0e93b805&v=4",
-      "location": "Palestine - Gaza Strip",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 41,
-      "totalContributions": 1250,
-      "privateContributions": 0,
-      "publicContributions": 1250
+      "publicContributions": 8
     },
     {
       "login": "mohammedshamia",
@@ -2011,9 +2023,9 @@
       "company": null,
       "twitterUsername": "mohanadft",
       "followers": 41,
-      "totalContributions": 708,
-      "privateContributions": 164,
-      "publicContributions": 544
+      "totalContributions": 722,
+      "privateContributions": 150,
+      "publicContributions": 572
     },
     {
       "login": "momenqudaih",
@@ -2023,8 +2035,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 41,
-      "totalContributions": 303,
-      "privateContributions": 302,
+      "totalContributions": 289,
+      "privateContributions": 288,
       "publicContributions": 1
     },
     {
@@ -2038,30 +2050,6 @@
       "totalContributions": 6,
       "privateContributions": 6,
       "publicContributions": 0
-    },
-    {
-      "login": "taima4",
-      "name": "Taima' Abu Taleb",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/88622203?s=96&u=d28392820972c2ba6897c316515c2ae48288b4b0&v=4",
-      "location": "Palestine",
-      "company": "@ptuk",
-      "twitterUsername": null,
-      "followers": 41,
-      "totalContributions": 57,
-      "privateContributions": 0,
-      "publicContributions": 57
-    },
-    {
-      "login": "Tojan-Naiem",
-      "name": "Tojan",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/131993607?s=96&u=e4cf8f1ee2b8e75faad3380f714ef53fefd05645&v=4",
-      "location": "Palestine",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 41,
-      "totalContributions": 2416,
-      "privateContributions": 1135,
-      "publicContributions": 1281
     },
     {
       "login": "YasserAmro0",
@@ -2119,8 +2107,8 @@
       "company": "mantas.ai",
       "twitterUsername": null,
       "followers": 40,
-      "totalContributions": 1969,
-      "privateContributions": 1799,
+      "totalContributions": 2040,
+      "privateContributions": 1870,
       "publicContributions": 170
     },
     {
@@ -2136,18 +2124,6 @@
       "publicContributions": 0
     },
     {
-      "login": "hoda223",
-      "name": "Shaheen Family",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/207043458?s=96&u=aaa9284627cf0d411d8168117a3b28ac84d6569b&v=4",
-      "location": "Gaza",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 40,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
       "login": "IsmailAAmassi",
       "name": "Ismail A. Amassi",
       "avatarUrl": "https://avatars.githubusercontent.com/u/32588971?s=96&u=c97c90094c8406eecf6295991cafa939cf84748c&v=4",
@@ -2155,9 +2131,9 @@
       "company": "@onestudio-co",
       "twitterUsername": "ismailaamassi",
       "followers": 40,
-      "totalContributions": 5244,
-      "privateContributions": 5244,
-      "publicContributions": 0
+      "totalContributions": 5336,
+      "privateContributions": 5335,
+      "publicContributions": 1
     },
     {
       "login": "MohammadHH",
@@ -2167,8 +2143,8 @@
       "company": "Inpairs",
       "twitterUsername": "MhmdHHamarsheh",
       "followers": 40,
-      "totalContributions": 1939,
-      "privateContributions": 1939,
+      "totalContributions": 1889,
+      "privateContributions": 1889,
       "publicContributions": 0
     },
     {
@@ -2191,21 +2167,21 @@
       "company": "Master Team",
       "twitterUsername": null,
       "followers": 40,
-      "totalContributions": 1444,
-      "privateContributions": 1416,
+      "totalContributions": 1749,
+      "privateContributions": 1721,
       "publicContributions": 28
     },
     {
-      "login": "AbedrahmanYassen",
-      "name": "Abdelrhman Yaseen",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/78448350?s=96&u=dc9cdee279cc44ae11443bfbf207b05c0095dbd0&v=4",
-      "location": "Palestine Gaza",
-      "company": "Islamic university",
+      "login": "taima4",
+      "name": "Taima' Abu Taleb",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/88622203?s=96&u=d28392820972c2ba6897c316515c2ae48288b4b0&v=4",
+      "location": "Palestine",
+      "company": "@ptuk",
       "twitterUsername": null,
-      "followers": 39,
-      "totalContributions": 214,
-      "privateContributions": 91,
-      "publicContributions": 123
+      "followers": 40,
+      "totalContributions": 57,
+      "privateContributions": 0,
+      "publicContributions": 57
     },
     {
       "login": "ammar",
@@ -2232,6 +2208,18 @@
       "publicContributions": 3
     },
     {
+      "login": "hoda223",
+      "name": "Shaheen Family",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/207043458?s=96&u=aaa9284627cf0d411d8168117a3b28ac84d6569b&v=4",
+      "location": "Gaza",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 39,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
       "login": "IbrahimSahhar",
       "name": "Ibrahim",
       "avatarUrl": "https://avatars.githubusercontent.com/u/113946679?s=96&u=50cca4fb4eb563c512a15b5de02c1eba129a04cf&v=4",
@@ -2251,9 +2239,9 @@
       "company": "PTUK",
       "twitterUsername": null,
       "followers": 39,
-      "totalContributions": 43,
+      "totalContributions": 35,
       "privateContributions": 0,
-      "publicContributions": 43
+      "publicContributions": 35
     },
     {
       "login": "Mhijazi16",
@@ -2263,9 +2251,21 @@
       "company": "m4hijaziii@gmail.com",
       "twitterUsername": null,
       "followers": 39,
-      "totalContributions": 7188,
-      "privateContributions": 6657,
-      "publicContributions": 531
+      "totalContributions": 8388,
+      "privateContributions": 7858,
+      "publicContributions": 530
+    },
+    {
+      "login": "Rahaf-Mansour",
+      "name": "Rahaf Mansour",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/109438456?s=96&u=f41475395168839b458bbbb764a40dc615b7166a&v=4",
+      "location": "Nablus, Palestine",
+      "company": "Worked at Foothill Technology Solutions",
+      "twitterUsername": null,
+      "followers": 39,
+      "totalContributions": 94,
+      "privateContributions": 24,
+      "publicContributions": 70
     },
     {
       "login": "Rivanjaradat",
@@ -2287,9 +2287,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 39,
-      "totalContributions": 12,
+      "totalContributions": 14,
       "privateContributions": 0,
-      "publicContributions": 12
+      "publicContributions": 14
     },
     {
       "login": "talaalsweiti",
@@ -2304,18 +2304,6 @@
       "publicContributions": 0
     },
     {
-      "login": "tariqodeh0",
-      "name": "Tariq Odeh",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/102251782?s=96&u=218b72816cddd42a652ce83c4b28fe48357bded5&v=4",
-      "location": "Ramallah, Palestine.",
-      "company": "Birzeit University",
-      "twitterUsername": null,
-      "followers": 39,
-      "totalContributions": 214,
-      "privateContributions": 208,
-      "publicContributions": 6
-    },
-    {
       "login": "WaedSammar",
       "name": "Waed Sammar",
       "avatarUrl": "https://avatars.githubusercontent.com/u/170462598?s=96&u=0b3291420b2cd081d84c518505d9038cd1725b49&v=4",
@@ -2323,9 +2311,21 @@
       "company": "PTUK",
       "twitterUsername": null,
       "followers": 39,
-      "totalContributions": 120,
+      "totalContributions": 116,
       "privateContributions": 0,
-      "publicContributions": 120
+      "publicContributions": 116
+    },
+    {
+      "login": "AbedrahmanYassen",
+      "name": "Abdelrhman Yaseen",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/78448350?s=96&u=dc9cdee279cc44ae11443bfbf207b05c0095dbd0&v=4",
+      "location": "Palestine Gaza",
+      "company": "Islamic university",
+      "twitterUsername": null,
+      "followers": 38,
+      "totalContributions": 222,
+      "privateContributions": 99,
+      "publicContributions": 123
     },
     {
       "login": "Alaa-Khattab",
@@ -2335,8 +2335,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 38,
-      "totalContributions": 645,
-      "privateContributions": 645,
+      "totalContributions": 635,
+      "privateContributions": 635,
       "publicContributions": 0
     },
     {
@@ -2359,9 +2359,9 @@
       "company": "https://iohealth.com/",
       "twitterUsername": null,
       "followers": 38,
-      "totalContributions": 496,
-      "privateContributions": 123,
-      "publicContributions": 373
+      "totalContributions": 490,
+      "privateContributions": 129,
+      "publicContributions": 361
     },
     {
       "login": "FarahZaqout",
@@ -2383,8 +2383,8 @@
       "company": "Palestine Technical University - Kadoorie",
       "twitterUsername": null,
       "followers": 38,
-      "totalContributions": 144,
-      "privateContributions": 144,
+      "totalContributions": 151,
+      "privateContributions": 151,
       "publicContributions": 0
     },
     {
@@ -2400,6 +2400,18 @@
       "publicContributions": 0
     },
     {
+      "login": "tariqodeh0",
+      "name": "Tariq Odeh",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/102251782?s=96&u=218b72816cddd42a652ce83c4b28fe48357bded5&v=4",
+      "location": "Ramallah, Palestine.",
+      "company": "Birzeit University",
+      "twitterUsername": null,
+      "followers": 38,
+      "totalContributions": 219,
+      "privateContributions": 206,
+      "publicContributions": 13
+    },
+    {
       "login": "yazan6546",
       "name": "yazan AbuAloun",
       "avatarUrl": "https://avatars.githubusercontent.com/u/61243898?s=96&u=5c3d97fbf271be2d96f83c06813bffb1ca6027d5&v=4",
@@ -2407,9 +2419,9 @@
       "company": "Birzeit University",
       "twitterUsername": null,
       "followers": 38,
-      "totalContributions": 160,
+      "totalContributions": 153,
       "privateContributions": 31,
-      "publicContributions": 129
+      "publicContributions": 122
     },
     {
       "login": "zain661",
@@ -2443,15 +2455,39 @@
       "company": null,
       "twitterUsername": "abd_ftah_shanti",
       "followers": 37,
-      "totalContributions": 6892,
-      "privateContributions": 6510,
-      "publicContributions": 382
+      "totalContributions": 7007,
+      "privateContributions": 6630,
+      "publicContributions": 377
     },
     {
-      "login": "batooldshilleh",
-      "name": "Batool D Shilleh",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/93814390?s=96&u=cca607cc2f278c3205f52bfa715ee7f888783dfb&v=4",
-      "location": "Nablus - Palestine",
+      "login": "abedmurrar",
+      "name": "Abed Murrar",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/37074425?s=96&u=c929ba2680a620d616a98bb73210369f6b1c7a21&v=4",
+      "location": "Ramallah, Palestine",
+      "company": "@Localized",
+      "twitterUsername": null,
+      "followers": 37,
+      "totalContributions": 5692,
+      "privateContributions": 5147,
+      "publicContributions": 545
+    },
+    {
+      "login": "Ahmadmadani265",
+      "name": "Ahmad Madani",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/163474796?s=96&u=3fd71340c17c26ce4dbefbd00bf9d2add4d618dd&v=4",
+      "location": "Palestine-Tulkarm",
+      "company": "Palestine Technical University - Kadoorie",
+      "twitterUsername": null,
+      "followers": 37,
+      "totalContributions": 12,
+      "privateContributions": 0,
+      "publicContributions": 12
+    },
+    {
+      "login": "nadakhader04",
+      "name": "nada",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/154523445?s=96&u=696c0cccafd780ae2dfd24d91dbe3f70709e1456&v=4",
+      "location": "Palestine-Tulkram",
       "company": null,
       "twitterUsername": null,
       "followers": 37,
@@ -2466,18 +2502,6 @@
       "location": "Ramallah, Palestine",
       "company": "Birzeit University",
       "twitterUsername": "omar_masalmah",
-      "followers": 37,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
-      "login": "qzxmilliv",
-      "name": "Milli",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/160869671?s=96&u=a68627ccb35339c97ef513bc26a08e3a2f72b3a9&v=4",
-      "location": "Palestine.",
-      "company": null,
-      "twitterUsername": null,
       "followers": 37,
       "totalContributions": 0,
       "privateContributions": 0,
@@ -2503,21 +2527,9 @@
       "company": "Foothill Technology Solutions",
       "twitterUsername": null,
       "followers": 37,
-      "totalContributions": 491,
+      "totalContributions": 493,
       "privateContributions": 491,
-      "publicContributions": 0
-    },
-    {
-      "login": "abedmurrar",
-      "name": "Abed Murrar",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/37074425?s=96&u=c929ba2680a620d616a98bb73210369f6b1c7a21&v=4",
-      "location": "Ramallah, Palestine",
-      "company": "@Localized",
-      "twitterUsername": null,
-      "followers": 36,
-      "totalContributions": 5006,
-      "privateContributions": 4547,
-      "publicContributions": 459
+      "publicContributions": 2
     },
     {
       "login": "Abufarhah",
@@ -2527,21 +2539,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 36,
-      "totalContributions": 256,
-      "privateContributions": 256,
+      "totalContributions": 267,
+      "privateContributions": 267,
       "publicContributions": 0
     },
     {
-      "login": "Ahmadmadani265",
-      "name": "Ahmad Madani",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/163474796?s=96&u=1dc3c72da66771326e1d6a40b984673d18be20dc&v=4",
-      "location": "Palestine-Tulkarm",
-      "company": "Palestine Technical University - Kadoorie",
+      "login": "batooldshilleh",
+      "name": "Batool D Shilleh",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/93814390?s=96&u=cca607cc2f278c3205f52bfa715ee7f888783dfb&v=4",
+      "location": "Nablus - Palestine",
+      "company": null,
       "twitterUsername": null,
       "followers": 36,
-      "totalContributions": 11,
+      "totalContributions": 0,
       "privateContributions": 0,
-      "publicContributions": 11
+      "publicContributions": 0
     },
     {
       "login": "ElhamFadel",
@@ -2551,8 +2563,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 36,
-      "totalContributions": 2535,
-      "privateContributions": 2359,
+      "totalContributions": 2699,
+      "privateContributions": 2523,
       "publicContributions": 176
     },
     {
@@ -2560,12 +2572,12 @@
       "name": "Ahmed Jazzar",
       "avatarUrl": "https://avatars.githubusercontent.com/u/11036472?s=96&u=ff80d1a13ea94820b05dfbdc6228cfa1a82ab13b&v=4",
       "location": "California, USA | Palestine",
-      "company": "Google",
+      "company": null,
       "twitterUsername": "iamjazzar",
       "followers": 36,
-      "totalContributions": 9,
+      "totalContributions": 40,
       "privateContributions": 0,
-      "publicContributions": 9
+      "publicContributions": 40
     },
     {
       "login": "MahmoudAlQataa",
@@ -2575,9 +2587,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 36,
-      "totalContributions": 162,
+      "totalContributions": 192,
       "privateContributions": 0,
-      "publicContributions": 162
+      "publicContributions": 192
     },
     {
       "login": "Mohamad-jaber",
@@ -2592,24 +2604,24 @@
       "publicContributions": 3
     },
     {
-      "login": "nadakhader04",
-      "name": "nada",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/154523445?s=96&u=696c0cccafd780ae2dfd24d91dbe3f70709e1456&v=4",
-      "location": "Palestine-Tulkram",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 36,
-      "totalContributions": 7,
-      "privateContributions": 0,
-      "publicContributions": 7
-    },
-    {
       "login": "OsamaRaed",
       "name": "Osama Rashid",
       "avatarUrl": "https://avatars.githubusercontent.com/u/63412382?s=96&u=96f0db9aaaa759435e47735ac12e1a9a61e790ce&v=4",
       "location": "Palestine",
       "company": null,
       "twitterUsername": "OsamaRR_",
+      "followers": 36,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
+      "login": "qzxmilliv",
+      "name": "Milli",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/160869671?s=96&u=a68627ccb35339c97ef513bc26a08e3a2f72b3a9&v=4",
+      "location": "Palestine.",
+      "company": null,
+      "twitterUsername": null,
       "followers": 36,
       "totalContributions": 0,
       "privateContributions": 0,
@@ -2623,9 +2635,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 36,
-      "totalContributions": 57,
+      "totalContributions": 53,
       "privateContributions": 0,
-      "publicContributions": 57
+      "publicContributions": 53
     },
     {
       "login": "ayahabeeb98",
@@ -2634,6 +2646,18 @@
       "location": "Palestine, Gaza",
       "company": null,
       "twitterUsername": null,
+      "followers": 35,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
+      "login": "BaselAbuHamed",
+      "name": "Basel Abu Hamed",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/107325485?s=96&u=b401b54e61dc70dc322b6aef79103bc1809a4b3c&v=4",
+      "location": "Palestine",
+      "company": "BZU University",
+      "twitterUsername": "basel_ziyad15",
       "followers": 35,
       "totalContributions": 0,
       "privateContributions": 0,
@@ -2653,27 +2677,39 @@
     },
     {
       "login": "dareen95",
-      "name": "Eng Dareen",
+      "name": "Dareen Mazen",
       "avatarUrl": "https://avatars.githubusercontent.com/u/61654897?s=96&v=4",
       "location": "Gaza",
-      "company": "Freelancer",
+      "company": "QA",
       "twitterUsername": null,
       "followers": 35,
-      "totalContributions": 47,
+      "totalContributions": 52,
       "privateContributions": 0,
-      "publicContributions": 47
+      "publicContributions": 52
     },
     {
-      "login": "ManarShawahni",
-      "name": "ManarShawahni",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/137074063?s=96&v=4",
-      "location": "Palestine",
-      "company": "Birzeit University",
+      "login": "maha123m",
+      "name": "maha_mali",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/99613493?s=96&u=df2d4042f31e37afeb27f262a0e2f1cfbd3a2123&v=4",
+      "location": "palestine",
+      "company": "Computer System Engineering Student @ Birzeit University",
       "twitterUsername": null,
       "followers": 35,
-      "totalContributions": 7,
+      "totalContributions": 17,
       "privateContributions": 0,
-      "publicContributions": 7
+      "publicContributions": 17
+    },
+    {
+      "login": "muhammedelessi",
+      "name": "Muhammed Elessi",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/80157265?s=96&u=523189725fb47cfe963d4bde0443f1341c6a1c7c&v=4",
+      "location": "Palestine - Gaza City",
+      "company": "Islamic University of Gaza",
+      "twitterUsername": "muhammedelessi",
+      "followers": 35,
+      "totalContributions": 9724,
+      "privateContributions": 9660,
+      "publicContributions": 64
     },
     {
       "login": "rebhi-2002",
@@ -2683,8 +2719,8 @@
       "company": "./void/unemployed",
       "twitterUsername": "rebhe_1643",
       "followers": 35,
-      "totalContributions": 1254,
-      "privateContributions": 596,
+      "totalContributions": 1350,
+      "privateContributions": 692,
       "publicContributions": 658
     },
     {
@@ -2701,15 +2737,15 @@
     },
     {
       "login": "AbdQaddora",
-      "name": "abd qaddora",
+      "name": "Abd Qaddora",
       "avatarUrl": "https://avatars.githubusercontent.com/u/57998399?s=96&u=939a8b3105f42893f6e92283907813639ab7acca&v=4",
-      "location": "Palestine",
+      "location": "Khan Younis, Gaza, Palestine",
       "company": null,
       "twitterUsername": "Abdqaddora1",
       "followers": 34,
-      "totalContributions": 4603,
-      "privateContributions": 4564,
-      "publicContributions": 39
+      "totalContributions": 4641,
+      "privateContributions": 4600,
+      "publicContributions": 41
     },
     {
       "login": "abu3beid",
@@ -2719,8 +2755,8 @@
       "company": "pexelat.com",
       "twitterUsername": "m76eef",
       "followers": 34,
-      "totalContributions": 75,
-      "privateContributions": 59,
+      "totalContributions": 85,
+      "privateContributions": 69,
       "publicContributions": 16
     },
     {
@@ -2731,21 +2767,21 @@
       "company": "@FoothillSolutions",
       "twitterUsername": null,
       "followers": 34,
-      "totalContributions": 1780,
-      "privateContributions": 1241,
-      "publicContributions": 539
+      "totalContributions": 2314,
+      "privateContributions": 1771,
+      "publicContributions": 543
     },
     {
-      "login": "BaselAbuHamed",
-      "name": "Basel Abu Hamed",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/107325485?s=96&u=b401b54e61dc70dc322b6aef79103bc1809a4b3c&v=4",
-      "location": "Palestine",
-      "company": "BZU University",
-      "twitterUsername": "basel_ziyad15",
+      "login": "DuhaRabaya",
+      "name": "Duha",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/136516113?s=96&u=c46083cf817fe1469ed33e6c3f34bd26cb6b076a&v=4",
+      "location": "palestine-jenin",
+      "company": null,
+      "twitterUsername": null,
       "followers": 34,
-      "totalContributions": 0,
+      "totalContributions": 189,
       "privateContributions": 0,
-      "publicContributions": 0
+      "publicContributions": 189
     },
     {
       "login": "haitham-akram",
@@ -2755,9 +2791,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 34,
-      "totalContributions": 109,
+      "totalContributions": 112,
       "privateContributions": 19,
-      "publicContributions": 90
+      "publicContributions": 93
     },
     {
       "login": "Layan-Abumousa",
@@ -2772,40 +2808,16 @@
       "publicContributions": 2
     },
     {
-      "login": "maha123m",
-      "name": "maha_mali",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/99613493?s=96&u=df2d4042f31e37afeb27f262a0e2f1cfbd3a2123&v=4",
-      "location": "palestine",
-      "company": "Computer System Engineering Student @ Birzeit University",
-      "twitterUsername": null,
-      "followers": 34,
-      "totalContributions": 17,
-      "privateContributions": 0,
-      "publicContributions": 17
-    },
-    {
-      "login": "mahmoudhammad309",
-      "name": "Mahmoud Hammad",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/67611935?s=96&u=b89ca5f0f64cafe6fb6836234f8d99eaf79ae84c&v=4",
+      "login": "ManarShawahni",
+      "name": "ManarShawahni",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/137074063?s=96&v=4",
       "location": "Palestine",
-      "company": null,
+      "company": "Birzeit University",
       "twitterUsername": null,
       "followers": 34,
-      "totalContributions": 1933,
-      "privateContributions": 1929,
-      "publicContributions": 4
-    },
-    {
-      "login": "muhammedelessi",
-      "name": "Muhammed Elessi",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/80157265?s=96&u=523189725fb47cfe963d4bde0443f1341c6a1c7c&v=4",
-      "location": "Palestine - Gaza City",
-      "company": "Islamic University of Gaza",
-      "twitterUsername": "muhammedelessi",
-      "followers": 34,
-      "totalContributions": 9724,
-      "privateContributions": 9660,
-      "publicContributions": 64
+      "totalContributions": 1,
+      "privateContributions": 0,
+      "publicContributions": 1
     },
     {
       "login": "SalmanIyad",
@@ -2815,8 +2827,8 @@
       "company": null,
       "twitterUsername": "EngSalmanIyad",
       "followers": 34,
-      "totalContributions": 947,
-      "privateContributions": 918,
+      "totalContributions": 1029,
+      "privateContributions": 1000,
       "publicContributions": 29
     },
     {
@@ -2827,9 +2839,9 @@
       "company": "@FoothillSolutions",
       "twitterUsername": null,
       "followers": 33,
-      "totalContributions": 169,
-      "privateContributions": 109,
-      "publicContributions": 60
+      "totalContributions": 176,
+      "privateContributions": 114,
+      "publicContributions": 62
     },
     {
       "login": "AhmadSaleh2001",
@@ -2839,9 +2851,9 @@
       "company": "@apple",
       "twitterUsername": null,
       "followers": 33,
-      "totalContributions": 513,
-      "privateContributions": 497,
-      "publicContributions": 16
+      "totalContributions": 510,
+      "privateContributions": 502,
+      "publicContributions": 8
     },
     {
       "login": "Ahmedbadereldin",
@@ -2868,27 +2880,27 @@
       "publicContributions": 0
     },
     {
-      "login": "DuhaRabaya",
-      "name": "Duha",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/136516113?s=96&u=c46083cf817fe1469ed33e6c3f34bd26cb6b076a&v=4",
-      "location": "palestine-jenin",
+      "login": "Hadi87s",
+      "name": "Hadi Irshaid",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/170145358?s=96&u=2b87d67893c6176802c9f0580b673707f6e99f3c&v=4",
+      "location": "Nablus",
+      "company": "The Functionary",
+      "twitterUsername": null,
+      "followers": 33,
+      "totalContributions": 4161,
+      "privateContributions": 3912,
+      "publicContributions": 249
+    },
+    {
+      "login": "mahmoudhammad309",
+      "name": "Mahmoud Hammad",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/67611935?s=96&u=b89ca5f0f64cafe6fb6836234f8d99eaf79ae84c&v=4",
+      "location": "Palestine",
       "company": null,
       "twitterUsername": null,
       "followers": 33,
-      "totalContributions": 195,
-      "privateContributions": 0,
-      "publicContributions": 195
-    },
-    {
-      "login": "firasabualkomboz",
-      "name": "Feras A. Abu Alkomboz",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/44317192?s=96&u=6a4243b840bb12197a52f239a69e39149c334eee&v=4",
-      "location": "Palestine",
-      "company": "SITKOM",
-      "twitterUsername": "foors_komboz",
-      "followers": 33,
-      "totalContributions": 1548,
-      "privateContributions": 1544,
+      "totalContributions": 1988,
+      "privateContributions": 1984,
       "publicContributions": 4
     },
     {
@@ -2899,9 +2911,9 @@
       "company": "Tawazy",
       "twitterUsername": "muisawe",
       "followers": 33,
-      "totalContributions": 67,
+      "totalContributions": 61,
       "privateContributions": 54,
-      "publicContributions": 13
+      "publicContributions": 7
     },
     {
       "login": "Noortumeh",
@@ -2911,8 +2923,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 33,
-      "totalContributions": 624,
-      "privateContributions": 363,
+      "totalContributions": 625,
+      "privateContributions": 364,
       "publicContributions": 261
     },
     {
@@ -2935,33 +2947,33 @@
       "company": null,
       "twitterUsername": null,
       "followers": 32,
-      "totalContributions": 33,
+      "totalContributions": 26,
       "privateContributions": 0,
-      "publicContributions": 33
+      "publicContributions": 26
     },
     {
       "login": "Baraa-Rj",
       "name": "Baraa RJ",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/113897808?s=96&u=7ccee1718918d6afdade74bc5009e5f4179a7c2d&v=4",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/113897808?s=96&u=5a5cfa04921b4b1082abb7e2d8d964ba9c7433d3&v=4",
       "location": "Palestine",
       "company": "Birzeit University",
       "twitterUsername": null,
       "followers": 32,
-      "totalContributions": 1142,
-      "privateContributions": 297,
-      "publicContributions": 845
+      "totalContributions": 1300,
+      "privateContributions": 318,
+      "publicContributions": 982
     },
     {
-      "login": "Hadi87s",
-      "name": "Hadi Irshaid",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/170145358?s=96&u=2b87d67893c6176802c9f0580b673707f6e99f3c&v=4",
-      "location": "Nablus",
-      "company": "The Functionary",
-      "twitterUsername": null,
+      "login": "firasabualkomboz",
+      "name": "Feras A. Abu Alkomboz",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/44317192?s=96&u=6a4243b840bb12197a52f239a69e39149c334eee&v=4",
+      "location": "Palestine",
+      "company": "SITKOM",
+      "twitterUsername": "foors_komboz",
       "followers": 32,
-      "totalContributions": 4076,
-      "privateContributions": 3827,
-      "publicContributions": 249
+      "totalContributions": 1755,
+      "privateContributions": 1751,
+      "publicContributions": 4
     },
     {
       "login": "HusenAbugosh",
@@ -2971,21 +2983,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 32,
-      "totalContributions": 581,
-      "privateContributions": 528,
+      "totalContributions": 589,
+      "privateContributions": 536,
       "publicContributions": 53
-    },
-    {
-      "login": "Maya-faisal",
-      "name": "Maya",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/99615315?s=96&u=ba7f4e67ea2333ded710001510f8e08caaa50531&v=4",
-      "location": "Palestine - Ramallah",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 32,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
     },
     {
       "login": "AhmedQeshta",
@@ -2995,8 +2995,8 @@
       "company": null,
       "twitterUsername": "ahmedqeshta0",
       "followers": 31,
-      "totalContributions": 433,
-      "privateContributions": 57,
+      "totalContributions": 436,
+      "privateContributions": 60,
       "publicContributions": 376
     },
     {
@@ -3007,21 +3007,9 @@
       "company": "Fanaraa",
       "twitterUsername": null,
       "followers": 31,
-      "totalContributions": 469,
-      "privateContributions": 462,
+      "totalContributions": 535,
+      "privateContributions": 528,
       "publicContributions": 7
-    },
-    {
-      "login": "hamzalshanti",
-      "name": "Hamza Alshanti",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/66948735?s=96&u=0fcd40ad3bb0a637bcd533d6a3ba39b796de3e1e&v=4",
-      "location": "Palestine",
-      "company": null,
-      "twitterUsername": "hamzalshanti",
-      "followers": 31,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
     },
     {
       "login": "HasanQarmash",
@@ -3031,21 +3019,9 @@
       "company": "Birzeit University",
       "twitterUsername": null,
       "followers": 31,
-      "totalContributions": 931,
-      "privateContributions": 915,
-      "publicContributions": 16
-    },
-    {
-      "login": "iMumd",
-      "name": "Muhammed",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/266276999?s=96&u=76e002b02d38855f4058749d3717da6d2c9ab748&v=4",
-      "location": "Gaza, occupied Palestine",
-      "company": null,
-      "twitterUsername": "user9JKsuG",
-      "followers": 31,
-      "totalContributions": 2384,
-      "privateContributions": 1188,
-      "publicContributions": 1196
+      "totalContributions": 992,
+      "privateContributions": 977,
+      "publicContributions": 15
     },
     {
       "login": "LinaYahya",
@@ -3055,9 +3031,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 31,
-      "totalContributions": 172,
-      "privateContributions": 139,
+      "totalContributions": 168,
+      "privateContributions": 135,
       "publicContributions": 33
+    },
+    {
+      "login": "Maya-faisal",
+      "name": "Maya",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/99615315?s=96&u=ba7f4e67ea2333ded710001510f8e08caaa50531&v=4",
+      "location": "Palestine - Ramallah",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 31,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
     },
     {
       "login": "mghada",
@@ -3096,28 +3084,40 @@
       "publicContributions": 0
     },
     {
-      "login": "Akram-Alqam",
-      "name": "Akram Alqam",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/170295089?s=96&u=1a55247824278d89d10ebb58bbdc74c237291fdb&v=4",
-      "location": "Palestine, West Bank",
-      "company": "Freelance",
+      "login": "AhmadKHamdan",
+      "name": "Ahmad Hamdan",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/219462273?s=96&u=6c6ff0afbede42d0ed27ce02dd864bc11e60a5c5&v=4",
+      "location": "Palestine",
+      "company": null,
       "twitterUsername": null,
+      "followers": 30,
+      "totalContributions": 59,
+      "privateContributions": 0,
+      "publicContributions": 59
+    },
+    {
+      "login": "hamzalshanti",
+      "name": "Hamza Alshanti",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/66948735?s=96&u=0fcd40ad3bb0a637bcd533d6a3ba39b796de3e1e&v=4",
+      "location": "Palestine",
+      "company": null,
+      "twitterUsername": "hamzalshanti",
       "followers": 30,
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
     },
     {
-      "login": "LinaAbufaraha",
-      "name": "Lina Abufarha",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/166324965?s=96&u=f2a53a2f4f60902286bc2e3ab6eb6ef2b4350ba9&v=4",
-      "location": "Palestine",
-      "company": "Birzeit University",
-      "twitterUsername": null,
+      "login": "iMumd",
+      "name": "Muhammed",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/266276999?s=96&u=76e002b02d38855f4058749d3717da6d2c9ab748&v=4",
+      "location": "Gaza, occupied Palestine",
+      "company": null,
+      "twitterUsername": "user9JKsuG",
       "followers": 30,
-      "totalContributions": 6,
-      "privateContributions": 0,
-      "publicContributions": 6
+      "totalContributions": 2790,
+      "privateContributions": 1594,
+      "publicContributions": 1196
     },
     {
       "login": "naila-saleh",
@@ -3127,21 +3127,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 30,
-      "totalContributions": 229,
+      "totalContributions": 227,
       "privateContributions": 0,
-      "publicContributions": 229
-    },
-    {
-      "login": "SalehJalhoom",
-      "name": "Saleh Jalhoom",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/207504626?s=96&u=940e81936d46592e918225c5155bd8899476d80d&v=4",
-      "location": "Gaza, Palestine",
-      "company": "TAQAT",
-      "twitterUsername": null,
-      "followers": 30,
-      "totalContributions": 4,
-      "privateContributions": 0,
-      "publicContributions": 4
+      "publicContributions": 227
     },
     {
       "login": "Sohadwd",
@@ -3180,18 +3168,6 @@
       "publicContributions": 18
     },
     {
-      "login": "yazansedih",
-      "name": "Yazan Al-Sedih",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/137224224?s=96&u=695d640a045e536ff2f54e7fe92271fafaaed06b&v=4",
-      "location": "Palestine, Qalqilia, Jit",
-      "company": "An-Najah National University",
-      "twitterUsername": null,
-      "followers": 30,
-      "totalContributions": 2034,
-      "privateContributions": 1034,
-      "publicContributions": 1000
-    },
-    {
       "login": "abdalkarimnael",
       "name": "Abdalkarim Barghouthi",
       "avatarUrl": "https://avatars.githubusercontent.com/u/162728446?s=96&u=7ad71d2c8f1a6a8eb3143ed18aca035a89237e90&v=4",
@@ -3211,21 +3187,9 @@
       "company": "Arab Islamic Bank",
       "twitterUsername": null,
       "followers": 29,
-      "totalContributions": 27,
-      "privateContributions": 27,
+      "totalContributions": 15,
+      "privateContributions": 15,
       "publicContributions": 0
-    },
-    {
-      "login": "AhmadKHamdan",
-      "name": "Ahmad Hamdan",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/219462273?s=96&u=6c6ff0afbede42d0ed27ce02dd864bc11e60a5c5&v=4",
-      "location": "Palestine",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 29,
-      "totalContributions": 71,
-      "privateContributions": 0,
-      "publicContributions": 71
     },
     {
       "login": "ASammour",
@@ -3264,6 +3228,18 @@
       "publicContributions": 0
     },
     {
+      "login": "LinaAbufaraha",
+      "name": "Lina Abufarha",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/166324965?s=96&u=f2a53a2f4f60902286bc2e3ab6eb6ef2b4350ba9&v=4",
+      "location": "Palestine",
+      "company": "Birzeit University",
+      "twitterUsername": null,
+      "followers": 29,
+      "totalContributions": 6,
+      "privateContributions": 0,
+      "publicContributions": 6
+    },
+    {
       "login": "MahmoodAbuAwwad",
       "name": "Mahmood Hussain",
       "avatarUrl": "https://avatars.githubusercontent.com/u/50085580?s=96&u=3bafc5f9ac8a820a0f535163671c6f62760539d8&v=4",
@@ -3273,6 +3249,18 @@
       "followers": 29,
       "totalContributions": 4,
       "privateContributions": 4,
+      "publicContributions": 0
+    },
+    {
+      "login": "mrm7moud",
+      "name": "Mahmoud AlMadhoun",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/3719666?s=96&u=5807e91b7ff112318a5c357754713660828dd93a&v=4",
+      "location": "Gaza",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 29,
+      "totalContributions": 0,
+      "privateContributions": 0,
       "publicContributions": 0
     },
     {
@@ -3348,6 +3336,18 @@
       "publicContributions": 2
     },
     {
+      "login": "yazansedih",
+      "name": "Yazan Al-Sedih",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/137224224?s=96&u=695d640a045e536ff2f54e7fe92271fafaaed06b&v=4",
+      "location": "Palestine, Qalqilia, Jit",
+      "company": "An-Najah National University",
+      "twitterUsername": null,
+      "followers": 29,
+      "totalContributions": 2103,
+      "privateContributions": 1034,
+      "publicContributions": 1069
+    },
+    {
       "login": "Abd-eid",
       "name": "Abdalrazzaq Eid",
       "avatarUrl": "https://avatars.githubusercontent.com/u/175123193?s=96&u=0c378c64e76dd7521f55dc4f44923c0fbb4caab8&v=4",
@@ -3355,9 +3355,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 28,
-      "totalContributions": 48,
+      "totalContributions": 58,
       "privateContributions": 0,
-      "publicContributions": 48
+      "publicContributions": 58
     },
     {
       "login": "alijbarghouth",
@@ -3403,9 +3403,21 @@
       "company": "PTUK",
       "twitterUsername": null,
       "followers": 28,
-      "totalContributions": 264,
+      "totalContributions": 260,
       "privateContributions": 2,
-      "publicContributions": 262
+      "publicContributions": 258
+    },
+    {
+      "login": "MajdTaweel",
+      "name": "Majd Taweel",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/42496516?s=96&u=2d68f94e7a4f1b7af518efc21cef8d32368cfd87&v=4",
+      "location": "Ramallah, Palestine",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 28,
+      "totalContributions": 680,
+      "privateContributions": 628,
+      "publicContributions": 52
     },
     {
       "login": "mazenbatrawi",
@@ -3413,30 +3425,6 @@
       "avatarUrl": "https://avatars.githubusercontent.com/u/71159005?s=96&u=68fd207f843d74dcac6ddfdd881c97e7d1c27207&v=4",
       "location": "Palestine",
       "company": "Birzeit University",
-      "twitterUsername": null,
-      "followers": 28,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
-      "login": "MMohammedShareeff",
-      "name": "mohammed shareef",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/110766882?s=96&u=8c1f3507f5dd6de6deb00d14f35e960d0f249911&v=4",
-      "location": "Palestine-hebron",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 28,
-      "totalContributions": 259,
-      "privateContributions": 104,
-      "publicContributions": 155
-    },
-    {
-      "login": "mrm7moud",
-      "name": "Mahmoud AlMadhoun",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/3719666?s=96&u=5807e91b7ff112318a5c357754713660828dd93a&v=4",
-      "location": "Gaza",
-      "company": null,
       "twitterUsername": null,
       "followers": 28,
       "totalContributions": 0,
@@ -3468,6 +3456,18 @@
       "publicContributions": 1
     },
     {
+      "login": "Akram-Alqam",
+      "name": "Akram Alqam",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/170295089?s=96&u=1a55247824278d89d10ebb58bbdc74c237291fdb&v=4",
+      "location": "Palestine, West Bank",
+      "company": "Freelance",
+      "twitterUsername": null,
+      "followers": 27,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
       "login": "Amer-Abuyaqob",
       "name": "Amer Abuyaqob",
       "avatarUrl": "https://avatars.githubusercontent.com/u/188846454?s=96&u=91010b8a5df63cdb1b99b27acfb8d45f8a908582&v=4",
@@ -3475,9 +3475,9 @@
       "company": "Palestine Technical University - Kadoorie",
       "twitterUsername": null,
       "followers": 27,
-      "totalContributions": 2155,
-      "privateContributions": 1250,
-      "publicContributions": 905
+      "totalContributions": 2135,
+      "privateContributions": 1272,
+      "publicContributions": 863
     },
     {
       "login": "Amoodaa",
@@ -3487,9 +3487,21 @@
       "company": "@Captur",
       "twitterUsername": null,
       "followers": 27,
-      "totalContributions": 5070,
-      "privateContributions": 4956,
+      "totalContributions": 5417,
+      "privateContributions": 5303,
       "publicContributions": 114
+    },
+    {
+      "login": "AQaddora",
+      "name": "Ahmed Qaddoura",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/21194419?s=96&u=0283e97ab803ef7636c3ffcda34f6da792120900&v=4",
+      "location": "GAZA - PALESTINE",
+      "company": "@GamerBoxStudios",
+      "twitterUsername": "AQaddora96",
+      "followers": 27,
+      "totalContributions": 25354,
+      "privateContributions": 24942,
+      "publicContributions": 412
     },
     {
       "login": "EllanaShadeed518",
@@ -3504,18 +3516,6 @@
       "publicContributions": 0
     },
     {
-      "login": "hussendev",
-      "name": "Hussen Ghabayen",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/106581410?s=96&u=5c41bb6b6aec4d49fa0226133ba333fbfe5cd37e&v=4",
-      "location": "Palestine Gaza",
-      "company": "We Pioners",
-      "twitterUsername": null,
-      "followers": 27,
-      "totalContributions": 622,
-      "privateContributions": 524,
-      "publicContributions": 98
-    },
-    {
       "login": "kilanibarhoom",
       "name": "Ibrahim Kilani",
       "avatarUrl": "https://avatars.githubusercontent.com/u/112987450?s=96&u=7c26af35fbf0ff17078939914efe4879b4b14fe5&v=4",
@@ -3523,8 +3523,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 27,
-      "totalContributions": 1712,
-      "privateContributions": 1442,
+      "totalContributions": 1715,
+      "privateContributions": 1445,
       "publicContributions": 270
     },
     {
@@ -3540,18 +3540,6 @@
       "publicContributions": 3
     },
     {
-      "login": "MajdTaweel",
-      "name": "Majd Taweel",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/42496516?s=96&u=2d68f94e7a4f1b7af518efc21cef8d32368cfd87&v=4",
-      "location": "Ramallah, Palestine",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 27,
-      "totalContributions": 666,
-      "privateContributions": 614,
-      "publicContributions": 52
-    },
-    {
       "login": "mawada-sweis",
       "name": "Mawada Sweis",
       "avatarUrl": "https://avatars.githubusercontent.com/u/67907899?s=96&u=4b169f8bec402b57a64c039648a73bfb766f8440&v=4",
@@ -3562,6 +3550,18 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
+    },
+    {
+      "login": "MMohammedShareeff",
+      "name": "mohammed shareef",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/110766882?s=96&u=8c1f3507f5dd6de6deb00d14f35e960d0f249911&v=4",
+      "location": "Palestine-hebron",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 27,
+      "totalContributions": 278,
+      "privateContributions": 123,
+      "publicContributions": 155
     },
     {
       "login": "Mohammad-M-AbuBader",
@@ -3583,9 +3583,9 @@
       "company": "@Noxbridge",
       "twitterUsername": null,
       "followers": 27,
-      "totalContributions": 633,
-      "privateContributions": 623,
-      "publicContributions": 10
+      "totalContributions": 646,
+      "privateContributions": 639,
+      "publicContributions": 7
     },
     {
       "login": "MohammedAlzard",
@@ -3595,8 +3595,8 @@
       "company": null,
       "twitterUsername": "mohammed_alzard",
       "followers": 27,
-      "totalContributions": 1534,
-      "privateContributions": 1526,
+      "totalContributions": 1631,
+      "privateContributions": 1623,
       "publicContributions": 8
     },
     {
@@ -3607,8 +3607,8 @@
       "company": null,
       "twitterUsername": "mohammedelkarsh",
       "followers": 27,
-      "totalContributions": 494,
-      "privateContributions": 266,
+      "totalContributions": 484,
+      "privateContributions": 256,
       "publicContributions": 228
     },
     {
@@ -3648,6 +3648,18 @@
       "publicContributions": 5
     },
     {
+      "login": "zaidmoen",
+      "name": "Zaid Mayyalleh",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/164514360?s=96&u=62a440d682e72d9761c540cdcec090aa474e071e&v=4",
+      "location": "Palestine",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 27,
+      "totalContributions": 1758,
+      "privateContributions": 341,
+      "publicContributions": 1417
+    },
+    {
       "login": "ZaynahGiti",
       "name": "Zeina Sadaldeen",
       "avatarUrl": "https://avatars.githubusercontent.com/u/3649632?s=96&v=4",
@@ -3670,18 +3682,6 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
-    },
-    {
-      "login": "AQaddora",
-      "name": "Ahmed Qaddoura",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/21194419?s=96&u=0283e97ab803ef7636c3ffcda34f6da792120900&v=4",
-      "location": "GAZA - PALESTINE",
-      "company": "@GamerBoxStudios",
-      "twitterUsername": "AQaddora96",
-      "followers": 26,
-      "totalContributions": 19716,
-      "privateContributions": 19404,
-      "publicContributions": 312
     },
     {
       "login": "aws2002",
@@ -3715,9 +3715,9 @@
       "company": null,
       "twitterUsername": "devmuhnnad",
       "followers": 26,
-      "totalContributions": 686,
-      "privateContributions": 668,
-      "publicContributions": 18
+      "totalContributions": 708,
+      "privateContributions": 689,
+      "publicContributions": 19
     },
     {
       "login": "hamarshehmhmd",
@@ -3727,9 +3727,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 26,
-      "totalContributions": 3832,
-      "privateContributions": 3328,
-      "publicContributions": 504
+      "totalContributions": 4073,
+      "privateContributions": 3544,
+      "publicContributions": 529
+    },
+    {
+      "login": "hussendev",
+      "name": "Hussen Ghabayen",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/106581410?s=96&u=5c41bb6b6aec4d49fa0226133ba333fbfe5cd37e&v=4",
+      "location": "Palestine Gaza",
+      "company": "We Pioners",
+      "twitterUsername": null,
+      "followers": 26,
+      "totalContributions": 652,
+      "privateContributions": 550,
+      "publicContributions": 102
     },
     {
       "login": "ibrahimtalaa04",
@@ -3751,9 +3763,9 @@
       "company": null,
       "twitterUsername": "KhaleelSH",
       "followers": 26,
-      "totalContributions": 1684,
-      "privateContributions": 1584,
-      "publicContributions": 100
+      "totalContributions": 1648,
+      "privateContributions": 1543,
+      "publicContributions": 105
     },
     {
       "login": "M7mdOdeh1",
@@ -3871,9 +3883,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 26,
-      "totalContributions": 39,
+      "totalContributions": 14,
       "privateContributions": 0,
-      "publicContributions": 39
+      "publicContributions": 14
     },
     {
       "login": "sabealeish",
@@ -3898,30 +3910,6 @@
       "totalContributions": 2,
       "privateContributions": 0,
       "publicContributions": 2
-    },
-    {
-      "login": "zaidmoen",
-      "name": "Zaid Mayyalleh",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/164514360?s=96&u=05dec400919eece5150b90e50878137f77749589&v=4",
-      "location": "Palestine",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 26,
-      "totalContributions": 1176,
-      "privateContributions": 36,
-      "publicContributions": 1140
-    },
-    {
-      "login": "ahmedbalousha",
-      "name": "ِAhmed Balousha",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/80470828?s=96&u=3069b749b76ffee48fec2b938e852a1d87b145b7&v=4",
-      "location": "Gaza Strip, Palestine",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 25,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
     },
     {
       "login": "amjhamadneh",
@@ -3955,9 +3943,9 @@
       "company": "Palestine Technical University - Kadoorie",
       "twitterUsername": null,
       "followers": 25,
-      "totalContributions": 198,
-      "privateContributions": 181,
-      "publicContributions": 17
+      "totalContributions": 205,
+      "privateContributions": 193,
+      "publicContributions": 12
     },
     {
       "login": "EidJbehe",
@@ -3967,9 +3955,9 @@
       "company": "Palestine Technical University - Kadoorie",
       "twitterUsername": null,
       "followers": 25,
-      "totalContributions": 112,
+      "totalContributions": 109,
       "privateContributions": 0,
-      "publicContributions": 112
+      "publicContributions": 109
     },
     {
       "login": "HalaSalim77",
@@ -3979,8 +3967,8 @@
       "company": "@onestudio-co  / MMNow Media",
       "twitterUsername": null,
       "followers": 25,
-      "totalContributions": 2093,
-      "privateContributions": 2087,
+      "totalContributions": 1990,
+      "privateContributions": 1984,
       "publicContributions": 6
     },
     {
@@ -3991,8 +3979,8 @@
       "company": "iStoria",
       "twitterUsername": null,
       "followers": 25,
-      "totalContributions": 3361,
-      "privateContributions": 3268,
+      "totalContributions": 3496,
+      "privateContributions": 3403,
       "publicContributions": 93
     },
     {
@@ -4003,33 +3991,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 25,
-      "totalContributions": 725,
-      "privateContributions": 717,
+      "totalContributions": 707,
+      "privateContributions": 699,
       "publicContributions": 8
     },
     {
-      "login": "Nour-Agha99",
-      "name": "Nour ALagha",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/111684675?s=96&u=02ace34f175daefa4bdba5c0566a2c586755e95e&v=4",
-      "location": "Gaza khan-yonis",
+      "login": "SaraDahman",
+      "name": "Sara Dahman",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/38006996?s=96&u=d8201ae511ff8b25a80efc7506290e0809c2d92e&v=4",
+      "location": "Gaza-Palestine",
       "company": null,
       "twitterUsername": null,
       "followers": 25,
-      "totalContributions": 124,
-      "privateContributions": 103,
-      "publicContributions": 21
-    },
-    {
-      "login": "RaghadShalabi",
-      "name": "Raghad Shalabi",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/67842725?s=96&v=4",
-      "location": "Tulkarm - Palestine",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 25,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
+      "totalContributions": 297,
+      "privateContributions": 22,
+      "publicContributions": 275
     },
     {
       "login": "7roubb",
@@ -4044,6 +4020,30 @@
       "publicContributions": 23
     },
     {
+      "login": "ahmad1542",
+      "name": "Ahmad Hussein",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/50013495?s=96&u=7c13d38213f6358aba481858a7bd9bc260cab7a0&v=4",
+      "location": "Palestine-Tulkarem",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 24,
+      "totalContributions": 247,
+      "privateContributions": 0,
+      "publicContributions": 247
+    },
+    {
+      "login": "ahmedbalousha",
+      "name": "ِAhmed Balousha",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/80470828?s=96&u=3069b749b76ffee48fec2b938e852a1d87b145b7&v=4",
+      "location": "Gaza Strip, Palestine",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 24,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
       "login": "alex8530",
       "name": "Ali Abu Harb",
       "avatarUrl": "https://avatars.githubusercontent.com/u/35317409?s=96&u=4a52272860ac7fc5d77dca7f82db6f67bece5545&v=4",
@@ -4051,9 +4051,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 24,
-      "totalContributions": 6,
+      "totalContributions": 7,
       "privateContributions": 0,
-      "publicContributions": 6
+      "publicContributions": 7
     },
     {
       "login": "Fadelwahed",
@@ -4068,18 +4068,6 @@
       "publicContributions": 135
     },
     {
-      "login": "Halasalhab",
-      "name": "HalaSalhab",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/69960121?s=96&u=6ab029de0bd993f7dfe9b205287fe1a652776d28&v=4",
-      "location": "Palestine-Hebron",
-      "company": null,
-      "twitterUsername": "hala_salhab",
-      "followers": 24,
-      "totalContributions": 55,
-      "privateContributions": 55,
-      "publicContributions": 0
-    },
-    {
       "login": "HebaHamdan2",
       "name": "Heba Hamdan",
       "avatarUrl": "https://avatars.githubusercontent.com/u/145803526?s=96&v=4",
@@ -4087,21 +4075,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 24,
-      "totalContributions": 21,
+      "totalContributions": 20,
       "privateContributions": 9,
-      "publicContributions": 12
-    },
-    {
-      "login": "HindHussein",
-      "name": "Hind Hussein",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/118082388?s=96&u=c46fac47d0e0b49ddf0ed920a41394e860feef30&v=4",
-      "location": "Nablus",
-      "company": "Birzeit Universiy",
-      "twitterUsername": null,
-      "followers": 24,
-      "totalContributions": 4,
-      "privateContributions": 0,
-      "publicContributions": 4
+      "publicContributions": 11
     },
     {
       "login": "hussamburqan",
@@ -4123,8 +4099,8 @@
       "company": null,
       "twitterUsername": "MahmoudDahdouh9",
       "followers": 24,
-      "totalContributions": 6302,
-      "privateContributions": 6033,
+      "totalContributions": 6444,
+      "privateContributions": 6175,
       "publicContributions": 269
     },
     {
@@ -4138,30 +4114,6 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
-    },
-    {
-      "login": "Mohammed-Alqerem",
-      "name": "Mohammed Haider Alqerem",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/153931883?s=96&u=6318437932e56a418ab2622219fb88828f53b14e&v=4",
-      "location": "palestine-jenin",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 24,
-      "totalContributions": 68,
-      "privateContributions": 0,
-      "publicContributions": 68
-    },
-    {
-      "login": "moman13",
-      "name": "Moman abde",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/35956421?s=96&u=6857b98a9b8679b006c696c999503156e9aa3596&v=4",
-      "location": "Palestine",
-      "company": null,
-      "twitterUsername": "2022_crazy",
-      "followers": 24,
-      "totalContributions": 2211,
-      "privateContributions": 2195,
-      "publicContributions": 16
     },
     {
       "login": "Motasem-N-Ali",
@@ -4183,21 +4135,69 @@
       "company": null,
       "twitterUsername": null,
       "followers": 24,
-      "totalContributions": 11,
-      "privateContributions": 10,
-      "publicContributions": 1
+      "totalContributions": 9,
+      "privateContributions": 9,
+      "publicContributions": 0
     },
     {
-      "login": "SaraDahman",
-      "name": "Sara Dahman",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/38006996?s=96&u=d8201ae511ff8b25a80efc7506290e0809c2d92e&v=4",
-      "location": "Gaza-Palestine",
+      "login": "Nour-Agha99",
+      "name": "Nour ALagha",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/111684675?s=96&u=02ace34f175daefa4bdba5c0566a2c586755e95e&v=4",
+      "location": "Gaza khan-yonis",
       "company": null,
       "twitterUsername": null,
       "followers": 24,
-      "totalContributions": 301,
-      "privateContributions": 26,
-      "publicContributions": 275
+      "totalContributions": 124,
+      "privateContributions": 103,
+      "publicContributions": 21
+    },
+    {
+      "login": "raghadhabib",
+      "name": "RaghadHabib",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/93832557?s=96&u=48c8989fb6cd9f9fc996da77b9166d9161ce807c&v=4",
+      "location": "Palestine - Gaza",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 24,
+      "totalContributions": 289,
+      "privateContributions": 0,
+      "publicContributions": 289
+    },
+    {
+      "login": "RaghadShalabi",
+      "name": "Raghad Shalabi",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/67842725?s=96&v=4",
+      "location": "Tulkarm - Palestine",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 24,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
+      "login": "yswesieh",
+      "name": "Yanal Sweseh",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/20789319?s=96&v=4",
+      "location": "Nablus",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 24,
+      "totalContributions": 2362,
+      "privateContributions": 2283,
+      "publicContributions": 79
+    },
+    {
+      "login": "yusufmsabeh",
+      "name": "Yusuf Msabeh",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/67508677?s=96&u=0e55bcdf95054c4619a5f79f8e77ca4cf6d3c92e&v=4",
+      "location": "Palestine-Gaza",
+      "company": "Skipr",
+      "twitterUsername": "YOOUMS",
+      "followers": 24,
+      "totalContributions": 1282,
+      "privateContributions": 1173,
+      "publicContributions": 109
     },
     {
       "login": "A-lHasan-AlKhatib",
@@ -4224,30 +4224,6 @@
       "publicContributions": 5
     },
     {
-      "login": "AbuAlKarmi",
-      "name": "Mohammad Karmi",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/373863?s=96&u=185a681c7c8f4b5383e93f47fc2c6283652bc189&v=4",
-      "location": "Palestine",
-      "company": "@userpilot",
-      "twitterUsername": "abualkarmi",
-      "followers": 23,
-      "totalContributions": 2137,
-      "privateContributions": 2133,
-      "publicContributions": 4
-    },
-    {
-      "login": "ahmad1542",
-      "name": "Ahmad Hussein",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/50013495?s=96&u=7c13d38213f6358aba481858a7bd9bc260cab7a0&v=4",
-      "location": "Palestine-Tulkarem",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 23,
-      "totalContributions": 256,
-      "privateContributions": 0,
-      "publicContributions": 256
-    },
-    {
       "login": "ahmedalashii",
       "name": "Ahmed Alashi",
       "avatarUrl": "https://avatars.githubusercontent.com/u/62793355?s=96&u=003734a94ef5c91a9cea4b52c1f03e2c5977a52a&v=4",
@@ -4255,8 +4231,8 @@
       "company": "Codepress",
       "twitterUsername": "ahmed_alashii",
       "followers": 23,
-      "totalContributions": 1652,
-      "privateContributions": 1648,
+      "totalContributions": 1681,
+      "privateContributions": 1677,
       "publicContributions": 4
     },
     {
@@ -4267,8 +4243,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 23,
-      "totalContributions": 239,
-      "privateContributions": 239,
+      "totalContributions": 233,
+      "privateContributions": 233,
       "publicContributions": 0
     },
     {
@@ -4284,6 +4260,18 @@
       "publicContributions": 28
     },
     {
+      "login": "Halasalhab",
+      "name": "HalaSalhab",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/69960121?s=96&u=6ab029de0bd993f7dfe9b205287fe1a652776d28&v=4",
+      "location": "Palestine-Hebron",
+      "company": null,
+      "twitterUsername": "hala_salhab",
+      "followers": 23,
+      "totalContributions": 56,
+      "privateContributions": 56,
+      "publicContributions": 0
+    },
+    {
       "login": "HibaObead",
       "name": "Hiba Obead",
       "avatarUrl": "https://avatars.githubusercontent.com/u/121480374?s=96&u=608693e502282fc6ed616ecb81eaef129d594fc1&v=4",
@@ -4296,6 +4284,18 @@
       "publicContributions": 9
     },
     {
+      "login": "HindHussein",
+      "name": "Hind Hussein",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/118082388?s=96&u=c46fac47d0e0b49ddf0ed920a41394e860feef30&v=4",
+      "location": "Nablus",
+      "company": "Birzeit Universiy",
+      "twitterUsername": null,
+      "followers": 23,
+      "totalContributions": 4,
+      "privateContributions": 0,
+      "publicContributions": 4
+    },
+    {
       "login": "Jomanahani",
       "name": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/87998870?s=96&u=837be571cabb561a7b151408412630eea4e57294&v=4",
@@ -4306,18 +4306,6 @@
       "totalContributions": 32,
       "privateContributions": 0,
       "publicContributions": 32
-    },
-    {
-      "login": "kareemsuhail",
-      "name": "Kareem Ayesh",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/16572448?s=96&v=4",
-      "location": "Palestine",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 23,
-      "totalContributions": 2991,
-      "privateContributions": 2988,
-      "publicContributions": 3
     },
     {
       "login": "Majd96",
@@ -4339,9 +4327,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 23,
-      "totalContributions": 4440,
-      "privateContributions": 4372,
-      "publicContributions": 68
+      "totalContributions": 4452,
+      "privateContributions": 4378,
+      "publicContributions": 74
     },
     {
       "login": "MajdTamimi",
@@ -4375,8 +4363,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 23,
-      "totalContributions": 931,
-      "privateContributions": 917,
+      "totalContributions": 1134,
+      "privateContributions": 1120,
       "publicContributions": 14
     },
     {
@@ -4387,9 +4375,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 23,
-      "totalContributions": 29,
-      "privateContributions": 24,
+      "totalContributions": 62,
+      "privateContributions": 57,
       "publicContributions": 5
+    },
+    {
+      "login": "Mohammed-Alqerem",
+      "name": "Mohammed Haider Alqerem",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/153931883?s=96&u=6318437932e56a418ab2622219fb88828f53b14e&v=4",
+      "location": "palestine-jenin",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 23,
+      "totalContributions": 63,
+      "privateContributions": 0,
+      "publicContributions": 63
     },
     {
       "login": "MohammedHasan-99",
@@ -4402,6 +4402,18 @@
       "totalContributions": 9,
       "privateContributions": 9,
       "publicContributions": 0
+    },
+    {
+      "login": "moman13",
+      "name": "Moman abde",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/35956421?s=96&u=6857b98a9b8679b006c696c999503156e9aa3596&v=4",
+      "location": "Palestine",
+      "company": null,
+      "twitterUsername": "2022_crazy",
+      "followers": 23,
+      "totalContributions": 2373,
+      "privateContributions": 2357,
+      "publicContributions": 16
     },
     {
       "login": "Musab520",
@@ -4423,9 +4435,9 @@
       "company": null,
       "twitterUsername": "NemerYTamimi",
       "followers": 23,
-      "totalContributions": 1114,
-      "privateContributions": 1064,
-      "publicContributions": 50
+      "totalContributions": 1134,
+      "privateContributions": 1081,
+      "publicContributions": 53
     },
     {
       "login": "nouraldin99",
@@ -4438,18 +4450,6 @@
       "totalContributions": 2,
       "privateContributions": 0,
       "publicContributions": 2
-    },
-    {
-      "login": "raghadhabib",
-      "name": "RaghadHabib",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/93832557?s=96&u=48c8989fb6cd9f9fc996da77b9166d9161ce807c&v=4",
-      "location": "Palestine - Gaza",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 23,
-      "totalContributions": 300,
-      "privateContributions": 0,
-      "publicContributions": 300
     },
     {
       "login": "safinayah",
@@ -4471,9 +4471,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 23,
-      "totalContributions": 4638,
+      "totalContributions": 4683,
       "privateContributions": 2053,
-      "publicContributions": 2585
+      "publicContributions": 2630
     },
     {
       "login": "SaraSalehIssa",
@@ -4483,9 +4483,9 @@
       "company": "Birzeit University",
       "twitterUsername": null,
       "followers": 23,
-      "totalContributions": 21,
+      "totalContributions": 12,
       "privateContributions": 0,
-      "publicContributions": 21
+      "publicContributions": 12
     },
     {
       "login": "WalidAlsafadi",
@@ -4495,8 +4495,8 @@
       "company": "University College of Applied Sciences Gaza",
       "twitterUsername": null,
       "followers": 23,
-      "totalContributions": 381,
-      "privateContributions": 260,
+      "totalContributions": 376,
+      "privateContributions": 255,
       "publicContributions": 121
     },
     {
@@ -4510,42 +4510,6 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
-    },
-    {
-      "login": "yswesieh",
-      "name": "Yanal Sweseh",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/20789319?s=96&v=4",
-      "location": "Nablus",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 23,
-      "totalContributions": 2303,
-      "privateContributions": 2226,
-      "publicContributions": 77
-    },
-    {
-      "login": "yusufmsabeh",
-      "name": "Yusuf Msabeh",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/67508677?s=96&u=0e55bcdf95054c4619a5f79f8e77ca4cf6d3c92e&v=4",
-      "location": "Palestine-Gaza",
-      "company": "Skipr",
-      "twitterUsername": "YOOUMS",
-      "followers": 23,
-      "totalContributions": 1196,
-      "privateContributions": 1090,
-      "publicContributions": 106
-    },
-    {
-      "login": "ahmedasmar",
-      "name": "Ahmad Asmar",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/18662960?s=96&u=33b26f7ce8764dd37dba9d375642afc12921c956&v=4",
-      "location": "Palestine",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 22,
-      "totalContributions": 61,
-      "privateContributions": 7,
-      "publicContributions": 54
     },
     {
       "login": "anwarmaswadeh",
@@ -4579,8 +4543,8 @@
       "company": null,
       "twitterUsername": "aymanbismail",
       "followers": 22,
-      "totalContributions": 1762,
-      "privateContributions": 1544,
+      "totalContributions": 1843,
+      "privateContributions": 1625,
       "publicContributions": 218
     },
     {
@@ -4651,9 +4615,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 22,
-      "totalContributions": 350,
-      "privateContributions": 290,
+      "totalContributions": 334,
+      "privateContributions": 274,
       "publicContributions": 60
+    },
+    {
+      "login": "kareemsuhail",
+      "name": "Kareem Ayesh",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/16572448?s=96&v=4",
+      "location": "Palestine",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 22,
+      "totalContributions": 3066,
+      "privateContributions": 3063,
+      "publicContributions": 3
     },
     {
       "login": "ma7moudk3",
@@ -4711,9 +4687,9 @@
       "company": null,
       "twitterUsername": "waseemabdalhady",
       "followers": 22,
-      "totalContributions": 763,
+      "totalContributions": 735,
       "privateContributions": 0,
-      "publicContributions": 763
+      "publicContributions": 735
     },
     {
       "login": "wfatair",
@@ -4723,21 +4699,9 @@
       "company": "Freelance web developer",
       "twitterUsername": null,
       "followers": 22,
-      "totalContributions": 2102,
-      "privateContributions": 2102,
+      "totalContributions": 2160,
+      "privateContributions": 2160,
       "publicContributions": 0
-    },
-    {
-      "login": "a7mad1112",
-      "name": "Ahmed Alawneh",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/93674478?s=96&u=36e5842e1510a49823c554ab9b2da4739b08f6ad&v=4",
-      "location": "Palestine, Jenin",
-      "company": "foothillsolutions",
-      "twitterUsername": null,
-      "followers": 21,
-      "totalContributions": 575,
-      "privateContributions": 92,
-      "publicContributions": 483
     },
     {
       "login": "AbdAlkreem-Bzoor",
@@ -4747,9 +4711,9 @@
       "company": "PTUK",
       "twitterUsername": null,
       "followers": 21,
-      "totalContributions": 164,
+      "totalContributions": 136,
       "privateContributions": 0,
-      "publicContributions": 164
+      "publicContributions": 136
     },
     {
       "login": "abdullah-abunada",
@@ -4776,16 +4740,28 @@
       "publicContributions": 0
     },
     {
-      "login": "ashraf2033",
-      "name": "Ashraf Hesham",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/13683750?s=96&v=4",
-      "location": "Gaza",
+      "login": "AbuAlKarmi",
+      "name": "Mohammad Karmi",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/373863?s=96&u=185a681c7c8f4b5383e93f47fc2c6283652bc189&v=4",
+      "location": "Palestine",
+      "company": "@userpilot",
+      "twitterUsername": "abualkarmi",
+      "followers": 21,
+      "totalContributions": 2167,
+      "privateContributions": 2163,
+      "publicContributions": 4
+    },
+    {
+      "login": "ahmedasmar",
+      "name": "Ahmad Asmar",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/18662960?s=96&u=33b26f7ce8764dd37dba9d375642afc12921c956&v=4",
+      "location": "Palestine",
       "company": null,
       "twitterUsername": null,
       "followers": 21,
-      "totalContributions": 85,
-      "privateContributions": 49,
-      "publicContributions": 36
+      "totalContributions": 63,
+      "privateContributions": 13,
+      "publicContributions": 50
     },
     {
       "login": "barakat-abweh",
@@ -4807,8 +4783,8 @@
       "company": null,
       "twitterUsername": "ezzaldeeeen",
       "followers": 21,
-      "totalContributions": 1553,
-      "privateContributions": 1547,
+      "totalContributions": 1586,
+      "privateContributions": 1580,
       "publicContributions": 6
     },
     {
@@ -4831,21 +4807,9 @@
       "company": "[REDACTED]",
       "twitterUsername": null,
       "followers": 21,
-      "totalContributions": 1162,
-      "privateContributions": 340,
-      "publicContributions": 822
-    },
-    {
-      "login": "manalamro",
-      "name": "Manal~مَنال",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/105562468?s=96&u=6a807790ee749dd7855f7929be37718a6a202cbf&v=4",
-      "location": "palestine",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 21,
-      "totalContributions": 13,
-      "privateContributions": 0,
-      "publicContributions": 13
+      "totalContributions": 1189,
+      "privateContributions": 370,
+      "publicContributions": 819
     },
     {
       "login": "ManarFuqha",
@@ -4867,9 +4831,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 21,
-      "totalContributions": 1110,
-      "privateContributions": 843,
-      "publicContributions": 267
+      "totalContributions": 1578,
+      "privateContributions": 1310,
+      "publicContributions": 268
     },
     {
       "login": "mohammedsalem1",
@@ -4879,9 +4843,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 21,
-      "totalContributions": 310,
+      "totalContributions": 308,
       "privateContributions": 0,
-      "publicContributions": 310
+      "publicContributions": 308
     },
     {
       "login": "mustafajarrar",
@@ -4891,21 +4855,9 @@
       "company": "Birzeit University",
       "twitterUsername": null,
       "followers": 21,
-      "totalContributions": 32,
+      "totalContributions": 54,
       "privateContributions": 0,
-      "publicContributions": 32
-    },
-    {
-      "login": "NeveenEl-Khozondar",
-      "name": "Niveen",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/28058354?s=96&u=0a98b45853eb76a95665f034cf3024cde191148f&v=4",
-      "location": "Gaza city, Palestine",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 21,
-      "totalContributions": 1,
-      "privateContributions": 0,
-      "publicContributions": 1
+      "publicContributions": 54
     },
     {
       "login": "Osama-you",
@@ -4915,8 +4867,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 21,
-      "totalContributions": 2280,
-      "privateContributions": 2247,
+      "totalContributions": 2286,
+      "privateContributions": 2253,
       "publicContributions": 33
     },
     {
@@ -4939,8 +4891,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 21,
-      "totalContributions": 195,
-      "privateContributions": 194,
+      "totalContributions": 172,
+      "privateContributions": 171,
       "publicContributions": 1
     },
     {
@@ -4963,9 +4915,21 @@
       "company": null,
       "twitterUsername": "Tayeh94",
       "followers": 21,
-      "totalContributions": 1356,
-      "privateContributions": 1299,
-      "publicContributions": 57
+      "totalContributions": 1425,
+      "privateContributions": 1367,
+      "publicContributions": 58
+    },
+    {
+      "login": "a7mad1112",
+      "name": "Ahmed Alawneh",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/93674478?s=96&u=36e5842e1510a49823c554ab9b2da4739b08f6ad&v=4",
+      "location": "Palestine, Jenin",
+      "company": "foothillsolutions",
+      "twitterUsername": null,
+      "followers": 20,
+      "totalContributions": 568,
+      "privateContributions": 94,
+      "publicContributions": 474
     },
     {
       "login": "Abed-AlRahman",
@@ -4992,40 +4956,16 @@
       "publicContributions": 0
     },
     {
-      "login": "Ayah-AbuThib",
-      "name": "Ayah Abu Thib",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/115324777?s=96&u=7faf6a91d08831b360e9790fd2e81fbcb033c145&v=4",
-      "location": "Palestine",
+      "login": "ashraf2033",
+      "name": "Ashraf Hesham",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/13683750?s=96&v=4",
+      "location": "Gaza",
       "company": null,
       "twitterUsername": null,
       "followers": 20,
-      "totalContributions": 22,
-      "privateContributions": 22,
-      "publicContributions": 0
-    },
-    {
-      "login": "Ayamarmash",
-      "name": "Aya Marmash",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/58006991?s=96&u=99bdf2123f033df10d2cf13d42b273f7ff158264&v=4",
-      "location": "Palestine",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 20,
-      "totalContributions": 3,
-      "privateContributions": 3,
-      "publicContributions": 0
-    },
-    {
-      "login": "Deema-AL-Maqadma",
-      "name": "Deema AL-Maqadma",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/231880717?s=96&u=1d8bab053add7c739622f3de7d62552c37d7713d&v=4",
-      "location": "Palestine - Gaza",
-      "company": "AL-Aqsa University",
-      "twitterUsername": null,
-      "followers": 20,
-      "totalContributions": 943,
-      "privateContributions": 0,
-      "publicContributions": 943
+      "totalContributions": 85,
+      "privateContributions": 49,
+      "publicContributions": 36
     },
     {
       "login": "hamzaabadah",
@@ -5035,21 +4975,9 @@
       "company": null,
       "twitterUsername": "hamzaabadah",
       "followers": 20,
-      "totalContributions": 1055,
-      "privateContributions": 873,
-      "publicContributions": 182
-    },
-    {
-      "login": "HusseinAoda2",
-      "name": "Hussein Ouda",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/38081239?s=96&u=2f3fb115c8788bc7cd2be39061e8600c5da1269c&v=4",
-      "location": "Gaza",
-      "company": "hussein-aoda-816b4b155",
-      "twitterUsername": null,
-      "followers": 20,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
+      "totalContributions": 1019,
+      "privateContributions": 867,
+      "publicContributions": 152
     },
     {
       "login": "khaled-elbardawell",
@@ -5083,8 +5011,8 @@
       "company": "PrivacyWall",
       "twitterUsername": "MalakKrayem2",
       "followers": 20,
-      "totalContributions": 898,
-      "privateContributions": 837,
+      "totalContributions": 860,
+      "privateContributions": 799,
       "publicContributions": 61
     },
     {
@@ -5122,6 +5050,18 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
+    },
+    {
+      "login": "NeveenEl-Khozondar",
+      "name": "Niveen",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/28058354?s=96&u=0a98b45853eb76a95665f034cf3024cde191148f&v=4",
+      "location": "Gaza city, Palestine",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 20,
+      "totalContributions": 1,
+      "privateContributions": 0,
+      "publicContributions": 1
     },
     {
       "login": "OsamaQutait",
@@ -5167,9 +5107,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 20,
-      "totalContributions": 3601,
-      "privateContributions": 2230,
-      "publicContributions": 1371
+      "totalContributions": 3613,
+      "privateContributions": 2628,
+      "publicContributions": 985
     },
     {
       "login": "shahdKhawaldeh1",
@@ -5196,18 +5136,6 @@
       "publicContributions": 2
     },
     {
-      "login": "ZenatyAh",
-      "name": "Ahmed Zenaty",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/111180377?s=96&u=d63bc812c7c27ec11dedb7142505974010ad174e&v=4",
-      "location": "Palestine - Gaza",
-      "company": null,
-      "twitterUsername": "zenaty_ah",
-      "followers": 20,
-      "totalContributions": 851,
-      "privateContributions": 117,
-      "publicContributions": 734
-    },
-    {
       "login": "ahmad-m-abbas",
       "name": "Ahmad Abbas",
       "avatarUrl": "https://avatars.githubusercontent.com/u/73943807?s=96&u=3eedd984023fad7fbbe8df587617f173c482fb39&v=4",
@@ -5215,9 +5143,9 @@
       "company": "@FTS",
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 58,
+      "totalContributions": 61,
       "privateContributions": 0,
-      "publicContributions": 58
+      "publicContributions": 61
     },
     {
       "login": "AhmadShubita",
@@ -5280,6 +5208,42 @@
       "publicContributions": 1
     },
     {
+      "login": "asilnaji21",
+      "name": "Asil Naji",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/124194394?s=96&u=73a544e300f84b013052ad1d12455cab18b9386c&v=4",
+      "location": "Palestine",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 19,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
+      "login": "Ayah-AbuThib",
+      "name": "Ayah Abu Thib",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/115324777?s=96&u=7faf6a91d08831b360e9790fd2e81fbcb033c145&v=4",
+      "location": "Palestine",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 19,
+      "totalContributions": 22,
+      "privateContributions": 22,
+      "publicContributions": 0
+    },
+    {
+      "login": "Ayamarmash",
+      "name": "Aya Marmash",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/58006991?s=96&u=99bdf2123f033df10d2cf13d42b273f7ff158264&v=4",
+      "location": "Palestine",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 19,
+      "totalContributions": 3,
+      "privateContributions": 3,
+      "publicContributions": 0
+    },
+    {
       "login": "AyaQunoo",
       "name": "Aya Qunoo",
       "avatarUrl": "https://avatars.githubusercontent.com/u/102706408?s=96&u=e8499e5ddc13a0b0cf6badca286879eeda62c7c6&v=4",
@@ -5299,8 +5263,8 @@
       "company": "@Exalt-Technologies",
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 88,
-      "privateContributions": 88,
+      "totalContributions": 101,
+      "privateContributions": 101,
       "publicContributions": 0
     },
     {
@@ -5316,6 +5280,18 @@
       "publicContributions": 4
     },
     {
+      "login": "Deema-AL-Maqadma",
+      "name": "Deema AL-Maqadma",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/231880717?s=96&u=1d8bab053add7c739622f3de7d62552c37d7713d&v=4",
+      "location": "Palestine - Gaza",
+      "company": "AL-Aqsa University",
+      "twitterUsername": null,
+      "followers": 19,
+      "totalContributions": 1040,
+      "privateContributions": 0,
+      "publicContributions": 1040
+    },
+    {
       "login": "Dolly132",
       "name": "Dolly",
       "avatarUrl": "https://avatars.githubusercontent.com/u/109222243?s=96&u=a4a47a21c46d8f19a26dc70b42280cb6497d0046&v=4",
@@ -5323,9 +5299,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 1300,
+      "totalContributions": 1463,
       "privateContributions": 0,
-      "publicContributions": 1300
+      "publicContributions": 1463
     },
     {
       "login": "emanjaber",
@@ -5335,8 +5311,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 25,
-      "privateContributions": 25,
+      "totalContributions": 28,
+      "privateContributions": 28,
       "publicContributions": 0
     },
     {
@@ -5359,9 +5335,21 @@
       "company": "Admyrix",
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 4386,
-      "privateContributions": 4260,
-      "publicContributions": 126
+      "totalContributions": 4463,
+      "privateContributions": 4321,
+      "publicContributions": 142
+    },
+    {
+      "login": "HusseinAoda2",
+      "name": "Hussein Ouda",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/38081239?s=96&u=2f3fb115c8788bc7cd2be39061e8600c5da1269c&v=4",
+      "location": "Gaza",
+      "company": "hussein-aoda-816b4b155",
+      "twitterUsername": null,
+      "followers": 19,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
     },
     {
       "login": "ibrahim-ak",
@@ -5383,21 +5371,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 387,
+      "totalContributions": 400,
       "privateContributions": 0,
-      "publicContributions": 387
-    },
-    {
-      "login": "khaled50k",
-      "name": "Khaled Walead Abu Eriban",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/91320064?s=96&u=6cf2c4ca920c0565c4aaef2933314ce8d573a053&v=4",
-      "location": "Gaza Palestine",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 19,
-      "totalContributions": 373,
-      "privateContributions": 368,
-      "publicContributions": 5
+      "publicContributions": 400
     },
     {
       "login": "Maen22",
@@ -5419,8 +5395,8 @@
       "company": "flair.hr",
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 3856,
-      "privateContributions": 3833,
+      "totalContributions": 4191,
+      "privateContributions": 4168,
       "publicContributions": 23
     },
     {
@@ -5431,9 +5407,33 @@
       "company": null,
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 53,
+      "totalContributions": 92,
       "privateContributions": 2,
-      "publicContributions": 51
+      "publicContributions": 90
+    },
+    {
+      "login": "manalamro",
+      "name": "Manal~مَنال",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/105562468?s=96&u=6a807790ee749dd7855f7929be37718a6a202cbf&v=4",
+      "location": "palestine",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 19,
+      "totalContributions": 13,
+      "privateContributions": 0,
+      "publicContributions": 13
+    },
+    {
+      "login": "mhmdkrmabd",
+      "name": "Mohammed Abubaker",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/30116323?s=96&u=7bcd4ec6c746a1a87b2d318d42cbb766bb77731a&v=4",
+      "location": "Occupied Palestine",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 19,
+      "totalContributions": 5851,
+      "privateContributions": 5808,
+      "publicContributions": 43
     },
     {
       "login": "MIhraiz",
@@ -5443,9 +5443,9 @@
       "company": "OGeeks Tech",
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 1094,
-      "privateContributions": 989,
-      "publicContributions": 105
+      "totalContributions": 1821,
+      "privateContributions": 1254,
+      "publicContributions": 567
     },
     {
       "login": "MuhnnadQatanani1",
@@ -5455,9 +5455,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 45,
+      "totalContributions": 5,
       "privateContributions": 0,
-      "publicContributions": 45
+      "publicContributions": 5
+    },
+    {
+      "login": "Nsralla",
+      "name": "Nsralla Hassan",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/122102030?s=96&u=5d74cef336acf63bf77f4110c3cc969dfea0d84f&v=4",
+      "location": "Palestine",
+      "company": "harri",
+      "twitterUsername": null,
+      "followers": 19,
+      "totalContributions": 11,
+      "privateContributions": 3,
+      "publicContributions": 8
     },
     {
       "login": "NullOsama",
@@ -5467,8 +5479,8 @@
       "company": "@fastfishio",
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 682,
-      "privateContributions": 682,
+      "totalContributions": 780,
+      "privateContributions": 780,
       "publicContributions": 0
     },
     {
@@ -5551,9 +5563,9 @@
       "company": "ISmart Trading and Technology",
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 948,
+      "totalContributions": 965,
       "privateContributions": 68,
-      "publicContributions": 880
+      "publicContributions": 897
     },
     {
       "login": "shuaibzahda",
@@ -5563,8 +5575,8 @@
       "company": "Alzahidi Tech for Information Technology",
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 2511,
-      "privateContributions": 2508,
+      "totalContributions": 2534,
+      "privateContributions": 2531,
       "publicContributions": 3
     },
     {
@@ -5575,9 +5587,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 154,
-      "privateContributions": 60,
-      "publicContributions": 94
+      "totalContributions": 171,
+      "privateContributions": 75,
+      "publicContributions": 96
     },
     {
       "login": "TareqAli-CS",
@@ -5599,21 +5611,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 8693,
-      "privateContributions": 8499,
-      "publicContributions": 194
-    },
-    {
-      "login": "waseemghazal10",
-      "name": "Waseem Ghazal",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/66903308?s=96&u=a845772d2269b2902520ba9cf52a3283568f0a74&v=4",
-      "location": "Palestine-Nablus",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 19,
-      "totalContributions": 29,
-      "privateContributions": 0,
-      "publicContributions": 29
+      "totalContributions": 9217,
+      "privateContributions": 9002,
+      "publicContributions": 215
     },
     {
       "login": "xMohammedAwad",
@@ -5635,6 +5635,18 @@
       "company": null,
       "twitterUsername": null,
       "followers": 19,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
+      "login": "abdallah-nour",
+      "name": "Abdallah NourAldin",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/55950805?s=96&u=3a07c3b8772f93f51f7f149035de5e1a1fa5fec1&v=4",
+      "location": "Gaza, Palestine",
+      "company": null,
+      "twitterUsername": "AbdallahNour_",
+      "followers": 18,
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
@@ -5695,21 +5707,9 @@
       "company": null,
       "twitterUsername": "amdawood_",
       "followers": 18,
-      "totalContributions": 1582,
-      "privateContributions": 1528,
+      "totalContributions": 1656,
+      "privateContributions": 1602,
       "publicContributions": 54
-    },
-    {
-      "login": "asilnaji21",
-      "name": "Asil Naji",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/124194394?s=96&u=73a544e300f84b013052ad1d12455cab18b9386c&v=4",
-      "location": "Palestine",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 18,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
     },
     {
       "login": "bahiyyah-kh",
@@ -5719,21 +5719,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 18,
-      "totalContributions": 7,
+      "totalContributions": 5,
       "privateContributions": 0,
-      "publicContributions": 7
+      "publicContributions": 5
     },
     {
-      "login": "dieaikhlayel",
-      "name": "Diea",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/220685228?s=96&u=4780f57647cab74282ccdea474bf72f5f967745c&v=4",
-      "location": "Hebron - Palestine",
+      "login": "Eng-NadeenShadeed",
+      "name": "NadeenShadeed",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/174380686?s=96&u=62facc6ad9670c2aadd464ad460d13d297515241&v=4",
+      "location": "Palestine",
       "company": null,
-      "twitterUsername": "Diea46222096746",
+      "twitterUsername": null,
       "followers": 18,
-      "totalContributions": 105,
-      "privateContributions": 47,
-      "publicContributions": 58
+      "totalContributions": 396,
+      "privateContributions": 16,
+      "publicContributions": 380
     },
     {
       "login": "engFadi",
@@ -5772,18 +5772,6 @@
       "publicContributions": 1
     },
     {
-      "login": "hammamProg",
-      "name": "Hammam Khaled (.Abo Jamous)",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/65830885?s=96&u=06d4412bd88d5516967ed9a46ae5f2844c4b8b68&v=4",
-      "location": "Palestine - Ramallah",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 18,
-      "totalContributions": 970,
-      "privateContributions": 770,
-      "publicContributions": 200
-    },
-    {
       "login": "ibahas",
       "name": "Ibrahim Abu Hassanein",
       "avatarUrl": "https://avatars.githubusercontent.com/u/10509728?s=96&u=7e35d4ef78499978add152a1eea8c08f5b87a6a3&v=4",
@@ -5794,6 +5782,30 @@
       "totalContributions": 23,
       "privateContributions": 0,
       "publicContributions": 23
+    },
+    {
+      "login": "khaled50k",
+      "name": "Khaled Walead Abu Eriban",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/91320064?s=96&u=6cf2c4ca920c0565c4aaef2933314ce8d573a053&v=4",
+      "location": "Gaza Palestine",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 18,
+      "totalContributions": 421,
+      "privateContributions": 416,
+      "publicContributions": 5
+    },
+    {
+      "login": "marwa7med",
+      "name": "Marwa Albeltaji",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/30667339?s=96&u=19470f0578a515964f14c4335979201d94fee861&v=4",
+      "location": "Palestine - Gaza",
+      "company": "@foundersandcoders  @facg3  @gazaskygeeks",
+      "twitterUsername": null,
+      "followers": 18,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
     },
     {
       "login": "marwajomaa",
@@ -5815,9 +5827,9 @@
       "company": "IUG",
       "twitterUsername": null,
       "followers": 18,
-      "totalContributions": 1320,
+      "totalContributions": 1272,
       "privateContributions": 0,
-      "publicContributions": 1320
+      "publicContributions": 1272
     },
     {
       "login": "Mazoda",
@@ -5828,20 +5840,8 @@
       "twitterUsername": "its0day",
       "followers": 18,
       "totalContributions": 181,
-      "privateContributions": 157,
-      "publicContributions": 24
-    },
-    {
-      "login": "mhmdkrmabd",
-      "name": "Mohammed Abubaker",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/30116323?s=96&u=08f4cb8df4bbb8361a3a9818903001c23dfa3764&v=4",
-      "location": "Occupied Palestine",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 18,
-      "totalContributions": 4955,
-      "privateContributions": 4912,
-      "publicContributions": 43
+      "privateContributions": 164,
+      "publicContributions": 17
     },
     {
       "login": "mmaayyss20",
@@ -5858,13 +5858,13 @@
     {
       "login": "moejehad",
       "name": "Mohammed Almadhoun",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/28947735?s=96&u=46f6e2c309f6b391603bbe947045e94ecc8b27f3&v=4",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/28947735?s=96&u=cc11064903278ceff9861b5e838e75ce0e4b28be&v=4",
       "location": "Palestine",
       "company": null,
       "twitterUsername": null,
       "followers": 18,
-      "totalContributions": 7660,
-      "privateContributions": 7660,
+      "totalContributions": 8204,
+      "privateContributions": 8204,
       "publicContributions": 0
     },
     {
@@ -5875,8 +5875,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 18,
-      "totalContributions": 747,
-      "privateContributions": 696,
+      "totalContributions": 1039,
+      "privateContributions": 988,
       "publicContributions": 51
     },
     {
@@ -5887,33 +5887,21 @@
       "company": null,
       "twitterUsername": "Haz7za",
       "followers": 18,
-      "totalContributions": 1,
+      "totalContributions": 0,
       "privateContributions": 0,
-      "publicContributions": 1
-    },
-    {
-      "login": "Nsralla",
-      "name": "Nsralla Hassan",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/122102030?s=96&u=5d74cef336acf63bf77f4110c3cc969dfea0d84f&v=4",
-      "location": "Palestine",
-      "company": "harri",
-      "twitterUsername": null,
-      "followers": 18,
-      "totalContributions": 11,
-      "privateContributions": 3,
-      "publicContributions": 8
+      "publicContributions": 0
     },
     {
       "login": "rozan-alawar",
-      "name": "Rozan  Alawar",
+      "name": "Rozan  AbuAlawar",
       "avatarUrl": "https://avatars.githubusercontent.com/u/89961825?s=96&u=c58e1ce1871b51d4b70a53ee6dfea1474a152842&v=4",
       "location": "Palestine - Gaza",
       "company": null,
       "twitterUsername": null,
       "followers": 18,
-      "totalContributions": 354,
-      "privateContributions": 264,
-      "publicContributions": 90
+      "totalContributions": 363,
+      "privateContributions": 262,
+      "publicContributions": 101
     },
     {
       "login": "SalamThabet",
@@ -5964,6 +5952,30 @@
       "publicContributions": 0
     },
     {
+      "login": "waseemghazal10",
+      "name": "Waseem Ghazal",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/66903308?s=96&u=a845772d2269b2902520ba9cf52a3283568f0a74&v=4",
+      "location": "Palestine-Nablus",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 18,
+      "totalContributions": 25,
+      "privateContributions": 0,
+      "publicContributions": 25
+    },
+    {
+      "login": "YousefShabib",
+      "name": "‪Yousef Shabib‬‏",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/152066186?s=96&u=71b678c0f965faef043f194ef9165cc085bf17b0&v=4",
+      "location": "palestine",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 18,
+      "totalContributions": 294,
+      "privateContributions": 0,
+      "publicContributions": 294
+    },
+    {
       "login": "youseftareq33",
       "name": "yousef sharbi",
       "avatarUrl": "https://avatars.githubusercontent.com/u/70034200?s=96&u=b6cce1478dbc5d170a0b1cd9c23a84949b6b272a&v=4",
@@ -5988,28 +6000,16 @@
       "publicContributions": 0
     },
     {
-      "login": "khaledhajsalem",
-      "name": "Khaled Al-Haj Salem",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/26143737?s=96&u=3dfbaea0fe0b19348c937f9692d9713ff9823d78&v=4",
-      "location": "Gaza, Palestine",
-      "company": "Self Employed",
-      "twitterUsername": null,
-      "followers": 17,
-      "totalContributions": 13,
-      "privateContributions": 0,
-      "publicContributions": 13
-    },
-    {
-      "login": "mayadaabed",
-      "name": "Mayada Almobayed",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/45319357?s=96&u=75c6b3c49adfe0acccdbc7cf0d43433ceafbdf83&v=4",
-      "location": "Palestine-Gaza",
-      "company": "Freelancer",
-      "twitterUsername": "MayadaAlmobayed",
-      "followers": 17,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
+      "login": "ZenatyAh",
+      "name": "Ahmed Zenaty",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/111180377?s=96&u=d63bc812c7c27ec11dedb7142505974010ad174e&v=4",
+      "location": "Palestine - Gaza",
+      "company": null,
+      "twitterUsername": "zenaty_ah",
+      "followers": 18,
+      "totalContributions": 859,
+      "privateContributions": 119,
+      "publicContributions": 740
     }
   ]
 }
