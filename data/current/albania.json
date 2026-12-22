@@ -11,7 +11,7 @@
     "fier",
     "korçë"
   ],
-  "collectedAt": "2026-12-13T03:13:48.813Z",
+  "collectedAt": "2026-12-22T00:49:09.490Z",
   "minimumFollowers": 5,
   "users": [
     {
@@ -21,7 +21,7 @@
       "location": "Tirana, Albania",
       "company": "@SisalSpA",
       "twitterUsername": null,
-      "followers": 3817,
+      "followers": 3818,
       "totalContributions": 54,
       "privateContributions": 10,
       "publicContributions": 44
@@ -40,14 +40,14 @@
     },
     {
       "login": "redianmarku",
-      "name": "Redian Marku",
+      "name": "Redian",
       "avatarUrl": "https://avatars.githubusercontent.com/u/42848358?s=96&u=2911f12a61194c090ca21999fb601fdecbad3f36&v=4",
       "location": "Albania",
       "company": null,
       "twitterUsername": null,
-      "followers": 780,
-      "totalContributions": 2107,
-      "privateContributions": 2107,
+      "followers": 781,
+      "totalContributions": 2219,
+      "privateContributions": 2219,
       "publicContributions": 0
     },
     {
@@ -57,10 +57,10 @@
       "location": "Albania",
       "company": null,
       "twitterUsername": null,
-      "followers": 753,
-      "totalContributions": 582,
-      "privateContributions": 2,
-      "publicContributions": 580
+      "followers": 758,
+      "totalContributions": 570,
+      "privateContributions": 0,
+      "publicContributions": 570
     },
     {
       "login": "4lbH4cker",
@@ -69,7 +69,7 @@
       "location": "Albania",
       "company": null,
       "twitterUsername": null,
-      "followers": 743,
+      "followers": 748,
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
@@ -81,10 +81,10 @@
       "location": "Albania",
       "company": "Push-Based.io",
       "twitterUsername": "enea_jahollari",
-      "followers": 461,
-      "totalContributions": 1206,
-      "privateContributions": 979,
-      "publicContributions": 227
+      "followers": 463,
+      "totalContributions": 1536,
+      "privateContributions": 1202,
+      "publicContributions": 334
     },
     {
       "login": "DenDev712",
@@ -93,10 +93,10 @@
       "location": "Tirana, Albania",
       "company": null,
       "twitterUsername": null,
-      "followers": 225,
-      "totalContributions": 89,
+      "followers": 229,
+      "totalContributions": 91,
       "privateContributions": 0,
-      "publicContributions": 89
+      "publicContributions": 91
     },
     {
       "login": "AnXh3L0",
@@ -105,10 +105,10 @@
       "location": "Albania",
       "company": "@americanlabs",
       "twitterUsername": null,
-      "followers": 164,
-      "totalContributions": 6651,
-      "privateContributions": 6002,
-      "publicContributions": 649
+      "followers": 163,
+      "totalContributions": 7159,
+      "privateContributions": 6491,
+      "publicContributions": 668
     },
     {
       "login": "banago",
@@ -129,10 +129,10 @@
       "location": "Albania",
       "company": null,
       "twitterUsername": "jonatoni",
-      "followers": 157,
-      "totalContributions": 19,
+      "followers": 156,
+      "totalContributions": 24,
       "privateContributions": 0,
-      "publicContributions": 19
+      "publicContributions": 24
     },
     {
       "login": "aziflaj",
@@ -141,10 +141,10 @@
       "location": "Tirana, Albania",
       "company": null,
       "twitterUsername": null,
-      "followers": 141,
-      "totalContributions": 2287,
-      "privateContributions": 2248,
-      "publicContributions": 39
+      "followers": 140,
+      "totalContributions": 2141,
+      "privateContributions": 2126,
+      "publicContributions": 15
     },
     {
       "login": "klendi",
@@ -154,8 +154,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 100,
-      "totalContributions": 466,
-      "privateContributions": 465,
+      "totalContributions": 508,
+      "privateContributions": 507,
       "publicContributions": 1
     },
     {
@@ -171,6 +171,18 @@
       "publicContributions": 0
     },
     {
+      "login": "nikolliervin",
+      "name": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/45341025?s=96&u=c3a087722d4ce8e2285d53d542c4f123e8aeec02&v=4",
+      "location": "Tirana, Albania",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 94,
+      "totalContributions": 653,
+      "privateContributions": 581,
+      "publicContributions": 72
+    },
+    {
       "login": "genciiv",
       "name": "G-code",
       "avatarUrl": "https://avatars.githubusercontent.com/u/30412971?s=96&u=3fad732ba85df85e12247e9c9ca48069b6e58107&v=4",
@@ -178,21 +190,9 @@
       "company": "G-code",
       "twitterUsername": null,
       "followers": 92,
-      "totalContributions": 633,
+      "totalContributions": 505,
       "privateContributions": 0,
-      "publicContributions": 633
-    },
-    {
-      "login": "nikolliervin",
-      "name": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/45341025?s=96&u=c3a087722d4ce8e2285d53d542c4f123e8aeec02&v=4",
-      "location": "Tirana, Albania",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 91,
-      "totalContributions": 714,
-      "privateContributions": 642,
-      "publicContributions": 72
+      "publicContributions": 505
     },
     {
       "login": "devklajd",
@@ -201,9 +201,9 @@
       "location": "Tirana, Albania",
       "company": null,
       "twitterUsername": null,
-      "followers": 88,
-      "totalContributions": 1913,
-      "privateContributions": 1906,
+      "followers": 86,
+      "totalContributions": 1932,
+      "privateContributions": 1925,
       "publicContributions": 7
     },
     {
@@ -213,34 +213,10 @@
       "location": "Albania",
       "company": null,
       "twitterUsername": "kristiseraj",
-      "followers": 88,
-      "totalContributions": 134,
-      "privateContributions": 83,
-      "publicContributions": 51
-    },
-    {
-      "login": "rinor",
-      "name": "Rinor Hoxha",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1160245?s=96&u=8a05f38742ebad245297f85e494cffa932d49f14&v=4",
-      "location": "Albania, Tirane",
-      "company": "BAITS sh.p.k",
-      "twitterUsername": "rinorhoxha",
       "followers": 86,
-      "totalContributions": 18,
-      "privateContributions": 3,
-      "publicContributions": 15
-    },
-    {
-      "login": "AndiXplorer",
-      "name": "Young Moon",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/44722617?s=96&u=70eecca6d3a1c8397c4f5b02181671cd4075dd33&v=4",
-      "location": "Albania",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 84,
-      "totalContributions": 317,
-      "privateContributions": 298,
-      "publicContributions": 19
+      "totalContributions": 125,
+      "privateContributions": 87,
+      "publicContributions": 38
     },
     {
       "login": "joanjanku2000",
@@ -249,10 +225,34 @@
       "location": "Albania",
       "company": null,
       "twitterUsername": null,
-      "followers": 84,
-      "totalContributions": 343,
-      "privateContributions": 332,
+      "followers": 85,
+      "totalContributions": 398,
+      "privateContributions": 387,
       "publicContributions": 11
+    },
+    {
+      "login": "AndiXplorer",
+      "name": "Young Moon",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/44722617?s=96&u=08d50efc3274ee42b392044d29469fc7ca6495f8&v=4",
+      "location": "Albania",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 84,
+      "totalContributions": 334,
+      "privateContributions": 315,
+      "publicContributions": 19
+    },
+    {
+      "login": "rinor",
+      "name": "Rinor Hoxha",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1160245?s=96&u=8a05f38742ebad245297f85e494cffa932d49f14&v=4",
+      "location": "Albania, Tirane",
+      "company": "BAITS sh.p.k",
+      "twitterUsername": "rinorhoxha",
+      "followers": 83,
+      "totalContributions": 18,
+      "privateContributions": 3,
+      "publicContributions": 15
     },
     {
       "login": "orgito1015",
@@ -262,9 +262,9 @@
       "company": "CyberSecurity Researcher, Red Team, Bug Hunter",
       "twitterUsername": "OrgitoRTA",
       "followers": 82,
-      "totalContributions": 4580,
-      "privateContributions": 3620,
-      "publicContributions": 960
+      "totalContributions": 4427,
+      "privateContributions": 3477,
+      "publicContributions": 950
     },
     {
       "login": "SxtBox",
@@ -285,7 +285,7 @@
       "location": "Tirana, Albania",
       "company": "Synapse Systems",
       "twitterUsername": null,
-      "followers": 68,
+      "followers": 67,
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
@@ -298,9 +298,9 @@
       "company": "12Build B.V.",
       "twitterUsername": null,
       "followers": 66,
-      "totalContributions": 8351,
+      "totalContributions": 9348,
       "privateContributions": 0,
-      "publicContributions": 8351
+      "publicContributions": 9348
     },
     {
       "login": "nertilpoci",
@@ -310,8 +310,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 64,
-      "totalContributions": 5585,
-      "privateContributions": 5585,
+      "totalContributions": 6030,
+      "privateContributions": 6030,
       "publicContributions": 0
     },
     {
@@ -327,15 +327,27 @@
       "publicContributions": 13
     },
     {
+      "login": "roland",
+      "name": "Roland",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/28?s=96&u=f31d47b4cc04edf550936b99b77c769d0aa36834&v=4",
+      "location": "Tirana",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 57,
+      "totalContributions": 1,
+      "privateContributions": 0,
+      "publicContributions": 1
+    },
+    {
       "login": "Rolanddoda",
       "name": "Roland",
       "avatarUrl": "https://avatars.githubusercontent.com/u/18482346?s=96&u=2aa86c4cd112cda7698d5e7ff163d33ea458d9d8&v=4",
       "location": "Tirana, Albania",
       "company": null,
       "twitterUsername": null,
-      "followers": 58,
-      "totalContributions": 861,
-      "privateContributions": 840,
+      "followers": 57,
+      "totalContributions": 851,
+      "privateContributions": 830,
       "publicContributions": 21
     },
     {
@@ -351,18 +363,6 @@
       "publicContributions": 31
     },
     {
-      "login": "detjonmataj",
-      "name": "Detjon Mataj",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/84277348?s=96&u=10e0cfdb3afc2055fc4396bccbd2a404eee12db0&v=4",
-      "location": "Tirana, Albania",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 55,
-      "totalContributions": 107,
-      "privateContributions": 106,
-      "publicContributions": 1
-    },
-    {
       "login": "myelin0",
       "name": "Emirjeta V",
       "avatarUrl": "https://avatars.githubusercontent.com/u/88782702?s=96&u=dda2182a84ec7732a031d781d27b3377712a5477&v=4",
@@ -373,18 +373,6 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
-    },
-    {
-      "login": "roland",
-      "name": "Roland",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/28?s=96&u=f31d47b4cc04edf550936b99b77c769d0aa36834&v=4",
-      "location": "Tirana",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 55,
-      "totalContributions": 1,
-      "privateContributions": 0,
-      "publicContributions": 1
     },
     {
       "login": "rskikuli",
@@ -399,28 +387,16 @@
       "publicContributions": 0
     },
     {
-      "login": "ilstarno",
-      "name": "Indrit",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1752451?s=96&v=4",
-      "location": "Albania",
+      "login": "detjonmataj",
+      "name": "Detjon Mataj",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/84277348?s=96&u=10e0cfdb3afc2055fc4396bccbd2a404eee12db0&v=4",
+      "location": "Tirana, Albania",
       "company": null,
       "twitterUsername": null,
-      "followers": 53,
-      "totalContributions": 753,
-      "privateContributions": 48,
-      "publicContributions": 705
-    },
-    {
-      "login": "adalenv",
-      "name": "Adalen Vladi",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/7238874?s=96&v=4",
-      "location": "Albania",
-      "company": "@albsector",
-      "twitterUsername": null,
-      "followers": 52,
-      "totalContributions": 3201,
-      "privateContributions": 3136,
-      "publicContributions": 65
+      "followers": 54,
+      "totalContributions": 107,
+      "privateContributions": 106,
+      "publicContributions": 1
     },
     {
       "login": "BetimBeja",
@@ -430,9 +406,33 @@
       "company": "Shko Online",
       "twitterUsername": "betimbeja",
       "followers": 52,
-      "totalContributions": 258,
+      "totalContributions": 265,
       "privateContributions": 0,
-      "publicContributions": 258
+      "publicContributions": 265
+    },
+    {
+      "login": "adalenv",
+      "name": "Adalen Vladi",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/7238874?s=96&v=4",
+      "location": "Albania",
+      "company": "@albsector",
+      "twitterUsername": null,
+      "followers": 51,
+      "totalContributions": 3194,
+      "privateContributions": 3129,
+      "publicContributions": 65
+    },
+    {
+      "login": "ilstarno",
+      "name": "Indrit",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1752451?s=96&v=4",
+      "location": "Albania",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 50,
+      "totalContributions": 767,
+      "privateContributions": 48,
+      "publicContributions": 719
     },
     {
       "login": "redjanym",
@@ -441,9 +441,9 @@
       "location": "Tirane, Albania",
       "company": "Wellness+",
       "twitterUsername": null,
-      "followers": 51,
-      "totalContributions": 2088,
-      "privateContributions": 2074,
+      "followers": 50,
+      "totalContributions": 2103,
+      "privateContributions": 2089,
       "publicContributions": 14
     },
     {
@@ -465,9 +465,9 @@
       "location": "Tirana, Albania",
       "company": null,
       "twitterUsername": null,
-      "followers": 49,
-      "totalContributions": 996,
-      "privateContributions": 923,
+      "followers": 48,
+      "totalContributions": 1173,
+      "privateContributions": 1100,
       "publicContributions": 73
     },
     {
@@ -490,9 +490,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 47,
-      "totalContributions": 1627,
-      "privateContributions": 1607,
+      "totalContributions": 1608,
+      "privateContributions": 1588,
       "publicContributions": 20
+    },
+    {
+      "login": "StefanXhunga",
+      "name": "Stefan Xhunga",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/15867310?s=96&v=4",
+      "location": "Rruga Frosina Plaku, Kompleksi i Kontakt, Pallati Auriga, Shkalla 2, Kati 2, Ap. 2022, Tirane, Albania",
+      "company": "@Stefan Xhunga",
+      "twitterUsername": null,
+      "followers": 47,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
     },
     {
       "login": "treshi",
@@ -501,10 +513,22 @@
       "location": "albania",
       "company": "piccolo-tv",
       "twitterUsername": null,
-      "followers": 46,
+      "followers": 47,
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
+    },
+    {
+      "login": "ahmedali05252001",
+      "name": "Ahmed Ali",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/60230195?s=96&u=f43c8af7943125e0e3ae73824bd8edf3b86f1b0f&v=4",
+      "location": "Tirane,Albania",
+      "company": "Trakya University",
+      "twitterUsername": null,
+      "followers": 45,
+      "totalContributions": 26,
+      "privateContributions": 0,
+      "publicContributions": 26
     },
     {
       "login": "ilirhushi",
@@ -514,33 +538,9 @@
       "company": "https://prompt-digital.agency/",
       "twitterUsername": "_ilir_hushi",
       "followers": 45,
-      "totalContributions": 5723,
-      "privateContributions": 5321,
-      "publicContributions": 402
-    },
-    {
-      "login": "ahmedali05252001",
-      "name": "Ahmed Ali",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/60230195?s=96&u=f43c8af7943125e0e3ae73824bd8edf3b86f1b0f&v=4",
-      "location": "Tirane,Albania",
-      "company": "Trakya University",
-      "twitterUsername": null,
-      "followers": 44,
-      "totalContributions": 26,
-      "privateContributions": 0,
-      "publicContributions": 26
-    },
-    {
-      "login": "StefanXhunga",
-      "name": "Stefan Xhunga",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/15867310?s=96&v=4",
-      "location": "Rruga Frosina Plaku, Kompleksi i Kontakt, Pallati Auriga, Shkalla 2, Kati 2, Ap. 2022, Tirane, Albania",
-      "company": "@Stefan Xhunga",
-      "twitterUsername": null,
-      "followers": 44,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
+      "totalContributions": 5911,
+      "privateContributions": 5496,
+      "publicContributions": 415
     },
     {
       "login": "kelvincobanaj",
@@ -550,8 +550,8 @@
       "company": "Former CTO @ iStack Conferences",
       "twitterUsername": null,
       "followers": 43,
-      "totalContributions": 1162,
-      "privateContributions": 1162,
+      "totalContributions": 1159,
+      "privateContributions": 1159,
       "publicContributions": 0
     },
     {
@@ -563,20 +563,8 @@
       "twitterUsername": null,
       "followers": 41,
       "totalContributions": 3785,
-      "privateContributions": 350,
-      "publicContributions": 3435
-    },
-    {
-      "login": "flakerimi",
-      "name": "Flakerim Ismani",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/871482?s=96&u=6aea6e0777b7a01a6421a2a9dec4879737ab9684&v=4",
-      "location": "Tirane, Albania",
-      "company": "basecode LLC.",
-      "twitterUsername": "flakerimi",
-      "followers": 40,
-      "totalContributions": 40740,
-      "privateContributions": 34971,
-      "publicContributions": 5769
+      "privateContributions": 394,
+      "publicContributions": 3391
     },
     {
       "login": "JetonStojku",
@@ -586,33 +574,33 @@
       "company": "Jehon",
       "twitterUsername": null,
       "followers": 40,
-      "totalContributions": 2566,
-      "privateContributions": 2503,
-      "publicContributions": 63
-    },
-    {
-      "login": "kostandinang",
-      "name": "Kostandin Angjellari",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/3462436?s=96&u=651a5ebc9552eb9e831c250e8cd04282a120def0&v=4",
-      "location": "Tirana, Albania",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 39,
-      "totalContributions": 2535,
-      "privateContributions": 1746,
-      "publicContributions": 789
+      "totalContributions": 2527,
+      "privateContributions": 2468,
+      "publicContributions": 59
     },
     {
       "login": "okanerturan",
       "name": "Okan Erturan",
       "avatarUrl": "https://avatars.githubusercontent.com/u/59735073?s=96&u=39fc92598a75cc4918861649a6711d892905bae0&v=4",
-      "location": "Tirana",
+      "location": "Tirana, Albania",
+      "company": null,
+      "twitterUsername": "tepidtamale",
+      "followers": 40,
+      "totalContributions": 15953,
+      "privateContributions": 14023,
+      "publicContributions": 1930
+    },
+    {
+      "login": "AlbanXhepi21",
+      "name": "Alban Xhepi",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/77003884?s=96&u=951d9779f455af4e772ccfaab2b8f882a165cab3&v=4",
+      "location": "Tirana, Albania",
       "company": null,
       "twitterUsername": null,
       "followers": 39,
-      "totalContributions": 15050,
-      "privateContributions": 13146,
-      "publicContributions": 1904
+      "totalContributions": 523,
+      "privateContributions": 356,
+      "publicContributions": 167
     },
     {
       "login": "AleksanderKoko",
@@ -627,6 +615,18 @@
       "publicContributions": 0
     },
     {
+      "login": "flakerimi",
+      "name": "Flakerim Ismani",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/871482?s=96&u=6aea6e0777b7a01a6421a2a9dec4879737ab9684&v=4",
+      "location": "Tirane, Albania",
+      "company": "basecode LLC.",
+      "twitterUsername": "flakerimi",
+      "followers": 38,
+      "totalContributions": 41985,
+      "privateContributions": 36310,
+      "publicContributions": 5675
+    },
+    {
       "login": "jajosheni",
       "name": "Sheni Hamitaj",
       "avatarUrl": "https://avatars.githubusercontent.com/u/23244572?s=96&u=e8d899811b3ae6d298bebdb3bba2910203e5abab&v=4",
@@ -639,15 +639,27 @@
       "publicContributions": 20
     },
     {
+      "login": "kostandinang",
+      "name": "Kostandin Angjellari",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/3462436?s=96&u=651a5ebc9552eb9e831c250e8cd04282a120def0&v=4",
+      "location": "Tirana, Albania",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 38,
+      "totalContributions": 2493,
+      "privateContributions": 1658,
+      "publicContributions": 835
+    },
+    {
       "login": "JulianHysi",
       "name": "Julian",
       "avatarUrl": "https://avatars.githubusercontent.com/u/25062599?s=96&u=b0c012bb345e601d47dc8cead65f238bb8e9c155&v=4",
       "location": "Tirana",
       "company": null,
       "twitterUsername": "JulianHysi",
-      "followers": 38,
-      "totalContributions": 422,
-      "privateContributions": 422,
+      "followers": 37,
+      "totalContributions": 406,
+      "privateContributions": 406,
       "publicContributions": 0
     },
     {
@@ -658,9 +670,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 37,
-      "totalContributions": 7765,
-      "privateContributions": 7623,
-      "publicContributions": 142
+      "totalContributions": 8428,
+      "privateContributions": 8311,
+      "publicContributions": 117
     },
     {
       "login": "edisnord",
@@ -670,8 +682,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 36,
-      "totalContributions": 624,
-      "privateContributions": 555,
+      "totalContributions": 671,
+      "privateContributions": 602,
       "publicContributions": 69
     },
     {
@@ -694,21 +706,9 @@
       "company": "TRIFOLIUM",
       "twitterUsername": null,
       "followers": 35,
-      "totalContributions": 1966,
-      "privateContributions": 1957,
+      "totalContributions": 894,
+      "privateContributions": 885,
       "publicContributions": 9
-    },
-    {
-      "login": "ezekaj",
-      "name": "Elvi Zekaj",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/109224674?s=96&u=98b321f977eae8194da3ef296b81c81e3e792342&v=4",
-      "location": "Tirana, Albania",
-      "company": "@zedigitaltech",
-      "twitterUsername": null,
-      "followers": 35,
-      "totalContributions": 8460,
-      "privateContributions": 7515,
-      "publicContributions": 945
     },
     {
       "login": "itsmaclol",
@@ -718,9 +718,21 @@
       "company": null,
       "twitterUsername": "itsmaclol",
       "followers": 34,
-      "totalContributions": 42,
+      "totalContributions": 46,
       "privateContributions": 0,
-      "publicContributions": 42
+      "publicContributions": 46
+    },
+    {
+      "login": "kocaqi",
+      "name": "Kleo Kocaqi",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/93770175?s=96&u=522b3fb2952587ecd16df9ca4ba278cca5187d3a&v=4",
+      "location": "Tirana, Albania",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 33,
+      "totalContributions": 209,
+      "privateContributions": 209,
+      "publicContributions": 0
     },
     {
       "login": "oerd",
@@ -730,8 +742,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 33,
-      "totalContributions": 529,
-      "privateContributions": 406,
+      "totalContributions": 551,
+      "privateContributions": 428,
       "publicContributions": 123
     },
     {
@@ -754,8 +766,8 @@
       "company": "Cadmus",
       "twitterUsername": null,
       "followers": 32,
-      "totalContributions": 762,
-      "privateContributions": 724,
+      "totalContributions": 983,
+      "privateContributions": 945,
       "publicContributions": 38
     },
     {
@@ -771,16 +783,16 @@
       "publicContributions": 14
     },
     {
-      "login": "kocaqi",
-      "name": "Kleo Kocaqi",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/93770175?s=96&u=522b3fb2952587ecd16df9ca4ba278cca5187d3a&v=4",
+      "login": "ezekaj",
+      "name": "Elvi Zekaj",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/109224674?s=96&u=98b321f977eae8194da3ef296b81c81e3e792342&v=4",
       "location": "Tirana, Albania",
-      "company": null,
+      "company": "@zedigitaltech",
       "twitterUsername": null,
       "followers": 32,
-      "totalContributions": 213,
-      "privateContributions": 213,
-      "publicContributions": 0
+      "totalContributions": 9101,
+      "privateContributions": 8145,
+      "publicContributions": 956
     },
     {
       "login": "kukalajet",
@@ -789,46 +801,10 @@
       "location": "Tirana, Albania",
       "company": null,
       "twitterUsername": "kukalajet",
-      "followers": 32,
-      "totalContributions": 2998,
-      "privateContributions": 2746,
-      "publicContributions": 252
-    },
-    {
-      "login": "alifaraji64",
-      "name": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/59441233?s=96&v=4",
-      "location": "albania",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 31,
-      "totalContributions": 1,
-      "privateContributions": 0,
-      "publicContributions": 1
-    },
-    {
-      "login": "aldocano",
-      "name": "Aldo Cano",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/8085145?s=96&v=4",
-      "location": "Albania",
-      "company": null,
-      "twitterUsername": null,
       "followers": 30,
-      "totalContributions": 1062,
-      "privateContributions": 1060,
-      "publicContributions": 2
-    },
-    {
-      "login": "kristiprogri",
-      "name": "Kristi Progri",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/22702783?s=96&u=a75336d87da4008b2d91bab1c45ecd070d671675&v=4",
-      "location": "Tirana, Albania",
-      "company": null,
-      "twitterUsername": "KristiProgri",
-      "followers": 30,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
+      "totalContributions": 2929,
+      "privateContributions": 2703,
+      "publicContributions": 226
     },
     {
       "login": "theodhorpandeli",
@@ -838,33 +814,33 @@
       "company": null,
       "twitterUsername": null,
       "followers": 30,
-      "totalContributions": 13,
-      "privateContributions": 10,
-      "publicContributions": 3
+      "totalContributions": 29,
+      "privateContributions": 29,
+      "publicContributions": 0
     },
     {
-      "login": "AlbanXhepi21",
-      "name": "Alban Xhepi",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/77003884?s=96&u=951d9779f455af4e772ccfaab2b8f882a165cab3&v=4",
-      "location": "Tirana, Albania",
+      "login": "aldocano",
+      "name": "Aldo Cano",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/8085145?s=96&v=4",
+      "location": "Albania",
       "company": null,
       "twitterUsername": null,
       "followers": 29,
-      "totalContributions": 446,
-      "privateContributions": 279,
-      "publicContributions": 167
+      "totalContributions": 1066,
+      "privateContributions": 1064,
+      "publicContributions": 2
     },
     {
-      "login": "edyrkaj",
-      "name": "Eledi",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/2579367?s=96&u=c32f7b1fed60cfc5c49fae6daa1110a8f5ff0206&v=4",
-      "location": "Tirane, Albania",
-      "company": "E-Soft Solutions",
-      "twitterUsername": "edyrkaj",
+      "login": "alifaraji64",
+      "name": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/59441233?s=96&v=4",
+      "location": "albania",
+      "company": null,
+      "twitterUsername": null,
       "followers": 29,
-      "totalContributions": 1348,
-      "privateContributions": 1289,
-      "publicContributions": 59
+      "totalContributions": 1,
+      "privateContributions": 0,
+      "publicContributions": 1
     },
     {
       "login": "elisvathi",
@@ -886,8 +862,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 29,
-      "totalContributions": 547,
-      "privateContributions": 513,
+      "totalContributions": 574,
+      "privateContributions": 540,
       "publicContributions": 34
     },
     {
@@ -915,16 +891,40 @@
       "publicContributions": 0
     },
     {
-      "login": "fitimvata",
-      "name": "Fitim Vata",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/12052390?s=96&u=2a26ca191d236b9fb1721e9d6d2216615f3654b6&v=4",
+      "login": "edyrkaj",
+      "name": "Eledi",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2579367?s=96&u=c32f7b1fed60cfc5c49fae6daa1110a8f5ff0206&v=4",
       "location": "Tirane, Albania",
-      "company": "@new-media-communications",
-      "twitterUsername": "fitim_vata",
+      "company": "E-Soft Solutions",
+      "twitterUsername": "edyrkaj",
       "followers": 28,
-      "totalContributions": 3557,
-      "privateContributions": 3532,
-      "publicContributions": 25
+      "totalContributions": 1291,
+      "privateContributions": 1236,
+      "publicContributions": 55
+    },
+    {
+      "login": "ergishasani",
+      "name": "Ergis",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/93652055?s=96&u=902bccdda546478fb8c774ffbf11a44d992b2756&v=4",
+      "location": "Tirane, Albania",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 28,
+      "totalContributions": 2047,
+      "privateContributions": 1960,
+      "publicContributions": 87
+    },
+    {
+      "login": "kristiprogri",
+      "name": "Kristi Progri",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/22702783?s=96&u=a75336d87da4008b2d91bab1c45ecd070d671675&v=4",
+      "location": "Tirana, Albania",
+      "company": null,
+      "twitterUsername": "KristiProgri",
+      "followers": 28,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
     },
     {
       "login": "redjonzaci",
@@ -946,21 +946,9 @@
       "company": null,
       "twitterUsername": "lisajarber",
       "followers": 27,
-      "totalContributions": 399,
-      "privateContributions": 379,
+      "totalContributions": 448,
+      "privateContributions": 428,
       "publicContributions": 20
-    },
-    {
-      "login": "ergishasani",
-      "name": "Ergis",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/93652055?s=96&u=902bccdda546478fb8c774ffbf11a44d992b2756&v=4",
-      "location": "Tirane, Albania",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 27,
-      "totalContributions": 1754,
-      "privateContributions": 1669,
-      "publicContributions": 85
     },
     {
       "login": "joanizavalani",
@@ -970,21 +958,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 27,
-      "totalContributions": 34,
+      "totalContributions": 33,
       "privateContributions": 0,
-      "publicContributions": 34
-    },
-    {
-      "login": "klajdicaushi",
-      "name": "Klajdi Çaushi",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/76052877?s=96&u=8e571bd379bb8fe921c829623fbd781ca988a033&v=4",
-      "location": "Tirana",
-      "company": "CardoAI",
-      "twitterUsername": null,
-      "followers": 27,
-      "totalContributions": 6041,
-      "privateContributions": 6037,
-      "publicContributions": 4
+      "publicContributions": 33
     },
     {
       "login": "Zaaim-Halim",
@@ -1006,21 +982,21 @@
       "company": "@atisalbania",
       "twitterUsername": "muchasaj",
       "followers": 26,
-      "totalContributions": 392,
-      "privateContributions": 243,
-      "publicContributions": 149
+      "totalContributions": 471,
+      "privateContributions": 300,
+      "publicContributions": 171
     },
     {
-      "login": "Korabi123",
-      "name": "Korab Imeri",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/95239172?s=96&u=2293035c4617038a6bb0b2735794f15ab760fc1b&v=4",
-      "location": "Albania",
-      "company": null,
+      "login": "klajdicaushi",
+      "name": "Klajdi Çaushi",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/76052877?s=96&u=8e571bd379bb8fe921c829623fbd781ca988a033&v=4",
+      "location": "Tirana",
+      "company": "CardoAI",
       "twitterUsername": null,
       "followers": 26,
-      "totalContributions": 146,
-      "privateContributions": 97,
-      "publicContributions": 49
+      "totalContributions": 6421,
+      "privateContributions": 6417,
+      "publicContributions": 4
     },
     {
       "login": "virvihuta",
@@ -1030,9 +1006,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 26,
-      "totalContributions": 1477,
-      "privateContributions": 871,
-      "publicContributions": 606
+      "totalContributions": 1485,
+      "privateContributions": 876,
+      "publicContributions": 609
     },
     {
       "login": "Amarildoo",
@@ -1042,8 +1018,8 @@
       "company": "Freelance",
       "twitterUsername": null,
       "followers": 25,
-      "totalContributions": 395,
-      "privateContributions": 395,
+      "totalContributions": 402,
+      "privateContributions": 402,
       "publicContributions": 0
     },
     {
@@ -1054,33 +1030,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 25,
-      "totalContributions": 1131,
-      "privateContributions": 1124,
+      "totalContributions": 1148,
+      "privateContributions": 1141,
       "publicContributions": 7
     },
     {
-      "login": "ErsiHoxholli",
-      "name": "Ersi Hoxholli",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/108173531?s=96&u=832c5b59b9b4d983f162de457876d52e7ea10d83&v=4",
-      "location": "Tiranë, Albania",
-      "company": "Happy Pay",
-      "twitterUsername": null,
+      "login": "fitimvata",
+      "name": "Fitim Vata",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/12052390?s=96&u=2a26ca191d236b9fb1721e9d6d2216615f3654b6&v=4",
+      "location": "Tirane, Albania",
+      "company": "@new-media-communications",
+      "twitterUsername": "fitim_vata",
       "followers": 25,
-      "totalContributions": 1599,
-      "privateContributions": 1478,
-      "publicContributions": 121
-    },
-    {
-      "login": "fdeliu",
-      "name": "Flamur Deliu",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/43107323?s=96&v=4",
-      "location": "Tirana, Albania",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 25,
-      "totalContributions": 1071,
-      "privateContributions": 1071,
-      "publicContributions": 0
+      "totalContributions": 3691,
+      "privateContributions": 3666,
+      "publicContributions": 25
     },
     {
       "login": "GentBajko",
@@ -1090,9 +1054,21 @@
       "company": "@DiceMasterIO",
       "twitterUsername": null,
       "followers": 25,
-      "totalContributions": 4740,
-      "privateContributions": 2201,
-      "publicContributions": 2539
+      "totalContributions": 4813,
+      "privateContributions": 2188,
+      "publicContributions": 2625
+    },
+    {
+      "login": "Korabi123",
+      "name": "Korab Imeri",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/95239172?s=96&u=2293035c4617038a6bb0b2735794f15ab760fc1b&v=4",
+      "location": "Albania",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 25,
+      "totalContributions": 145,
+      "privateContributions": 97,
+      "publicContributions": 48
     },
     {
       "login": "abrahaj",
@@ -1114,8 +1090,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 24,
-      "totalContributions": 358,
-      "privateContributions": 358,
+      "totalContributions": 458,
+      "privateContributions": 458,
       "publicContributions": 0
     },
     {
@@ -1128,6 +1104,18 @@
       "followers": 24,
       "totalContributions": 0,
       "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
+      "login": "fdeliu",
+      "name": "Flamur Deliu",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/43107323?s=96&v=4",
+      "location": "Tirana, Albania",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 24,
+      "totalContributions": 1066,
+      "privateContributions": 1066,
       "publicContributions": 0
     },
     {
@@ -1150,9 +1138,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 24,
-      "totalContributions": 7301,
-      "privateContributions": 5903,
-      "publicContributions": 1398
+      "totalContributions": 7497,
+      "privateContributions": 6053,
+      "publicContributions": 1444
     },
     {
       "login": "arsildo",
@@ -1162,8 +1150,8 @@
       "company": null,
       "twitterUsername": "arsildo1_",
       "followers": 23,
-      "totalContributions": 894,
-      "privateContributions": 674,
+      "totalContributions": 1006,
+      "privateContributions": 786,
       "publicContributions": 220
     },
     {
@@ -1198,9 +1186,21 @@
       "company": "Toptal",
       "twitterUsername": null,
       "followers": 23,
-      "totalContributions": 2124,
-      "privateContributions": 2104,
+      "totalContributions": 2260,
+      "privateContributions": 2240,
       "publicContributions": 20
+    },
+    {
+      "login": "ErsiHoxholli",
+      "name": "Ersi Hoxholli",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/108173531?s=96&u=832c5b59b9b4d983f162de457876d52e7ea10d83&v=4",
+      "location": "Tiranë, Albania",
+      "company": "Happy Pay",
+      "twitterUsername": null,
+      "followers": 23,
+      "totalContributions": 1639,
+      "privateContributions": 1518,
+      "publicContributions": 121
     },
     {
       "login": "everythingisunavailable",
@@ -1210,9 +1210,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 23,
-      "totalContributions": 61,
-      "privateContributions": 39,
-      "publicContributions": 22
+      "totalContributions": 45,
+      "privateContributions": 40,
+      "publicContributions": 5
     },
     {
       "login": "FatjonRrapaj",
@@ -1222,9 +1222,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 23,
-      "totalContributions": 35,
+      "totalContributions": 103,
+      "privateContributions": 17,
+      "publicContributions": 86
+    },
+    {
+      "login": "infiniteb4ths",
+      "name": "˗ˏˋ haneul. ₊˚ ⊹",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/317288881?s=96&u=722ad4d117f7966f75e7da4e1b25a2ea50e09c60&v=4",
+      "location": "albania",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 23,
+      "totalContributions": 1,
       "privateContributions": 0,
-      "publicContributions": 35
+      "publicContributions": 1
     },
     {
       "login": "JoraKasapi",
@@ -1237,6 +1249,18 @@
       "totalContributions": 1,
       "privateContributions": 0,
       "publicContributions": 1
+    },
+    {
+      "login": "rexhinokovaci",
+      "name": "Rexhino Kovaci",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/55946528?s=96&u=128644cb6aa22051d3e3d4d64389d84b2d7acaa1&v=4",
+      "location": "Albania",
+      "company": "@modexgit",
+      "twitterUsername": null,
+      "followers": 23,
+      "totalContributions": 1586,
+      "privateContributions": 1356,
+      "publicContributions": 230
     },
     {
       "login": "alan00023",
@@ -1258,9 +1282,9 @@
       "company": "42 Tirana",
       "twitterUsername": null,
       "followers": 22,
-      "totalContributions": 192,
+      "totalContributions": 174,
       "privateContributions": 40,
-      "publicContributions": 152
+      "publicContributions": 134
     },
     {
       "login": "eltonbasha",
@@ -1270,8 +1294,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 22,
-      "totalContributions": 820,
-      "privateContributions": 820,
+      "totalContributions": 773,
+      "privateContributions": 773,
       "publicContributions": 0
     },
     {
@@ -1282,8 +1306,8 @@
       "company": "Freelancer",
       "twitterUsername": "edMilushi",
       "followers": 22,
-      "totalContributions": 11314,
-      "privateContributions": 11286,
+      "totalContributions": 11661,
+      "privateContributions": 11633,
       "publicContributions": 28
     },
     {
@@ -1294,21 +1318,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 22,
-      "totalContributions": 4506,
-      "privateContributions": 4506,
+      "totalContributions": 4722,
+      "privateContributions": 4722,
       "publicContributions": 0
-    },
-    {
-      "login": "infiniteb4ths",
-      "name": "˗ˏˋ haneul. ₊˚ ⊹",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/317288881?s=96&u=722ad4d117f7966f75e7da4e1b25a2ea50e09c60&v=4",
-      "location": "albania",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 22,
-      "totalContributions": 1,
-      "privateContributions": 0,
-      "publicContributions": 1
     },
     {
       "login": "kristiker",
@@ -1318,33 +1330,33 @@
       "company": null,
       "twitterUsername": null,
       "followers": 22,
-      "totalContributions": 684,
-      "privateContributions": 0,
-      "publicContributions": 684
+      "totalContributions": 2496,
+      "privateContributions": 1832,
+      "publicContributions": 664
     },
     {
-      "login": "rexhinokovaci",
-      "name": "Rexhino Kovaci",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/55946528?s=96&u=128644cb6aa22051d3e3d4d64389d84b2d7acaa1&v=4",
-      "location": "Albania",
-      "company": "@modexgit",
-      "twitterUsername": null,
-      "followers": 22,
-      "totalContributions": 1570,
-      "privateContributions": 1340,
-      "publicContributions": 230
-    },
-    {
-      "login": "ani12321",
-      "name": "Rushan Xhaja",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/3965508?s=96&u=cf3080931822f4a10d0b8d31f39157f43e72e15b&v=4",
-      "location": "Tirane, Albania",
+      "login": "mirkosio",
+      "name": "Mirko Gagu",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/141582169?s=96&u=7f38bc93bd8075b36cc8916140afbca5b91f488b&v=4",
+      "location": "Italy/Albania",
       "company": null,
       "twitterUsername": null,
-      "followers": 21,
-      "totalContributions": 575,
-      "privateContributions": 569,
-      "publicContributions": 6
+      "followers": 22,
+      "totalContributions": 336,
+      "privateContributions": 0,
+      "publicContributions": 336
+    },
+    {
+      "login": "xray700r",
+      "name": "Moisi Xhaferaj",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/36812668?s=96&u=bfd42cc4a5dce59d46531dfd974e6abeec7942eb&v=4",
+      "location": "Albania",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 22,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
     },
     {
       "login": "imedonii",
@@ -1354,9 +1366,9 @@
       "company": null,
       "twitterUsername": "imedonii",
       "followers": 21,
-      "totalContributions": 1792,
-      "privateContributions": 1782,
-      "publicContributions": 10
+      "totalContributions": 1802,
+      "privateContributions": 1795,
+      "publicContributions": 7
     },
     {
       "login": "MaryOJob",
@@ -1366,21 +1378,9 @@
       "company": "HDY Haus",
       "twitterUsername": "maryojob",
       "followers": 21,
-      "totalContributions": 831,
-      "privateContributions": 462,
+      "totalContributions": 1083,
+      "privateContributions": 714,
       "publicContributions": 369
-    },
-    {
-      "login": "mirkosio",
-      "name": "Mirko Gagu",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/141582169?s=96&u=7f38bc93bd8075b36cc8916140afbca5b91f488b&v=4",
-      "location": "Italy/Albania",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 21,
-      "totalContributions": 291,
-      "privateContributions": 0,
-      "publicContributions": 291
     },
     {
       "login": "Orest-Z",
@@ -1390,21 +1390,21 @@
       "company": "Red Team Albania",
       "twitterUsername": null,
       "followers": 21,
-      "totalContributions": 3112,
-      "privateContributions": 1323,
-      "publicContributions": 1789
+      "totalContributions": 3124,
+      "privateContributions": 1324,
+      "publicContributions": 1800
     },
     {
-      "login": "xray700r",
-      "name": "Moisi Xhaferaj",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/36812668?s=96&u=bfd42cc4a5dce59d46531dfd974e6abeec7942eb&v=4",
-      "location": "Albania",
+      "login": "ani12321",
+      "name": "Rushan Xhaja",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/3965508?s=96&u=cf3080931822f4a10d0b8d31f39157f43e72e15b&v=4",
+      "location": "Tirane, Albania",
       "company": null,
       "twitterUsername": null,
-      "followers": 21,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
+      "followers": 20,
+      "totalContributions": 581,
+      "privateContributions": 575,
+      "publicContributions": 6
     },
     {
       "login": "dkapexhiu",
@@ -1426,8 +1426,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 20,
-      "totalContributions": 2,
-      "privateContributions": 2,
+      "totalContributions": 11,
+      "privateContributions": 11,
       "publicContributions": 0
     },
     {
@@ -1438,9 +1438,9 @@
       "company": "CardoAI",
       "twitterUsername": null,
       "followers": 20,
-      "totalContributions": 8,
+      "totalContributions": 12,
       "privateContributions": 0,
-      "publicContributions": 8
+      "publicContributions": 12
     },
     {
       "login": "khabili31",
@@ -1486,9 +1486,9 @@
       "company": "Tarmac",
       "twitterUsername": null,
       "followers": 20,
-      "totalContributions": 72,
+      "totalContributions": 69,
       "privateContributions": 0,
-      "publicContributions": 72
+      "publicContributions": 69
     },
     {
       "login": "mariglenpupa",
@@ -1498,8 +1498,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 20,
-      "totalContributions": 225,
-      "privateContributions": 222,
+      "totalContributions": 205,
+      "privateContributions": 202,
       "publicContributions": 3
     },
     {
@@ -1510,9 +1510,9 @@
       "company": "@cored-al",
       "twitterUsername": null,
       "followers": 20,
-      "totalContributions": 1164,
-      "privateContributions": 1130,
-      "publicContributions": 34
+      "totalContributions": 1147,
+      "privateContributions": 1108,
+      "publicContributions": 39
     },
     {
       "login": "rei-arifi",
@@ -1522,9 +1522,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 20,
-      "totalContributions": 1522,
-      "privateContributions": 1446,
-      "publicContributions": 76
+      "totalContributions": 1437,
+      "privateContributions": 1362,
+      "publicContributions": 75
     },
     {
       "login": "alvinkonda",
@@ -1534,9 +1534,9 @@
       "company": "KondaSoft",
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 844,
+      "totalContributions": 854,
       "privateContributions": 0,
-      "publicContributions": 844
+      "publicContributions": 854
     },
     {
       "login": "eduardlleshi",
@@ -1546,8 +1546,8 @@
       "company": "Toptal",
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 3264,
-      "privateContributions": 3263,
+      "totalContributions": 3138,
+      "privateContributions": 3137,
       "publicContributions": 1
     },
     {
@@ -1558,8 +1558,8 @@
       "company": "@scylladb",
       "twitterUsername": "gjergjiramku",
       "followers": 19,
-      "totalContributions": 432,
-      "privateContributions": 217,
+      "totalContributions": 431,
+      "privateContributions": 216,
       "publicContributions": 215
     },
     {
@@ -1594,9 +1594,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 2475,
-      "privateContributions": 2300,
+      "totalContributions": 2719,
+      "privateContributions": 2544,
       "publicContributions": 175
+    },
+    {
+      "login": "algent-al",
+      "name": "Algent Albrahimi",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/46356616?s=96&u=c488ce6f1089332191ca2e85c1d37ef7dd5488bb&v=4",
+      "location": "Durres, Albania",
+      "company": null,
+      "twitterUsername": "al_genti",
+      "followers": 18,
+      "totalContributions": 41,
+      "privateContributions": 0,
+      "publicContributions": 41
     },
     {
       "login": "ArsiHoxha",
@@ -1623,18 +1635,6 @@
       "publicContributions": 0
     },
     {
-      "login": "Clyde21-dev",
-      "name": "Klajdi Dhana",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/124563430?s=96&u=4e4f6f14684d915e46e8b7cbb399e61acc0b7bfd&v=4",
-      "location": "Tirana, Albania",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 18,
-      "totalContributions": 11,
-      "privateContributions": 0,
-      "publicContributions": 11
-    },
-    {
       "login": "edisonneza",
       "name": "Edison Neza",
       "avatarUrl": "https://avatars.githubusercontent.com/u/21251453?s=96&u=01b85152a84b5c283b1ee03072ee80b25a5ad357&v=4",
@@ -1642,8 +1642,8 @@
       "company": "B2Tech - Sports Betting & Gaming",
       "twitterUsername": "edisonneza",
       "followers": 18,
-      "totalContributions": 1689,
-      "privateContributions": 1678,
+      "totalContributions": 1710,
+      "privateContributions": 1699,
       "publicContributions": 11
     },
     {
@@ -1666,8 +1666,8 @@
       "company": "Nexgen Cloud",
       "twitterUsername": null,
       "followers": 18,
-      "totalContributions": 125,
-      "privateContributions": 125,
+      "totalContributions": 127,
+      "privateContributions": 127,
       "publicContributions": 0
     },
     {
@@ -1702,8 +1702,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 18,
-      "totalContributions": 202,
-      "privateContributions": 104,
+      "totalContributions": 210,
+      "privateContributions": 112,
       "publicContributions": 98
     },
     {
@@ -1714,21 +1714,9 @@
       "company": null,
       "twitterUsername": "ThomajAdela",
       "followers": 17,
-      "totalContributions": 9,
+      "totalContributions": 12,
       "privateContributions": 0,
-      "publicContributions": 9
-    },
-    {
-      "login": "algent-al",
-      "name": "Algent Albrahimi",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/46356616?s=96&u=c488ce6f1089332191ca2e85c1d37ef7dd5488bb&v=4",
-      "location": "Durres, Albania",
-      "company": null,
-      "twitterUsername": "al_genti",
-      "followers": 17,
-      "totalContributions": 41,
-      "privateContributions": 0,
-      "publicContributions": 41
+      "publicContributions": 12
     },
     {
       "login": "dbaboci",
@@ -1738,8 +1726,8 @@
       "company": "getlayer.xyz",
       "twitterUsername": "dbaboci",
       "followers": 17,
-      "totalContributions": 894,
-      "privateContributions": 861,
+      "totalContributions": 753,
+      "privateContributions": 720,
       "publicContributions": 33
     },
     {
@@ -1779,18 +1767,6 @@
       "publicContributions": 0
     },
     {
-      "login": "Jorgo55",
-      "name": "Jorgo Bardho",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/106196037?s=96&u=1e6beacdfe6d0c3a39379b5147f88c15517a703c&v=4",
-      "location": "Albania, Tirana",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 17,
-      "totalContributions": 9777,
-      "privateContributions": 9776,
-      "publicContributions": 1
-    },
-    {
       "login": "jozefini",
       "name": "Jozefin B.",
       "avatarUrl": "https://avatars.githubusercontent.com/u/21162347?s=96&u=7405ea44b679621b085afd1c65e6cf1d90e00e24&v=4",
@@ -1798,21 +1774,9 @@
       "company": "@codja",
       "twitterUsername": null,
       "followers": 17,
-      "totalContributions": 4965,
-      "privateContributions": 4941,
-      "publicContributions": 24
-    },
-    {
-      "login": "kleamertiri",
-      "name": "Klea Mertiri",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/105167291?s=96&u=4721eef08e1a7455bc09b53c88521eeecd5eb827&v=4",
-      "location": "Tirana, Albania",
-      "company": "Lufthansa Industry Solutions",
-      "twitterUsername": null,
-      "followers": 17,
-      "totalContributions": 10,
-      "privateContributions": 10,
-      "publicContributions": 0
+      "totalContributions": 5251,
+      "privateContributions": 5212,
+      "publicContributions": 39
     },
     {
       "login": "klintmane",
@@ -1822,20 +1786,8 @@
       "company": null,
       "twitterUsername": "klintmane",
       "followers": 17,
-      "totalContributions": 1143,
-      "privateContributions": 1143,
-      "publicContributions": 0
-    },
-    {
-      "login": "Mariglendoda",
-      "name": "Mariglen Doda",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/47455332?s=96&u=3a23ee21104494240f07e91c9939bfddd39085ed&v=4",
-      "location": "Tirana, Albania",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 17,
-      "totalContributions": 370,
-      "privateContributions": 370,
+      "totalContributions": 1131,
+      "privateContributions": 1131,
       "publicContributions": 0
     },
     {
@@ -1851,28 +1803,16 @@
       "publicContributions": 16
     },
     {
-      "login": "NuniTelo",
-      "name": "Naun Telo",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/24767579?s=96&u=2ac3984308510761454e266d922d22f461ad2c8d&v=4",
-      "location": "Albania",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 17,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
-      "login": "bdushi",
-      "name": "Bruno Dushi",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/7293957?s=96&v=4",
+      "login": "Clyde21-dev",
+      "name": "Klajdi Dhana",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/124563430?s=96&u=4e4f6f14684d915e46e8b7cbb399e61acc0b7bfd&v=4",
       "location": "Tirana, Albania",
       "company": null,
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 237,
-      "privateContributions": 234,
-      "publicContributions": 3
+      "totalContributions": 11,
+      "privateContributions": 0,
+      "publicContributions": 11
     },
     {
       "login": "E000M",
@@ -1899,6 +1839,18 @@
       "publicContributions": 0
     },
     {
+      "login": "Elton47",
+      "name": "Elton Memishaj",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/11498437?s=96&u=12baa054ca4a4a857ca9187c8d19102484f3bf30&v=4",
+      "location": "Tirana, Albania",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 16,
+      "totalContributions": 7110,
+      "privateContributions": 7110,
+      "publicContributions": 0
+    },
+    {
       "login": "getson",
       "name": "Getson Cela",
       "avatarUrl": "https://avatars.githubusercontent.com/u/10776429?s=96&u=d2bd9862aae9b33074f109a6741dce73e3a33952&v=4",
@@ -1911,6 +1863,18 @@
       "publicContributions": 1
     },
     {
+      "login": "kleamertiri",
+      "name": "Klea Mertiri",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/105167291?s=96&u=4721eef08e1a7455bc09b53c88521eeecd5eb827&v=4",
+      "location": "Tirana, Albania",
+      "company": "Lufthansa Industry Solutions",
+      "twitterUsername": null,
+      "followers": 16,
+      "totalContributions": 10,
+      "privateContributions": 10,
+      "publicContributions": 0
+    },
+    {
       "login": "klodianshaba",
       "name": "Klodian shaba",
       "avatarUrl": "https://avatars.githubusercontent.com/u/24659571?s=96&u=359ce96a71b04dab266d7323d322f30d1702bba7&v=4",
@@ -1918,8 +1882,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 1056,
-      "privateContributions": 1055,
+      "totalContributions": 1035,
+      "privateContributions": 1034,
       "publicContributions": 1
     },
     {
@@ -1935,6 +1899,18 @@
       "publicContributions": 4
     },
     {
+      "login": "Mariglendoda",
+      "name": "Mariglen Doda",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/47455332?s=96&u=3a23ee21104494240f07e91c9939bfddd39085ed&v=4",
+      "location": "Tirana, Albania",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 16,
+      "totalContributions": 377,
+      "privateContributions": 377,
+      "publicContributions": 0
+    },
+    {
       "login": "MateosXhukellari",
       "name": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/210402974?s=96&u=b2576dfc159cb0502fc01a7a3c27349a36534a79&v=4",
@@ -1942,9 +1918,21 @@
       "company": "@redteamalbania",
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 1229,
-      "privateContributions": 866,
-      "publicContributions": 363
+      "totalContributions": 1339,
+      "privateContributions": 931,
+      "publicContributions": 408
+    },
+    {
+      "login": "bdushi",
+      "name": "Bruno Dushi",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/7293957?s=96&v=4",
+      "location": "Tirana, Albania",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 15,
+      "totalContributions": 223,
+      "privateContributions": 220,
+      "publicContributions": 3
     },
     {
       "login": "denim02",
@@ -1954,21 +1942,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 539,
-      "privateContributions": 533,
+      "totalContributions": 530,
+      "privateContributions": 524,
       "publicContributions": 6
-    },
-    {
-      "login": "Elton47",
-      "name": "Elton Memishaj",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/11498437?s=96&u=12baa054ca4a4a857ca9187c8d19102484f3bf30&v=4",
-      "location": "Tirana, Albania",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 15,
-      "totalContributions": 6168,
-      "privateContributions": 6168,
-      "publicContributions": 0
     },
     {
       "login": "endrilickollari",
@@ -1978,9 +1954,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 1223,
-      "privateContributions": 939,
-      "publicContributions": 284
+      "totalContributions": 1158,
+      "privateContributions": 909,
+      "publicContributions": 249
     },
     {
       "login": "erioncuni85",
@@ -1990,8 +1966,8 @@
       "company": "Almotech",
       "twitterUsername": "erioncuni",
       "followers": 15,
-      "totalContributions": 1255,
-      "privateContributions": 1254,
+      "totalContributions": 1251,
+      "privateContributions": 1250,
       "publicContributions": 1
     },
     {
@@ -2019,16 +1995,16 @@
       "publicContributions": 0
     },
     {
-      "login": "klevisndoka",
-      "name": "Klevis Ndoka",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/3813023?s=96&v=4",
-      "location": "Tirane, Albania",
+      "login": "Jorgo55",
+      "name": "Jorgo Bardho",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/106196037?s=96&u=1e6beacdfe6d0c3a39379b5147f88c15517a703c&v=4",
+      "location": "Albania, Tirana",
       "company": null,
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 5512,
-      "privateContributions": 5368,
-      "publicContributions": 144
+      "totalContributions": 9382,
+      "privateContributions": 9381,
+      "publicContributions": 1
     },
     {
       "login": "kolpaja",
@@ -2038,9 +2014,9 @@
       "company": "@Ihsan-Apps @Code-With-Koli",
       "twitterUsername": "kolpaja28",
       "followers": 15,
-      "totalContributions": 1005,
-      "privateContributions": 948,
-      "publicContributions": 57
+      "totalContributions": 1040,
+      "privateContributions": 985,
+      "publicContributions": 55
     },
     {
       "login": "matthewfowles",
@@ -2050,9 +2026,21 @@
       "company": "Fowles Labs OÜ",
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 1248,
-      "privateContributions": 1224,
+      "totalContributions": 1293,
+      "privateContributions": 1269,
       "publicContributions": 24
+    },
+    {
+      "login": "NuniTelo",
+      "name": "Naun Telo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/24767579?s=96&u=2ac3984308510761454e266d922d22f461ad2c8d&v=4",
+      "location": "Albania",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 15,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
     },
     {
       "login": "reibengu",
@@ -2062,21 +2050,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 745,
-      "privateContributions": 743,
+      "totalContributions": 731,
+      "privateContributions": 729,
       "publicContributions": 2
-    },
-    {
-      "login": "admirimkorici",
-      "name": "Admirim Korici",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/82025628?s=96&u=46b085af86f9aadf9680004ddadecbe174fd06fa&v=4",
-      "location": "Tirana, Albania",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 14,
-      "totalContributions": 10,
-      "privateContributions": 10,
-      "publicContributions": 0
     },
     {
       "login": "albinaboshku",
@@ -2086,8 +2062,8 @@
       "company": "sabicom",
       "twitterUsername": null,
       "followers": 14,
-      "totalContributions": 328,
-      "privateContributions": 328,
+      "totalContributions": 322,
+      "privateContributions": 322,
       "publicContributions": 0
     },
     {
@@ -2098,8 +2074,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 14,
-      "totalContributions": 38,
-      "privateContributions": 37,
+      "totalContributions": 52,
+      "privateContributions": 51,
       "publicContributions": 1
     },
     {
@@ -2110,8 +2086,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 14,
-      "totalContributions": 6502,
-      "privateContributions": 6404,
+      "totalContributions": 6783,
+      "privateContributions": 6685,
       "publicContributions": 98
     },
     {
@@ -2122,8 +2098,8 @@
       "company": "Solstice Digital Solutions BV",
       "twitterUsername": "enesbala_",
       "followers": 14,
-      "totalContributions": 5449,
-      "privateContributions": 4212,
+      "totalContributions": 5168,
+      "privateContributions": 3931,
       "publicContributions": 1237
     },
     {
@@ -2134,9 +2110,9 @@
       "company": null,
       "twitterUsername": "GertiOzuni",
       "followers": 14,
-      "totalContributions": 3,
+      "totalContributions": 0,
       "privateContributions": 0,
-      "publicContributions": 3
+      "publicContributions": 0
     },
     {
       "login": "IcyDrae",
@@ -2146,9 +2122,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 14,
-      "totalContributions": 475,
+      "totalContributions": 461,
       "privateContributions": 13,
-      "publicContributions": 462
+      "publicContributions": 448
     },
     {
       "login": "kiltonpisli",
@@ -2163,28 +2139,16 @@
       "publicContributions": 0
     },
     {
-      "login": "klajdm",
-      "name": "Klajdi Murataj",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/94566484?s=96&u=46743aef5f86921a5040239ce6fd7cc1f0394398&v=4",
-      "location": "Tirana, Albania",
+      "login": "klevisndoka",
+      "name": "Klevis Ndoka",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/3813023?s=96&v=4",
+      "location": "Tirane, Albania",
       "company": null,
       "twitterUsername": null,
       "followers": 14,
-      "totalContributions": 1796,
-      "privateContributions": 1410,
-      "publicContributions": 386
-    },
-    {
-      "login": "ronadabasha",
-      "name": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/163303141?s=96&v=4",
-      "location": "Tirana, Albania",
-      "company": "Freelance, prepend GmbH, ikubINFO, Manoolia, NMC",
-      "twitterUsername": null,
-      "followers": 14,
-      "totalContributions": 9,
-      "privateContributions": 0,
-      "publicContributions": 9
+      "totalContributions": 5487,
+      "privateContributions": 5343,
+      "publicContributions": 144
     },
     {
       "login": "RUBINELEZI",
@@ -2194,8 +2158,8 @@
       "company": "Freelance",
       "twitterUsername": null,
       "followers": 14,
-      "totalContributions": 124,
-      "privateContributions": 119,
+      "totalContributions": 109,
+      "privateContributions": 104,
       "publicContributions": 5
     },
     {
@@ -2230,21 +2194,21 @@
       "company": "Softup Technologies (https://softup.co/)",
       "twitterUsername": null,
       "followers": 14,
-      "totalContributions": 2330,
-      "privateContributions": 2330,
+      "totalContributions": 2460,
+      "privateContributions": 2460,
       "publicContributions": 0
     },
     {
-      "login": "asubaruwrxsti",
-      "name": "Arlind Ismalaja",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/60890408?s=96&u=1785add7f19047dc25a783047a943971b034d13b&v=4",
-      "location": "Albania",
+      "login": "admirimkorici",
+      "name": "Admirim Korici",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/82025628?s=96&u=46b085af86f9aadf9680004ddadecbe174fd06fa&v=4",
+      "location": "Tirana, Albania",
       "company": null,
       "twitterUsername": null,
       "followers": 13,
-      "totalContributions": 549,
-      "privateContributions": 504,
-      "publicContributions": 45
+      "totalContributions": 9,
+      "privateContributions": 9,
+      "publicContributions": 0
     },
     {
       "login": "aurelhoxha",
@@ -2266,9 +2230,21 @@
       "company": "@kirschbaum-development",
       "twitterUsername": "belisar",
       "followers": 13,
-      "totalContributions": 3587,
-      "privateContributions": 3570,
+      "totalContributions": 3985,
+      "privateContributions": 3968,
       "publicContributions": 17
+    },
+    {
+      "login": "cetijunior",
+      "name": "CJ",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/78642663?s=96&u=ed15480a43db568ac9a4ddb0081714fead0e8871&v=4",
+      "location": "Tirana",
+      "company": "CA Web Services",
+      "twitterUsername": "cplusplusj",
+      "followers": 13,
+      "totalContributions": 1241,
+      "privateContributions": 1116,
+      "publicContributions": 125
     },
     {
       "login": "Ebubeker",
@@ -2278,9 +2254,9 @@
       "company": "Plan4Better",
       "twitterUsername": null,
       "followers": 13,
-      "totalContributions": 161,
+      "totalContributions": 156,
       "privateContributions": 0,
-      "publicContributions": 161
+      "publicContributions": 156
     },
     {
       "login": "elisbyberi",
@@ -2302,8 +2278,8 @@
       "company": "Elite Station",
       "twitterUsername": "ennx00",
       "followers": 13,
-      "totalContributions": 2222,
-      "privateContributions": 2222,
+      "totalContributions": 2282,
+      "privateContributions": 2282,
       "publicContributions": 0
     },
     {
@@ -2314,8 +2290,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 13,
-      "totalContributions": 414,
-      "privateContributions": 414,
+      "totalContributions": 415,
+      "privateContributions": 415,
       "publicContributions": 0
     },
     {
@@ -2326,8 +2302,8 @@
       "company": "EPAM",
       "twitterUsername": "ezhupa99",
       "followers": 13,
-      "totalContributions": 292,
-      "privateContributions": 249,
+      "totalContributions": 269,
+      "privateContributions": 226,
       "publicContributions": 43
     },
     {
@@ -2338,9 +2314,9 @@
       "company": null,
       "twitterUsername": "itssilver21",
       "followers": 13,
-      "totalContributions": 56,
+      "totalContributions": 57,
       "privateContributions": 0,
-      "publicContributions": 56
+      "publicContributions": 57
     },
     {
       "login": "karanxhajoana",
@@ -2350,9 +2326,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 13,
-      "totalContributions": 451,
-      "privateContributions": 451,
+      "totalContributions": 424,
+      "privateContributions": 424,
       "publicContributions": 0
+    },
+    {
+      "login": "klajdm",
+      "name": "Klajdi Murataj",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/94566484?s=96&u=46743aef5f86921a5040239ce6fd7cc1f0394398&v=4",
+      "location": "Tirana, Albania",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 13,
+      "totalContributions": 1803,
+      "privateContributions": 1410,
+      "publicContributions": 393
     },
     {
       "login": "numbhill",
@@ -2367,6 +2355,18 @@
       "publicContributions": 10
     },
     {
+      "login": "ronadabasha",
+      "name": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/163303141?s=96&v=4",
+      "location": "Tirana, Albania",
+      "company": "Freelance, prepend GmbH, ikubINFO, Manoolia, NMC",
+      "twitterUsername": null,
+      "followers": 13,
+      "totalContributions": 9,
+      "privateContributions": 0,
+      "publicContributions": 9
+    },
+    {
       "login": "rshtishi",
       "name": "Rando Shtishi",
       "avatarUrl": "https://avatars.githubusercontent.com/u/42577665?s=96&u=ae40d6848b6b29892272587b994ed299c8623d55&v=4",
@@ -2374,8 +2374,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 13,
-      "totalContributions": 428,
-      "privateContributions": 428,
+      "totalContributions": 423,
+      "privateContributions": 423,
       "publicContributions": 0
     },
     {
@@ -2386,8 +2386,8 @@
       "company": "@sajdoko @Laravel @WordPress",
       "twitterUsername": null,
       "followers": 13,
-      "totalContributions": 2798,
-      "privateContributions": 2789,
+      "totalContributions": 3452,
+      "privateContributions": 3443,
       "publicContributions": 9
     },
     {
@@ -2398,9 +2398,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 225,
+      "totalContributions": 221,
       "privateContributions": 177,
-      "publicContributions": 48
+      "publicContributions": 44
     },
     {
       "login": "andrixh",
@@ -2463,16 +2463,16 @@
       "publicContributions": 0
     },
     {
-      "login": "cetijunior",
-      "name": "CJ",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/78642663?s=96&u=ed15480a43db568ac9a4ddb0081714fead0e8871&v=4",
+      "login": "edmirjano",
+      "name": "Edmirjano Preci",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/48261411?s=96&u=d97ea4dcb8f952be6978c8f67b77587068295a35&v=4",
       "location": "Tirana",
-      "company": "CA Web Services",
-      "twitterUsername": "cplusplusj",
+      "company": "@square-al",
+      "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 1208,
-      "privateContributions": 1086,
-      "publicContributions": 122
+      "totalContributions": 1835,
+      "privateContributions": 1679,
+      "publicContributions": 156
     },
     {
       "login": "eriuni",
@@ -2506,8 +2506,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 520,
-      "privateContributions": 515,
+      "totalContributions": 558,
+      "privateContributions": 553,
       "publicContributions": 5
     },
     {
@@ -2518,9 +2518,21 @@
       "company": null,
       "twitterUsername": "geraldnako",
       "followers": 12,
-      "totalContributions": 2164,
-      "privateContributions": 2156,
+      "totalContributions": 2166,
+      "privateContributions": 2158,
       "publicContributions": 8
+    },
+    {
+      "login": "Joni1695",
+      "name": "Joni Seraj",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/37462422?s=96&u=e8433e08755fd923eb9a58a75206096783ce8d22&v=4",
+      "location": "Tirane, Albania",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 12,
+      "totalContributions": 1471,
+      "privateContributions": 1470,
+      "publicContributions": 1
     },
     {
       "login": "JonJakova",
@@ -2530,8 +2542,8 @@
       "company": "Software Engineer at Currant s.r.l",
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 97,
-      "privateContributions": 97,
+      "totalContributions": 91,
+      "privateContributions": 91,
       "publicContributions": 0
     },
     {
@@ -2542,8 +2554,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 3331,
-      "privateContributions": 3323,
+      "totalContributions": 3375,
+      "privateContributions": 3367,
       "publicContributions": 8
     },
     {
@@ -2563,11 +2575,11 @@
       "name": "kristokallfa",
       "avatarUrl": "https://avatars.githubusercontent.com/u/103208424?s=96&v=4",
       "location": "Tirana, Albania",
-      "company": "@kreatx",
+      "company": "Kreatx",
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 2751,
-      "privateContributions": 2744,
+      "totalContributions": 2776,
+      "privateContributions": 2769,
       "publicContributions": 7
     },
     {
@@ -2602,21 +2614,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 1440,
-      "privateContributions": 1412,
+      "totalContributions": 1477,
+      "privateContributions": 1449,
       "publicContributions": 28
-    },
-    {
-      "login": "masteralb",
-      "name": "Masteralb",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/2469369?s=96&u=fd86736926c93f9b496c3c72e501eb05585a388f&v=4",
-      "location": "Tirana",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 12,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
     },
     {
       "login": "microbouji",
@@ -2638,9 +2638,9 @@
       "company": null,
       "twitterUsername": "Aldo_006_",
       "followers": 12,
-      "totalContributions": 3236,
-      "privateContributions": 3200,
-      "publicContributions": 36
+      "totalContributions": 3120,
+      "privateContributions": 3081,
+      "publicContributions": 39
     },
     {
       "login": "alteocaka",
@@ -2650,8 +2650,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 11,
-      "totalContributions": 167,
-      "privateContributions": 136,
+      "totalContributions": 148,
+      "privateContributions": 117,
       "publicContributions": 31
     },
     {
@@ -2662,9 +2662,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 11,
-      "totalContributions": 1836,
-      "privateContributions": 1761,
-      "publicContributions": 75
+      "totalContributions": 1855,
+      "privateContributions": 1772,
+      "publicContributions": 83
     },
     {
       "login": "arben-fisnik",
@@ -2698,9 +2698,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 11,
-      "totalContributions": 2676,
-      "privateContributions": 2645,
-      "publicContributions": 31
+      "totalContributions": 3010,
+      "privateContributions": 2976,
+      "publicContributions": 34
     },
     {
       "login": "Arenc10",
@@ -2715,6 +2715,18 @@
       "publicContributions": 0
     },
     {
+      "login": "asubaruwrxsti",
+      "name": "Arlind Ismalaja",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/60890408?s=96&u=1785add7f19047dc25a783047a943971b034d13b&v=4",
+      "location": "Albania",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 11,
+      "totalContributions": 571,
+      "privateContributions": 526,
+      "publicContributions": 45
+    },
+    {
       "login": "bledar",
       "name": "Bledar Haxhia",
       "avatarUrl": "https://avatars.githubusercontent.com/u/4134276?s=96&u=e0a61b47f1a84a8b0ca6d9a0499f6240e51e9fef&v=4",
@@ -2722,9 +2734,9 @@
       "company": "MarineDataCloud",
       "twitterUsername": null,
       "followers": 11,
-      "totalContributions": 6170,
-      "privateContributions": 6170,
-      "publicContributions": 0
+      "totalContributions": 6131,
+      "privateContributions": 6130,
+      "publicContributions": 1
     },
     {
       "login": "cocka11",
@@ -2758,21 +2770,21 @@
       "company": "TeqHire Ltd",
       "twitterUsername": null,
       "followers": 11,
-      "totalContributions": 400,
-      "privateContributions": 393,
-      "publicContributions": 7
+      "totalContributions": 371,
+      "privateContributions": 367,
+      "publicContributions": 4
     },
     {
-      "login": "edmirjano",
-      "name": "Edmirjano Preci",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/48261411?s=96&u=d97ea4dcb8f952be6978c8f67b77587068295a35&v=4",
-      "location": "Tirana",
-      "company": "@square-al",
-      "twitterUsername": null,
+      "login": "edenkollcinaku",
+      "name": "Eden Kollçinaku",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/26351592?s=96&u=fa8d5900e975ab98a2ed90072779d111780a7857&v=4",
+      "location": "Albania",
+      "company": null,
+      "twitterUsername": "edenkollcinaku",
       "followers": 11,
-      "totalContributions": 1962,
-      "privateContributions": 1806,
-      "publicContributions": 156
+      "totalContributions": 2032,
+      "privateContributions": 1970,
+      "publicContributions": 62
     },
     {
       "login": "EndiYmeri",
@@ -2811,18 +2823,6 @@
       "publicContributions": 0
     },
     {
-      "login": "ErliK1",
-      "name": "Erli",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/129691362?s=96&v=4",
-      "location": "Tirana, Albania",
-      "company": "Crispy Bacon",
-      "twitterUsername": null,
-      "followers": 11,
-      "totalContributions": 20,
-      "privateContributions": 0,
-      "publicContributions": 20
-    },
-    {
       "login": "Ferlandoo",
       "name": "Ferlando",
       "avatarUrl": "https://avatars.githubusercontent.com/u/136736318?s=96&u=7c6aab363b6eaf0a6b9c55f37c0f694d2a65b112&v=4",
@@ -2833,6 +2833,30 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
+    },
+    {
+      "login": "GerindT",
+      "name": "Gerind",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/52495522?s=96&u=7f9418be867c3a687cfbc8a69b655a19d011983f&v=4",
+      "location": "Tirane,Albania",
+      "company": "Innovation4Albania",
+      "twitterUsername": null,
+      "followers": 11,
+      "totalContributions": 2275,
+      "privateContributions": 2108,
+      "publicContributions": 167
+    },
+    {
+      "login": "IlviCumani",
+      "name": "Ilvio Cumani",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/118386896?s=96&u=a748b6405d7270fa2d19cb94f7b6136c435ec242&v=4",
+      "location": "Tirana/Albania",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 11,
+      "totalContributions": 330,
+      "privateContributions": 82,
+      "publicContributions": 248
     },
     {
       "login": "jkreshpaj",
@@ -2847,15 +2871,15 @@
       "publicContributions": 0
     },
     {
-      "login": "Joni1695",
-      "name": "Joni Seraj",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/37462422?s=96&u=e8433e08755fd923eb9a58a75206096783ce8d22&v=4",
-      "location": "Tirane, Albania",
+      "login": "joelbollo97",
+      "name": "Joel Bollo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/34944311?s=96&u=ff27823291f4a397746eb62c81ae2845c459a2b6&v=4",
+      "location": "Tirana, Albania",
       "company": null,
       "twitterUsername": null,
       "followers": 11,
-      "totalContributions": 1450,
-      "privateContributions": 1449,
+      "totalContributions": 1,
+      "privateContributions": 0,
       "publicContributions": 1
     },
     {
@@ -2878,9 +2902,21 @@
       "company": "SmartSearchAI",
       "twitterUsername": null,
       "followers": 11,
-      "totalContributions": 117,
-      "privateContributions": 52,
-      "publicContributions": 65
+      "totalContributions": 181,
+      "privateContributions": 112,
+      "publicContributions": 69
+    },
+    {
+      "login": "masteralb",
+      "name": "Masteralb",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2469369?s=96&u=fd86736926c93f9b496c3c72e501eb05585a388f&v=4",
+      "location": "Tirana",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 11,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
     },
     {
       "login": "samirvllaco",
@@ -2890,9 +2926,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 11,
-      "totalContributions": 1767,
-      "privateContributions": 1071,
-      "publicContributions": 696
+      "totalContributions": 1913,
+      "privateContributions": 1195,
+      "publicContributions": 718
     },
     {
       "login": "santiljanomalaj",
@@ -2902,21 +2938,9 @@
       "company": "ICT Solutions",
       "twitterUsername": null,
       "followers": 11,
-      "totalContributions": 50,
+      "totalContributions": 55,
       "privateContributions": 4,
-      "publicContributions": 46
-    },
-    {
-      "login": "ShabanRamadani",
-      "name": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/13691344?s=96&u=55201a444cc6b4fc813f4bfdedf3d9de3a6259e2&v=4",
-      "location": "Albania",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 11,
-      "totalContributions": 272,
-      "privateContributions": 272,
-      "publicContributions": 0
+      "publicContributions": 51
     },
     {
       "login": "UesliLaskajs",
@@ -2938,8 +2962,8 @@
       "company": "Presison",
       "twitterUsername": null,
       "followers": 11,
-      "totalContributions": 637,
-      "privateContributions": 608,
+      "totalContributions": 649,
+      "privateContributions": 620,
       "publicContributions": 29
     },
     {
@@ -2974,8 +2998,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 606,
-      "privateContributions": 606,
+      "totalContributions": 642,
+      "privateContributions": 642,
       "publicContributions": 0
     },
     {
@@ -2986,9 +3010,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 29,
-      "privateContributions": 28,
-      "publicContributions": 1
+      "totalContributions": 13,
+      "privateContributions": 13,
+      "publicContributions": 0
     },
     {
       "login": "AleksanderDishnica",
@@ -2998,8 +3022,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 372,
-      "privateContributions": 368,
+      "totalContributions": 365,
+      "privateContributions": 361,
       "publicContributions": 4
     },
     {
@@ -3010,33 +3034,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 14,
+      "totalContributions": 13,
       "privateContributions": 0,
-      "publicContributions": 14
+      "publicContributions": 13
     },
     {
-      "login": "ComputerGeek5",
-      "name": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/78569367?s=96&u=12b45dff4563de50a7b7b1239af6ac30e4a2b185&v=4",
-      "location": "Tirana, Albania",
+      "login": "cloudsaa",
+      "name": "Livia Sala",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/136921090?s=96&u=484f7aa412d3089432f70e7839bf67f232da705d&v=4",
+      "location": "Albania",
       "company": null,
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 1,
-      "privateContributions": 0,
-      "publicContributions": 1
-    },
-    {
-      "login": "edenkollcinaku",
-      "name": "Eden Kollçinaku",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/26351592?s=96&u=fa8d5900e975ab98a2ed90072779d111780a7857&v=4",
-      "location": "Albania",
-      "company": null,
-      "twitterUsername": "edenkollcinaku",
-      "followers": 10,
-      "totalContributions": 1967,
-      "privateContributions": 1906,
-      "publicContributions": 61
+      "totalContributions": 94,
+      "privateContributions": 37,
+      "publicContributions": 57
     },
     {
       "login": "eriolpole",
@@ -3051,16 +3063,16 @@
       "publicContributions": 0
     },
     {
-      "login": "GerindT",
-      "name": "Gerind",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/52495522?s=96&u=7f9418be867c3a687cfbc8a69b655a19d011983f&v=4",
-      "location": "Tirane,Albania",
-      "company": "Innovation4Albania",
+      "login": "ErliK1",
+      "name": "Erli",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/129691362?s=96&v=4",
+      "location": "Tirana, Albania",
+      "company": "Crispy Bacon",
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 2154,
-      "privateContributions": 2017,
-      "publicContributions": 137
+      "totalContributions": 19,
+      "privateContributions": 0,
+      "publicContributions": 19
     },
     {
       "login": "guido-lab",
@@ -3073,42 +3085,6 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
-    },
-    {
-      "login": "ilrexho2011",
-      "name": "Ilirjan Rexho",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/61479363?s=96&v=4",
-      "location": "Vlorë, Albania",
-      "company": "Computer House AL",
-      "twitterUsername": null,
-      "followers": 10,
-      "totalContributions": 867,
-      "privateContributions": 0,
-      "publicContributions": 867
-    },
-    {
-      "login": "IlviCumani",
-      "name": "Ilvio Cumani",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/118386896?s=96&u=a748b6405d7270fa2d19cb94f7b6136c435ec242&v=4",
-      "location": "Tirana/Albania",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 10,
-      "totalContributions": 330,
-      "privateContributions": 82,
-      "publicContributions": 248
-    },
-    {
-      "login": "joelbollo97",
-      "name": "Joel Bollo",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/34944311?s=96&u=ff27823291f4a397746eb62c81ae2845c459a2b6&v=4",
-      "location": "Tirana, Albania",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 10,
-      "totalContributions": 1,
-      "privateContributions": 0,
-      "publicContributions": 1
     },
     {
       "login": "Klind23",
@@ -3142,8 +3118,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 201,
-      "privateContributions": 196,
+      "totalContributions": 207,
+      "privateContributions": 202,
       "publicContributions": 5
     },
     {
@@ -3178,8 +3154,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 2768,
-      "privateContributions": 2715,
+      "totalContributions": 2797,
+      "privateContributions": 2744,
       "publicContributions": 53
     },
     {
@@ -3214,8 +3190,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 1509,
-      "privateContributions": 1509,
+      "totalContributions": 1522,
+      "privateContributions": 1522,
       "publicContributions": 0
     },
     {
@@ -3226,9 +3202,21 @@
       "company": "RevZone Solutions",
       "twitterUsername": "KrujaJurgen",
       "followers": 10,
-      "totalContributions": 1775,
-      "privateContributions": 1725,
+      "totalContributions": 1878,
+      "privateContributions": 1828,
       "publicContributions": 50
+    },
+    {
+      "login": "ShabanRamadani",
+      "name": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/13691344?s=96&u=55201a444cc6b4fc813f4bfdedf3d9de3a6259e2&v=4",
+      "location": "Albania",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 10,
+      "totalContributions": 272,
+      "privateContributions": 272,
+      "publicContributions": 0
     },
     {
       "login": "vinibrahaj",
@@ -3238,9 +3226,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 113,
+      "totalContributions": 115,
       "privateContributions": 0,
-      "publicContributions": 113
+      "publicContributions": 115
     },
     {
       "login": "whoyax",
@@ -3262,9 +3250,45 @@
       "company": null,
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 306,
-      "privateContributions": 295,
-      "publicContributions": 11
+      "totalContributions": 308,
+      "privateContributions": 298,
+      "publicContributions": 10
+    },
+    {
+      "login": "atidaashta",
+      "name": "Atida  Ashta",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/230826081?s=96&u=9923848493776d7eff662f38e0f51f2c25dda529&v=4",
+      "location": "Shkoder, Albania",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 9,
+      "totalContributions": 184,
+      "privateContributions": 66,
+      "publicContributions": 118
+    },
+    {
+      "login": "BTabaku",
+      "name": "Baft Tabaku",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/48714734?s=96&u=1cb2e843735b4704206f3edfa959d1af0ada8147&v=4",
+      "location": "Albania",
+      "company": "Lufthansa Industry Solutions",
+      "twitterUsername": null,
+      "followers": 9,
+      "totalContributions": 13,
+      "privateContributions": 0,
+      "publicContributions": 13
+    },
+    {
+      "login": "ComputerGeek5",
+      "name": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/78569367?s=96&u=12b45dff4563de50a7b7b1239af6ac30e4a2b185&v=4",
+      "location": "Tirana, Albania",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 9,
+      "totalContributions": 1,
+      "privateContributions": 0,
+      "publicContributions": 1
     },
     {
       "login": "dhimiterbundo",
@@ -3286,9 +3310,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 279,
+      "totalContributions": 276,
       "privateContributions": 0,
-      "publicContributions": 279
+      "publicContributions": 276
     },
     {
       "login": "dunksmaster",
@@ -3301,18 +3325,6 @@
       "totalContributions": 365,
       "privateContributions": 0,
       "publicContributions": 365
-    },
-    {
-      "login": "endrixh7",
-      "name": "endri xhukellari",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/32928261?s=96&u=dec1e7eb87fc89f3a243f58635699340071e7b6b&v=4",
-      "location": "Tirane/Albania",
-      "company": null,
-      "twitterUsername": "XhukellariEndri",
-      "followers": 9,
-      "totalContributions": 5,
-      "privateContributions": 0,
-      "publicContributions": 5
     },
     {
       "login": "ergestnako",
@@ -3334,8 +3346,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 8631,
-      "privateContributions": 8608,
+      "totalContributions": 8611,
+      "privateContributions": 8588,
       "publicContributions": 23
     },
     {
@@ -3399,6 +3411,18 @@
       "publicContributions": 40
     },
     {
+      "login": "HersiKopani",
+      "name": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/56355187?s=96&u=2de81ed66388be57176fc1fccee3e2263ed9e89d&v=4",
+      "location": "Tirana, Albania",
+      "company": "ROCKON Digital Evolution AG",
+      "twitterUsername": null,
+      "followers": 9,
+      "totalContributions": 222,
+      "privateContributions": 180,
+      "publicContributions": 42
+    },
+    {
       "login": "hoxhaerin",
       "name": "Erin Hoxha",
       "avatarUrl": "https://avatars.githubusercontent.com/u/29415274?s=96&u=cc398d84a82ca7d679af69fafa5dea89a3e5cca1&v=4",
@@ -3406,9 +3430,21 @@
       "company": "@sigal-uniqa",
       "twitterUsername": "hoxha_erin",
       "followers": 9,
-      "totalContributions": 2008,
-      "privateContributions": 2008,
+      "totalContributions": 1324,
+      "privateContributions": 1324,
       "publicContributions": 0
+    },
+    {
+      "login": "ilrexho2011",
+      "name": "Ilirjan Rexho",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/61479363?s=96&v=4",
+      "location": "Vlorë, Albania",
+      "company": "Computer House AL",
+      "twitterUsername": null,
+      "followers": 9,
+      "totalContributions": 871,
+      "privateContributions": 0,
+      "publicContributions": 871
     },
     {
       "login": "joankabello",
@@ -3442,8 +3478,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 424,
-      "privateContributions": 424,
+      "totalContributions": 342,
+      "privateContributions": 342,
       "publicContributions": 0
     },
     {
@@ -3454,8 +3490,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 87,
-      "privateContributions": 87,
+      "totalContributions": 75,
+      "privateContributions": 75,
       "publicContributions": 0
     },
     {
@@ -3478,9 +3514,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 5,
+      "totalContributions": 1,
       "privateContributions": 0,
-      "publicContributions": 5
+      "publicContributions": 1
     },
     {
       "login": "Omega-me",
@@ -3490,8 +3526,8 @@
       "company": "Omega-me",
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 256,
-      "privateContributions": 255,
+      "totalContributions": 260,
+      "privateContributions": 259,
       "publicContributions": 1
     },
     {
@@ -3502,8 +3538,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 92,
-      "privateContributions": 92,
+      "totalContributions": 90,
+      "privateContributions": 90,
       "publicContributions": 0
     },
     {
@@ -3514,9 +3550,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 2643,
-      "privateContributions": 1885,
-      "publicContributions": 758
+      "totalContributions": 2778,
+      "privateContributions": 2004,
+      "publicContributions": 774
     },
     {
       "login": "RegiLoshi",
@@ -3526,8 +3562,8 @@
       "company": "3i-Solutions",
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 509,
-      "privateContributions": 458,
+      "totalContributions": 518,
+      "privateContributions": 467,
       "publicContributions": 51
     },
     {
@@ -3562,9 +3598,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 1703,
-      "privateContributions": 1090,
-      "publicContributions": 613
+      "totalContributions": 1749,
+      "privateContributions": 1133,
+      "publicContributions": 616
     },
     {
       "login": "verlonad",
@@ -3586,9 +3622,9 @@
       "company": "Universiteti Metropolitan Tirana",
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 86,
+      "totalContributions": 85,
       "privateContributions": 0,
-      "publicContributions": 86
+      "publicContributions": 85
     },
     {
       "login": "arbso",
@@ -3598,8 +3634,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 203,
-      "privateContributions": 197,
+      "totalContributions": 169,
+      "privateContributions": 163,
       "publicContributions": 6
     },
     {
@@ -3610,9 +3646,9 @@
       "company": "Silensec & CYBER RANGES",
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 46,
+      "totalContributions": 7,
       "privateContributions": 0,
-      "publicContributions": 46
+      "publicContributions": 7
     },
     {
       "login": "ArtemisaNuri",
@@ -3658,38 +3694,14 @@
       "company": null,
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 0,
-      "privateContributions": 0,
+      "totalContributions": 11,
+      "privateContributions": 11,
       "publicContributions": 0
-    },
-    {
-      "login": "BTabaku",
-      "name": "Baft Tabaku",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/48714734?s=96&u=1cb2e843735b4704206f3edfa959d1af0ada8147&v=4",
-      "location": "Albania",
-      "company": "Lufthansa Industry Solutions",
-      "twitterUsername": null,
-      "followers": 8,
-      "totalContributions": 13,
-      "privateContributions": 0,
-      "publicContributions": 13
-    },
-    {
-      "login": "cloudsaa",
-      "name": "Livia Sala",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/136921090?s=96&u=484f7aa412d3089432f70e7839bf67f232da705d&v=4",
-      "location": "Albania",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 8,
-      "totalContributions": 93,
-      "privateContributions": 36,
-      "publicContributions": 57
     },
     {
       "login": "dardi20",
       "name": "Dardi Rrapaj",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/45981682?s=96&v=4",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/45981682?s=96&u=4fe4649f8f50487fb4e9dfad368767cddaf48076&v=4",
       "location": "Tirana",
       "company": null,
       "twitterUsername": null,
@@ -3699,18 +3711,6 @@
       "publicContributions": 4
     },
     {
-      "login": "diamantneziri",
-      "name": "Diamant Neziri",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1141882?s=96&v=4",
-      "location": "Albania",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 8,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
       "login": "drientech",
       "name": "Endri Demiraj",
       "avatarUrl": "https://avatars.githubusercontent.com/u/58988436?s=96&u=bc87735e3f52f3dced599dd7b8fc5baa1fa99ab8&v=4",
@@ -3718,8 +3718,8 @@
       "company": "drien.tech",
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 2034,
-      "privateContributions": 2027,
+      "totalContributions": 2023,
+      "privateContributions": 2016,
       "publicContributions": 7
     },
     {
@@ -3733,6 +3733,18 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
+    },
+    {
+      "login": "endrixh7",
+      "name": "endri xhukellari",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/32928261?s=96&u=dec1e7eb87fc89f3a243f58635699340071e7b6b&v=4",
+      "location": "Tirane/Albania",
+      "company": null,
+      "twitterUsername": "XhukellariEndri",
+      "followers": 8,
+      "totalContributions": 5,
+      "privateContributions": 0,
+      "publicContributions": 5
     },
     {
       "login": "eneridalama",
@@ -3766,9 +3778,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 673,
-      "privateContributions": 436,
-      "publicContributions": 237
+      "totalContributions": 725,
+      "privateContributions": 484,
+      "publicContributions": 241
     },
     {
       "login": "ErionTp",
@@ -3778,8 +3790,8 @@
       "company": "RokoHub",
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 13609,
-      "privateContributions": 13598,
+      "totalContributions": 13840,
+      "privateContributions": 13829,
       "publicContributions": 11
     },
     {
@@ -3790,8 +3802,8 @@
       "company": null,
       "twitterUsername": "erosmeni",
       "followers": 8,
-      "totalContributions": 8238,
-      "privateContributions": 8236,
+      "totalContributions": 8838,
+      "privateContributions": 8836,
       "publicContributions": 2
     },
     {
@@ -3814,8 +3826,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 3435,
-      "privateContributions": 3344,
+      "totalContributions": 3522,
+      "privateContributions": 3431,
       "publicContributions": 91
     },
     {
@@ -3826,8 +3838,8 @@
       "company": "University of Tirana",
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 586,
-      "privateContributions": 375,
+      "totalContributions": 593,
+      "privateContributions": 382,
       "publicContributions": 211
     },
     {
@@ -3841,18 +3853,6 @@
       "totalContributions": 1,
       "privateContributions": 0,
       "publicContributions": 1
-    },
-    {
-      "login": "HersiKopani",
-      "name": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/56355187?s=96&u=2de81ed66388be57176fc1fccee3e2263ed9e89d&v=4",
-      "location": "Tirana, Albania",
-      "company": "ROCKON Digital Evolution AG",
-      "twitterUsername": null,
-      "followers": 8,
-      "totalContributions": 212,
-      "privateContributions": 167,
-      "publicContributions": 45
     },
     {
       "login": "kasemidanilo",
@@ -3874,8 +3874,20 @@
       "company": null,
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 473,
-      "privateContributions": 473,
+      "totalContributions": 459,
+      "privateContributions": 459,
+      "publicContributions": 0
+    },
+    {
+      "login": "olgertpysqyli",
+      "name": "Olgert Pysqyli",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/17994334?s=96&v=4",
+      "location": "Albania",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 8,
+      "totalContributions": 0,
+      "privateContributions": 0,
       "publicContributions": 0
     },
     {
@@ -3994,8 +4006,8 @@
       "company": "Cadmus Software",
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 1044,
-      "privateContributions": 1026,
+      "totalContributions": 1168,
+      "privateContributions": 1150,
       "publicContributions": 18
     },
     {
@@ -4006,33 +4018,9 @@
       "company": "MCT, Senior Software Engineer specialised in .NET, React, Azure and DevOps (Freelance Consultant)",
       "twitterUsername": "arlind_shkrela",
       "followers": 7,
-      "totalContributions": 3,
+      "totalContributions": 0,
       "privateContributions": 0,
-      "publicContributions": 3
-    },
-    {
-      "login": "astritdemiri11",
-      "name": "Astrit Demiri",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/11302890?s=96&v=4",
-      "location": "Tirana, Albania",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 7,
-      "totalContributions": 10,
-      "privateContributions": 0,
-      "publicContributions": 10
-    },
-    {
-      "login": "atidaashta",
-      "name": "Atida  Ashta",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/230826081?s=96&u=9923848493776d7eff662f38e0f51f2c25dda529&v=4",
-      "location": "Shkoder, Albania",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 7,
-      "totalContributions": 160,
-      "privateContributions": 60,
-      "publicContributions": 100
+      "publicContributions": 0
     },
     {
       "login": "beqirkuci",
@@ -4076,6 +4064,18 @@
       "avatarUrl": "https://avatars.githubusercontent.com/u/82101026?s=96&u=ccebbd313bce30be5a7087c04784da6adfb4d14c&v=4",
       "location": "Tirana, Albania",
       "company": "@Pragmatic-Software",
+      "twitterUsername": null,
+      "followers": 7,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
+      "login": "diamantneziri",
+      "name": "Diamant Neziri",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1141882?s=96&v=4",
+      "location": "Albania",
+      "company": null,
       "twitterUsername": null,
       "followers": 7,
       "totalContributions": 0,
@@ -4150,9 +4150,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 51,
+      "totalContributions": 72,
       "privateContributions": 0,
-      "publicContributions": 51
+      "publicContributions": 72
     },
     {
       "login": "fiorelozere",
@@ -4167,6 +4167,18 @@
       "publicContributions": 6
     },
     {
+      "login": "firdeus-dikellari",
+      "name": "Firdeus Dikellari",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/124679237?s=96&u=7421509a64c47c65413812e3401bcc4c7e82e002&v=4",
+      "location": "Albania",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 7,
+      "totalContributions": 204,
+      "privateContributions": 164,
+      "publicContributions": 40
+    },
+    {
       "login": "fjonna",
       "name": "Fjona Hasani",
       "avatarUrl": "https://avatars.githubusercontent.com/u/249267798?s=96&v=4",
@@ -4174,9 +4186,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 118,
+      "totalContributions": 109,
       "privateContributions": 2,
-      "publicContributions": 116
+      "publicContributions": 107
     },
     {
       "login": "florianika",
@@ -4234,9 +4246,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 821,
-      "privateContributions": 682,
-      "publicContributions": 139
+      "totalContributions": 851,
+      "privateContributions": 713,
+      "publicContributions": 138
     },
     {
       "login": "GregorBrantusa",
@@ -4258,8 +4270,8 @@
       "company": "InfoSoft Group Inc.",
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 147,
-      "privateContributions": 116,
+      "totalContributions": 140,
+      "privateContributions": 109,
       "publicContributions": 31
     },
     {
@@ -4294,8 +4306,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 252,
-      "privateContributions": 75,
+      "totalContributions": 253,
+      "privateContributions": 76,
       "publicContributions": 177
     },
     {
@@ -4309,6 +4321,18 @@
       "totalContributions": 15,
       "privateContributions": 0,
       "publicContributions": 15
+    },
+    {
+      "login": "Klaudio-21",
+      "name": "klaudio toska",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/83503569?s=96&v=4",
+      "location": "Albania Tirana",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 7,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
     },
     {
       "login": "KleaKaraj",
@@ -4342,9 +4366,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 21,
+      "totalContributions": 19,
       "privateContributions": 0,
-      "publicContributions": 21
+      "publicContributions": 19
     },
     {
       "login": "kovacim",
@@ -4378,9 +4402,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 58,
+      "totalContributions": 56,
       "privateContributions": 52,
-      "publicContributions": 6
+      "publicContributions": 4
     },
     {
       "login": "LelaFetaj",
@@ -4402,9 +4426,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 1146,
-      "privateContributions": 1060,
-      "publicContributions": 86
+      "totalContributions": 1217,
+      "privateContributions": 1130,
+      "publicContributions": 87
     },
     {
       "login": "megigrenazi",
@@ -4426,8 +4450,8 @@
       "company": "Frontend React Developer",
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 763,
-      "privateContributions": 763,
+      "totalContributions": 803,
+      "privateContributions": 803,
       "publicContributions": 0
     },
     {
@@ -4435,18 +4459,6 @@
       "name": "Unejsi Isufaj",
       "avatarUrl": "https://avatars.githubusercontent.com/u/89842810?s=96&u=383ad040b9de68a236d44a8f5bf50b102c6709e0&v=4",
       "location": "Tirana",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 7,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
-      "login": "olgertpysqyli",
-      "name": "Olgert Pysqyli",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/17994334?s=96&v=4",
-      "location": "Albania",
       "company": null,
       "twitterUsername": null,
       "followers": 7,
@@ -4498,9 +4510,9 @@
       "company": "TeamSystem",
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 32,
-      "privateContributions": 15,
-      "publicContributions": 17
+      "totalContributions": 25,
+      "privateContributions": 14,
+      "publicContributions": 11
     },
     {
       "login": "relo-san",
@@ -4522,9 +4534,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 32,
-      "privateContributions": 27,
-      "publicContributions": 5
+      "totalContributions": 132,
+      "privateContributions": 0,
+      "publicContributions": 132
     },
     {
       "login": "teamuzhaqi",
@@ -4546,9 +4558,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 36,
+      "totalContributions": 39,
       "privateContributions": 0,
-      "publicContributions": 36
+      "publicContributions": 39
     },
     {
       "login": "Tesnimm",
@@ -4582,8 +4594,8 @@
       "company": "IDRA",
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 279,
-      "privateContributions": 276,
+      "totalContributions": 281,
+      "privateContributions": 278,
       "publicContributions": 3
     },
     {
@@ -4606,8 +4618,8 @@
       "company": "Mjeda Design",
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 1032,
-      "privateContributions": 1017,
+      "totalContributions": 1036,
+      "privateContributions": 1021,
       "publicContributions": 15
     },
     {
@@ -4738,8 +4750,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 82,
-      "privateContributions": 76,
+      "totalContributions": 81,
+      "privateContributions": 75,
       "publicContributions": 6
     },
     {
@@ -4762,9 +4774,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 505,
+      "totalContributions": 518,
       "privateContributions": 0,
-      "publicContributions": 505
+      "publicContributions": 518
     },
     {
       "login": "d1once",
@@ -4774,8 +4786,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 184,
-      "privateContributions": 125,
+      "totalContributions": 218,
+      "privateContributions": 159,
       "publicContributions": 59
     },
     {
@@ -4810,8 +4822,8 @@
       "company": "@critias-io",
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 1270,
-      "privateContributions": 1264,
+      "totalContributions": 1254,
+      "privateContributions": 1248,
       "publicContributions": 6
     },
     {
@@ -4822,9 +4834,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 29,
+      "totalContributions": 31,
       "privateContributions": 0,
-      "publicContributions": 29
+      "publicContributions": 31
     },
     {
       "login": "Enid84",
@@ -4858,8 +4870,8 @@
       "company": "Western Balkans University",
       "twitterUsername": "CokajErgys",
       "followers": 6,
-      "totalContributions": 202,
-      "privateContributions": 202,
+      "totalContributions": 197,
+      "privateContributions": 197,
       "publicContributions": 0
     },
     {
@@ -4918,21 +4930,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 75,
+      "totalContributions": 76,
       "privateContributions": 0,
-      "publicContributions": 75
-    },
-    {
-      "login": "firdeus-dikellari",
-      "name": "Firdeus Dikellari",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/124679237?s=96&u=7421509a64c47c65413812e3401bcc4c7e82e002&v=4",
-      "location": "Albania",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 6,
-      "totalContributions": 167,
-      "privateContributions": 122,
-      "publicContributions": 45
+      "publicContributions": 76
     },
     {
       "login": "fmemetaj",
@@ -4978,9 +4978,9 @@
       "company": "CodeVider",
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 446,
+      "totalContributions": 447,
       "privateContributions": 396,
-      "publicContributions": 50
+      "publicContributions": 51
     },
     {
       "login": "Gr3g03",
@@ -5019,6 +5019,18 @@
       "publicContributions": 18
     },
     {
+      "login": "hermescati",
+      "name": "Hermes Çati",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/79720372?s=96&u=819b38c157a351794a7b1e36a960025bda409367&v=4",
+      "location": "Albania",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 6,
+      "totalContributions": 1658,
+      "privateContributions": 1432,
+      "publicContributions": 226
+    },
+    {
       "login": "inaqirko",
       "name": "Ina Qirko",
       "avatarUrl": "https://avatars.githubusercontent.com/u/10404841?s=96&u=f0a7fc08a7dcd6a33a11fa42752eff1f24c3f8cb&v=4",
@@ -5038,9 +5050,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 2712,
+      "totalContributions": 2837,
       "privateContributions": 0,
-      "publicContributions": 2712
+      "publicContributions": 2837
     },
     {
       "login": "IrisXhafa",
@@ -5074,21 +5086,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 335,
-      "privateContributions": 327,
+      "totalContributions": 359,
+      "privateContributions": 351,
       "publicContributions": 8
-    },
-    {
-      "login": "Klaudio-21",
-      "name": "klaudio toska",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/83503569?s=96&v=4",
-      "location": "Albania Tirana",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 6,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
     },
     {
       "login": "KlodianLula",
@@ -5098,8 +5098,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 810,
-      "privateContributions": 796,
+      "totalContributions": 864,
+      "privateContributions": 850,
       "publicContributions": 14
     },
     {
@@ -5122,9 +5122,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 389,
+      "totalContributions": 398,
       "privateContributions": 292,
-      "publicContributions": 97
+      "publicContributions": 106
     },
     {
       "login": "lacieri",
@@ -5134,8 +5134,8 @@
       "company": "@kirschbaum-development",
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 5778,
-      "privateContributions": 5778,
+      "totalContributions": 5759,
+      "privateContributions": 5759,
       "publicContributions": 0
     },
     {
@@ -5146,9 +5146,9 @@
       "company": "IKTK Albania",
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 585,
-      "privateContributions": 488,
-      "publicContributions": 97
+      "totalContributions": 597,
+      "privateContributions": 481,
+      "publicContributions": 116
     },
     {
       "login": "medinpiranej",
@@ -5170,8 +5170,8 @@
       "company": "Career.io",
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 873,
-      "privateContributions": 873,
+      "totalContributions": 861,
+      "privateContributions": 861,
       "publicContributions": 0
     },
     {
@@ -5187,18 +5187,6 @@
       "publicContributions": 1
     },
     {
-      "login": "reiikonomi",
-      "name": "Rei Ikonomi",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/94234882?s=96&u=8ea53d57ca32c825f510bd2aa4de0e08f5bec425&v=4",
-      "location": "Albania",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 6,
-      "totalContributions": 2147,
-      "privateContributions": 2145,
-      "publicContributions": 2
-    },
-    {
       "login": "rexhens",
       "name": "Rexhens",
       "avatarUrl": "https://avatars.githubusercontent.com/u/121065866?s=96&u=98b1cc15fbd87836a86873142d74ae6cf6fc54e7&v=4",
@@ -5206,8 +5194,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 337,
-      "privateContributions": 332,
+      "totalContributions": 365,
+      "privateContributions": 360,
       "publicContributions": 5
     },
     {
@@ -5230,8 +5218,8 @@
       "company": null,
       "twitterUsername": "SoCalled_JT",
       "followers": 6,
-      "totalContributions": 2,
-      "privateContributions": 2,
+      "totalContributions": 0,
+      "privateContributions": 0,
       "publicContributions": 0
     },
     {
@@ -5242,8 +5230,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 415,
-      "privateContributions": 77,
+      "totalContributions": 421,
+      "privateContributions": 83,
       "publicContributions": 338
     },
     {
@@ -5254,9 +5242,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 141,
-      "privateContributions": 105,
-      "publicContributions": 36
+      "totalContributions": 133,
+      "privateContributions": 95,
+      "publicContributions": 38
     },
     {
       "login": "uaibo",
@@ -5266,8 +5254,8 @@
       "company": "Angel1 Albania",
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 577,
-      "privateContributions": 562,
+      "totalContributions": 626,
+      "privateContributions": 611,
       "publicContributions": 15
     },
     {
@@ -5278,9 +5266,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 4,
+      "totalContributions": 0,
       "privateContributions": 0,
-      "publicContributions": 4
+      "publicContributions": 0
     },
     {
       "login": "vaskastambolliu",
@@ -5290,8 +5278,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 138,
-      "privateContributions": 138,
+      "totalContributions": 119,
+      "privateContributions": 119,
       "publicContributions": 0
     },
     {
@@ -5314,8 +5302,8 @@
       "company": "SabaNet",
       "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 62,
-      "privateContributions": 62,
+      "totalContributions": 50,
+      "privateContributions": 50,
       "publicContributions": 0
     },
     {
@@ -5326,8 +5314,8 @@
       "company": "Team Extension",
       "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 418,
-      "privateContributions": 410,
+      "totalContributions": 408,
+      "privateContributions": 400,
       "publicContributions": 8
     },
     {
@@ -5338,9 +5326,9 @@
       "company": "ikubINFO",
       "twitterUsername": "AmirBuzo",
       "followers": 5,
-      "totalContributions": 2,
+      "totalContributions": 5,
       "privateContributions": 0,
-      "publicContributions": 2
+      "publicContributions": 5
     },
     {
       "login": "anismashku",
@@ -5355,6 +5343,18 @@
       "publicContributions": 0
     },
     {
+      "login": "arbesavdiaj",
+      "name": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/146675921?s=96&u=4cf5dbddd53283dd5cce5860680ac7226a2b9197&v=4",
+      "location": "Tirana, Albania",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 5,
+      "totalContributions": 9,
+      "privateContributions": 0,
+      "publicContributions": 9
+    },
+    {
       "login": "arkellahi82-tech",
       "name": "Arkel Lahi",
       "avatarUrl": "https://avatars.githubusercontent.com/u/282459367?s=96&u=5f434bbe2d0fc094c4101dc4ae090a88137c2330&v=4",
@@ -5362,9 +5362,9 @@
       "company": "FiltonHayes",
       "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 5304,
-      "privateContributions": 681,
-      "publicContributions": 4623
+      "totalContributions": 5162,
+      "privateContributions": 616,
+      "publicContributions": 4546
     },
     {
       "login": "AthanasiosCanko",
@@ -5374,9 +5374,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 1544,
-      "privateContributions": 1489,
-      "publicContributions": 55
+      "totalContributions": 1641,
+      "privateContributions": 1583,
+      "publicContributions": 58
     },
     {
       "login": "besartmarku",
@@ -5386,8 +5386,8 @@
       "company": "Spike Associates",
       "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 1512,
-      "privateContributions": 1509,
+      "totalContributions": 1619,
+      "privateContributions": 1616,
       "publicContributions": 3
     },
     {
@@ -5398,8 +5398,8 @@
       "company": "@new-media-communications",
       "twitterUsername": "blenardpazari",
       "followers": 5,
-      "totalContributions": 4990,
-      "privateContributions": 4983,
+      "totalContributions": 5083,
+      "privateContributions": 5076,
       "publicContributions": 7
     },
     {
@@ -5410,9 +5410,9 @@
       "company": null,
       "twitterUsername": "blevees",
       "followers": 5,
-      "totalContributions": 412,
-      "privateContributions": 266,
-      "publicContributions": 146
+      "totalContributions": 543,
+      "privateContributions": 302,
+      "publicContributions": 241
     },
     {
       "login": "C0D6WasTaken",
@@ -5434,8 +5434,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 146,
-      "privateContributions": 146,
+      "totalContributions": 143,
+      "privateContributions": 143,
       "publicContributions": 0
     },
     {
@@ -5446,9 +5446,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 264,
+      "totalContributions": 255,
       "privateContributions": 0,
-      "publicContributions": 264
+      "publicContributions": 255
     },
     {
       "login": "dajanvulaj",
@@ -5458,9 +5458,9 @@
       "company": "MaxAl",
       "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 2576,
-      "privateContributions": 2447,
-      "publicContributions": 129
+      "totalContributions": 3449,
+      "privateContributions": 3206,
+      "publicContributions": 243
     },
     {
       "login": "danielfrrokaj",
@@ -5470,9 +5470,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 1385,
-      "privateContributions": 1342,
-      "publicContributions": 43
+      "totalContributions": 1286,
+      "privateContributions": 1238,
+      "publicContributions": 48
     },
     {
       "login": "Democles85",
@@ -5482,9 +5482,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 41,
-      "privateContributions": 12,
-      "publicContributions": 29
+      "totalContributions": 42,
+      "privateContributions": 2,
+      "publicContributions": 40
     },
     {
       "login": "Denio1212",
@@ -5494,9 +5494,9 @@
       "company": null,
       "twitterUsername": "Damnjizz1",
       "followers": 5,
-      "totalContributions": 39,
+      "totalContributions": 44,
       "privateContributions": 0,
-      "publicContributions": 39
+      "publicContributions": 44
     },
     {
       "login": "dionisbeci",
@@ -5506,9 +5506,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 75,
+      "totalContributions": 54,
       "privateContributions": 0,
-      "publicContributions": 75
+      "publicContributions": 54
     },
     {
       "login": "dionverushi",
@@ -5518,8 +5518,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 6597,
-      "privateContributions": 6575,
+      "totalContributions": 6727,
+      "privateContributions": 6705,
       "publicContributions": 22
     },
     {
@@ -5530,8 +5530,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 57,
-      "privateContributions": 56,
+      "totalContributions": 55,
+      "privateContributions": 54,
       "publicContributions": 1
     },
     {
@@ -5565,18 +5565,6 @@
       "location": "Durrës, Albania",
       "company": null,
       "twitterUsername": "emrahguzeltas",
-      "followers": 5,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
-      "login": "ergi98",
-      "name": "Ergi",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/70513280?s=96&v=4",
-      "location": "Tirana, Albania",
-      "company": null,
-      "twitterUsername": null,
       "followers": 5,
       "totalContributions": 0,
       "privateContributions": 0,
@@ -5679,18 +5667,6 @@
       "publicContributions": 0
     },
     {
-      "login": "hermescati",
-      "name": "Hermes Çati",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/79720372?s=96&u=819b38c157a351794a7b1e36a960025bda409367&v=4",
-      "location": "Albania",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 5,
-      "totalContributions": 1182,
-      "privateContributions": 956,
-      "publicContributions": 226
-    },
-    {
       "login": "howmanyseas",
       "name": "Sadete Muja",
       "avatarUrl": "https://avatars.githubusercontent.com/u/101937127?s=96&u=1d3657c3f54656a9e88cb095635ac9c9e086cb92&v=4",
@@ -5746,9 +5722,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 202,
+      "totalContributions": 187,
       "privateContributions": 0,
-      "publicContributions": 202
+      "publicContributions": 187
     },
     {
       "login": "jurgenvladi",
@@ -5782,9 +5758,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 87,
+      "totalContributions": 75,
       "privateContributions": 0,
-      "publicContributions": 87
+      "publicContributions": 75
     },
     {
       "login": "kevingabeci",
@@ -5794,9 +5770,9 @@
       "company": null,
       "twitterUsername": "gabeciii",
       "followers": 5,
-      "totalContributions": 19758,
-      "privateContributions": 17155,
-      "publicContributions": 2603
+      "totalContributions": 21720,
+      "privateContributions": 19112,
+      "publicContributions": 2608
     },
     {
       "login": "koxhajmelsi1",
@@ -5871,6 +5847,18 @@
       "publicContributions": 0
     },
     {
+      "login": "mgbelegu",
+      "name": "Marti Belegu",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/48526054?s=96&u=1559b1c2dba35994daf606c4503ee4e3060fb4d0&v=4",
+      "location": "Tirana, Albania",
+      "company": "Shero Commerce",
+      "twitterUsername": null,
+      "followers": 5,
+      "totalContributions": 114,
+      "privateContributions": 114,
+      "publicContributions": 0
+    },
+    {
       "login": "noeladervishi",
       "name": "Noela Dervishi",
       "avatarUrl": "https://avatars.githubusercontent.com/u/180113336?s=96&u=1b08a676bbaed5c1b04b3c91149abcb43c0bfce4&v=4",
@@ -5878,9 +5866,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 28,
+      "totalContributions": 27,
       "privateContributions": 0,
-      "publicContributions": 28
+      "publicContributions": 27
     },
     {
       "login": "orgestbelba",
@@ -5895,6 +5883,18 @@
       "publicContributions": 0
     },
     {
+      "login": "reiikonomi",
+      "name": "Rei Ikonomi",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/94234882?s=96&u=8ea53d57ca32c825f510bd2aa4de0e08f5bec425&v=4",
+      "location": "Albania",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 5,
+      "totalContributions": 2116,
+      "privateContributions": 2114,
+      "publicContributions": 2
+    },
+    {
       "login": "rigers-allaraj",
       "name": "Rigers Allaraj",
       "avatarUrl": "https://avatars.githubusercontent.com/u/74452104?s=96&u=e18c9ad9d2fcae19c670cae78f539b6eb1a4d9c0&v=4",
@@ -5902,9 +5902,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 8,
+      "totalContributions": 1,
       "privateContributions": 0,
-      "publicContributions": 8
+      "publicContributions": 1
     },
     {
       "login": "RonaldaCela",
@@ -5938,8 +5938,8 @@
       "company": "@zennit-dev",
       "twitterUsername": "arbi_kullakshi",
       "followers": 5,
-      "totalContributions": 12958,
-      "privateContributions": 12638,
+      "totalContributions": 13726,
+      "privateContributions": 13406,
       "publicContributions": 320
     },
     {
@@ -5948,11 +5948,11 @@
       "avatarUrl": "https://avatars.githubusercontent.com/u/47057914?s=96&u=15a0381682b789aaacfcad954fbbd99974bcb823&v=4",
       "location": "Tirana, Albania",
       "company": null,
-      "twitterUsername": null,
+      "twitterUsername": "tarikcaykara",
       "followers": 5,
-      "totalContributions": 2632,
-      "privateContributions": 2103,
-      "publicContributions": 529
+      "totalContributions": 2686,
+      "privateContributions": 2102,
+      "publicContributions": 584
     },
     {
       "login": "valentob",
@@ -5962,8 +5962,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 86,
-      "privateContributions": 82,
+      "totalContributions": 84,
+      "privateContributions": 80,
       "publicContributions": 4
     },
     {
@@ -5974,9 +5974,9 @@
       "company": "DigiCraft",
       "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 134,
+      "totalContributions": 135,
       "privateContributions": 0,
-      "publicContributions": 134
+      "publicContributions": 135
     },
     {
       "login": "xhoiKabashi",
@@ -5986,9 +5986,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 51,
-      "privateContributions": 42,
-      "publicContributions": 9
+      "totalContributions": 56,
+      "privateContributions": 43,
+      "publicContributions": 13
     },
     {
       "login": "yair",
@@ -5998,9 +5998,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 2731,
-      "privateContributions": 2436,
-      "publicContributions": 295
+      "totalContributions": 2827,
+      "privateContributions": 2511,
+      "publicContributions": 316
     },
     {
       "login": "ZylalMinollari",
@@ -6010,8 +6010,8 @@
       "company": "OnlineNow",
       "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 20,
-      "privateContributions": 20,
+      "totalContributions": 82,
+      "privateContributions": 82,
       "publicContributions": 0
     }
   ]
