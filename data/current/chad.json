@@ -7,7 +7,7 @@
     "sarh",
     "abeche"
   ],
-  "collectedAt": "2026-12-16T12:43:13.756Z",
+  "collectedAt": "2026-12-23T10:18:02.679Z",
   "minimumFollowers": 0,
   "users": [
     {
@@ -17,10 +17,10 @@
       "location": "N'djamena",
       "company": "AbboTech",
       "twitterUsername": null,
-      "followers": 114,
-      "totalContributions": 79,
+      "followers": 124,
+      "totalContributions": 60,
       "privateContributions": 18,
-      "publicContributions": 61
+      "publicContributions": 42
     },
     {
       "login": "Kakaymi10",
@@ -42,9 +42,9 @@
       "company": "Ashesi University",
       "twitterUsername": "emmanueladoum",
       "followers": 28,
-      "totalContributions": 6700,
+      "totalContributions": 6699,
       "privateContributions": 4544,
-      "publicContributions": 2156
+      "publicContributions": 2155
     },
     {
       "login": "oumar90",
@@ -78,8 +78,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 14,
-      "totalContributions": 179,
-      "privateContributions": 159,
+      "totalContributions": 205,
+      "privateContributions": 185,
       "publicContributions": 20
     },
     {
@@ -138,9 +138,9 @@
       "company": "google",
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 53,
+      "totalContributions": 54,
       "privateContributions": 0,
-      "publicContributions": 53
+      "publicContributions": 54
     },
     {
       "login": "Nassir235",
@@ -162,9 +162,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 90,
+      "totalContributions": 86,
       "privateContributions": 0,
-      "publicContributions": 90
+      "publicContributions": 86
     },
     {
       "login": "harundjibrin",
@@ -294,9 +294,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 2299,
-      "privateContributions": 1945,
-      "publicContributions": 354
+      "totalContributions": 2090,
+      "privateContributions": 1832,
+      "publicContributions": 258
     },
     {
       "login": "Theprogrammer-X007",
@@ -342,8 +342,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 817,
-      "privateContributions": 509,
+      "totalContributions": 831,
+      "privateContributions": 523,
       "publicContributions": 308
     },
     {
@@ -426,9 +426,9 @@
       "company": null,
       "twitterUsername": "KoubraG63161",
       "followers": 4,
-      "totalContributions": 157,
+      "totalContributions": 164,
       "privateContributions": 3,
-      "publicContributions": 154
+      "publicContributions": 161
     },
     {
       "login": "leScythekill",
@@ -522,9 +522,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 3,
-      "totalContributions": 7,
+      "totalContributions": 5,
       "privateContributions": 0,
-      "publicContributions": 7
+      "publicContributions": 5
     },
     {
       "login": "ElectricDo",
@@ -642,9 +642,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 3,
-      "totalContributions": 9,
+      "totalContributions": 11,
       "privateContributions": 0,
-      "publicContributions": 9
+      "publicContributions": 11
     },
     {
       "login": "ibnuasa",
@@ -714,9 +714,9 @@
       "company": "THTC",
       "twitterUsername": null,
       "followers": 3,
-      "totalContributions": 95,
+      "totalContributions": 94,
       "privateContributions": 0,
-      "publicContributions": 95
+      "publicContributions": 94
     },
     {
       "login": "MiraiDesuuYo",
@@ -733,7 +733,7 @@
     {
       "login": "moustaphousman",
       "name": "Moustapha Ousman Moustapha",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/81974619?s=96&u=99712c39dbbd1f9a9cff10654dbb790a4ab971f2&v=4",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/81974619?s=96&u=f72a8f4d461f754e691584413a4e42dfd64d1dce&v=4",
       "location": "N'Djamena",
       "company": null,
       "twitterUsername": "moustaphousman",
@@ -882,8 +882,8 @@
       "company": "JibaLey Solution",
       "twitterUsername": "yusufijalal",
       "followers": 3,
-      "totalContributions": 0,
-      "privateContributions": 0,
+      "totalContributions": 1,
+      "privateContributions": 1,
       "publicContributions": 0
     },
     {
@@ -1110,8 +1110,8 @@
       "company": "@Ithomecombd",
       "twitterUsername": "shahin54982",
       "followers": 2,
-      "totalContributions": 958,
-      "privateContributions": 951,
+      "totalContributions": 1572,
+      "privateContributions": 1565,
       "publicContributions": 7
     },
     {
@@ -1194,9 +1194,9 @@
       "company": "Chad air force",
       "twitterUsername": null,
       "followers": 1,
-      "totalContributions": 132,
+      "totalContributions": 136,
       "privateContributions": 0,
-      "publicContributions": 132
+      "publicContributions": 136
     },
     {
       "login": "adamouabakar",
@@ -1266,9 +1266,9 @@
       "company": "Iafplateforms",
       "twitterUsername": null,
       "followers": 1,
-      "totalContributions": 18,
+      "totalContributions": 64,
       "privateContributions": 0,
-      "publicContributions": 18
+      "publicContributions": 64
     },
     {
       "login": "AziTros",
@@ -1398,9 +1398,9 @@
       "company": "UCAC",
       "twitterUsername": null,
       "followers": 1,
-      "totalContributions": 29,
+      "totalContributions": 32,
       "privateContributions": 0,
-      "publicContributions": 29
+      "publicContributions": 32
     },
     {
       "login": "drkebfene",
@@ -1518,9 +1518,9 @@
       "company": "Other",
       "twitterUsername": null,
       "followers": 1,
-      "totalContributions": 287,
+      "totalContributions": 269,
       "privateContributions": 0,
-      "publicContributions": 287
+      "publicContributions": 269
     },
     {
       "login": "hassantymahamat",
@@ -1542,9 +1542,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 1,
-      "totalContributions": 190,
+      "totalContributions": 193,
       "privateContributions": 0,
-      "publicContributions": 190
+      "publicContributions": 193
     },
     {
       "login": "impcatundascore",
@@ -2106,9 +2106,9 @@
       "company": "Ecole Normale Supérieure de N'djaména",
       "twitterUsername": null,
       "followers": 1,
-      "totalContributions": 355,
+      "totalContributions": 357,
       "privateContributions": 0,
-      "publicContributions": 355
+      "publicContributions": 357
     },
     {
       "login": "007Belna",
@@ -2382,9 +2382,9 @@
       "company": "Adré Frontier Observatory (AFO)",
       "twitterUsername": null,
       "followers": 0,
-      "totalContributions": 14,
+      "totalContributions": 19,
       "privateContributions": 0,
-      "publicContributions": 14
+      "publicContributions": 19
     },
     {
       "login": "cantheyes",
@@ -2639,6 +2639,18 @@
       "publicContributions": 2
     },
     {
+      "login": "KingMozus-10",
+      "name": "King",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/370319968?s=96&u=003a6cf1d301158d6f2c16c8cf826ef4b946f1f8&v=4",
+      "location": "N'djamena Tchad",
+      "company": "Aucun",
+      "twitterUsername": null,
+      "followers": 0,
+      "totalContributions": 1,
+      "privateContributions": 0,
+      "publicContributions": 1
+    },
+    {
       "login": "Lafman-2025",
       "name": "Adoum Francis Logamou",
       "avatarUrl": "https://avatars.githubusercontent.com/u/215215651?s=96&u=23ae6f613f219c6e73f9dd52cfc5e223a35ad611&v=4",
@@ -2658,9 +2670,9 @@
       "company": "L'Autodidacte",
       "twitterUsername": null,
       "followers": 0,
-      "totalContributions": 22,
+      "totalContributions": 27,
       "privateContributions": 0,
-      "publicContributions": 22
+      "publicContributions": 27
     },
     {
       "login": "Loraine-Dev",
@@ -2682,9 +2694,9 @@
       "company": "GastonTech Solutions Informatiques",
       "twitterUsername": null,
       "followers": 0,
-      "totalContributions": 6,
+      "totalContributions": 4,
       "privateContributions": 0,
-      "publicContributions": 6
+      "publicContributions": 4
     },
     {
       "login": "Mahamat9217",
