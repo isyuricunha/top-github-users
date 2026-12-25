@@ -1,6 +1,6 @@
 {
-  "checkpoint": 52,
-  "lastRunAt": "2026-12-25T10:53:39.492Z",
+  "checkpoint": 58,
+  "lastRunAt": "2026-12-25T18:09:33.764Z",
   "countries": {
     "afghanistan": {
       "lastCollectedAt": "2026-12-22T00:52:50.676Z"
@@ -159,22 +159,22 @@
       "lastCollectedAt": "2026-12-25T10:53:39.492Z"
     },
     "hungary": {
-      "lastCollectedAt": "2026-12-18T19:18:31.688Z"
+      "lastCollectedAt": "2026-12-25T18:09:33.764Z"
     },
     "iceland": {
-      "lastCollectedAt": "2026-12-18T19:18:31.688Z"
+      "lastCollectedAt": "2026-12-25T18:09:33.764Z"
     },
     "india": {
       "lastCollectedAt": "2026-11-22T03:36:56.694Z"
     },
     "indonesia": {
-      "lastCollectedAt": "2026-12-18T19:18:31.688Z"
+      "lastCollectedAt": "2026-12-25T18:09:33.764Z"
     },
     "iran": {
-      "lastCollectedAt": "2026-12-18T19:18:31.688Z"
+      "lastCollectedAt": "2026-12-25T18:09:33.764Z"
     },
     "iraq": {
-      "lastCollectedAt": "2026-12-18T19:18:31.688Z"
+      "lastCollectedAt": "2026-12-25T18:09:33.764Z"
     },
     "ireland": {
       "lastCollectedAt": "2026-12-18T23:04:01.276Z"
@@ -418,7 +418,6 @@
     }
   },
   "requeue": [
-    "india",
     "israel",
     "italy",
     "japan",
@@ -453,6 +452,7 @@
     "czechia",
     "estonia",
     "france",
-    "germany"
+    "germany",
+    "india"
   ]
 }
