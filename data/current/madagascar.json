@@ -7,7 +7,7 @@
     "mahajanga",
     "antsirabe"
   ],
-  "collectedAt": "2026-12-19T08:03:18.488Z",
+  "collectedAt": "2026-12-26T10:10:48.224Z",
   "minimumFollowers": 10,
   "users": [
     {
@@ -17,7 +17,7 @@
       "location": "Madagascar",
       "company": null,
       "twitterUsername": null,
-      "followers": 1180,
+      "followers": 1196,
       "totalContributions": 246,
       "privateContributions": 1,
       "publicContributions": 245
@@ -29,7 +29,7 @@
       "location": "Antananarivo, Madagascar",
       "company": null,
       "twitterUsername": null,
-      "followers": 861,
+      "followers": 862,
       "totalContributions": 25,
       "privateContributions": 0,
       "publicContributions": 25
@@ -41,10 +41,10 @@
       "location": "Antananarivo Madagascar",
       "company": null,
       "twitterUsername": "davfilsdev",
-      "followers": 619,
-      "totalContributions": 3662,
+      "followers": 627,
+      "totalContributions": 3647,
       "privateContributions": 342,
-      "publicContributions": 3320
+      "publicContributions": 3305
     },
     {
       "login": "tsirysndr",
@@ -53,10 +53,10 @@
       "location": "Antananarivo / Madagascar",
       "company": "@fluentci-io",
       "twitterUsername": "tsiry_sndr",
-      "followers": 614,
-      "totalContributions": 8646,
+      "followers": 615,
+      "totalContributions": 8844,
       "privateContributions": 188,
-      "publicContributions": 8458
+      "publicContributions": 8656
     },
     {
       "login": "mattnix4",
@@ -65,9 +65,9 @@
       "location": "Antananarivo, Madagascar",
       "company": null,
       "twitterUsername": null,
-      "followers": 413,
-      "totalContributions": 484,
-      "privateContributions": 464,
+      "followers": 416,
+      "totalContributions": 530,
+      "privateContributions": 510,
       "publicContributions": 20
     },
     {
@@ -77,22 +77,10 @@
       "location": "Madagascar",
       "company": "@ilaikoto",
       "twitterUsername": "hatixntsoa",
-      "followers": 396,
-      "totalContributions": 1153,
+      "followers": 407,
+      "totalContributions": 1122,
       "privateContributions": 34,
-      "publicContributions": 1119
-    },
-    {
-      "login": "ThierryRakotomanana",
-      "name": "ThierryRakt",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/105288252?s=96&u=6eed2ba173df0e0d001c528865c173336cc162ec&v=4",
-      "location": "Antananarivo",
-      "company": null,
-      "twitterUsername": "ThieryRkt",
-      "followers": 341,
-      "totalContributions": 652,
-      "privateContributions": 56,
-      "publicContributions": 596
+      "publicContributions": 1088
     },
     {
       "login": "lahatra3",
@@ -101,10 +89,22 @@
       "location": "Madagascar-Antananarivo",
       "company": "@iTeam-S",
       "twitterUsername": "lahatra31",
-      "followers": 340,
+      "followers": 346,
       "totalContributions": 104,
       "privateContributions": 21,
       "publicContributions": 83
+    },
+    {
+      "login": "ThierryRakotomanana",
+      "name": "ThierryRakt",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/105288252?s=96&u=6eed2ba173df0e0d001c528865c173336cc162ec&v=4",
+      "location": "Antananarivo",
+      "company": null,
+      "twitterUsername": "ThieryRkt",
+      "followers": 345,
+      "totalContributions": 636,
+      "privateContributions": 56,
+      "publicContributions": 580
     },
     {
       "login": "julkwel",
@@ -113,10 +113,10 @@
       "location": "Madagascar",
       "company": "@Techzara, @Bocasay, @7he-Challenger",
       "twitterUsername": null,
-      "followers": 339,
-      "totalContributions": 843,
-      "privateContributions": 759,
-      "publicContributions": 84
+      "followers": 340,
+      "totalContributions": 874,
+      "privateContributions": 860,
+      "publicContributions": 14
     },
     {
       "login": "TsitouhRanjafy",
@@ -125,22 +125,10 @@
       "location": "Madagascar",
       "company": null,
       "twitterUsername": null,
-      "followers": 328,
+      "followers": 333,
       "totalContributions": 727,
       "privateContributions": 632,
       "publicContributions": 95
-    },
-    {
-      "login": "GhosTHaise",
-      "name": "Fitiavana Sambatra",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/68249758?s=96&u=3a5baf227da5cb002535a06ec055d877df5c92a9&v=4",
-      "location": "Antananarivo, Madagascar",
-      "company": "@GhosTCorp",
-      "twitterUsername": "NSFitiavana",
-      "followers": 211,
-      "totalContributions": 10717,
-      "privateContributions": 10132,
-      "publicContributions": 585
     },
     {
       "login": "NajoroRabiaza",
@@ -149,10 +137,22 @@
       "location": "Antananarivo - MADAGASCAR",
       "company": null,
       "twitterUsername": null,
-      "followers": 200,
-      "totalContributions": 1637,
-      "privateContributions": 756,
+      "followers": 211,
+      "totalContributions": 1659,
+      "privateContributions": 778,
       "publicContributions": 881
+    },
+    {
+      "login": "GhosTHaise",
+      "name": "Fitiavana Sambatra",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/68249758?s=96&u=3a5baf227da5cb002535a06ec055d877df5c92a9&v=4",
+      "location": "Antananarivo, Madagascar",
+      "company": "@GhosTCorp",
+      "twitterUsername": "NSFitiavana",
+      "followers": 209,
+      "totalContributions": 12044,
+      "privateContributions": 11480,
+      "publicContributions": 564
     },
     {
       "login": "Mathieu-bot",
@@ -161,10 +161,10 @@
       "location": "Madagascar",
       "company": null,
       "twitterUsername": null,
-      "followers": 187,
-      "totalContributions": 5412,
-      "privateContributions": 2580,
-      "publicContributions": 2832
+      "followers": 192,
+      "totalContributions": 5393,
+      "privateContributions": 2620,
+      "publicContributions": 2773
     },
     {
       "login": "KiadyNirina",
@@ -173,10 +173,10 @@
       "location": "Antananarivo, Madagascar",
       "company": "Kleonix",
       "twitterUsername": "KiadyRam",
-      "followers": 179,
-      "totalContributions": 1045,
-      "privateContributions": 195,
-      "publicContributions": 850
+      "followers": 178,
+      "totalContributions": 1036,
+      "privateContributions": 219,
+      "publicContributions": 817
     },
     {
       "login": "RajaRakoto",
@@ -186,8 +186,8 @@
       "company": "GenosX",
       "twitterUsername": null,
       "followers": 164,
-      "totalContributions": 605,
-      "privateContributions": 443,
+      "totalContributions": 667,
+      "privateContributions": 505,
       "publicContributions": 162
     },
     {
@@ -197,10 +197,22 @@
       "location": "Toamasina, Madagascar",
       "company": "@iTeam-S",
       "twitterUsername": null,
-      "followers": 162,
-      "totalContributions": 559,
-      "privateContributions": 411,
+      "followers": 163,
+      "totalContributions": 555,
+      "privateContributions": 407,
       "publicContributions": 148
+    },
+    {
+      "login": "valisoa01",
+      "name": "Valisoa Tolotriniaina",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/167887165?s=96&u=9d8fb354e59ab0ad89526952b64cf04282339fe2&v=4",
+      "location": "Antananarivo",
+      "company": "HEI",
+      "twitterUsername": null,
+      "followers": 163,
+      "totalContributions": 1031,
+      "privateContributions": 0,
+      "publicContributions": 1031
     },
     {
       "login": "dario208",
@@ -210,45 +222,21 @@
       "company": "@iTeam-S",
       "twitterUsername": null,
       "followers": 159,
-      "totalContributions": 397,
-      "privateContributions": 297,
-      "publicContributions": 100
+      "totalContributions": 385,
+      "privateContributions": 294,
+      "publicContributions": 91
     },
     {
-      "login": "valisoa01",
-      "name": "Valisoa Tolotriniaina",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/167887165?s=96&u=9d8fb354e59ab0ad89526952b64cf04282339fe2&v=4",
-      "location": "Antananarivo",
-      "company": "HEI",
-      "twitterUsername": null,
-      "followers": 150,
-      "totalContributions": 1032,
-      "privateContributions": 0,
-      "publicContributions": 1032
-    },
-    {
-      "login": "Stephan30206",
-      "name": "Stéphan ANDRIAMITANTSOA",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/184386435?s=96&u=77cf4650531728fd4ccb04c349ff9165b0d2d0c5&v=4",
-      "location": "Antananarivo",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 146,
-      "totalContributions": 174,
-      "privateContributions": 0,
-      "publicContributions": 174
-    },
-    {
-      "login": "DMikaia",
-      "name": "Daniel Mikaia",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/113358191?s=96&u=949431fa7826f0b4e5aeaa2daaae5428e65ab713&v=4",
+      "login": "LizkaRyan",
+      "name": "Ryan",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/168926850?s=96&u=f8734db57afcf4b2700624ed87c0aa98c88ffd92&v=4",
       "location": "Antananarivo, Madagascar",
       "company": null,
       "twitterUsername": null,
-      "followers": 144,
-      "totalContributions": 393,
-      "privateContributions": 381,
-      "publicContributions": 12
+      "followers": 148,
+      "totalContributions": 796,
+      "privateContributions": 560,
+      "publicContributions": 236
     },
     {
       "login": "Mickaellah",
@@ -257,10 +245,46 @@
       "location": "Toamasina, Madagascar",
       "company": "Onja",
       "twitterUsername": null,
-      "followers": 143,
-      "totalContributions": 1621,
-      "privateContributions": 1621,
+      "followers": 145,
+      "totalContributions": 1616,
+      "privateContributions": 1616,
       "publicContributions": 0
+    },
+    {
+      "login": "DMikaia",
+      "name": "Daniel Mikaia",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/113358191?s=96&u=949431fa7826f0b4e5aeaa2daaae5428e65ab713&v=4",
+      "location": "Antananarivo, Madagascar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 143,
+      "totalContributions": 391,
+      "privateContributions": 381,
+      "publicContributions": 10
+    },
+    {
+      "login": "Tombosoa",
+      "name": "Nantenaina Ramanatombosoa",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/127602403?s=96&u=00880af902f5294fd2af32f52ed914a8afdb7e01&v=4",
+      "location": "Madagascar",
+      "company": "HEI(Haute Ecole d'Informatique)",
+      "twitterUsername": null,
+      "followers": 143,
+      "totalContributions": 2468,
+      "privateContributions": 2465,
+      "publicContributions": 3
+    },
+    {
+      "login": "FunnyVazoniaina",
+      "name": "Funny VAZONIAINA",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/144912456?s=96&u=ff728fcb1e5a956a7aa4e0998f7092a3f937ec60&v=4",
+      "location": "Madagascar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 142,
+      "totalContributions": 3901,
+      "privateContributions": 3728,
+      "publicContributions": 173
     },
     {
       "login": "tokyramarozaka",
@@ -275,16 +299,28 @@
       "publicContributions": 200
     },
     {
-      "login": "LizkaRyan",
-      "name": "Ryan",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/168926850?s=96&u=f8734db57afcf4b2700624ed87c0aa98c88ffd92&v=4",
-      "location": "Antananarivo, Madagascar",
+      "login": "Ryuka25",
+      "name": "Lovanirina",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/38151310?s=96&u=3a2d6655ad953f6501eb42b75567c3fa3c62fe28&v=4",
+      "location": "Madagascar, Antananarivo",
+      "company": null,
+      "twitterUsername": "lovanirina_r",
+      "followers": 140,
+      "totalContributions": 348,
+      "privateContributions": 303,
+      "publicContributions": 45
+    },
+    {
+      "login": "Stephan30206",
+      "name": "Stéphan ANDRIAMITANTSOA",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/184386435?s=96&u=77cf4650531728fd4ccb04c349ff9165b0d2d0c5&v=4",
+      "location": "Antananarivo",
       "company": null,
       "twitterUsername": null,
-      "followers": 141,
-      "totalContributions": 806,
-      "privateContributions": 570,
-      "publicContributions": 236
+      "followers": 140,
+      "totalContributions": 174,
+      "privateContributions": 0,
+      "publicContributions": 174
     },
     {
       "login": "luckasRanarison",
@@ -293,58 +329,10 @@
       "location": "Antananarivo, Madagascar",
       "company": "@voxalfa",
       "twitterUsername": null,
-      "followers": 141,
-      "totalContributions": 777,
-      "privateContributions": 105,
-      "publicContributions": 672
-    },
-    {
-      "login": "Ryuka25",
-      "name": "Lovanirina",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/38151310?s=96&u=3a2d6655ad953f6501eb42b75567c3fa3c62fe28&v=4",
-      "location": "Madagascar, Antananarivo",
-      "company": null,
-      "twitterUsername": "lovanirina_r",
       "followers": 139,
-      "totalContributions": 347,
-      "privateContributions": 302,
-      "publicContributions": 45
-    },
-    {
-      "login": "FunnyVazoniaina",
-      "name": "Funny VAZONIAINA",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/144912456?s=96&u=ff728fcb1e5a956a7aa4e0998f7092a3f937ec60&v=4",
-      "location": "Madagascar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 135,
-      "totalContributions": 3997,
-      "privateContributions": 3824,
-      "publicContributions": 173
-    },
-    {
-      "login": "Tombosoa",
-      "name": "Nantenaina Ramanatombosoa",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/127602403?s=96&u=00880af902f5294fd2af32f52ed914a8afdb7e01&v=4",
-      "location": "Madagascar",
-      "company": "HEI(Haute Ecole d'Informatique)",
-      "twitterUsername": null,
-      "followers": 135,
-      "totalContributions": 2239,
-      "privateContributions": 2236,
-      "publicContributions": 3
-    },
-    {
-      "login": "AmigosKazz",
-      "name": "Kaznarah Andrinarivo",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/127631298?s=96&u=9c997aeef67b246587fef1d579a2c913626aff50&v=4",
-      "location": "Madagascar",
-      "company": "Freelancer",
-      "twitterUsername": null,
-      "followers": 131,
-      "totalContributions": 4886,
-      "privateContributions": 4718,
-      "publicContributions": 168
+      "totalContributions": 832,
+      "privateContributions": 112,
+      "publicContributions": 720
     },
     {
       "login": "rmanantsoa",
@@ -353,10 +341,22 @@
       "location": "101 Antananarivo, Madagascar",
       "company": "SSXA",
       "twitterUsername": "rmanantsooa",
-      "followers": 130,
+      "followers": 133,
       "totalContributions": 407,
       "privateContributions": 346,
       "publicContributions": 61
+    },
+    {
+      "login": "AmigosKazz",
+      "name": "Kaznarah Andrinarivo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/127631298?s=96&u=9c997aeef67b246587fef1d579a2c913626aff50&v=4",
+      "location": "Madagascar",
+      "company": "Freelancer",
+      "twitterUsername": null,
+      "followers": 130,
+      "totalContributions": 4853,
+      "privateContributions": 4699,
+      "publicContributions": 154
     },
     {
       "login": "ANDRIANALISOA-sylvere",
@@ -366,57 +366,9 @@
       "company": null,
       "twitterUsername": "sylverejosephin",
       "followers": 119,
-      "totalContributions": 1292,
-      "privateContributions": 1099,
+      "totalContributions": 1295,
+      "privateContributions": 1102,
       "publicContributions": 193
-    },
-    {
-      "login": "lubain",
-      "name": "fadhel",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/156168338?s=96&u=db84d18013a565998851d4e67c3c0417674cfdc9&v=4",
-      "location": "Antananarivo",
-      "company": "@fanihy",
-      "twitterUsername": null,
-      "followers": 112,
-      "totalContributions": 4211,
-      "privateContributions": 3432,
-      "publicContributions": 779
-    },
-    {
-      "login": "rica213",
-      "name": "Clarielle Larissa (Ƭao)",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/10439283?s=96&u=d0efb9f609c2fa5997291da739004cdff14f52d3&v=4",
-      "location": "Madagascar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 112,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
-      "login": "Nick-Kevin",
-      "name": "Nick Kevin RAZAFINIRINA",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/105573289?s=96&u=87c419f1dc1c0f872d01ed4799abb6a97651146d&v=4",
-      "location": "Antananarivo, Madagascar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 110,
-      "totalContributions": 125,
-      "privateContributions": 25,
-      "publicContributions": 100
-    },
-    {
-      "login": "Raherinotoavina",
-      "name": "RAHERINOTOAVINA Safidy Mariel",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/114745728?s=96&u=b15705929bc3e5e9ec98989912b1df486018096d&v=4",
-      "location": "Madagascar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 109,
-      "totalContributions": 519,
-      "privateContributions": 252,
-      "publicContributions": 267
     },
     {
       "login": "HairanRins",
@@ -425,10 +377,58 @@
       "location": "Madagascar",
       "company": null,
       "twitterUsername": null,
-      "followers": 106,
-      "totalContributions": 957,
-      "privateContributions": 791,
-      "publicContributions": 166
+      "followers": 115,
+      "totalContributions": 978,
+      "privateContributions": 817,
+      "publicContributions": 161
+    },
+    {
+      "login": "rica213",
+      "name": "Clarielle Larissa (Ƭao)",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/10439283?s=96&u=d0efb9f609c2fa5997291da739004cdff14f52d3&v=4",
+      "location": "Madagascar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 111,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
+      "login": "lubain",
+      "name": "fadhel",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/156168338?s=96&u=db84d18013a565998851d4e67c3c0417674cfdc9&v=4",
+      "location": "Antananarivo",
+      "company": "@fanihy",
+      "twitterUsername": null,
+      "followers": 109,
+      "totalContributions": 4210,
+      "privateContributions": 3432,
+      "publicContributions": 778
+    },
+    {
+      "login": "Nick-Kevin",
+      "name": "Nick Kevin RAZAFINIRINA",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/105573289?s=96&u=87c419f1dc1c0f872d01ed4799abb6a97651146d&v=4",
+      "location": "Antananarivo, Madagascar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 109,
+      "totalContributions": 121,
+      "privateContributions": 25,
+      "publicContributions": 96
+    },
+    {
+      "login": "Raherinotoavina",
+      "name": "RAHERINOTOAVINA Safidy Mariel",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/114745728?s=96&u=b15705929bc3e5e9ec98989912b1df486018096d&v=4",
+      "location": "Madagascar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 108,
+      "totalContributions": 521,
+      "privateContributions": 252,
+      "publicContributions": 269
     },
     {
       "login": "Ydiboras04",
@@ -437,22 +437,10 @@
       "location": "Madagascar, Antananarivo",
       "company": "Somewhere",
       "twitterUsername": null,
-      "followers": 105,
-      "totalContributions": 1109,
+      "followers": 107,
+      "totalContributions": 1111,
       "privateContributions": 697,
-      "publicContributions": 412
-    },
-    {
-      "login": "yunisuthn",
-      "name": "Onisoa Tahina",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/47241138?s=96&u=30d42f13953b289571342b07b4a895c323008fff&v=4",
-      "location": "Madagascar",
-      "company": "SOLUMADA",
-      "twitterUsername": null,
-      "followers": 104,
-      "totalContributions": 1976,
-      "privateContributions": 1745,
-      "publicContributions": 231
+      "publicContributions": 414
     },
     {
       "login": "andostronaut",
@@ -462,9 +450,33 @@
       "company": null,
       "twitterUsername": "andostronaut",
       "followers": 102,
-      "totalContributions": 8221,
-      "privateContributions": 7965,
+      "totalContributions": 8217,
+      "privateContributions": 7961,
       "publicContributions": 256
+    },
+    {
+      "login": "tokiniaina9",
+      "name": "Toky",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/49941500?s=96&u=7bb002e6e9850b720d1eb68123f203197a9f296b&v=4",
+      "location": "Antananarivo",
+      "company": null,
+      "twitterUsername": "tokiniaina99",
+      "followers": 102,
+      "totalContributions": 48,
+      "privateContributions": 36,
+      "publicContributions": 12
+    },
+    {
+      "login": "yunisuthn",
+      "name": "Onisoa Tahina",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/47241138?s=96&u=30d42f13953b289571342b07b4a895c323008fff&v=4",
+      "location": "Madagascar",
+      "company": "SOLUMADA",
+      "twitterUsername": null,
+      "followers": 99,
+      "totalContributions": 2037,
+      "privateContributions": 1806,
+      "publicContributions": 231
     },
     {
       "login": "MarcHerilala",
@@ -474,21 +486,9 @@
       "company": "HEI(Haute Ecole d'Informatique)",
       "twitterUsername": null,
       "followers": 98,
-      "totalContributions": 178,
-      "privateContributions": 149,
+      "totalContributions": 171,
+      "privateContributions": 142,
       "publicContributions": 29
-    },
-    {
-      "login": "tokiniaina9",
-      "name": "Toky",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/49941500?s=96&u=7bb002e6e9850b720d1eb68123f203197a9f296b&v=4",
-      "location": "Antananarivo",
-      "company": null,
-      "twitterUsername": "tokiniaina99",
-      "followers": 97,
-      "totalContributions": 50,
-      "privateContributions": 37,
-      "publicContributions": 13
     },
     {
       "login": "Artniaina",
@@ -498,9 +498,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 96,
-      "totalContributions": 1916,
-      "privateContributions": 1916,
-      "publicContributions": 0
+      "totalContributions": 1811,
+      "privateContributions": 1755,
+      "publicContributions": 56
     },
     {
       "login": "lazarm520",
@@ -509,7 +509,7 @@
       "location": "Toamasina, Madagascar",
       "company": "WReports",
       "twitterUsername": null,
-      "followers": 89,
+      "followers": 93,
       "totalContributions": 22,
       "privateContributions": 0,
       "publicContributions": 22
@@ -527,6 +527,18 @@
       "publicContributions": 0
     },
     {
+      "login": "KiritoEM",
+      "name": "Loick Emadisson",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/146085343?s=96&u=7ddf8d90cf54fc646e493a1c493e52f6afdda59f&v=4",
+      "location": "Antananarivo, Madagascar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 87,
+      "totalContributions": 1052,
+      "privateContributions": 810,
+      "publicContributions": 242
+    },
+    {
       "login": "MrUser-404",
       "name": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/131967259?s=96&u=72c9bc4ab2c421e011a08f2cea6bc56fd4397602&v=4",
@@ -539,18 +551,6 @@
       "publicContributions": 19
     },
     {
-      "login": "KiritoEM",
-      "name": "Loick Emadisson",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/146085343?s=96&u=7ddf8d90cf54fc646e493a1c493e52f6afdda59f&v=4",
-      "location": "Antananarivo, Madagascar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 85,
-      "totalContributions": 1090,
-      "privateContributions": 848,
-      "publicContributions": 242
-    },
-    {
       "login": "Kevin-rm",
       "name": "Kevin Ramarozatovo",
       "avatarUrl": "https://avatars.githubusercontent.com/u/142253215?s=96&u=1efbf0713d235b174ad7d8363d07fa87b0faa65c&v=4",
@@ -558,9 +558,21 @@
       "company": "IT University",
       "twitterUsername": null,
       "followers": 80,
-      "totalContributions": 440,
+      "totalContributions": 456,
+      "privateContributions": 17,
+      "publicContributions": 439
+    },
+    {
+      "login": "AngelosSantatriniaina",
+      "name": "Angelos Santatriniaina",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/178836447?s=96&u=bde5b595d189cef921c33394d77100f16688e3d8&v=4",
+      "location": "Toamasina",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 77,
+      "totalContributions": 42,
       "privateContributions": 0,
-      "publicContributions": 440
+      "publicContributions": 42
     },
     {
       "login": "HeryTal",
@@ -569,9 +581,9 @@
       "location": "Madagascar",
       "company": "ENI",
       "twitterUsername": null,
-      "followers": 79,
-      "totalContributions": 768,
-      "privateContributions": 485,
+      "followers": 76,
+      "totalContributions": 788,
+      "privateContributions": 505,
       "publicContributions": 283
     },
     {
@@ -581,46 +593,10 @@
       "location": "Madagascar",
       "company": null,
       "twitterUsername": "judicael_andria",
-      "followers": 78,
-      "totalContributions": 6616,
-      "privateContributions": 6608,
+      "followers": 76,
+      "totalContributions": 7266,
+      "privateContributions": 7258,
       "publicContributions": 8
-    },
-    {
-      "login": "AngelosSantatriniaina",
-      "name": "Angelos Santatriniaina",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/178836447?s=96&u=bde5b595d189cef921c33394d77100f16688e3d8&v=4",
-      "location": "Toamasina",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 74,
-      "totalContributions": 42,
-      "privateContributions": 0,
-      "publicContributions": 42
-    },
-    {
-      "login": "kenny516",
-      "name": "Chan Kenny",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/126701465?s=96&u=891a8a9c25b02c311114242a1b02d0c0f457796c&v=4",
-      "location": "Antananarivo Madagascar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 74,
-      "totalContributions": 1800,
-      "privateContributions": 1479,
-      "publicContributions": 321
-    },
-    {
-      "login": "fetraand",
-      "name": "Fetra Andria",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/88385351?s=96&u=7e15aad487823a79443a6d6c13023ff4f83d933e&v=4",
-      "location": "Antananarivo/Madagascar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 72,
-      "totalContributions": 399,
-      "privateContributions": 337,
-      "publicContributions": 62
     },
     {
       "login": "alijuvance",
@@ -629,22 +605,46 @@
       "location": "Fianarantsoa MADAGASCAR",
       "company": "ENI",
       "twitterUsername": null,
-      "followers": 71,
-      "totalContributions": 771,
-      "privateContributions": 164,
+      "followers": 75,
+      "totalContributions": 770,
+      "privateContributions": 163,
       "publicContributions": 607
     },
     {
-      "login": "NickSteven",
-      "name": "ra-nick",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/50581342?s=96&u=42603f56773026087cdd595a76ea9eae9f0620bf&v=4",
-      "location": "Madagascar",
+      "login": "kenny516",
+      "name": "Chan Kenny",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/126701465?s=96&u=891a8a9c25b02c311114242a1b02d0c0f457796c&v=4",
+      "location": "Antananarivo Madagascar",
       "company": null,
       "twitterUsername": null,
-      "followers": 70,
-      "totalContributions": 104,
-      "privateContributions": 103,
-      "publicContributions": 1
+      "followers": 72,
+      "totalContributions": 1843,
+      "privateContributions": 1512,
+      "publicContributions": 331
+    },
+    {
+      "login": "FabiEli007",
+      "name": "RANDRIAKAMAMY Fabien Elyote",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/113314766?s=96&u=0ef1b716c4bce06dca2698c2ed4cb7ff9bab6a61&v=4",
+      "location": "Antananarivo",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 69,
+      "totalContributions": 57,
+      "privateContributions": 0,
+      "publicContributions": 57
+    },
+    {
+      "login": "fetraand",
+      "name": "Fetra Andria",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/88385351?s=96&u=7e15aad487823a79443a6d6c13023ff4f83d933e&v=4",
+      "location": "Antananarivo/Madagascar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 69,
+      "totalContributions": 405,
+      "privateContributions": 343,
+      "publicContributions": 62
     },
     {
       "login": "Hery0019",
@@ -653,22 +653,46 @@
       "location": "Madagascar",
       "company": "IT University",
       "twitterUsername": "herakotonarivo",
-      "followers": 69,
-      "totalContributions": 9798,
-      "privateContributions": 9114,
-      "publicContributions": 684
+      "followers": 68,
+      "totalContributions": 9821,
+      "privateContributions": 9122,
+      "publicContributions": 699
     },
     {
-      "login": "RivoLink",
-      "name": "Rivo Link",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/18447177?s=96&u=47ed94c19ad3c5471d9a82541ef7509be5b81a44&v=4",
-      "location": "Antananarivo - Madagascar",
+      "login": "NickSteven",
+      "name": "ra-nick",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/50581342?s=96&u=42603f56773026087cdd595a76ea9eae9f0620bf&v=4",
+      "location": "Madagascar",
       "company": null,
-      "twitterUsername": "RivoLink",
+      "twitterUsername": null,
+      "followers": 68,
+      "totalContributions": 104,
+      "privateContributions": 103,
+      "publicContributions": 1
+    },
+    {
+      "login": "GasyCoder",
+      "name": "BEZARA Florent",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/34341565?s=96&u=9e279a5e14800522cc446ba6dae069e5098f6047&v=4",
+      "location": "Mahajanga Madagascar",
+      "company": "CoderMG",
+      "twitterUsername": "florent_bezara",
       "followers": 67,
-      "totalContributions": 4355,
-      "privateContributions": 3341,
-      "publicContributions": 1014
+      "totalContributions": 7477,
+      "privateContributions": 5542,
+      "publicContributions": 1935
+    },
+    {
+      "login": "Nandrianina8888",
+      "name": "Nandrianina Margaux",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/71405050?s=96&v=4",
+      "location": "Antananarivo",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 67,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
     },
     {
       "login": "Artiana01",
@@ -683,16 +707,16 @@
       "publicContributions": 44
     },
     {
-      "login": "GasyCoder",
-      "name": "BEZARA Florent",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/34341565?s=96&u=9e279a5e14800522cc446ba6dae069e5098f6047&v=4",
-      "location": "Mahajanga Madagascar",
-      "company": "CoderMG",
-      "twitterUsername": "florent_bezara",
+      "login": "RivoLink",
+      "name": "Rivo Link",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/18447177?s=96&u=47ed94c19ad3c5471d9a82541ef7509be5b81a44&v=4",
+      "location": "Antananarivo - Madagascar",
+      "company": null,
+      "twitterUsername": "RivoLink",
       "followers": 66,
-      "totalContributions": 6509,
-      "privateContributions": 4574,
-      "publicContributions": 1935
+      "totalContributions": 4361,
+      "privateContributions": 3340,
+      "publicContributions": 1021
     },
     {
       "login": "gigasandwich",
@@ -702,9 +726,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 65,
-      "totalContributions": 3156,
-      "privateContributions": 2068,
-      "publicContributions": 1088
+      "totalContributions": 3127,
+      "privateContributions": 2043,
+      "publicContributions": 1084
     },
     {
       "login": "rasolofonirina",
@@ -719,16 +743,16 @@
       "publicContributions": 0
     },
     {
-      "login": "tonymushah",
-      "name": "Dirk Tony",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/95529016?s=96&u=21e00b924943db7940f1bc876348587bd5f52949&v=4",
-      "location": "Anosy Avaratra - Madagascar",
+      "login": "alain-nambi",
+      "name": "Alain Nambi",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/82823217?s=96&u=4574cc2aff1bd1601180c793707d894fe1382ece&v=4",
+      "location": "Madagascar",
       "company": null,
-      "twitterUsername": "tony_mushah",
-      "followers": 65,
-      "totalContributions": 5853,
-      "privateContributions": 6,
-      "publicContributions": 5847
+      "twitterUsername": null,
+      "followers": 63,
+      "totalContributions": 705,
+      "privateContributions": 500,
+      "publicContributions": 205
     },
     {
       "login": "krishna2206",
@@ -738,21 +762,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 63,
-      "totalContributions": 1741,
-      "privateContributions": 1374,
-      "publicContributions": 367
-    },
-    {
-      "login": "Nandrianina8888",
-      "name": "Nandrianina Margaux",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/71405050?s=96&v=4",
-      "location": "Antananarivo",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 63,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
+      "totalContributions": 1835,
+      "privateContributions": 1447,
+      "publicContributions": 388
     },
     {
       "login": "Tiavina22",
@@ -762,21 +774,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 63,
-      "totalContributions": 6996,
-      "privateContributions": 6841,
+      "totalContributions": 6930,
+      "privateContributions": 6775,
       "publicContributions": 155
     },
     {
-      "login": "alain-nambi",
-      "name": "Alain Nambi",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/82823217?s=96&u=4574cc2aff1bd1601180c793707d894fe1382ece&v=4",
-      "location": "Madagascar",
+      "login": "tonymushah",
+      "name": "Dirk Tony",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/95529016?s=96&u=21e00b924943db7940f1bc876348587bd5f52949&v=4",
+      "location": "Anosy Avaratra - Madagascar",
       "company": null,
-      "twitterUsername": null,
+      "twitterUsername": "tony_mushah",
       "followers": 62,
-      "totalContributions": 696,
-      "privateContributions": 491,
-      "publicContributions": 205
+      "totalContributions": 5777,
+      "privateContributions": 6,
+      "publicContributions": 5771
     },
     {
       "login": "drowolath",
@@ -786,33 +798,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 61,
-      "totalContributions": 703,
-      "privateContributions": 673,
+      "totalContributions": 691,
+      "privateContributions": 661,
       "publicContributions": 30
-    },
-    {
-      "login": "FabiEli007",
-      "name": "RANDRIAKAMAMY Fabien Elyote",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/113314766?s=96&u=0ef1b716c4bce06dca2698c2ed4cb7ff9bab6a61&v=4",
-      "location": "Antananarivo",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 60,
-      "totalContributions": 57,
-      "privateContributions": 0,
-      "publicContributions": 57
-    },
-    {
-      "login": "fetrafaneva",
-      "name": "Fetra Faneva",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/114089063?s=96&u=baebe2bb80eff568272fa8ddf64133f77cafc777&v=4",
-      "location": "Antananarivo, Madagascar",
-      "company": "Ecole Nationale Informatique",
-      "twitterUsername": null,
-      "followers": 60,
-      "totalContributions": 1212,
-      "privateContributions": 0,
-      "publicContributions": 1212
     },
     {
       "login": "raphaelbenja",
@@ -834,21 +822,21 @@
       "company": "@",
       "twitterUsername": null,
       "followers": 60,
-      "totalContributions": 1334,
-      "privateContributions": 1318,
+      "totalContributions": 1373,
+      "privateContributions": 1357,
       "publicContributions": 16
     },
     {
-      "login": "valdoth",
-      "name": "NDIMBIARISOA Valdo Tsiaro Hasina",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/50540492?s=96&u=a738a96af711fe587cc4941f1da859904ee9ca0c&v=4",
+      "login": "fetrafaneva",
+      "name": "Fetra Faneva",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/114089063?s=96&u=baebe2bb80eff568272fa8ddf64133f77cafc777&v=4",
       "location": "Antananarivo, Madagascar",
-      "company": null,
+      "company": "Ecole Nationale Informatique",
       "twitterUsername": null,
-      "followers": 58,
-      "totalContributions": 820,
-      "privateContributions": 726,
-      "publicContributions": 94
+      "followers": 59,
+      "totalContributions": 1148,
+      "privateContributions": 0,
+      "publicContributions": 1148
     },
     {
       "login": "AnachiAndria",
@@ -858,9 +846,9 @@
       "company": null,
       "twitterUsername": "AchinaMamy",
       "followers": 57,
-      "totalContributions": 345,
-      "privateContributions": 313,
-      "publicContributions": 32
+      "totalContributions": 356,
+      "privateContributions": 321,
+      "publicContributions": 35
     },
     {
       "login": "hramaroson",
@@ -882,9 +870,9 @@
       "company": "i'ago-tech.com",
       "twitterUsername": null,
       "followers": 57,
-      "totalContributions": 343,
-      "privateContributions": 231,
-      "publicContributions": 112
+      "totalContributions": 339,
+      "privateContributions": 234,
+      "publicContributions": 105
     },
     {
       "login": "tiavina-mika",
@@ -894,9 +882,45 @@
       "company": "Freelance",
       "twitterUsername": null,
       "followers": 57,
-      "totalContributions": 10335,
-      "privateContributions": 10170,
+      "totalContributions": 10092,
+      "privateContributions": 9927,
       "publicContributions": 165
+    },
+    {
+      "login": "valdoth",
+      "name": "NDIMBIARISOA Valdo Tsiaro Hasina",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/50540492?s=96&u=a738a96af711fe587cc4941f1da859904ee9ca0c&v=4",
+      "location": "Antananarivo, Madagascar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 57,
+      "totalContributions": 1150,
+      "privateContributions": 1056,
+      "publicContributions": 94
+    },
+    {
+      "login": "anjaniacatus",
+      "name": "Afenomamy",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/652121?s=96&u=ef0a7f9cb1f218f86deb8341d00a3182fc71862a&v=4",
+      "location": "Madagascar",
+      "company": null,
+      "twitterUsername": "afenoum",
+      "followers": 56,
+      "totalContributions": 115,
+      "privateContributions": 57,
+      "publicContributions": 58
+    },
+    {
+      "login": "Nandrianinaraobelina",
+      "name": "@Nandrianina",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/196411582?s=96&u=6ad05a8c0b1e4e60f4fc6b7d786782f8c53c5a81&v=4",
+      "location": "Fianarantsoa Andrainjato (Madagascar 🇲🇬)",
+      "company": "Emit fianarantsoa",
+      "twitterUsername": null,
+      "followers": 56,
+      "totalContributions": 5190,
+      "privateContributions": 4963,
+      "publicContributions": 227
     },
     {
       "login": "Tomefy5",
@@ -906,21 +930,33 @@
       "company": "@Antoka-Foundation",
       "twitterUsername": "Tomefy5",
       "followers": 56,
-      "totalContributions": 2094,
-      "privateContributions": 1792,
-      "publicContributions": 302
+      "totalContributions": 2153,
+      "privateContributions": 1842,
+      "publicContributions": 311
     },
     {
-      "login": "anjaniacatus",
-      "name": "Afenomamy",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/652121?s=96&u=ef0a7f9cb1f218f86deb8341d00a3182fc71862a&v=4",
-      "location": "Madagascar",
+      "login": "Famenontsoa1",
+      "name": "Manitriniaina Famenontsoa Rakotonoelina",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/46512925?s=96&u=5f8e521eb6247be13c430620ef31d7dcc6215adf&v=4",
+      "location": "Antsirabe Madagascar",
       "company": null,
-      "twitterUsername": "afenoum",
-      "followers": 55,
-      "totalContributions": 116,
-      "privateContributions": 57,
-      "publicContributions": 59
+      "twitterUsername": null,
+      "followers": 54,
+      "totalContributions": 1754,
+      "privateContributions": 1648,
+      "publicContributions": 106
+    },
+    {
+      "login": "josoavj",
+      "name": "Josoa Vonjiniaina",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/76913187?s=96&u=b2f0c42464ab51f7ab27cd0abda86a1dda17eae8&v=4",
+      "location": "Antananarivo, Madagascar",
+      "company": "@APEXNovaLabs",
+      "twitterUsername": "j_Josoa",
+      "followers": 54,
+      "totalContributions": 10217,
+      "privateContributions": 1505,
+      "publicContributions": 8712
     },
     {
       "login": "LegendaryGhost",
@@ -929,22 +965,10 @@
       "location": "Antananarivo, Madagascar",
       "company": null,
       "twitterUsername": null,
-      "followers": 55,
-      "totalContributions": 939,
-      "privateContributions": 777,
+      "followers": 54,
+      "totalContributions": 916,
+      "privateContributions": 754,
       "publicContributions": 162
-    },
-    {
-      "login": "Nandrianinaraobelina",
-      "name": "@Nandrianina",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/196411582?s=96&u=ec69640e7c978503aa3d0a1518889aac2273e8dd&v=4",
-      "location": "Fianarantsoa Andrainjato (Madagascar 🇲🇬)",
-      "company": "Emit fianarantsoa",
-      "twitterUsername": null,
-      "followers": 55,
-      "totalContributions": 5102,
-      "privateContributions": 4877,
-      "publicContributions": 225
     },
     {
       "login": "andrianarivo",
@@ -954,21 +978,33 @@
       "company": "Full-Stack Developer",
       "twitterUsername": "dandrianarivo",
       "followers": 53,
-      "totalContributions": 2221,
-      "privateContributions": 2040,
+      "totalContributions": 2175,
+      "privateContributions": 1994,
       "publicContributions": 181
     },
     {
-      "login": "josoavj",
-      "name": "Josoa Vonjiniaina",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/76913187?s=96&u=b2f0c42464ab51f7ab27cd0abda86a1dda17eae8&v=4",
-      "location": "Antananarivo, Madagascar",
-      "company": "@APEXNovaLabs",
-      "twitterUsername": "j_Josoa",
+      "login": "Klaridev",
+      "name": "Clario RAZAFIMANDIMBY",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/179830067?s=96&u=f750f8ad322da1abbfa9b7a0ec8ee4c580ad8e41&v=4",
+      "location": "Toamasina",
+      "company": null,
+      "twitterUsername": null,
       "followers": 53,
-      "totalContributions": 9925,
-      "privateContributions": 1490,
-      "publicContributions": 8435
+      "totalContributions": 191,
+      "privateContributions": 158,
+      "publicContributions": 33
+    },
+    {
+      "login": "mgcodeur",
+      "name": "Jimmy Raphaël (Iharena)",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/91603608?s=96&u=aa66516bc70de6a5549ebcacbac738ca421822d4&v=4",
+      "location": "Madagascar",
+      "company": "Paneramg, Mgcodeur",
+      "twitterUsername": "mgcodeur",
+      "followers": 53,
+      "totalContributions": 11685,
+      "privateContributions": 11461,
+      "publicContributions": 224
     },
     {
       "login": "AntoinnetRjuan",
@@ -990,21 +1026,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 52,
-      "totalContributions": 1008,
-      "privateContributions": 776,
-      "publicContributions": 232
-    },
-    {
-      "login": "mgcodeur",
-      "name": "Jimmy Raphaël (Iharena)",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/91603608?s=96&u=aa66516bc70de6a5549ebcacbac738ca421822d4&v=4",
-      "location": "Madagascar",
-      "company": "Paneramg, Mgcodeur",
-      "twitterUsername": "mgcodeur",
-      "followers": 52,
-      "totalContributions": 12069,
-      "privateContributions": 11847,
-      "publicContributions": 222
+      "totalContributions": 1016,
+      "privateContributions": 785,
+      "publicContributions": 231
     },
     {
       "login": "N1A1voIt",
@@ -1014,9 +1038,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 52,
-      "totalContributions": 983,
-      "privateContributions": 735,
-      "publicContributions": 248
+      "totalContributions": 1030,
+      "privateContributions": 777,
+      "publicContributions": 253
     },
     {
       "login": "fetrarij",
@@ -1026,45 +1050,21 @@
       "company": null,
       "twitterUsername": "fetrarij",
       "followers": 51,
-      "totalContributions": 1242,
-      "privateContributions": 676,
+      "totalContributions": 1240,
+      "privateContributions": 674,
       "publicContributions": 566
     },
     {
-      "login": "Klaridev",
-      "name": "Clario RAZAFIMANDIMBY",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/179830067?s=96&u=f750f8ad322da1abbfa9b7a0ec8ee4c580ad8e41&v=4",
-      "location": "Toamasina",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 50,
-      "totalContributions": 191,
-      "privateContributions": 158,
-      "publicContributions": 33
-    },
-    {
-      "login": "Odon2266",
-      "name": "Odon.Fidinjanaharisoa",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/148008232?s=96&u=087fbc4950ec8830dc4d61b70c673d1ad92e4625&v=4",
-      "location": "Madagascar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 50,
-      "totalContributions": 112,
-      "privateContributions": 0,
-      "publicContributions": 112
-    },
-    {
-      "login": "Famenontsoa1",
-      "name": "Manitriniaina Famenontsoa Rakotonoelina",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/46512925?s=96&u=5f8e521eb6247be13c430620ef31d7dcc6215adf&v=4",
-      "location": "Antsirabe Madagascar",
+      "login": "Jordio-Dio",
+      "name": "Jean Diolin RAZAFIMAHATRATRA",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/211020219?s=96&u=6f7affa07536c80464264cc6b530464dd91c6945&v=4",
+      "location": "Toamasina, Madagascar",
       "company": null,
       "twitterUsername": null,
       "followers": 49,
-      "totalContributions": 1723,
-      "privateContributions": 1618,
-      "publicContributions": 105
+      "totalContributions": 396,
+      "privateContributions": 0,
+      "publicContributions": 396
     },
     {
       "login": "rhahao",
@@ -1074,9 +1074,9 @@
       "company": "@sws2apps",
       "twitterUsername": null,
       "followers": 49,
-      "totalContributions": 685,
+      "totalContributions": 683,
       "privateContributions": 20,
-      "publicContributions": 665
+      "publicContributions": 663
     },
     {
       "login": "bleak-and-bare",
@@ -1086,21 +1086,57 @@
       "company": null,
       "twitterUsername": null,
       "followers": 48,
-      "totalContributions": 340,
-      "privateContributions": 287,
+      "totalContributions": 351,
+      "privateContributions": 298,
       "publicContributions": 53
     },
     {
-      "login": "HenintsoaPaul",
-      "name": "Henintsoa Paul",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/123288914?s=96&u=67b6f142aa3c0a979b3d160260333762494295b8&v=4",
+      "login": "tsanta22Kyle",
+      "name": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/152197350?s=96&u=73c3b2e530f522a29dbdd0772f175fefc291aced&v=4",
+      "location": "Madagascar",
+      "company": null,
+      "twitterUsername": "Tsanta22kyle",
+      "followers": 48,
+      "totalContributions": 2670,
+      "privateContributions": 1902,
+      "publicContributions": 768
+    },
+    {
+      "login": "L0ic4",
+      "name": "Loica",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/95331041?s=96&u=b24ccbcc3c5c44ed15d3f168ed04a3fcdb1167df&v=4",
       "location": "Antananarivo, Madagascar",
       "company": null,
       "twitterUsername": null,
       "followers": 47,
-      "totalContributions": 612,
-      "privateContributions": 176,
-      "publicContributions": 436
+      "totalContributions": 4743,
+      "privateContributions": 4721,
+      "publicContributions": 22
+    },
+    {
+      "login": "Lova-Nasaina",
+      "name": "NSN-Lova",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/140714031?s=96&u=bf64b6a724d04f47debcaaaf6c06580b9a07f8eb&v=4",
+      "location": "Madagascar",
+      "company": "ISIKA",
+      "twitterUsername": "Lova_Nasaina",
+      "followers": 47,
+      "totalContributions": 252,
+      "privateContributions": 186,
+      "publicContributions": 66
+    },
+    {
+      "login": "Odon2266",
+      "name": "Odon.Fidinjanaharisoa",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/148008232?s=96&u=087fbc4950ec8830dc4d61b70c673d1ad92e4625&v=4",
+      "location": "Madagascar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 47,
+      "totalContributions": 113,
+      "privateContributions": 0,
+      "publicContributions": 113
     },
     {
       "login": "volasoarv",
@@ -1122,33 +1158,33 @@
       "company": null,
       "twitterUsername": null,
       "followers": 47,
-      "totalContributions": 3123,
-      "privateContributions": 2932,
-      "publicContributions": 191
+      "totalContributions": 3028,
+      "privateContributions": 2838,
+      "publicContributions": 190
     },
     {
-      "login": "L0ic4",
-      "name": "Loica",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/95331041?s=96&u=b24ccbcc3c5c44ed15d3f168ed04a3fcdb1167df&v=4",
+      "login": "fatratra-png",
+      "name": "RAFANOMEZANTSOA Ny Fatratra",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/245224503?s=96&u=04fbb743e2c2c7713a095336ae8cd073afcd8492&v=4",
       "location": "Antananarivo, Madagascar",
       "company": null,
       "twitterUsername": null,
       "followers": 46,
-      "totalContributions": 4484,
-      "privateContributions": 4462,
-      "publicContributions": 22
+      "totalContributions": 6389,
+      "privateContributions": 1786,
+      "publicContributions": 4603
     },
     {
-      "login": "Lova-Nasaina",
-      "name": "NSN-Lova",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/140714031?s=96&u=bf64b6a724d04f47debcaaaf6c06580b9a07f8eb&v=4",
-      "location": "Madagascar",
-      "company": "ISIKA",
-      "twitterUsername": "Lova_Nasaina",
+      "login": "HenintsoaPaul",
+      "name": "Henintsoa Paul",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/123288914?s=96&u=67b6f142aa3c0a979b3d160260333762494295b8&v=4",
+      "location": "Antananarivo, Madagascar",
+      "company": null,
+      "twitterUsername": null,
       "followers": 46,
-      "totalContributions": 252,
-      "privateContributions": 186,
-      "publicContributions": 66
+      "totalContributions": 582,
+      "privateContributions": 158,
+      "publicContributions": 424
     },
     {
       "login": "MaminirinaEdwino",
@@ -1158,57 +1194,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 46,
-      "totalContributions": 1561,
-      "privateContributions": 36,
-      "publicContributions": 1525
-    },
-    {
-      "login": "chrys-elrak",
-      "name": "Chrys Rakotonimanana",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/40733956?s=96&u=6c6d5d5546bd22dea6472aa27ef6c7233b17437a&v=4",
-      "location": "Madagascar",
-      "company": "OpenMG",
-      "twitterUsername": "99chrys99",
-      "followers": 45,
-      "totalContributions": 1758,
-      "privateContributions": 1749,
-      "publicContributions": 9
-    },
-    {
-      "login": "fatratra-png",
-      "name": "RAFANOMEZANTSOA Ny Fatratra",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/245224503?s=96&u=04fbb743e2c2c7713a095336ae8cd073afcd8492&v=4",
-      "location": "Antananarivo, Madagascar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 45,
-      "totalContributions": 6222,
-      "privateContributions": 1790,
-      "publicContributions": 4432
-    },
-    {
-      "login": "Jordio-Dio",
-      "name": "Jean Diolin RAZAFIMAHATRATRA",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/211020219?s=96&u=6f7affa07536c80464264cc6b530464dd91c6945&v=4",
-      "location": "Toamasina, Madagascar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 45,
-      "totalContributions": 396,
-      "privateContributions": 0,
-      "publicContributions": 396
-    },
-    {
-      "login": "RickaPrincy",
-      "name": "Ricka Princy",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/127594276?s=96&u=b99a038da7407cf4fc7a31954511ab6e50e23044&v=4",
-      "location": "Antananarivo",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 44,
-      "totalContributions": 2155,
-      "privateContributions": 1172,
-      "publicContributions": 983
+      "totalContributions": 1544,
+      "privateContributions": 23,
+      "publicContributions": 1521
     },
     {
       "login": "Landris18",
@@ -1218,8 +1206,8 @@
       "company": "iTeam-$ | FoyerSociety",
       "twitterUsername": "Manankoraisina",
       "followers": 43,
-      "totalContributions": 1624,
-      "privateContributions": 1589,
+      "totalContributions": 1912,
+      "privateContributions": 1877,
       "publicContributions": 35
     },
     {
@@ -1235,6 +1223,54 @@
       "publicContributions": 2
     },
     {
+      "login": "RickaPrincy",
+      "name": "Ricka Princy",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/127594276?s=96&u=b99a038da7407cf4fc7a31954511ab6e50e23044&v=4",
+      "location": "Antananarivo",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 43,
+      "totalContributions": 2186,
+      "privateContributions": 1222,
+      "publicContributions": 964
+    },
+    {
+      "login": "chrys-elrak",
+      "name": "Chrys Rakotonimanana",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/40733956?s=96&u=6c6d5d5546bd22dea6472aa27ef6c7233b17437a&v=4",
+      "location": "Madagascar",
+      "company": "OpenMG",
+      "twitterUsername": "99chrys99",
+      "followers": 42,
+      "totalContributions": 1747,
+      "privateContributions": 1738,
+      "publicContributions": 9
+    },
+    {
+      "login": "hantsaniala",
+      "name": "Hantsaniala Eléo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/8157490?s=96&u=9e9dbccf5055703e9199068a5038e86573644b35&v=4",
+      "location": "Antananarivo, Madagascar",
+      "company": "CTO at @Lovici-fr",
+      "twitterUsername": "hantsaniala",
+      "followers": 42,
+      "totalContributions": 6322,
+      "privateContributions": 5992,
+      "publicContributions": 330
+    },
+    {
+      "login": "thonymg",
+      "name": "Thony M",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/8509486?s=96&u=080882c779f250bc8c667d959d0fc9cbd076d818&v=4",
+      "location": "Madagascar",
+      "company": "Vagabond.work",
+      "twitterUsername": null,
+      "followers": 42,
+      "totalContributions": 668,
+      "privateContributions": 540,
+      "publicContributions": 128
+    },
+    {
       "login": "FinoanaRandria",
       "name": "Finoana Randri",
       "avatarUrl": "https://avatars.githubusercontent.com/u/110087713?s=96&u=8dd75f3a2a703969202836855d8cf04a12f770ee&v=4",
@@ -1247,30 +1283,6 @@
       "publicContributions": 0
     },
     {
-      "login": "hantsaniala",
-      "name": "Hantsaniala Eléo",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/8157490?s=96&u=9e9dbccf5055703e9199068a5038e86573644b35&v=4",
-      "location": "Antananarivo, Madagascar",
-      "company": "CTO at @Lovici-fr",
-      "twitterUsername": "hantsaniala",
-      "followers": 41,
-      "totalContributions": 5429,
-      "privateContributions": 5098,
-      "publicContributions": 331
-    },
-    {
-      "login": "Online13",
-      "name": "Rayane Nekena Ratiarivelo",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/50442872?s=96&u=c9abc937bfcae9bb3e00dd2188211b3b5882e18c&v=4",
-      "location": "Antananarivo Madagascar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 41,
-      "totalContributions": 1889,
-      "privateContributions": 603,
-      "publicContributions": 1286
-    },
-    {
       "login": "rakotomandimby",
       "name": "Mihamina Rakotomandimby",
       "avatarUrl": "https://avatars.githubusercontent.com/u/488088?s=96&u=cacd8f495dab534c933c21756e63ac744fad1594&v=4",
@@ -1278,9 +1290,9 @@
       "company": "RKTMB",
       "twitterUsername": "rktmb",
       "followers": 41,
-      "totalContributions": 5339,
-      "privateContributions": 4917,
-      "publicContributions": 422
+      "totalContributions": 5283,
+      "privateContributions": 4860,
+      "publicContributions": 423
     },
     {
       "login": "starjardin",
@@ -1290,21 +1302,9 @@
       "company": "onja Madagascar",
       "twitterUsername": null,
       "followers": 41,
-      "totalContributions": 1975,
-      "privateContributions": 1898,
+      "totalContributions": 1939,
+      "privateContributions": 1862,
       "publicContributions": 77
-    },
-    {
-      "login": "thonymg",
-      "name": "Thony M",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/8509486?s=96&u=080882c779f250bc8c667d959d0fc9cbd076d818&v=4",
-      "location": "Madagascar",
-      "company": "Vagabond.work",
-      "twitterUsername": null,
-      "followers": 41,
-      "totalContributions": 670,
-      "privateContributions": 542,
-      "publicContributions": 128
     },
     {
       "login": "titoo-dev",
@@ -1314,21 +1314,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 41,
-      "totalContributions": 5188,
-      "privateContributions": 4748,
+      "totalContributions": 5400,
+      "privateContributions": 4960,
       "publicContributions": 440
-    },
-    {
-      "login": "MarinaAdr",
-      "name": "Marina",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/121439464?s=96&u=38c73dd87562e236c46686e82baf41a2b14cfe7b&v=4",
-      "location": "Antananarivo, Madagascar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 40,
-      "totalContributions": 1,
-      "privateContributions": 1,
-      "publicContributions": 0
     },
     {
       "login": "RAZAFITSALAMA-sandra",
@@ -1343,6 +1331,54 @@
       "publicContributions": 68
     },
     {
+      "login": "Shiro-cha",
+      "name": "Shiro Yukami",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/72006071?s=96&u=5db4fd38a8785333b972db22d8b2d3099292571d&v=4",
+      "location": "Madagascar",
+      "company": null,
+      "twitterUsername": "shiro_yukami",
+      "followers": 40,
+      "totalContributions": 39,
+      "privateContributions": 0,
+      "publicContributions": 39
+    },
+    {
+      "login": "MarinaAdr",
+      "name": "Marina",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/121439464?s=96&u=38c73dd87562e236c46686e82baf41a2b14cfe7b&v=4",
+      "location": "Antananarivo, Madagascar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 39,
+      "totalContributions": 1,
+      "privateContributions": 1,
+      "publicContributions": 0
+    },
+    {
+      "login": "marolAI",
+      "name": "Marolahy",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/38169273?s=96&u=c817171e38f52121b483b22abb55a4a2b5b0abb7&v=4",
+      "location": "Madagascar",
+      "company": null,
+      "twitterUsername": "Massa_Be",
+      "followers": 39,
+      "totalContributions": 68,
+      "privateContributions": 0,
+      "publicContributions": 68
+    },
+    {
+      "login": "Online13",
+      "name": "Rayane Nekena Ratiarivelo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/50442872?s=96&u=c9abc937bfcae9bb3e00dd2188211b3b5882e18c&v=4",
+      "location": "Antananarivo Madagascar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 39,
+      "totalContributions": 2073,
+      "privateContributions": 623,
+      "publicContributions": 1450
+    },
+    {
       "login": "TohyNyAina",
       "name": "Tohy Ny Aina",
       "avatarUrl": "https://avatars.githubusercontent.com/u/109283824?s=96&u=1172571fa8809eabfd427393fee48fa9b7ebb782&v=4",
@@ -1350,21 +1386,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 39,
-      "totalContributions": 302,
-      "privateContributions": 302,
+      "totalContributions": 306,
+      "privateContributions": 306,
       "publicContributions": 0
-    },
-    {
-      "login": "tsanta22Kyle",
-      "name": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/152197350?s=96&u=73c3b2e530f522a29dbdd0772f175fefc291aced&v=4",
-      "location": "Madagascar",
-      "company": null,
-      "twitterUsername": "Tsanta22kyle",
-      "followers": 39,
-      "totalContributions": 2628,
-      "privateContributions": 1897,
-      "publicContributions": 731
     },
     {
       "login": "Ublimjo",
@@ -1386,9 +1410,9 @@
       "company": null,
       "twitterUsername": "Xpirix3",
       "followers": 39,
-      "totalContributions": 11854,
-      "privateContributions": 7474,
-      "publicContributions": 4380
+      "totalContributions": 11903,
+      "privateContributions": 7543,
+      "publicContributions": 4360
     },
     {
       "login": "arlemehq",
@@ -1398,8 +1422,8 @@
       "company": "@Captivea",
       "twitterUsername": "arlemehq",
       "followers": 38,
-      "totalContributions": 292,
-      "privateContributions": 215,
+      "totalContributions": 330,
+      "privateContributions": 253,
       "publicContributions": 77
     },
     {
@@ -1410,33 +1434,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 38,
-      "totalContributions": 2971,
-      "privateContributions": 2615,
-      "publicContributions": 356
-    },
-    {
-      "login": "Shiro-cha",
-      "name": "Shiro Yukami",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/72006071?s=96&u=5db4fd38a8785333b972db22d8b2d3099292571d&v=4",
-      "location": "Madagascar",
-      "company": null,
-      "twitterUsername": "shiro_yukami",
-      "followers": 38,
-      "totalContributions": 39,
-      "privateContributions": 0,
-      "publicContributions": 39
-    },
-    {
-      "login": "heryfitiavana22",
-      "name": "Hery Fitiavana",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/105294881?s=96&u=b105b4591332c9109ac4182fefb7eae65b477cb6&v=4",
-      "location": "Antananarivo",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 37,
-      "totalContributions": 820,
-      "privateContributions": 651,
-      "publicContributions": 169
+      "totalContributions": 3022,
+      "privateContributions": 2665,
+      "publicContributions": 357
     },
     {
       "login": "j03-dev",
@@ -1446,21 +1446,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 37,
-      "totalContributions": 1661,
-      "privateContributions": 967,
-      "publicContributions": 694
-    },
-    {
-      "login": "JohanaMisaela",
-      "name": "Joanna Misaela",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/116675181?s=96&u=4a8cb160ee1483a39d18c5093a84888c8bb349c5&v=4",
-      "location": "Antananarivo, Madagascar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 37,
-      "totalContributions": 209,
-      "privateContributions": 0,
-      "publicContributions": 209
+      "totalContributions": 1770,
+      "privateContributions": 976,
+      "publicContributions": 794
     },
     {
       "login": "RAHARINJATOMALALA",
@@ -1475,6 +1463,18 @@
       "publicContributions": 0
     },
     {
+      "login": "FinoanaMIrado",
+      "name": "GhostFimiri",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/229117316?s=96&u=f26fde54cc0a1b1ee0886658b4745d08c94cb87e&v=4",
+      "location": "Antananarivo",
+      "company": "ENI",
+      "twitterUsername": null,
+      "followers": 36,
+      "totalContributions": 1298,
+      "privateContributions": 383,
+      "publicContributions": 915
+    },
+    {
       "login": "HarenaRaph",
       "name": "Harena Raphaël",
       "avatarUrl": "https://avatars.githubusercontent.com/u/156826743?s=96&v=4",
@@ -1487,6 +1487,30 @@
       "publicContributions": 21
     },
     {
+      "login": "heryfitiavana22",
+      "name": "Hery Fitiavana",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/105294881?s=96&u=b105b4591332c9109ac4182fefb7eae65b477cb6&v=4",
+      "location": "Antananarivo",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 36,
+      "totalContributions": 696,
+      "privateContributions": 527,
+      "publicContributions": 169
+    },
+    {
+      "login": "JohanaMisaela",
+      "name": "Joanna Misaela",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/116675181?s=96&u=4a8cb160ee1483a39d18c5093a84888c8bb349c5&v=4",
+      "location": "Antananarivo, Madagascar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 36,
+      "totalContributions": 208,
+      "privateContributions": 0,
+      "publicContributions": 208
+    },
+    {
       "login": "Toukoms",
       "name": "Tokiniaina",
       "avatarUrl": "https://avatars.githubusercontent.com/u/102018518?s=96&u=dff2269551b934c0124fd6b4443e56a9bc4d4536&v=4",
@@ -1494,9 +1518,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 36,
-      "totalContributions": 116,
-      "privateContributions": 73,
-      "publicContributions": 43
+      "totalContributions": 92,
+      "privateContributions": 69,
+      "publicContributions": 23
     },
     {
       "login": "Faanilo",
@@ -1511,16 +1535,16 @@
       "publicContributions": 0
     },
     {
-      "login": "Moucchi",
-      "name": "Emmanuel Rafidinjanahary",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/120130815?s=96&u=11377c9b1e86f7ecada8fc32477999ea04a360ed&v=4",
-      "location": "Madagascar",
-      "company": "RANEW",
+      "login": "santatri",
+      "name": "SANTATRINIAINA Feno Nasandratra",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/133206238?s=96&u=7784f81e8c31e8db73a7cc3f7db32d54d3d98171&v=4",
+      "location": "Antananarivo, Madagascar",
+      "company": null,
       "twitterUsername": null,
       "followers": 35,
-      "totalContributions": 730,
-      "privateContributions": 559,
-      "publicContributions": 171
+      "totalContributions": 75,
+      "privateContributions": 0,
+      "publicContributions": 75
     },
     {
       "login": "tantelyorion",
@@ -1542,9 +1566,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 35,
-      "totalContributions": 1689,
-      "privateContributions": 1055,
-      "publicContributions": 634
+      "totalContributions": 1653,
+      "privateContributions": 1083,
+      "publicContributions": 570
     },
     {
       "login": "AnaiaRn",
@@ -1554,21 +1578,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 34,
-      "totalContributions": 11,
-      "privateContributions": 9,
+      "totalContributions": 12,
+      "privateContributions": 10,
       "publicContributions": 2
-    },
-    {
-      "login": "AndoniainaNantenaina",
-      "name": "Andoniaina Nomenjanahary",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/49758977?s=96&u=2d557b09e10fbfe586758410bdbf0cafb888a365&v=4",
-      "location": "Antananarivo, Madagascar",
-      "company": "@Size-is-magic",
-      "twitterUsername": null,
-      "followers": 34,
-      "totalContributions": 395,
-      "privateContributions": 388,
-      "publicContributions": 7
     },
     {
       "login": "as-rakot",
@@ -1578,57 +1590,21 @@
       "company": "42",
       "twitterUsername": null,
       "followers": 34,
-      "totalContributions": 3508,
-      "privateContributions": 3446,
+      "totalContributions": 3472,
+      "privateContributions": 3410,
       "publicContributions": 62
     },
     {
-      "login": "elsifaka",
-      "name": "Mandrantosoa (Tosoa) Ndrianiaina",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/13227?s=96&v=4",
-      "location": "Antananarivo - Madagascar",
-      "company": "TAG-IP",
-      "twitterUsername": null,
-      "followers": 34,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
-      "login": "FinoanaMIrado",
-      "name": "GhostFimiri",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/229117316?s=96&u=f26fde54cc0a1b1ee0886658b4745d08c94cb87e&v=4",
-      "location": "Antananarivo",
-      "company": "ENI",
-      "twitterUsername": null,
-      "followers": 34,
-      "totalContributions": 1291,
-      "privateContributions": 376,
-      "publicContributions": 915
-    },
-    {
-      "login": "Julio23F",
-      "name": "FARALAHY Julio",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/122742762?s=96&u=f483f828ed227b5793dae9dd6fff6aff010a6cd6&v=4",
-      "location": "Madagascar, Tananarive",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 34,
-      "totalContributions": 772,
-      "privateContributions": 673,
-      "publicContributions": 99
-    },
-    {
-      "login": "marolAI",
-      "name": "Marolahy",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/38169273?s=96&u=c817171e38f52121b483b22abb55a4a2b5b0abb7&v=4",
+      "login": "Moucchi",
+      "name": "Emmanuel Rafidinjanahary",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/120130815?s=96&u=11377c9b1e86f7ecada8fc32477999ea04a360ed&v=4",
       "location": "Madagascar",
-      "company": null,
-      "twitterUsername": "Massa_Be",
+      "company": "RANEW",
+      "twitterUsername": null,
       "followers": 34,
-      "totalContributions": 68,
-      "privateContributions": 0,
-      "publicContributions": 68
+      "totalContributions": 747,
+      "privateContributions": 572,
+      "publicContributions": 175
     },
     {
       "login": "MrKr4bs",
@@ -1650,8 +1626,32 @@
       "company": null,
       "twitterUsername": null,
       "followers": 33,
-      "totalContributions": 169,
-      "privateContributions": 169,
+      "totalContributions": 173,
+      "privateContributions": 173,
+      "publicContributions": 0
+    },
+    {
+      "login": "AndoniainaNantenaina",
+      "name": "Andoniaina Nomenjanahary",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/49758977?s=96&u=2d557b09e10fbfe586758410bdbf0cafb888a365&v=4",
+      "location": "Antananarivo, Madagascar",
+      "company": "@Size-is-magic",
+      "twitterUsername": null,
+      "followers": 33,
+      "totalContributions": 392,
+      "privateContributions": 385,
+      "publicContributions": 7
+    },
+    {
+      "login": "elsifaka",
+      "name": "Mandrantosoa (Tosoa) Ndrianiaina",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/13227?s=96&v=4",
+      "location": "Antananarivo - Madagascar",
+      "company": "TAG-IP",
+      "twitterUsername": null,
+      "followers": 33,
+      "totalContributions": 0,
+      "privateContributions": 0,
       "publicContributions": 0
     },
     {
@@ -1686,9 +1686,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 33,
-      "totalContributions": 192,
+      "totalContributions": 187,
       "privateContributions": 0,
-      "publicContributions": 192
+      "publicContributions": 187
+    },
+    {
+      "login": "c-andriam",
+      "name": "candriam",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/171404043?s=96&u=e6c75bc7d1dc5d694452308febb0acb4dcdf0494&v=4",
+      "location": "Antananarivo",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 32,
+      "totalContributions": 1679,
+      "privateContributions": 792,
+      "publicContributions": 887
     },
     {
       "login": "Fanomez4ntsoa",
@@ -1698,9 +1710,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 32,
-      "totalContributions": 1099,
-      "privateContributions": 622,
-      "publicContributions": 477
+      "totalContributions": 1107,
+      "privateContributions": 628,
+      "publicContributions": 479
     },
     {
       "login": "julianojosoa13",
@@ -1710,9 +1722,21 @@
       "company": "Iluvatar",
       "twitterUsername": null,
       "followers": 32,
-      "totalContributions": 128,
-      "privateContributions": 116,
-      "publicContributions": 12
+      "totalContributions": 123,
+      "privateContributions": 109,
+      "publicContributions": 14
+    },
+    {
+      "login": "Julio23F",
+      "name": "FARALAHY Julio",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/122742762?s=96&u=f483f828ed227b5793dae9dd6fff6aff010a6cd6&v=4",
+      "location": "Madagascar, Tananarive",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 32,
+      "totalContributions": 773,
+      "privateContributions": 678,
+      "publicContributions": 95
     },
     {
       "login": "matrix11061991",
@@ -1734,9 +1758,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 32,
-      "totalContributions": 532,
+      "totalContributions": 530,
       "privateContributions": 19,
-      "publicContributions": 513
+      "publicContributions": 511
     },
     {
       "login": "Abdoul-sudo",
@@ -1746,21 +1770,9 @@
       "company": "AWI Tech",
       "twitterUsername": null,
       "followers": 31,
-      "totalContributions": 2358,
-      "privateContributions": 2024,
+      "totalContributions": 2698,
+      "privateContributions": 2364,
       "publicContributions": 334
-    },
-    {
-      "login": "c-andriam",
-      "name": "candriam",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/171404043?s=96&u=e6c75bc7d1dc5d694452308febb0acb4dcdf0494&v=4",
-      "location": "Antananarivo",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 31,
-      "totalContributions": 1746,
-      "privateContributions": 791,
-      "publicContributions": 955
     },
     {
       "login": "dimbi23",
@@ -1770,9 +1782,21 @@
       "company": "@Data-Fi-Madagascar",
       "twitterUsername": "dimbi23",
       "followers": 31,
-      "totalContributions": 2038,
-      "privateContributions": 1676,
+      "totalContributions": 2037,
+      "privateContributions": 1675,
       "publicContributions": 362
+    },
+    {
+      "login": "Polar00Bear",
+      "name": "Herimihaja Steevy",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/239660506?s=96&u=96a01f727e6e83e04d10c74fb71acad95553cfc4&v=4",
+      "location": "Antananarivo, Madagascar",
+      "company": "@hei-tech-dev-team",
+      "twitterUsername": null,
+      "followers": 31,
+      "totalContributions": 2553,
+      "privateContributions": 1923,
+      "publicContributions": 630
     },
     {
       "login": "rajaomariajaona",
@@ -1782,9 +1806,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 31,
-      "totalContributions": 2313,
-      "privateContributions": 2193,
-      "publicContributions": 120
+      "totalContributions": 2671,
+      "privateContributions": 2527,
+      "publicContributions": 144
     },
     {
       "login": "tahiry-dev",
@@ -1794,8 +1818,8 @@
       "company": "Speed leasing",
       "twitterUsername": null,
       "followers": 31,
-      "totalContributions": 220,
-      "privateContributions": 172,
+      "totalContributions": 216,
+      "privateContributions": 168,
       "publicContributions": 48
     },
     {
@@ -1806,9 +1830,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 31,
-      "totalContributions": 193,
+      "totalContributions": 187,
       "privateContributions": 185,
-      "publicContributions": 8
+      "publicContributions": 2
     },
     {
       "login": "Tsirimaholy",
@@ -1818,9 +1842,9 @@
       "company": null,
       "twitterUsername": "tsirimaholyh",
       "followers": 31,
-      "totalContributions": 1544,
-      "privateContributions": 1458,
-      "publicContributions": 86
+      "totalContributions": 1558,
+      "privateContributions": 1478,
+      "publicContributions": 80
     },
     {
       "login": "AmourRamanantsiresy",
@@ -1830,9 +1854,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 30,
-      "totalContributions": 1251,
-      "privateContributions": 490,
-      "publicContributions": 761
+      "totalContributions": 1279,
+      "privateContributions": 524,
+      "publicContributions": 755
     },
     {
       "login": "barijaona",
@@ -1842,9 +1866,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 30,
-      "totalContributions": 351,
+      "totalContributions": 356,
       "privateContributions": 0,
-      "publicContributions": 351
+      "publicContributions": 356
     },
     {
       "login": "laza-niaina",
@@ -1855,8 +1879,8 @@
       "twitterUsername": "laza_niaina",
       "followers": 30,
       "totalContributions": 211,
-      "privateContributions": 117,
-      "publicContributions": 94
+      "privateContributions": 119,
+      "publicContributions": 92
     },
     {
       "login": "malrandr",
@@ -1866,9 +1890,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 30,
-      "totalContributions": 253,
-      "privateContributions": 253,
+      "totalContributions": 249,
+      "privateContributions": 249,
       "publicContributions": 0
+    },
+    {
+      "login": "ToNyRANDRIAMANANTSOA",
+      "name": "ToNy RANDRIAMANANTSOA",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/50623932?s=96&u=5a74df6011ea5dfa150d1b797b278b97e1fa2216&v=4",
+      "location": "Madagascar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 30,
+      "totalContributions": 140,
+      "privateContributions": 135,
+      "publicContributions": 5
     },
     {
       "login": "c3k4ah",
@@ -1878,8 +1914,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 29,
-      "totalContributions": 316,
-      "privateContributions": 193,
+      "totalContributions": 344,
+      "privateContributions": 221,
       "publicContributions": 123
     },
     {
@@ -1890,8 +1926,8 @@
       "company": "Atsimo25",
       "twitterUsername": null,
       "followers": 29,
-      "totalContributions": 837,
-      "privateContributions": 837,
+      "totalContributions": 811,
+      "privateContributions": 811,
       "publicContributions": 0
     },
     {
@@ -1907,18 +1943,6 @@
       "publicContributions": 61
     },
     {
-      "login": "Polar00Bear",
-      "name": "Herimihaja Steevy",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/239660506?s=96&u=96a01f727e6e83e04d10c74fb71acad95553cfc4&v=4",
-      "location": "Antananarivo, Madagascar",
-      "company": "@hei-tech-dev-team",
-      "twitterUsername": null,
-      "followers": 29,
-      "totalContributions": 2501,
-      "privateContributions": 1877,
-      "publicContributions": 624
-    },
-    {
       "login": "tbgracy",
       "name": "Tsierenana Bôtramanagna Gracy",
       "avatarUrl": "https://avatars.githubusercontent.com/u/65624131?s=96&v=4",
@@ -1931,16 +1955,16 @@
       "publicContributions": 0
     },
     {
-      "login": "ToNyRANDRIAMANANTSOA",
-      "name": "ToNy RANDRIAMANANTSOA",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/50623932?s=96&u=5a74df6011ea5dfa150d1b797b278b97e1fa2216&v=4",
-      "location": "Madagascar",
-      "company": null,
+      "login": "whatevernameisfine",
+      "name": "Ritso",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/200773164?s=96&u=6adefde6f1a4ffba659eaef5a7324badf4e9a9bd&v=4",
+      "location": "Antananarivo, Madagascar",
+      "company": "Hopefully , it will make sense soon",
       "twitterUsername": null,
       "followers": 29,
-      "totalContributions": 143,
-      "privateContributions": 138,
-      "publicContributions": 5
+      "totalContributions": 136,
+      "privateContributions": 104,
+      "publicContributions": 32
     },
     {
       "login": "andritianaa",
@@ -1950,9 +1974,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 28,
-      "totalContributions": 3984,
-      "privateContributions": 3904,
-      "publicContributions": 80
+      "totalContributions": 6269,
+      "privateContributions": 6185,
+      "publicContributions": 84
     },
     {
       "login": "chan-stephane",
@@ -1962,9 +1986,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 28,
-      "totalContributions": 16,
+      "totalContributions": 13,
       "privateContributions": 0,
-      "publicContributions": 16
+      "publicContributions": 13
     },
     {
       "login": "Efabien",
@@ -1986,21 +2010,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 28,
-      "totalContributions": 21,
+      "totalContributions": 19,
       "privateContributions": 0,
-      "publicContributions": 21
+      "publicContributions": 19
     },
     {
       "login": "Liantsoarandria0803",
-      "name": "Liantsoa Randria",
+      "name": "Liantsoa Randrianasimbolarivelo",
       "avatarUrl": "https://avatars.githubusercontent.com/u/133999827?s=96&u=61f5308c9b244e92c52dbb6d78292994e6b7379b&v=4",
       "location": "Imerintsiatosika Antananarivo Madagascar",
       "company": null,
       "twitterUsername": null,
       "followers": 28,
-      "totalContributions": 166,
+      "totalContributions": 179,
       "privateContributions": 0,
-      "publicContributions": 166
+      "publicContributions": 179
     },
     {
       "login": "lightme-fan",
@@ -2027,18 +2051,6 @@
       "publicContributions": 24
     },
     {
-      "login": "ranto-dev",
-      "name": "Aina Iarindranto",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/166365779?s=96&u=4732b159e9aebb60aa10a54a156a1b366274ba24&v=4",
-      "location": "Antsirabe",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 28,
-      "totalContributions": 609,
-      "privateContributions": 0,
-      "publicContributions": 609
-    },
-    {
       "login": "RDavidNH",
       "name": "Rabedaoro David N H",
       "avatarUrl": "https://avatars.githubusercontent.com/u/25670795?s=96&u=74894d5cc1ce97f4e15c097953eb4ee11c4d5864&v=4",
@@ -2046,21 +2058,9 @@
       "company": "rdavidnh",
       "twitterUsername": "rdavidnh",
       "followers": 28,
-      "totalContributions": 323,
-      "privateContributions": 323,
+      "totalContributions": 316,
+      "privateContributions": 316,
       "publicContributions": 0
-    },
-    {
-      "login": "whatevernameisfine",
-      "name": "Ritso",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/200773164?s=96&u=6adefde6f1a4ffba659eaef5a7324badf4e9a9bd&v=4",
-      "location": "Antananarivo, Madagascar",
-      "company": "Hopefully , it will make sense soon",
-      "twitterUsername": null,
-      "followers": 28,
-      "totalContributions": 139,
-      "privateContributions": 107,
-      "publicContributions": 32
     },
     {
       "login": "andriamanjakaramasondrano",
@@ -2094,9 +2094,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 27,
-      "totalContributions": 97,
+      "totalContributions": 95,
       "privateContributions": 19,
-      "publicContributions": 78
+      "publicContributions": 76
     },
     {
       "login": "HawlSome",
@@ -2106,9 +2106,9 @@
       "company": "42 Antananarivo",
       "twitterUsername": null,
       "followers": 27,
-      "totalContributions": 1178,
-      "privateContributions": 577,
-      "publicContributions": 601
+      "totalContributions": 1201,
+      "privateContributions": 599,
+      "publicContributions": 602
     },
     {
       "login": "ITokianaR",
@@ -2123,18 +2123,6 @@
       "publicContributions": 110
     },
     {
-      "login": "k-hubs-k",
-      "name": "Hubs",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/140262163?s=96&u=e908d32549c21d2bd31358cff5973ed74a53cc04&v=4",
-      "location": "Antananarivo, Madagascar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 27,
-      "totalContributions": 188,
-      "privateContributions": 128,
-      "publicContributions": 60
-    },
-    {
       "login": "Kalianah-Kali",
       "name": "kalianah",
       "avatarUrl": "https://avatars.githubusercontent.com/u/231982635?s=96&u=a10ac4fec242e173d61046550c0409c09c04ba43&v=4",
@@ -2142,9 +2130,9 @@
       "company": "INSI",
       "twitterUsername": null,
       "followers": 27,
-      "totalContributions": 551,
-      "privateContributions": 478,
-      "publicContributions": 73
+      "totalContributions": 555,
+      "privateContributions": 485,
+      "publicContributions": 70
     },
     {
       "login": "njatoty",
@@ -2154,9 +2142,21 @@
       "company": null,
       "twitterUsername": "njatotiana29619",
       "followers": 27,
-      "totalContributions": 58,
+      "totalContributions": 59,
       "privateContributions": 0,
-      "publicContributions": 58
+      "publicContributions": 59
+    },
+    {
+      "login": "ranto-dev",
+      "name": "Aina Iarindranto",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/166365779?s=96&u=4732b159e9aebb60aa10a54a156a1b366274ba24&v=4",
+      "location": "Antsirabe",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 27,
+      "totalContributions": 574,
+      "privateContributions": 0,
+      "publicContributions": 574
     },
     {
       "login": "rbd3",
@@ -2166,9 +2166,9 @@
       "company": "Blockchain Developer && Ruby Developer",
       "twitterUsername": null,
       "followers": 27,
-      "totalContributions": 37,
+      "totalContributions": 38,
       "privateContributions": 24,
-      "publicContributions": 13
+      "publicContributions": 14
     },
     {
       "login": "sarino22Y",
@@ -2178,8 +2178,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 27,
-      "totalContributions": 511,
-      "privateContributions": 498,
+      "totalContributions": 502,
+      "privateContributions": 489,
       "publicContributions": 13
     },
     {
@@ -2202,9 +2202,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 26,
-      "totalContributions": 962,
+      "totalContributions": 938,
       "privateContributions": 104,
-      "publicContributions": 858
+      "publicContributions": 834
+    },
+    {
+      "login": "dzyanino",
+      "name": "Doneli Dzyanino",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/111046359?s=96&u=8ff766c51d1b31a9b35556d34362c0c28d335247&v=4",
+      "location": "Madagascar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 26,
+      "totalContributions": 1668,
+      "privateContributions": 1270,
+      "publicContributions": 398
     },
     {
       "login": "faanrm",
@@ -2214,21 +2226,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 26,
-      "totalContributions": 1094,
-      "privateContributions": 972,
+      "totalContributions": 1088,
+      "privateContributions": 966,
       "publicContributions": 122
     },
     {
-      "login": "REHARINAAngeSteven",
-      "name": "Steven",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/175291755?s=96&u=43d7512c56448830c1be82bde2609c32aede23a0&v=4",
-      "location": "Madagascar",
+      "login": "k-hubs-k",
+      "name": "Hubs",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/140262163?s=96&u=e908d32549c21d2bd31358cff5973ed74a53cc04&v=4",
+      "location": "Antananarivo, Madagascar",
       "company": null,
       "twitterUsername": null,
       "followers": 26,
-      "totalContributions": 144,
-      "privateContributions": 8,
-      "publicContributions": 136
+      "totalContributions": 188,
+      "privateContributions": 140,
+      "publicContributions": 48
     },
     {
       "login": "RHPrincy",
@@ -2238,21 +2250,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 26,
-      "totalContributions": 214,
-      "privateContributions": 190,
+      "totalContributions": 191,
+      "privateContributions": 167,
       "publicContributions": 24
-    },
-    {
-      "login": "santatri",
-      "name": "SANTATRINIAINA Feno Nasandratra",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/133206238?s=96&u=7784f81e8c31e8db73a7cc3f7db32d54d3d98171&v=4",
-      "location": "Antananarivo, Madagascar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 26,
-      "totalContributions": 75,
-      "privateContributions": 0,
-      "publicContributions": 75
     },
     {
       "login": "Stakkino",
@@ -2262,8 +2262,8 @@
       "company": "Linked-brain",
       "twitterUsername": null,
       "followers": 26,
-      "totalContributions": 355,
-      "privateContributions": 73,
+      "totalContributions": 357,
+      "privateContributions": 75,
       "publicContributions": 282
     },
     {
@@ -2279,6 +2279,18 @@
       "publicContributions": 0
     },
     {
+      "login": "Dera2Salles",
+      "name": "DERANDRAINY Marie Martinot De Salles",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/196364967?s=96&u=9006fbae24ced8efe4315918c697e16446bf989d&v=4",
+      "location": "madagascar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 25,
+      "totalContributions": 822,
+      "privateContributions": 490,
+      "publicContributions": 332
+    },
+    {
       "login": "Dinasoa",
       "name": "Dinasoa",
       "avatarUrl": "https://avatars.githubusercontent.com/u/99045924?s=96&v=4",
@@ -2286,21 +2298,21 @@
       "company": null,
       "twitterUsername": "vazouuu_",
       "followers": 25,
-      "totalContributions": 933,
-      "privateContributions": 454,
-      "publicContributions": 479
+      "totalContributions": 957,
+      "privateContributions": 471,
+      "publicContributions": 486
     },
     {
-      "login": "dzyanino",
-      "name": "Doneli Dzyanino",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/111046359?s=96&u=8ff766c51d1b31a9b35556d34362c0c28d335247&v=4",
-      "location": "Madagascar",
+      "login": "heryTz",
+      "name": "Hery Nirintsoa",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/57039052?s=96&u=b4b31335750bc2c3d7b7d9290509b04715fa4bd5&v=4",
+      "location": "Antananarivo",
       "company": null,
       "twitterUsername": null,
       "followers": 25,
-      "totalContributions": 1641,
-      "privateContributions": 1243,
-      "publicContributions": 398
+      "totalContributions": 364,
+      "privateContributions": 0,
+      "publicContributions": 364
     },
     {
       "login": "kirisaki-vk",
@@ -2310,9 +2322,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 25,
-      "totalContributions": 25,
+      "totalContributions": 20,
       "privateContributions": 0,
-      "publicContributions": 25
+      "publicContributions": 20
     },
     {
       "login": "ManoarySarobidy",
@@ -2322,8 +2334,8 @@
       "company": null,
       "twitterUsername": "randriahav90456",
       "followers": 25,
-      "totalContributions": 854,
-      "privateContributions": 746,
+      "totalContributions": 840,
+      "privateContributions": 732,
       "publicContributions": 108
     },
     {
@@ -2334,21 +2346,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 25,
-      "totalContributions": 2421,
-      "privateContributions": 1854,
-      "publicContributions": 567
-    },
-    {
-      "login": "rivon0507",
-      "name": "TSIRIHERIVONJY Flavien",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/107705903?s=96&u=2909d8b95edcb4f298c02dbaf709a00d2dbdded9&v=4",
-      "location": "Fianarantsoa,Madagascar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 25,
-      "totalContributions": 2079,
-      "privateContributions": 1648,
-      "publicContributions": 431
+      "totalContributions": 2428,
+      "privateContributions": 1828,
+      "publicContributions": 600
     },
     {
       "login": "TahianSylvain",
@@ -2363,18 +2363,6 @@
       "publicContributions": 1
     },
     {
-      "login": "TonyRak",
-      "name": "Tony RAKOTONIRINA",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/35296436?s=96&u=eccca035c06da37505f8ee96d2a2fdaa1f859d65&v=4",
-      "location": "Madagascar",
-      "company": "BIRGER",
-      "twitterUsername": null,
-      "followers": 25,
-      "totalContributions": 293,
-      "privateContributions": 101,
-      "publicContributions": 192
-    },
-    {
       "login": "Unviray",
       "name": "Unviray",
       "avatarUrl": "https://avatars.githubusercontent.com/u/44167149?s=96&u=6f57205d715ac17acc51f4bfe0f76189bdd8ccf3&v=4",
@@ -2382,21 +2370,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 25,
-      "totalContributions": 438,
-      "privateContributions": 431,
-      "publicContributions": 7
-    },
-    {
-      "login": "Dera2Salles",
-      "name": "DERANDRAINY Marie Martinot De Salles",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/196364967?s=96&u=9006fbae24ced8efe4315918c697e16446bf989d&v=4",
-      "location": "madagascar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 24,
-      "totalContributions": 842,
-      "privateContributions": 499,
-      "publicContributions": 343
+      "totalContributions": 418,
+      "privateContributions": 410,
+      "publicContributions": 8
     },
     {
       "login": "FavianIbra",
@@ -2411,18 +2387,6 @@
       "publicContributions": 0
     },
     {
-      "login": "heryTz",
-      "name": "Hery Nirintsoa",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/57039052?s=96&u=b4b31335750bc2c3d7b7d9290509b04715fa4bd5&v=4",
-      "location": "Antananarivo",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 24,
-      "totalContributions": 360,
-      "privateContributions": 0,
-      "publicContributions": 360
-    },
-    {
       "login": "jmRakoto",
       "name": "Janny Rakotoarimanana",
       "avatarUrl": "https://avatars.githubusercontent.com/u/44327690?s=96&u=e23f02a9002943a83e84b891c4a008cf1c1f345f&v=4",
@@ -2430,8 +2394,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 24,
-      "totalContributions": 1032,
-      "privateContributions": 1028,
+      "totalContributions": 1206,
+      "privateContributions": 1202,
       "publicContributions": 4
     },
     {
@@ -2442,9 +2406,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 24,
-      "totalContributions": 282,
-      "privateContributions": 267,
-      "publicContributions": 15
+      "totalContributions": 263,
+      "privateContributions": 263,
+      "publicContributions": 0
     },
     {
       "login": "RaveloMevaSoavina",
@@ -2454,9 +2418,33 @@
       "company": "RAVELO",
       "twitterUsername": "RaveloMeva",
       "followers": 24,
-      "totalContributions": 1352,
-      "privateContributions": 1216,
+      "totalContributions": 1364,
+      "privateContributions": 1228,
       "publicContributions": 136
+    },
+    {
+      "login": "REHARINAAngeSteven",
+      "name": "Steven",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/175291755?s=96&u=43d7512c56448830c1be82bde2609c32aede23a0&v=4",
+      "location": "Madagascar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 24,
+      "totalContributions": 143,
+      "privateContributions": 8,
+      "publicContributions": 135
+    },
+    {
+      "login": "TonyRak",
+      "name": "Tony RAKOTONIRINA",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/35296436?s=96&u=eccca035c06da37505f8ee96d2a2fdaa1f859d65&v=4",
+      "location": "Madagascar",
+      "company": "BIRGER",
+      "twitterUsername": null,
+      "followers": 24,
+      "totalContributions": 294,
+      "privateContributions": 102,
+      "publicContributions": 192
     },
     {
       "login": "TsilaAllaoui",
@@ -2466,9 +2454,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 24,
-      "totalContributions": 281,
+      "totalContributions": 282,
       "privateContributions": 72,
-      "publicContributions": 209
+      "publicContributions": 210
     },
     {
       "login": "alphajedidia",
@@ -2481,6 +2469,18 @@
       "totalContributions": 42,
       "privateContributions": 0,
       "publicContributions": 42
+    },
+    {
+      "login": "diamondrarktvo",
+      "name": "Diamondra RAKOTOARINAIVO (Dama Rktvo)",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/67158208?s=96&u=4adf0921e6f9b90f5841830a2f4f09058a7f589c&v=4",
+      "location": "Antananarivo Madagascar",
+      "company": "iTeam-$",
+      "twitterUsername": null,
+      "followers": 23,
+      "totalContributions": 714,
+      "privateContributions": 652,
+      "publicContributions": 62
     },
     {
       "login": "gestalkana",
@@ -2502,9 +2502,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 23,
-      "totalContributions": 129,
-      "privateContributions": 117,
-      "publicContributions": 12
+      "totalContributions": 120,
+      "privateContributions": 116,
+      "publicContributions": 4
     },
     {
       "login": "Mahefa-MaH",
@@ -2514,8 +2514,8 @@
       "company": "@ISPM",
       "twitterUsername": null,
       "followers": 23,
-      "totalContributions": 835,
-      "privateContributions": 767,
+      "totalContributions": 838,
+      "privateContributions": 770,
       "publicContributions": 68
     },
     {
@@ -2574,8 +2574,8 @@
       "company": "Numeriseo",
       "twitterUsername": "NiainaBynan",
       "followers": 23,
-      "totalContributions": 1152,
-      "privateContributions": 1106,
+      "totalContributions": 1153,
+      "privateContributions": 1107,
       "publicContributions": 46
     },
     {
@@ -2586,21 +2586,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 23,
-      "totalContributions": 2472,
-      "privateContributions": 2175,
+      "totalContributions": 2587,
+      "privateContributions": 2290,
       "publicContributions": 297
-    },
-    {
-      "login": "OmniFab30",
-      "name": "RAKOTONDRAJAONA Aina Fabiano",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/272785978?s=96&u=a5741df59c93862562eced37056a86c8842afd72&v=4",
-      "location": "Antananarivo",
-      "company": "ISPM ( Institut Supérieur Polytechnique de Madagascar )",
-      "twitterUsername": null,
-      "followers": 23,
-      "totalContributions": 156,
-      "privateContributions": 0,
-      "publicContributions": 156
     },
     {
       "login": "rajostelly",
@@ -2610,9 +2598,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 23,
-      "totalContributions": 16625,
-      "privateContributions": 16457,
+      "totalContributions": 17548,
+      "privateContributions": 17380,
       "publicContributions": 168
+    },
+    {
+      "login": "rivon0507",
+      "name": "TSIRIHERIVONJY Flavien",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/107705903?s=96&u=2909d8b95edcb4f298c02dbaf709a00d2dbdded9&v=4",
+      "location": "Fianarantsoa,Madagascar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 23,
+      "totalContributions": 2247,
+      "privateContributions": 1817,
+      "publicContributions": 430
     },
     {
       "login": "sandratraniaina",
@@ -2622,21 +2622,9 @@
       "company": "IT University",
       "twitterUsername": null,
       "followers": 23,
-      "totalContributions": 141,
-      "privateContributions": 79,
-      "publicContributions": 62
-    },
-    {
-      "login": "tdelminot",
-      "name": "tdelminot",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/236473684?s=96&u=7ffe190008c88cfcb1fcac4f08133f72e627a3ee&v=4",
-      "location": "Madagascar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 23,
-      "totalContributions": 78,
-      "privateContributions": 12,
-      "publicContributions": 66
+      "totalContributions": 175,
+      "privateContributions": 71,
+      "publicContributions": 104
     },
     {
       "login": "YlanNaly",
@@ -2658,9 +2646,9 @@
       "company": "42",
       "twitterUsername": null,
       "followers": 22,
-      "totalContributions": 643,
-      "privateContributions": 536,
-      "publicContributions": 107
+      "totalContributions": 403,
+      "privateContributions": 292,
+      "publicContributions": 111
     },
     {
       "login": "alyhoussen",
@@ -2670,9 +2658,9 @@
       "company": "School of Management and Technological Innovation, University of Fianarantsoa (EMIT)",
       "twitterUsername": null,
       "followers": 22,
-      "totalContributions": 201,
-      "privateContributions": 20,
-      "publicContributions": 181
+      "totalContributions": 261,
+      "privateContributions": 79,
+      "publicContributions": 182
     },
     {
       "login": "codeWithAimeric",
@@ -2687,18 +2675,6 @@
       "publicContributions": 1
     },
     {
-      "login": "diamondrarktvo",
-      "name": "Diamondra RAKOTOARINAIVO (Dama Rktvo)",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/67158208?s=96&u=4adf0921e6f9b90f5841830a2f4f09058a7f589c&v=4",
-      "location": "Antananarivo Madagascar",
-      "company": "iTeam-$",
-      "twitterUsername": null,
-      "followers": 22,
-      "totalContributions": 719,
-      "privateContributions": 657,
-      "publicContributions": 62
-    },
-    {
       "login": "fanasina09",
       "name": "Fanasina Harilanto",
       "avatarUrl": "https://avatars.githubusercontent.com/u/144802485?s=96&u=c33e4c1b5b3c13bb478ad06ad3ca42bf958e7500&v=4",
@@ -2706,9 +2682,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 22,
-      "totalContributions": 113,
+      "totalContributions": 126,
       "privateContributions": 23,
-      "publicContributions": 90
+      "publicContributions": 103
     },
     {
       "login": "H0nzrA",
@@ -2718,8 +2694,8 @@
       "company": "42",
       "twitterUsername": null,
       "followers": 22,
-      "totalContributions": 939,
-      "privateContributions": 664,
+      "totalContributions": 908,
+      "privateContributions": 633,
       "publicContributions": 275
     },
     {
@@ -2735,18 +2711,6 @@
       "publicContributions": 0
     },
     {
-      "login": "hasinajy",
-      "name": "Hasina JY",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/164903562?s=96&u=e2da46768d2fc7b48c8fa12dea071449dd5139fb&v=4",
-      "location": "Antananarivo, Madagascar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 22,
-      "totalContributions": 105,
-      "privateContributions": 105,
-      "publicContributions": 0
-    },
-    {
       "login": "JrManjato",
       "name": "Judicael",
       "avatarUrl": "https://avatars.githubusercontent.com/u/99041636?s=96&u=acf36cde6e04d8abb6dc412b8e4c62ea39ae2365&v=4",
@@ -2754,9 +2718,9 @@
       "company": "Numer Madagascar/France",
       "twitterUsername": "JRandriamanjato",
       "followers": 22,
-      "totalContributions": 27,
+      "totalContributions": 0,
       "privateContributions": 0,
-      "publicContributions": 27
+      "publicContributions": 0
     },
     {
       "login": "LanjaTina",
@@ -2779,8 +2743,8 @@
       "twitterUsername": null,
       "followers": 22,
       "totalContributions": 672,
-      "privateContributions": 255,
-      "publicContributions": 417
+      "privateContributions": 268,
+      "publicContributions": 404
     },
     {
       "login": "miharyjoe",
@@ -2790,9 +2754,9 @@
       "company": "HEI",
       "twitterUsername": "miharyjoel",
       "followers": 22,
-      "totalContributions": 754,
-      "privateContributions": 344,
-      "publicContributions": 410
+      "totalContributions": 777,
+      "privateContributions": 369,
+      "publicContributions": 408
     },
     {
       "login": "mitia-Fi",
@@ -2802,9 +2766,21 @@
       "company": null,
       "twitterUsername": "Mitia_Fi",
       "followers": 22,
-      "totalContributions": 47,
+      "totalContributions": 44,
       "privateContributions": 1,
-      "publicContributions": 46
+      "publicContributions": 43
+    },
+    {
+      "login": "OmniFab30",
+      "name": "RAKOTONDRAJAONA Aina Fabiano",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/272785978?s=96&u=a5741df59c93862562eced37056a86c8842afd72&v=4",
+      "location": "Antananarivo",
+      "company": "ISPM ( Institut Supérieur Polytechnique de Madagascar )",
+      "twitterUsername": null,
+      "followers": 22,
+      "totalContributions": 156,
+      "privateContributions": 0,
+      "publicContributions": 156
     },
     {
       "login": "radonirinamaminiaina",
@@ -2814,8 +2790,8 @@
       "company": "SAHA Technology",
       "twitterUsername": null,
       "followers": 22,
-      "totalContributions": 2669,
-      "privateContributions": 2663,
+      "totalContributions": 2598,
+      "privateContributions": 2592,
       "publicContributions": 6
     },
     {
@@ -2826,8 +2802,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 22,
-      "totalContributions": 210,
-      "privateContributions": 138,
+      "totalContributions": 207,
+      "privateContributions": 135,
       "publicContributions": 72
     },
     {
@@ -2838,9 +2814,21 @@
       "company": "ITU Andoharanofotsy",
       "twitterUsername": null,
       "followers": 22,
-      "totalContributions": 53,
+      "totalContributions": 52,
       "privateContributions": 4,
-      "publicContributions": 49
+      "publicContributions": 48
+    },
+    {
+      "login": "tdelminot",
+      "name": "tdelminot",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/236473684?s=96&u=7ffe190008c88cfcb1fcac4f08133f72e627a3ee&v=4",
+      "location": "Madagascar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 22,
+      "totalContributions": 78,
+      "privateContributions": 12,
+      "publicContributions": 66
     },
     {
       "login": "tokyherizo",
@@ -2867,6 +2855,18 @@
       "publicContributions": 8
     },
     {
+      "login": "ChristianMDG",
+      "name": "Christian RAVELOJAONA",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/170805449?s=96&u=499bb3f0c08b29a8893ee5c5f54b9d544cf25b72&v=4",
+      "location": "Antananarivo Madagascar",
+      "company": "Haute Ecole d'Informatique (HEI)",
+      "twitterUsername": null,
+      "followers": 21,
+      "totalContributions": 1649,
+      "privateContributions": 0,
+      "publicContributions": 1649
+    },
+    {
       "login": "Fenohasina22",
       "name": "fsamy-an",
       "avatarUrl": "https://avatars.githubusercontent.com/u/168912112?s=96&u=1d1e421a19f087ba1e6ef1dce2d809576b9627ed&v=4",
@@ -2874,8 +2874,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 21,
-      "totalContributions": 547,
-      "privateContributions": 330,
+      "totalContributions": 538,
+      "privateContributions": 321,
       "publicContributions": 217
     },
     {
@@ -2886,9 +2886,21 @@
       "company": "Spoon Consulting",
       "twitterUsername": null,
       "followers": 21,
-      "totalContributions": 28,
+      "totalContributions": 37,
       "privateContributions": 0,
-      "publicContributions": 28
+      "publicContributions": 37
+    },
+    {
+      "login": "hasinajy",
+      "name": "Hasina JY",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/164903562?s=96&u=e2da46768d2fc7b48c8fa12dea071449dd5139fb&v=4",
+      "location": "Antananarivo, Madagascar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 21,
+      "totalContributions": 107,
+      "privateContributions": 105,
+      "publicContributions": 2
     },
     {
       "login": "henimbola",
@@ -2898,9 +2910,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 21,
-      "totalContributions": 2815,
-      "privateContributions": 2800,
-      "publicContributions": 15
+      "totalContributions": 2822,
+      "privateContributions": 2811,
+      "publicContributions": 11
     },
     {
       "login": "IannisG10",
@@ -2922,9 +2934,9 @@
       "company": "Ambatovy join venture",
       "twitterUsername": "JudiTombo",
       "followers": 21,
-      "totalContributions": 1699,
-      "privateContributions": 837,
-      "publicContributions": 862
+      "totalContributions": 2051,
+      "privateContributions": 1179,
+      "publicContributions": 872
     },
     {
       "login": "Laurenz19",
@@ -2970,9 +2982,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 21,
-      "totalContributions": 570,
+      "totalContributions": 558,
       "privateContributions": 0,
-      "publicContributions": 570
+      "publicContributions": 558
     },
     {
       "login": "Nyhasina23",
@@ -2982,8 +2994,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 21,
-      "totalContributions": 1253,
-      "privateContributions": 1240,
+      "totalContributions": 1239,
+      "privateContributions": 1226,
       "publicContributions": 13
     },
     {
@@ -3018,21 +3030,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 21,
-      "totalContributions": 381,
-      "privateContributions": 210,
+      "totalContributions": 417,
+      "privateContributions": 246,
       "publicContributions": 171
-    },
-    {
-      "login": "ChristianMDG",
-      "name": "Christian RAVELOJAONA",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/170805449?s=96&u=499bb3f0c08b29a8893ee5c5f54b9d544cf25b72&v=4",
-      "location": "Antananarivo Madagascar",
-      "company": "Haute Ecole d'Informatique (HEI)",
-      "twitterUsername": null,
-      "followers": 20,
-      "totalContributions": 1642,
-      "privateContributions": 0,
-      "publicContributions": 1642
     },
     {
       "login": "hei-teacher",
@@ -3042,21 +3042,9 @@
       "company": "Haute École d'Informatique de Madagascar",
       "twitterUsername": null,
       "followers": 20,
-      "totalContributions": 182,
+      "totalContributions": 180,
       "privateContributions": 0,
-      "publicContributions": 182
-    },
-    {
-      "login": "MioraRaoeliarijaona",
-      "name": "Miora Raoeliarijaona",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/171684454?s=96&u=8effbdcffcca9075c81703b23e356f309bbe61cc&v=4",
-      "location": "Madagascar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 20,
-      "totalContributions": 226,
-      "privateContributions": 200,
-      "publicContributions": 26
+      "publicContributions": 180
     },
     {
       "login": "NathanRael",
@@ -3066,8 +3054,8 @@
       "company": "Ecole de Management et d’Innovation technologique",
       "twitterUsername": null,
       "followers": 20,
-      "totalContributions": 2116,
-      "privateContributions": 1953,
+      "totalContributions": 2003,
+      "privateContributions": 1840,
       "publicContributions": 163
     },
     {
@@ -3090,21 +3078,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 20,
-      "totalContributions": 1304,
-      "privateContributions": 1226,
+      "totalContributions": 1313,
+      "privateContributions": 1235,
       "publicContributions": 78
-    },
-    {
-      "login": "rgmickael",
-      "name": "RG Mickael",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/20106275?s=96&u=f6a01e3b0298c1a40784b836fccce79a43b42f37&v=4",
-      "location": "Antananarivo, Madagascar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 20,
-      "totalContributions": 74,
-      "privateContributions": 64,
-      "publicContributions": 10
     },
     {
       "login": "SafidyMendrika",
@@ -3114,9 +3090,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 20,
-      "totalContributions": 455,
-      "privateContributions": 394,
-      "publicContributions": 61
+      "totalContributions": 420,
+      "privateContributions": 380,
+      "publicContributions": 40
     },
     {
       "login": "dahromy",
@@ -3174,9 +3150,21 @@
       "company": null,
       "twitterUsername": "MaotyKev",
       "followers": 19,
-      "totalContributions": 944,
+      "totalContributions": 950,
       "privateContributions": 140,
-      "publicContributions": 804
+      "publicContributions": 810
+    },
+    {
+      "login": "MioraRaoeliarijaona",
+      "name": "Miora Raoeliarijaona",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/171684454?s=96&u=8effbdcffcca9075c81703b23e356f309bbe61cc&v=4",
+      "location": "Madagascar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 19,
+      "totalContributions": 226,
+      "privateContributions": 200,
+      "publicContributions": 26
     },
     {
       "login": "offertchrist03",
@@ -3198,9 +3186,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 2332,
-      "privateContributions": 1449,
-      "publicContributions": 883
+      "totalContributions": 2370,
+      "privateContributions": 1482,
+      "publicContributions": 888
     },
     {
       "login": "tojomayose-dot",
@@ -3222,9 +3210,9 @@
       "company": "HEI & University of Antananarivo",
       "twitterUsername": "razafindratelo",
       "followers": 18,
-      "totalContributions": 860,
-      "privateContributions": 241,
-      "publicContributions": 619
+      "totalContributions": 943,
+      "privateContributions": 370,
+      "publicContributions": 573
     },
     {
       "login": "allyRx",
@@ -3246,9 +3234,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 18,
-      "totalContributions": 13,
+      "totalContributions": 10,
       "privateContributions": 0,
-      "publicContributions": 13
+      "publicContributions": 10
     },
     {
       "login": "AndryaThr",
@@ -3258,8 +3246,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 18,
-      "totalContributions": 1465,
-      "privateContributions": 1464,
+      "totalContributions": 1669,
+      "privateContributions": 1668,
       "publicContributions": 1
     },
     {
@@ -3270,9 +3258,33 @@
       "company": null,
       "twitterUsername": null,
       "followers": 18,
-      "totalContributions": 629,
-      "privateContributions": 526,
-      "publicContributions": 103
+      "totalContributions": 574,
+      "privateContributions": 492,
+      "publicContributions": 82
+    },
+    {
+      "login": "AvotraAder",
+      "name": "Avotra Ader",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/215360600?s=96&u=1393c4555a95333e9267a452d3b74e2cb6d4ee94&v=4",
+      "location": "Madagascar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 18,
+      "totalContributions": 354,
+      "privateContributions": 87,
+      "publicContributions": 267
+    },
+    {
+      "login": "Dokja620",
+      "name": "Axel RAKOTOARIVAO",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/126552855?s=96&u=087739cd12f830c83aea03123951e4dec9b7c9d0&v=4",
+      "location": "Madagascar, Antananarivo",
+      "company": "Ohayo Dev&Design",
+      "twitterUsername": null,
+      "followers": 18,
+      "totalContributions": 9116,
+      "privateContributions": 5703,
+      "publicContributions": 3413
     },
     {
       "login": "KevinAndryan",
@@ -3294,9 +3306,9 @@
       "company": null,
       "twitterUsername": "KsKrimi",
       "followers": 18,
-      "totalContributions": 1718,
-      "privateContributions": 1634,
-      "publicContributions": 84
+      "totalContributions": 1697,
+      "privateContributions": 1626,
+      "publicContributions": 71
     },
     {
       "login": "MaheryRandrianirina",
@@ -3311,6 +3323,18 @@
       "publicContributions": 37
     },
     {
+      "login": "MamitianaAntonio",
+      "name": "Antonio",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/170424306?s=96&u=df0aa5bc6d66951a8b30cc9085d64ba5c42a950e&v=4",
+      "location": "Antananarivo, MADAGASCAR",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 18,
+      "totalContributions": 1456,
+      "privateContributions": 119,
+      "publicContributions": 1337
+    },
+    {
       "login": "manitra",
       "name": "Manitra Andriamitondra",
       "avatarUrl": "https://avatars.githubusercontent.com/u/1654604?s=96&u=04003ab2184fc1d92654ca6f2228b0940a2e93e6&v=4",
@@ -3318,9 +3342,9 @@
       "company": "@mvola-tech",
       "twitterUsername": null,
       "followers": 18,
-      "totalContributions": 2771,
-      "privateContributions": 2581,
-      "publicContributions": 190
+      "totalContributions": 2852,
+      "privateContributions": 2602,
+      "publicContributions": 250
     },
     {
       "login": "MihajatianaNerason",
@@ -3366,9 +3390,9 @@
       "company": "i_am_radan",
       "twitterUsername": "radandevist",
       "followers": 18,
-      "totalContributions": 13002,
-      "privateContributions": 7966,
-      "publicContributions": 5036
+      "totalContributions": 13724,
+      "privateContributions": 8385,
+      "publicContributions": 5339
     },
     {
       "login": "RadomirSz",
@@ -3378,9 +3402,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 18,
-      "totalContributions": 88,
+      "totalContributions": 85,
       "privateContributions": 0,
-      "publicContributions": 88
+      "publicContributions": 85
     },
     {
       "login": "Red-Eric",
@@ -3402,8 +3426,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 18,
-      "totalContributions": 131,
-      "privateContributions": 119,
+      "totalContributions": 115,
+      "privateContributions": 103,
       "publicContributions": 12
     },
     {
@@ -3438,21 +3462,9 @@
       "company": "Freelance",
       "twitterUsername": null,
       "followers": 17,
-      "totalContributions": 4016,
-      "privateContributions": 3510,
-      "publicContributions": 506
-    },
-    {
-      "login": "AvotraAder",
-      "name": "Avotra Ader",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/215360600?s=96&u=1393c4555a95333e9267a452d3b74e2cb6d4ee94&v=4",
-      "location": "Madagascar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 17,
-      "totalContributions": 354,
-      "privateContributions": 87,
-      "publicContributions": 267
+      "totalContributions": 1615,
+      "privateContributions": 1532,
+      "publicContributions": 83
     },
     {
       "login": "Dihj",
@@ -3462,9 +3474,9 @@
       "company": null,
       "twitterUsername": "di_haja",
       "followers": 17,
-      "totalContributions": 712,
+      "totalContributions": 713,
       "privateContributions": 0,
-      "publicContributions": 712
+      "publicContributions": 713
     },
     {
       "login": "Dii11",
@@ -3474,21 +3486,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 17,
-      "totalContributions": 705,
-      "privateContributions": 696,
-      "publicContributions": 9
-    },
-    {
-      "login": "Dokja620",
-      "name": "Axel RAKOTOARIVAO",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/126552855?s=96&u=087739cd12f830c83aea03123951e4dec9b7c9d0&v=4",
-      "location": "Madagascar, Antananarivo",
-      "company": "Ohayo Dev&Design",
-      "twitterUsername": null,
-      "followers": 17,
-      "totalContributions": 8923,
-      "privateContributions": 5582,
-      "publicContributions": 3341
+      "totalContributions": 700,
+      "privateContributions": 695,
+      "publicContributions": 5
     },
     {
       "login": "Fitahiana-herizo-RAKOTOMAMPIONONA",
@@ -3498,9 +3498,9 @@
       "company": "Moovlabs",
       "twitterUsername": null,
       "followers": 17,
-      "totalContributions": 1115,
-      "privateContributions": 777,
-      "publicContributions": 338
+      "totalContributions": 1051,
+      "privateContributions": 716,
+      "publicContributions": 335
     },
     {
       "login": "gersona",
@@ -3510,9 +3510,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 17,
-      "totalContributions": 750,
-      "privateContributions": 653,
-      "publicContributions": 97
+      "totalContributions": 749,
+      "privateContributions": 651,
+      "publicContributions": 98
     },
     {
       "login": "HIRATRA",
@@ -3522,9 +3522,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 17,
-      "totalContributions": 4757,
-      "privateContributions": 4533,
-      "publicContributions": 224
+      "totalContributions": 5035,
+      "privateContributions": 4816,
+      "publicContributions": 219
     },
     {
       "login": "Jehovanie",
@@ -3534,9 +3534,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 17,
-      "totalContributions": 152,
+      "totalContributions": 154,
       "privateContributions": 0,
-      "publicContributions": 152
+      "publicContributions": 154
     },
     {
       "login": "josoa-ramaroson",
@@ -3558,21 +3558,9 @@
       "company": "MADA.H",
       "twitterUsername": null,
       "followers": 17,
-      "totalContributions": 1458,
-      "privateContributions": 1303,
-      "publicContributions": 155
-    },
-    {
-      "login": "MamitianaAntonio",
-      "name": "Antonio",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/170424306?s=96&u=df0aa5bc6d66951a8b30cc9085d64ba5c42a950e&v=4",
-      "location": "Antananarivo, MADAGASCAR",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 17,
-      "totalContributions": 1474,
-      "privateContributions": 119,
-      "publicContributions": 1355
+      "totalContributions": 1514,
+      "privateContributions": 1356,
+      "publicContributions": 158
     },
     {
       "login": "Miorandria",
@@ -3618,8 +3606,8 @@
       "company": "ITU Andoharanofotsy",
       "twitterUsername": null,
       "followers": 17,
-      "totalContributions": 441,
-      "privateContributions": 288,
+      "totalContributions": 443,
+      "privateContributions": 290,
       "publicContributions": 153
     },
     {
@@ -3642,9 +3630,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 17,
-      "totalContributions": 32,
+      "totalContributions": 19,
       "privateContributions": 0,
-      "publicContributions": 32
+      "publicContributions": 19
     },
     {
       "login": "RABEARISON",
@@ -3657,6 +3645,18 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
+    },
+    {
+      "login": "rgmickael",
+      "name": "RG Mickael",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/20106275?s=96&u=f6a01e3b0298c1a40784b836fccce79a43b42f37&v=4",
+      "location": "Antananarivo, Madagascar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 17,
+      "totalContributions": 74,
+      "privateContributions": 64,
+      "publicContributions": 10
     },
     {
       "login": "rindrajosia",
@@ -3685,13 +3685,13 @@
     {
       "login": "smallghost42",
       "name": "Fenoherλ",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/121475178?s=96&u=7ffc9392df9f3675311a20a0a048bca723203d91&v=4",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/121475178?s=96&u=54c92f19ac0463e392e9330ec63e35d0631b512f&v=4",
       "location": "Madagascar",
       "company": "42Antananarivo",
       "twitterUsername": null,
       "followers": 17,
-      "totalContributions": 522,
-      "privateContributions": 300,
+      "totalContributions": 559,
+      "privateContributions": 337,
       "publicContributions": 222
     },
     {
@@ -3702,9 +3702,9 @@
       "company": "Zenkai Corp",
       "twitterUsername": null,
       "followers": 17,
-      "totalContributions": 1672,
-      "privateContributions": 1357,
-      "publicContributions": 315
+      "totalContributions": 1589,
+      "privateContributions": 1273,
+      "publicContributions": 316
     },
     {
       "login": "Tendry-Rkt56",
@@ -3762,9 +3762,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 801,
-      "privateContributions": 793,
-      "publicContributions": 8
+      "totalContributions": 779,
+      "privateContributions": 773,
+      "publicContributions": 6
     },
     {
       "login": "colombefioren",
@@ -3774,9 +3774,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 6534,
-      "privateContributions": 2662,
-      "publicContributions": 3872
+      "totalContributions": 6699,
+      "privateContributions": 3004,
+      "publicContributions": 3695
     },
     {
       "login": "Dadapas",
@@ -3798,9 +3798,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 4579,
-      "privateContributions": 2881,
-      "publicContributions": 1698
+      "totalContributions": 4521,
+      "privateContributions": 2854,
+      "publicContributions": 1667
     },
     {
       "login": "fitiavana07",
@@ -3810,9 +3810,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 973,
-      "privateContributions": 442,
-      "publicContributions": 531
+      "totalContributions": 1012,
+      "privateContributions": 479,
+      "publicContributions": 533
     },
     {
       "login": "HarimbolaSantatra",
@@ -3822,9 +3822,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 180,
-      "privateContributions": 135,
-      "publicContributions": 45
+      "totalContributions": 173,
+      "privateContributions": 130,
+      "publicContributions": 43
     },
     {
       "login": "hramaros",
@@ -3834,8 +3834,8 @@
       "company": "42 Antananarivo",
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 633,
-      "privateContributions": 473,
+      "totalContributions": 631,
+      "privateContributions": 471,
       "publicContributions": 160
     },
     {
@@ -3843,12 +3843,12 @@
       "name": "Heritiana Rasamoelina",
       "avatarUrl": "https://avatars.githubusercontent.com/u/192084327?s=96&u=0eb793d7ab3ecc4057a1e4b253f7c4b8627a1dfc&v=4",
       "location": "Antananarivo",
-      "company": "@sws2apps 42 Antananarivo",
+      "company": "@sws2apps",
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 3481,
-      "privateContributions": 2286,
-      "publicContributions": 1195
+      "totalContributions": 3485,
+      "privateContributions": 2288,
+      "publicContributions": 1197
     },
     {
       "login": "Iloniavo",
@@ -3870,9 +3870,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 113,
+      "totalContributions": 142,
       "privateContributions": 111,
-      "publicContributions": 2
+      "publicContributions": 31
+    },
+    {
+      "login": "mamyandria3-ui",
+      "name": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/263067391?s=96&u=d5b8c1f6a087c3cdb7b671b7cb416dd64f0ddb30&v=4",
+      "location": "Antananarivo, Madagascar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 16,
+      "totalContributions": 160,
+      "privateContributions": 0,
+      "publicContributions": 160
     },
     {
       "login": "Ntsoa2112",
@@ -3882,9 +3894,9 @@
       "company": "Ecole Supérieure des Technologies de l'Information",
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 39,
-      "privateContributions": 27,
-      "publicContributions": 12
+      "totalContributions": 61,
+      "privateContributions": 53,
+      "publicContributions": 8
     },
     {
       "login": "radoheritiana",
@@ -3911,18 +3923,6 @@
       "publicContributions": 2
     },
     {
-      "login": "Tatsumi96",
-      "name": "Santatra Andrianirina",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/188301486?s=96&u=53cb7ffe0d40b0f2d8e584f267ba38115fe89093&v=4",
-      "location": "Madagascar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 16,
-      "totalContributions": 440,
-      "privateContributions": 313,
-      "publicContributions": 127
-    },
-    {
       "login": "ttoavina",
       "name": "Tokiniaina Toavina",
       "avatarUrl": "https://avatars.githubusercontent.com/u/67753001?s=96&u=c4696edb94d22adb8b9fd69b6cc93be44b327e08&v=4",
@@ -3930,8 +3930,8 @@
       "company": "Wazo SA",
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 709,
-      "privateContributions": 693,
+      "totalContributions": 689,
+      "privateContributions": 673,
       "publicContributions": 16
     },
     {
@@ -3990,9 +3990,9 @@
       "company": "CyberGorad",
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 95,
+      "totalContributions": 93,
       "privateContributions": 59,
-      "publicContributions": 36
+      "publicContributions": 34
     },
     {
       "login": "jckylalaina",
@@ -4002,8 +4002,8 @@
       "company": null,
       "twitterUsername": "rjacky00",
       "followers": 15,
-      "totalContributions": 6551,
-      "privateContributions": 6372,
+      "totalContributions": 6913,
+      "privateContributions": 6734,
       "publicContributions": 179
     },
     {
@@ -4014,8 +4014,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 785,
-      "privateContributions": 604,
+      "totalContributions": 857,
+      "privateContributions": 676,
       "publicContributions": 181
     },
     {
@@ -4050,21 +4050,9 @@
       "company": "Mahefa & Company Group",
       "twitterUsername": "mahefaabel",
       "followers": 15,
-      "totalContributions": 3517,
-      "privateContributions": 3503,
+      "totalContributions": 3523,
+      "privateContributions": 3509,
       "publicContributions": 14
-    },
-    {
-      "login": "mamyandria3-ui",
-      "name": "ChristopheAR26",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/263067391?s=96&v=4",
-      "location": "Antananarivo, Madagascar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 15,
-      "totalContributions": 29,
-      "privateContributions": 0,
-      "publicContributions": 29
     },
     {
       "login": "marindrano",
@@ -4079,6 +4067,18 @@
       "publicContributions": 3
     },
     {
+      "login": "nomenarkt",
+      "name": "Nomena Rkt",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/96370049?s=96&u=b28cec8b3139cc8ff36e4f7e5df294809f6954d7&v=4",
+      "location": "Madagascar",
+      "company": null,
+      "twitterUsername": "nomenatheone",
+      "followers": 15,
+      "totalContributions": 2735,
+      "privateContributions": 2694,
+      "publicContributions": 41
+    },
+    {
       "login": "NOOBIERAM",
       "name": "RAMANANTSOA Rotsiniaina",
       "avatarUrl": "https://avatars.githubusercontent.com/u/105481460?s=96&u=ba6dea0991d91432d949a6cc8b0ed9753edef81b&v=4",
@@ -4086,9 +4086,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 220,
+      "totalContributions": 194,
       "privateContributions": 0,
-      "publicContributions": 220
+      "publicContributions": 194
     },
     {
       "login": "RazanakotoMandresy",
@@ -4098,8 +4098,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 172,
-      "privateContributions": 161,
+      "totalContributions": 211,
+      "privateContributions": 200,
       "publicContributions": 11
     },
     {
@@ -4110,9 +4110,9 @@
       "company": "Onja",
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 602,
+      "totalContributions": 614,
       "privateContributions": 0,
-      "publicContributions": 602
+      "publicContributions": 614
     },
     {
       "login": "rlekkr",
@@ -4127,16 +4127,16 @@
       "publicContributions": 0
     },
     {
-      "login": "Salomon-0",
-      "name": "LARY Salomon",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/198301065?s=96&u=66a57ebff64e73a0380c6da2f1035776a4f7224b&v=4",
+      "login": "Tatsumi96",
+      "name": "Santatra Andrianirina",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/188301486?s=96&u=d000fb2407004ef9a5a4ac588aa4b8c7564c2463&v=4",
       "location": "Madagascar",
       "company": null,
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 439,
-      "privateContributions": 377,
-      "publicContributions": 62
+      "totalContributions": 455,
+      "privateContributions": 342,
+      "publicContributions": 113
     },
     {
       "login": "ToDesire",
@@ -4146,9 +4146,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 3328,
-      "privateContributions": 3284,
-      "publicContributions": 44
+      "totalContributions": 3270,
+      "privateContributions": 3232,
+      "publicContributions": 38
     },
     {
       "login": "TolotraNiaina",
@@ -4170,8 +4170,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 14,
-      "totalContributions": 327,
-      "privateContributions": 298,
+      "totalContributions": 377,
+      "privateContributions": 348,
       "publicContributions": 29
     },
     {
@@ -4182,9 +4182,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 14,
-      "totalContributions": 332,
+      "totalContributions": 334,
       "privateContributions": 0,
-      "publicContributions": 332
+      "publicContributions": 334
     },
     {
       "login": "AndyPendragon",
@@ -4206,9 +4206,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 14,
-      "totalContributions": 1596,
-      "privateContributions": 1239,
-      "publicContributions": 357
+      "totalContributions": 1565,
+      "privateContributions": 1207,
+      "publicContributions": 358
     },
     {
       "login": "charliewalker-art",
@@ -4218,9 +4218,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 14,
-      "totalContributions": 171,
+      "totalContributions": 172,
       "privateContributions": 0,
-      "publicContributions": 171
+      "publicContributions": 172
     },
     {
       "login": "Clavien317",
@@ -4266,9 +4266,9 @@
       "company": null,
       "twitterUsername": "_Hidekela",
       "followers": 14,
-      "totalContributions": 37,
+      "totalContributions": 30,
       "privateContributions": 15,
-      "publicContributions": 22
+      "publicContributions": 15
     },
     {
       "login": "irinaelR",
@@ -4302,21 +4302,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 14,
-      "totalContributions": 222,
-      "privateContributions": 222,
+      "totalContributions": 204,
+      "privateContributions": 204,
       "publicContributions": 0
-    },
-    {
-      "login": "M4STERPIECEE",
-      "name": "Michaël RAMANAMPAMONJY",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/100802430?s=96&u=2f4510c7d95e446ccfb6281a36e0e115e0f8d671&v=4",
-      "location": "Antananarivo, Madagascar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 14,
-      "totalContributions": 2316,
-      "privateContributions": 1377,
-      "publicContributions": 939
     },
     {
       "login": "Mahery19",
@@ -4338,8 +4326,8 @@
       "company": null,
       "twitterUsername": "marioshaya",
       "followers": 14,
-      "totalContributions": 16807,
-      "privateContributions": 16625,
+      "totalContributions": 17026,
+      "privateContributions": 16844,
       "publicContributions": 182
     },
     {
@@ -4374,8 +4362,8 @@
       "company": "Mario",
       "twitterUsername": "RanjaMario",
       "followers": 14,
-      "totalContributions": 934,
-      "privateContributions": 777,
+      "totalContributions": 964,
+      "privateContributions": 807,
       "publicContributions": 157
     },
     {
@@ -4398,8 +4386,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 14,
-      "totalContributions": 555,
-      "privateContributions": 274,
+      "totalContributions": 553,
+      "privateContributions": 272,
       "publicContributions": 281
     },
     {
@@ -4422,8 +4410,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 14,
-      "totalContributions": 1373,
-      "privateContributions": 1349,
+      "totalContributions": 1362,
+      "privateContributions": 1338,
       "publicContributions": 24
     },
     {
@@ -4458,21 +4446,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 14,
-      "totalContributions": 543,
-      "privateContributions": 530,
+      "totalContributions": 550,
+      "privateContributions": 537,
       "publicContributions": 13
-    },
-    {
-      "login": "nomenarkt",
-      "name": "Nomena Rkt",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/96370049?s=96&u=b28cec8b3139cc8ff36e4f7e5df294809f6954d7&v=4",
-      "location": "Madagascar",
-      "company": null,
-      "twitterUsername": "nomenatheone",
-      "followers": 14,
-      "totalContributions": 2618,
-      "privateContributions": 2577,
-      "publicContributions": 41
     },
     {
       "login": "Noums26",
@@ -4482,8 +4458,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 14,
-      "totalContributions": 627,
-      "privateContributions": 627,
+      "totalContributions": 608,
+      "privateContributions": 608,
       "publicContributions": 0
     },
     {
@@ -4494,21 +4470,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 14,
-      "totalContributions": 2209,
+      "totalContributions": 2179,
       "privateContributions": 2005,
-      "publicContributions": 204
-    },
-    {
-      "login": "RaBYho",
-      "name": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/128040031?s=96&u=4806a89663fce6fb92cb74a1a2b65ac0b07507ec&v=4",
-      "location": "Madagascar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 14,
-      "totalContributions": 330,
-      "privateContributions": 113,
-      "publicContributions": 217
+      "publicContributions": 174
     },
     {
       "login": "rHaryLala",
@@ -4518,9 +4482,9 @@
       "company": null,
       "twitterUsername": "rabenamana",
       "followers": 14,
-      "totalContributions": 231,
+      "totalContributions": 232,
       "privateContributions": 0,
-      "publicContributions": 231
+      "publicContributions": 232
     },
     {
       "login": "Rjonathan03t",
@@ -4559,6 +4523,18 @@
       "publicContributions": 20
     },
     {
+      "login": "Salomon-0",
+      "name": "LARY Salomon",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/198301065?s=96&u=66a57ebff64e73a0380c6da2f1035776a4f7224b&v=4",
+      "location": "Madagascar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 14,
+      "totalContributions": 433,
+      "privateContributions": 371,
+      "publicContributions": 62
+    },
+    {
       "login": "soniarimamy",
       "name": "Rochel SONIARIMAMY",
       "avatarUrl": "https://avatars.githubusercontent.com/u/24413442?s=96&u=736daf90658a1ec820ed861c3a0f8d5454353104&v=4",
@@ -4566,9 +4542,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 14,
-      "totalContributions": 161,
+      "totalContributions": 157,
       "privateContributions": 0,
-      "publicContributions": 161
+      "publicContributions": 157
     },
     {
       "login": "SylvHardDev",
@@ -4602,8 +4578,8 @@
       "company": null,
       "twitterUsername": "tolotratlt",
       "followers": 14,
-      "totalContributions": 2225,
-      "privateContributions": 2080,
+      "totalContributions": 2363,
+      "privateContributions": 2218,
       "publicContributions": 145
     },
     {
@@ -4626,8 +4602,8 @@
       "company": "exponent.ch",
       "twitterUsername": "SlverTommy",
       "followers": 14,
-      "totalContributions": 2519,
-      "privateContributions": 2448,
+      "totalContributions": 2491,
+      "privateContributions": 2420,
       "publicContributions": 71
     },
     {
@@ -4638,9 +4614,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 14,
-      "totalContributions": 3916,
+      "totalContributions": 3902,
       "privateContributions": 2544,
-      "publicContributions": 1372
+      "publicContributions": 1358
     },
     {
       "login": "01MARIUS10",
@@ -4650,9 +4626,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 13,
-      "totalContributions": 74,
+      "totalContributions": 73,
       "privateContributions": 0,
-      "publicContributions": 74
+      "publicContributions": 73
     },
     {
       "login": "aelisonCode",
@@ -4686,8 +4662,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 13,
-      "totalContributions": 572,
-      "privateContributions": 572,
+      "totalContributions": 533,
+      "privateContributions": 533,
       "publicContributions": 0
     },
     {
@@ -4698,8 +4674,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 13,
-      "totalContributions": 176,
-      "privateContributions": 154,
+      "totalContributions": 177,
+      "privateContributions": 155,
       "publicContributions": 22
     },
     {
@@ -4710,9 +4686,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 13,
-      "totalContributions": 1584,
-      "privateContributions": 609,
-      "publicContributions": 975
+      "totalContributions": 1591,
+      "privateContributions": 613,
+      "publicContributions": 978
     },
     {
       "login": "antsamadagascar",
@@ -4722,9 +4698,9 @@
       "company": "IT UNIVERSITY",
       "twitterUsername": null,
       "followers": 13,
-      "totalContributions": 788,
-      "privateContributions": 395,
-      "publicContributions": 393
+      "totalContributions": 775,
+      "privateContributions": 383,
+      "publicContributions": 392
     },
     {
       "login": "asapleejunior",
@@ -4734,9 +4710,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 13,
-      "totalContributions": 44,
+      "totalContributions": 27,
       "privateContributions": 0,
-      "publicContributions": 44
+      "publicContributions": 27
     },
     {
       "login": "cedricrabarijohn",
@@ -4746,9 +4722,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 13,
-      "totalContributions": 2044,
-      "privateContributions": 1496,
-      "publicContributions": 548
+      "totalContributions": 2061,
+      "privateContributions": 1511,
+      "publicContributions": 550
+    },
+    {
+      "login": "ElyseRaz",
+      "name": "RAZAFINDRAVONJY Solofonirina Elysé",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/145209121?s=96&u=a4f907824e3f2d727908201f7c8fd5c5320e31e7&v=4",
+      "location": "Lot 2P124 Tambohobe Fianarantsoa, Madagascar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 13,
+      "totalContributions": 172,
+      "privateContributions": 0,
+      "publicContributions": 172
     },
     {
       "login": "endy-rkt",
@@ -4758,8 +4746,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 13,
-      "totalContributions": 657,
-      "privateContributions": 494,
+      "totalContributions": 817,
+      "privateContributions": 654,
       "publicContributions": 163
     },
     {
@@ -4770,8 +4758,8 @@
       "company": "Sckoob",
       "twitterUsername": "happymalyo",
       "followers": 13,
-      "totalContributions": 815,
-      "privateContributions": 772,
+      "totalContributions": 821,
+      "privateContributions": 778,
       "publicContributions": 43
     },
     {
@@ -4794,9 +4782,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 13,
-      "totalContributions": 3171,
-      "privateContributions": 2521,
-      "publicContributions": 650
+      "totalContributions": 3268,
+      "privateContributions": 2648,
+      "publicContributions": 620
     },
     {
       "login": "koulienathalie",
@@ -4818,9 +4806,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 13,
-      "totalContributions": 578,
-      "privateContributions": 380,
-      "publicContributions": 198
+      "totalContributions": 602,
+      "privateContributions": 382,
+      "publicContributions": 220
+    },
+    {
+      "login": "M4STERPIECEE",
+      "name": "Michaël RAMANAMPAMONJY",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/100802430?s=96&u=2f4510c7d95e446ccfb6281a36e0e115e0f8d671&v=4",
+      "location": "Antananarivo, Madagascar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 13,
+      "totalContributions": 2318,
+      "privateContributions": 1377,
+      "publicContributions": 941
     },
     {
       "login": "Nantso",
@@ -4842,9 +4842,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 13,
-      "totalContributions": 143,
+      "totalContributions": 136,
       "privateContributions": 0,
-      "publicContributions": 143
+      "publicContributions": 136
     },
     {
       "login": "Placide0007",
@@ -4854,21 +4854,9 @@
       "company": "Université de Toamasina",
       "twitterUsername": null,
       "followers": 13,
-      "totalContributions": 70,
+      "totalContributions": 69,
       "privateContributions": 0,
-      "publicContributions": 70
-    },
-    {
-      "login": "plinsy",
-      "name": "A.N.Tsimanarson",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/46311066?s=96&u=77f7a483ad7e1c6c471a41b8107587613b369c11&v=4",
-      "location": "Antananarivo, Madagascar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 13,
-      "totalContributions": 2087,
-      "privateContributions": 1989,
-      "publicContributions": 98
+      "publicContributions": 69
     },
     {
       "login": "raantss18",
@@ -4878,9 +4866,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 13,
-      "totalContributions": 2568,
+      "totalContributions": 2579,
       "privateContributions": 0,
-      "publicContributions": 2568
+      "publicContributions": 2579
     },
     {
       "login": "RanjaKen",
@@ -4890,21 +4878,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 13,
-      "totalContributions": 170,
-      "privateContributions": 126,
+      "totalContributions": 175,
+      "privateContributions": 131,
       "publicContributions": 44
-    },
-    {
-      "login": "riv0manana",
-      "name": "Mandan'i Aina Rivomanana",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/7622872?s=96&u=f7a5bd20ccdd155be413779d7be389e0078c55e9&v=4",
-      "location": "Madagascar",
-      "company": "riv0manana.dev",
-      "twitterUsername": null,
-      "followers": 13,
-      "totalContributions": 883,
-      "privateContributions": 821,
-      "publicContributions": 62
     },
     {
       "login": "Scrat1313",
@@ -4914,21 +4890,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 13,
-      "totalContributions": 2340,
-      "privateContributions": 1830,
-      "publicContributions": 510
-    },
-    {
-      "login": "SophieRasoamialy",
-      "name": "Sophie Hasindrae",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/82450731?s=96&u=93169b160929cd634583dcfb16f9e71d31729cdd&v=4",
-      "location": "Madagascar",
-      "company": null,
-      "twitterUsername": "SophieHasindrae",
-      "followers": 13,
-      "totalContributions": 98,
-      "privateContributions": 0,
-      "publicContributions": 98
+      "totalContributions": 2418,
+      "privateContributions": 1899,
+      "publicContributions": 519
     },
     {
       "login": "tendryAxel",
@@ -4938,21 +4902,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 13,
-      "totalContributions": 208,
+      "totalContributions": 327,
       "privateContributions": 0,
-      "publicContributions": 208
-    },
-    {
-      "login": "Tsiarofy",
-      "name": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/212371206?s=96&u=021e72c6c409a36e5840decf30e60aea8a49c9a1&v=4",
-      "location": "Madagascar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 13,
-      "totalContributions": 157,
-      "privateContributions": 64,
-      "publicContributions": 93
+      "publicContributions": 327
     },
     {
       "login": "Zora029",
@@ -4979,18 +4931,6 @@
       "publicContributions": 249
     },
     {
-      "login": "ainayves",
-      "name": "Yves",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/66997516?s=96&u=241f61ed552f77b3b8d498c557c1329aceb7dd56&v=4",
-      "location": "Madagascar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 12,
-      "totalContributions": 33,
-      "privateContributions": 0,
-      "publicContributions": 33
-    },
-    {
       "login": "And-Matia",
       "name": "Randy Herinala",
       "avatarUrl": "https://avatars.githubusercontent.com/u/167741617?s=96&u=67db127a8a1f101751a9e314d0f12997822de957&v=4",
@@ -4998,9 +4938,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 2093,
-      "privateContributions": 226,
-      "publicContributions": 1867
+      "totalContributions": 2354,
+      "privateContributions": 227,
+      "publicContributions": 2127
     },
     {
       "login": "Andriambahoaka",
@@ -5022,8 +4962,8 @@
       "company": "Kiama",
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 5518,
-      "privateContributions": 5512,
+      "totalContributions": 5516,
+      "privateContributions": 5510,
       "publicContributions": 6
     },
     {
@@ -5058,21 +4998,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 1239,
-      "privateContributions": 1239,
+      "totalContributions": 1135,
+      "privateContributions": 1135,
       "publicContributions": 0
-    },
-    {
-      "login": "ElyseRaz",
-      "name": "RAZAFINDRAVONJY Solofonirina Elysé",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/145209121?s=96&u=a4f907824e3f2d727908201f7c8fd5c5320e31e7&v=4",
-      "location": "Lot 2P124 Tambohobe Fianarantsoa, Madagascar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 12,
-      "totalContributions": 172,
-      "privateContributions": 0,
-      "publicContributions": 172
     },
     {
       "login": "Finaritra-tech",
@@ -5082,9 +5010,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 25,
+      "totalContributions": 21,
       "privateContributions": 0,
-      "publicContributions": 25
+      "publicContributions": 21
     },
     {
       "login": "FinaritrAndrianiaina",
@@ -5094,14 +5022,14 @@
       "company": null,
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 279,
-      "privateContributions": 277,
+      "totalContributions": 268,
+      "privateContributions": 266,
       "publicContributions": 2
     },
     {
       "login": "franckycodes",
       "name": "Franckycodes",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/83339735?s=96&u=157d7b83b8a89d8495105956a40f4671bf641fa5&v=4",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/83339735?s=96&u=6418cebd2daa9cbe500c72e0c360fd0ce6c8446b&v=4",
       "location": "Madagascar",
       "company": "Freelance",
       "twitterUsername": null,
@@ -5118,9 +5046,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 269,
+      "totalContributions": 268,
       "privateContributions": 121,
-      "publicContributions": 148
+      "publicContributions": 147
     },
     {
       "login": "HenintsoaMisaina",
@@ -5130,9 +5058,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 66,
+      "totalContributions": 77,
       "privateContributions": 0,
-      "publicContributions": 66
+      "publicContributions": 77
     },
     {
       "login": "HerizoMG",
@@ -5154,9 +5082,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 601,
-      "privateContributions": 424,
-      "publicContributions": 177
+      "totalContributions": 593,
+      "privateContributions": 420,
+      "publicContributions": 173
     },
     {
       "login": "ImBasilio60",
@@ -5190,8 +5118,8 @@
       "company": "Fortifysh",
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 561,
-      "privateContributions": 537,
+      "totalContributions": 548,
+      "privateContributions": 524,
       "publicContributions": 24
     },
     {
@@ -5202,8 +5130,8 @@
       "company": "Digital Interactive Solutions",
       "twitterUsername": "irzhyRAN",
       "followers": 12,
-      "totalContributions": 22,
-      "privateContributions": 22,
+      "totalContributions": 102,
+      "privateContributions": 102,
       "publicContributions": 0
     },
     {
@@ -5214,8 +5142,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 726,
-      "privateContributions": 658,
+      "totalContributions": 705,
+      "privateContributions": 637,
       "publicContributions": 68
     },
     {
@@ -5243,6 +5171,18 @@
       "publicContributions": 54
     },
     {
+      "login": "NiaikoLucka",
+      "name": "NiaikoLucka",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/139152719?s=96&u=82af2e05facfa25f6f4f68d97ebbd3821767e47d&v=4",
+      "location": "Antananarivo",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 12,
+      "totalContributions": 102,
+      "privateContributions": 0,
+      "publicContributions": 102
+    },
+    {
       "login": "nomadyve",
       "name": "Mathieu",
       "avatarUrl": "https://avatars.githubusercontent.com/u/161942881?s=96&u=32b7c0a2529c6941adba00122aa43ee5eccdd98c&v=4",
@@ -5255,6 +5195,18 @@
       "publicContributions": 52
     },
     {
+      "login": "plinsy",
+      "name": "A.N.Tsimanarson",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/46311066?s=96&u=77f7a483ad7e1c6c471a41b8107587613b369c11&v=4",
+      "location": "Antananarivo, Madagascar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 12,
+      "totalContributions": 2089,
+      "privateContributions": 1991,
+      "publicContributions": 98
+    },
+    {
       "login": "priscamino12",
       "name": "Prisca Fanambinantsoa",
       "avatarUrl": "https://avatars.githubusercontent.com/u/144119650?s=96&u=2f11719df46a37acace66f12224274f3f5a9a86c&v=4",
@@ -5265,6 +5217,18 @@
       "totalContributions": 94,
       "privateContributions": 0,
       "publicContributions": 94
+    },
+    {
+      "login": "RaBYho",
+      "name": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/128040031?s=96&u=4806a89663fce6fb92cb74a1a2b65ac0b07507ec&v=4",
+      "location": "Madagascar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 12,
+      "totalContributions": 361,
+      "privateContributions": 141,
+      "publicContributions": 220
     },
     {
       "login": "Ramariarison",
@@ -5286,8 +5250,8 @@
       "company": "Fanantenana",
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 324,
-      "privateContributions": 171,
+      "totalContributions": 323,
+      "privateContributions": 170,
       "publicContributions": 153
     },
     {
@@ -5303,6 +5267,18 @@
       "publicContributions": 0
     },
     {
+      "login": "riv0manana",
+      "name": "Mandan'i Aina Rivomanana",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/7622872?s=96&u=f7a5bd20ccdd155be413779d7be389e0078c55e9&v=4",
+      "location": "Madagascar",
+      "company": "riv0manana.dev",
+      "twitterUsername": null,
+      "followers": 12,
+      "totalContributions": 888,
+      "privateContributions": 826,
+      "publicContributions": 62
+    },
+    {
       "login": "romeomanoela",
       "name": "Roméo Manoela",
       "avatarUrl": "https://avatars.githubusercontent.com/u/141563333?s=96&u=5445eea351f9f174d859107ede74334d79ca1a10&v=4",
@@ -5310,8 +5286,8 @@
       "company": "@MyclicTeam",
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 4570,
-      "privateContributions": 4521,
+      "totalContributions": 4675,
+      "privateContributions": 4626,
       "publicContributions": 49
     },
     {
@@ -5322,9 +5298,21 @@
       "company": "Akademika MG",
       "twitterUsername": "ryurina23",
       "followers": 12,
-      "totalContributions": 245,
-      "privateContributions": 128,
-      "publicContributions": 117
+      "totalContributions": 231,
+      "privateContributions": 113,
+      "publicContributions": 118
+    },
+    {
+      "login": "SophieRasoamialy",
+      "name": "Sophie Hasindrae",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/82450731?s=96&u=93169b160929cd634583dcfb16f9e71d31729cdd&v=4",
+      "location": "Madagascar",
+      "company": null,
+      "twitterUsername": "SophieHasindrae",
+      "followers": 12,
+      "totalContributions": 98,
+      "privateContributions": 0,
+      "publicContributions": 98
     },
     {
       "login": "SylvainLegrand",
@@ -5334,9 +5322,9 @@
       "company": "InfraS",
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 4987,
-      "privateContributions": 4056,
-      "publicContributions": 931
+      "totalContributions": 5046,
+      "privateContributions": 4108,
+      "publicContributions": 938
     },
     {
       "login": "Tanosimboangy",
@@ -5358,8 +5346,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 11127,
-      "privateContributions": 11127,
+      "totalContributions": 11077,
+      "privateContributions": 11077,
       "publicContributions": 0
     },
     {
@@ -5370,8 +5358,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 1028,
-      "privateContributions": 1028,
+      "totalContributions": 1013,
+      "privateContributions": 1013,
       "publicContributions": 0
     },
     {
@@ -5382,9 +5370,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 409,
-      "privateContributions": 312,
-      "publicContributions": 97
+      "totalContributions": 430,
+      "privateContributions": 341,
+      "publicContributions": 89
     },
     {
       "login": "tonny4rly",
@@ -5394,9 +5382,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 44,
+      "totalContributions": 42,
       "privateContributions": 0,
-      "publicContributions": 44
+      "publicContributions": 42
+    },
+    {
+      "login": "Tsiarofy",
+      "name": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/212371206?s=96&u=fd7c5fc11d15bc754ff325a363c35de01e22044b&v=4",
+      "location": "Madagascar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 12,
+      "totalContributions": 180,
+      "privateContributions": 87,
+      "publicContributions": 93
     },
     {
       "login": "tsiresymila1",
@@ -5406,9 +5406,9 @@
       "company": "Digi-Talent",
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 2547,
-      "privateContributions": 1242,
-      "publicContributions": 1305
+      "totalContributions": 2778,
+      "privateContributions": 1436,
+      "publicContributions": 1342
     },
     {
       "login": "TsitoUw",
@@ -5430,8 +5430,8 @@
       "company": null,
       "twitterUsername": "Vahiniaina_R",
       "followers": 12,
-      "totalContributions": 3,
-      "privateContributions": 3,
+      "totalContributions": 2,
+      "privateContributions": 2,
       "publicContributions": 0
     },
     {
@@ -5447,6 +5447,18 @@
       "publicContributions": 566
     },
     {
+      "login": "ainayves",
+      "name": "Yves",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/66997516?s=96&u=241f61ed552f77b3b8d498c557c1329aceb7dd56&v=4",
+      "location": "Madagascar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 11,
+      "totalContributions": 33,
+      "privateContributions": 0,
+      "publicContributions": 33
+    },
+    {
       "login": "Andriniaina27",
       "name": "Luca",
       "avatarUrl": "https://avatars.githubusercontent.com/u/206836265?s=96&u=88bdffffbe979cec0551f09b348c9a80789ffc12&v=4",
@@ -5457,6 +5469,18 @@
       "totalContributions": 6,
       "privateContributions": 0,
       "publicContributions": 6
+    },
+    {
+      "login": "ChrysoMalala",
+      "name": "Chryso Rakotoarimalala",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/136321422?s=96&u=7dd036037a045bb1982dc3b5ba724459d67a7173&v=4",
+      "location": "Antananarive Madagascar",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 11,
+      "totalContributions": 7,
+      "privateContributions": 0,
+      "publicContributions": 7
     },
     {
       "login": "DiamondraAndriam",
@@ -5490,9 +5514,9 @@
       "company": "Independant",
       "twitterUsername": null,
       "followers": 11,
-      "totalContributions": 153,
+      "totalContributions": 155,
       "privateContributions": 22,
-      "publicContributions": 131
+      "publicContributions": 133
     },
     {
       "login": "Fabienjulio",
@@ -5557,14 +5581,14 @@
     {
       "login": "joharymanantena1-ux",
       "name": "Johary Manantena",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/252075776?s=96&u=30eab165de6b8d3f7cbbf8bb54a6f6515a84e5c6&v=4",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/252075776?s=96&u=42701c959b40e2ba8ca043c293653de55056731d&v=4",
       "location": "Madagascar",
       "company": "ITU Andoharanofotsy",
       "twitterUsername": null,
       "followers": 11,
-      "totalContributions": 337,
+      "totalContributions": 477,
       "privateContributions": 0,
-      "publicContributions": 337
+      "publicContributions": 477
     },
     {
       "login": "KennedyKeinstein",
@@ -5646,8 +5670,8 @@
       "company": "@Fivedigits-Innovative @decibel-project  @Hexago-dev",
       "twitterUsername": "RNalahatra",
       "followers": 11,
-      "totalContributions": 2525,
-      "privateContributions": 2469,
+      "totalContributions": 2583,
+      "privateContributions": 2527,
       "publicContributions": 56
     },
     {
@@ -5658,21 +5682,33 @@
       "company": null,
       "twitterUsername": null,
       "followers": 11,
-      "totalContributions": 55,
-      "privateContributions": 44,
+      "totalContributions": 23,
+      "privateContributions": 12,
       "publicContributions": 11
     },
     {
-      "login": "NiaikoLucka",
-      "name": "NiaikoLucka",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/139152719?s=96&u=82af2e05facfa25f6f4f68d97ebbd3821767e47d&v=4",
-      "location": "Antananarivo",
-      "company": null,
+      "login": "Nomena-1918",
+      "name": "Nomena Vahatriniaina",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/119030942?s=96&u=7604f10eae3db610ec6a21d8b6d72e1740f537fb&v=4",
+      "location": "Madagascar",
+      "company": "@superealabs",
       "twitterUsername": null,
       "followers": 11,
-      "totalContributions": 102,
+      "totalContributions": 274,
       "privateContributions": 0,
-      "publicContributions": 102
+      "publicContributions": 274
+    },
+    {
+      "login": "Nouments",
+      "name": "RAKOTONIRINA Manankasina Nomentsoa",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/100316615?s=96&u=fa4814f36b0bf74eb938c4601437f0680a712b4d&v=4",
+      "location": "Madagascar",
+      "company": "Student",
+      "twitterUsername": null,
+      "followers": 11,
+      "totalContributions": 294,
+      "privateContributions": 0,
+      "publicContributions": 294
     },
     {
       "login": "ra-michael",
@@ -5694,8 +5730,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 11,
-      "totalContributions": 619,
-      "privateContributions": 384,
+      "totalContributions": 873,
+      "privateContributions": 638,
       "publicContributions": 235
     },
     {
@@ -5706,8 +5742,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 11,
-      "totalContributions": 888,
-      "privateContributions": 759,
+      "totalContributions": 925,
+      "privateContributions": 796,
       "publicContributions": 129
     },
     {
@@ -5749,26 +5785,14 @@
     {
       "login": "Toavina-Andria",
       "name": "Toavina",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/198436810?s=96&u=d5554658bcc6027cd3de662a700a9f5d63d27e1a&v=4",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/198436810?s=96&u=a584193ec4909f266812ba7dfa7f3234857276bb&v=4",
       "location": "MADAGASCAR, Antananarivo",
       "company": null,
       "twitterUsername": null,
       "followers": 11,
-      "totalContributions": 179,
-      "privateContributions": 93,
-      "publicContributions": 86
-    },
-    {
-      "login": "TolotraRam",
-      "name": "Tolotra Ramahatoraka",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/3928053?s=96&v=4",
-      "location": "Madagascar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 11,
-      "totalContributions": 4,
-      "privateContributions": 0,
-      "publicContributions": 4
+      "totalContributions": 210,
+      "privateContributions": 122,
+      "publicContributions": 88
     },
     {
       "login": "tsiory-fahasoavana",
@@ -5790,9 +5814,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 11,
-      "totalContributions": 1627,
+      "totalContributions": 1673,
       "privateContributions": 0,
-      "publicContributions": 1627
+      "publicContributions": 1673
     },
     {
       "login": "YoahnDa",
@@ -5814,8 +5838,8 @@
       "company": "nexus-sarlu",
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 2740,
-      "privateContributions": 2517,
+      "totalContributions": 2682,
+      "privateContributions": 2459,
       "publicContributions": 223
     },
     {
@@ -5838,8 +5862,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 1490,
-      "privateContributions": 1352,
+      "totalContributions": 1477,
+      "privateContributions": 1339,
       "publicContributions": 138
     },
     {
@@ -5874,9 +5898,9 @@
       "company": "IT University",
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 21887,
-      "privateContributions": 20517,
-      "publicContributions": 1370
+      "totalContributions": 23872,
+      "privateContributions": 22509,
+      "publicContributions": 1363
     },
     {
       "login": "Fahazavana",
@@ -5889,18 +5913,6 @@
       "totalContributions": 91,
       "privateContributions": 67,
       "publicContributions": 24
-    },
-    {
-      "login": "harricePrivat",
-      "name": "Brice Privat",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/141683372?s=96&u=9f759b195f8e2bd778b792921df8a1d4d8d56c44&v=4",
-      "location": "Antananarivo, Madagascar",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 10,
-      "totalContributions": 59,
-      "privateContributions": 0,
-      "publicContributions": 59
     },
     {
       "login": "herizo",
@@ -5922,9 +5934,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 2521,
+      "totalContributions": 2506,
       "privateContributions": 2023,
-      "publicContributions": 498
+      "publicContributions": 483
     },
     {
       "login": "Kool04",
@@ -5982,9 +5994,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 273,
-      "privateContributions": 156,
-      "publicContributions": 117
+      "totalContributions": 266,
+      "privateContributions": 153,
+      "publicContributions": 113
     },
     {
       "login": "Vatosoa",
@@ -5997,18 +6009,6 @@
       "totalContributions": 88,
       "privateContributions": 20,
       "publicContributions": 68
-    },
-    {
-      "login": "zepef",
-      "name": "Pierre-Emmanuel FEGA",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/698357?s=96&u=57e29fa85cb2030a7424ed61f6d41387d82984e0&v=4",
-      "location": "Antananarivo",
-      "company": "The Causal Knowledge Company",
-      "twitterUsername": null,
-      "followers": 10,
-      "totalContributions": 991,
-      "privateContributions": 0,
-      "publicContributions": 991
     }
   ]
 }

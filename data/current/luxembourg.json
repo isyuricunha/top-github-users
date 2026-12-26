@@ -7,7 +7,7 @@
     "esch-sur-alzette",
     "pétange"
   ],
-  "collectedAt": "2026-12-19T08:00:14.924Z",
+  "collectedAt": "2026-12-26T10:07:35.009Z",
   "minimumFollowers": 14,
   "users": [
     {
@@ -18,21 +18,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 861,
-      "totalContributions": 1530,
-      "privateContributions": 520,
-      "publicContributions": 1010
+      "totalContributions": 1626,
+      "privateContributions": 545,
+      "publicContributions": 1081
     },
     {
       "login": "kissalexandra",
       "name": "Alexa Kiss",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/83172201?s=96&u=b910c5ee98fd70ef3ae3c8158203af02ff9efe56&v=4",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/83172201?s=96&u=575d8dd2e94736c029a2c2a1cc16b41022586ab8&v=4",
       "location": "Ville de Luxembourg",
       "company": null,
       "twitterUsername": null,
       "followers": 616,
-      "totalContributions": 208,
+      "totalContributions": 210,
       "privateContributions": 0,
-      "publicContributions": 208
+      "publicContributions": 210
     },
     {
       "login": "superguigui",
@@ -41,7 +41,7 @@
       "location": "Paris and Luxembourg",
       "company": "Freelance",
       "twitterUsername": null,
-      "followers": 518,
+      "followers": 519,
       "totalContributions": 11,
       "privateContributions": 0,
       "publicContributions": 11
@@ -53,10 +53,10 @@
       "location": "Luxembourg-City, Luxembourg",
       "company": "MESR, Luxembourg",
       "twitterUsername": "brodriguesco",
-      "followers": 471,
-      "totalContributions": 7416,
+      "followers": 470,
+      "totalContributions": 7716,
       "privateContributions": 83,
-      "publicContributions": 7333
+      "publicContributions": 7633
     },
     {
       "login": "zit0cod3z",
@@ -65,7 +65,7 @@
       "location": "Luxembourg",
       "company": null,
       "twitterUsername": "zitocod3z",
-      "followers": 398,
+      "followers": 401,
       "totalContributions": 87,
       "privateContributions": 0,
       "publicContributions": 87
@@ -78,9 +78,9 @@
       "company": "@mockoon",
       "twitterUsername": null,
       "followers": 396,
-      "totalContributions": 1098,
-      "privateContributions": 388,
-      "publicContributions": 710
+      "totalContributions": 1156,
+      "privateContributions": 409,
+      "publicContributions": 747
     },
     {
       "login": "themarcba",
@@ -90,8 +90,8 @@
       "company": "@directus",
       "twitterUsername": "marcba",
       "followers": 393,
-      "totalContributions": 704,
-      "privateContributions": 663,
+      "totalContributions": 702,
+      "privateContributions": 661,
       "publicContributions": 41
     },
     {
@@ -102,8 +102,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 378,
-      "totalContributions": 51,
-      "privateContributions": 46,
+      "totalContributions": 54,
+      "privateContributions": 49,
       "publicContributions": 5
     },
     {
@@ -114,8 +114,8 @@
       "company": null,
       "twitterUsername": "MathisHammel",
       "followers": 373,
-      "totalContributions": 760,
-      "privateContributions": 531,
+      "totalContributions": 761,
+      "privateContributions": 532,
       "publicContributions": 229
     },
     {
@@ -123,12 +123,12 @@
       "name": "Médéric Hurier (Fmind)",
       "avatarUrl": "https://avatars.githubusercontent.com/u/3929438?s=96&u=b0aee4da8da8b104ecd71ccf656c7feb079e1461&v=4",
       "location": "Luxembourg",
-      "company": "Fmind.dev",
+      "company": "Fmind.dev / Fmind.ai",
       "twitterUsername": "fmind_dev",
       "followers": 313,
-      "totalContributions": 11319,
-      "privateContributions": 7158,
-      "publicContributions": 4161
+      "totalContributions": 11876,
+      "privateContributions": 7321,
+      "publicContributions": 4555
     },
     {
       "login": "SvenGDK",
@@ -138,9 +138,9 @@
       "company": null,
       "twitterUsername": "SvenGDK",
       "followers": 312,
-      "totalContributions": 151,
+      "totalContributions": 154,
       "privateContributions": 0,
-      "publicContributions": 151
+      "publicContributions": 154
     },
     {
       "login": "morteza",
@@ -150,9 +150,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 301,
-      "totalContributions": 2305,
-      "privateContributions": 793,
-      "publicContributions": 1512
+      "totalContributions": 2335,
+      "privateContributions": 821,
+      "publicContributions": 1514
     },
     {
       "login": "joewdavies",
@@ -161,10 +161,10 @@
       "location": "Cardiff / Madrid / Luxembourg",
       "company": null,
       "twitterUsername": "joewdavies",
-      "followers": 292,
-      "totalContributions": 5076,
-      "privateContributions": 2714,
-      "publicContributions": 2362
+      "followers": 293,
+      "totalContributions": 5817,
+      "privateContributions": 3132,
+      "publicContributions": 2685
     },
     {
       "login": "andreafabrizi",
@@ -185,10 +185,10 @@
       "location": "Luxembourg",
       "company": null,
       "twitterUsername": null,
-      "followers": 278,
-      "totalContributions": 1018,
+      "followers": 279,
+      "totalContributions": 1005,
       "privateContributions": 0,
-      "publicContributions": 1018
+      "publicContributions": 1005
     },
     {
       "login": "Moado",
@@ -209,10 +209,10 @@
       "location": "Luxembourg",
       "company": "StarObject",
       "twitterUsername": null,
-      "followers": 263,
-      "totalContributions": 96,
+      "followers": 265,
+      "totalContributions": 95,
       "privateContributions": 0,
-      "publicContributions": 96
+      "publicContributions": 95
     },
     {
       "login": "Sn0wAlice",
@@ -221,10 +221,10 @@
       "location": "Luxembourg",
       "company": null,
       "twitterUsername": "Sn0wAlice",
-      "followers": 258,
-      "totalContributions": 7131,
-      "privateContributions": 5962,
-      "publicContributions": 1169
+      "followers": 259,
+      "totalContributions": 7496,
+      "privateContributions": 6223,
+      "publicContributions": 1273
     },
     {
       "login": "iglocska",
@@ -233,10 +233,10 @@
       "location": "Luxembourg",
       "company": "CIRCL",
       "twitterUsername": "iglocska",
-      "followers": 230,
-      "totalContributions": 3050,
+      "followers": 231,
+      "totalContributions": 3062,
       "privateContributions": 56,
-      "publicContributions": 2994
+      "publicContributions": 3006
     },
     {
       "login": "AndrejOrsula",
@@ -257,7 +257,7 @@
       "location": "Luxembourg, Kenya",
       "company": "Zelisline",
       "twitterUsername": "Ngairatobbi",
-      "followers": 227,
+      "followers": 228,
       "totalContributions": 117,
       "privateContributions": 0,
       "publicContributions": 117
@@ -269,22 +269,10 @@
       "location": "Luxembourg",
       "company": null,
       "twitterUsername": null,
-      "followers": 198,
-      "totalContributions": 3,
+      "followers": 197,
+      "totalContributions": 2,
       "privateContributions": 0,
-      "publicContributions": 3
-    },
-    {
-      "login": "bwoebi",
-      "name": "Bob Weinand",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/3154871?s=96&v=4",
-      "location": "Luxembourg",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 192,
-      "totalContributions": 1158,
-      "privateContributions": 0,
-      "publicContributions": 1158
+      "publicContributions": 2
     },
     {
       "login": "urosolia",
@@ -299,6 +287,18 @@
       "publicContributions": 20
     },
     {
+      "login": "bwoebi",
+      "name": "Bob Weinand",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/3154871?s=96&v=4",
+      "location": "Luxembourg",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 191,
+      "totalContributions": 1158,
+      "privateContributions": 0,
+      "publicContributions": 1158
+    },
+    {
       "login": "mvo5",
       "name": "Michael Vogt",
       "avatarUrl": "https://avatars.githubusercontent.com/u/914418?s=96&u=318cd606eee682cf30cc65dac148efc24ca3d1a7&v=4",
@@ -306,9 +306,9 @@
       "company": "Debian, Ubuntu",
       "twitterUsername": null,
       "followers": 185,
-      "totalContributions": 3000,
-      "privateContributions": 1745,
-      "publicContributions": 1255
+      "totalContributions": 2975,
+      "privateContributions": 1744,
+      "publicContributions": 1231
     },
     {
       "login": "AshF0x",
@@ -329,9 +329,9 @@
       "location": "Luxembourg",
       "company": "@Cute-Geek",
       "twitterUsername": "Lik04ka",
-      "followers": 175,
-      "totalContributions": 238,
-      "privateContributions": 233,
+      "followers": 176,
+      "totalContributions": 236,
+      "privateContributions": 231,
       "publicContributions": 5
     },
     {
@@ -341,9 +341,9 @@
       "location": "Luxembourg",
       "company": "European Commission",
       "twitterUsername": null,
-      "followers": 157,
-      "totalContributions": 1019,
-      "privateContributions": 1000,
+      "followers": 159,
+      "totalContributions": 1014,
+      "privateContributions": 995,
       "publicContributions": 19
     },
     {
@@ -354,9 +354,9 @@
       "company": "@Sfeir",
       "twitterUsername": "tinesoft",
       "followers": 150,
-      "totalContributions": 1582,
+      "totalContributions": 1707,
       "privateContributions": 271,
-      "publicContributions": 1311
+      "publicContributions": 1436
     },
     {
       "login": "dbarzin",
@@ -366,9 +366,9 @@
       "company": "Sourcentis",
       "twitterUsername": null,
       "followers": 149,
-      "totalContributions": 4016,
+      "totalContributions": 4009,
       "privateContributions": 93,
-      "publicContributions": 3923
+      "publicContributions": 3916
     },
     {
       "login": "barnumbirr",
@@ -378,9 +378,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 144,
-      "totalContributions": 6142,
-      "privateContributions": 4032,
-      "publicContributions": 2110
+      "totalContributions": 6276,
+      "privateContributions": 4157,
+      "publicContributions": 2119
     },
     {
       "login": "alihussainia",
@@ -413,7 +413,7 @@
       "location": "luxembourg",
       "company": null,
       "twitterUsername": null,
-      "followers": 134,
+      "followers": 137,
       "totalContributions": 371,
       "privateContributions": 0,
       "publicContributions": 371
@@ -425,22 +425,10 @@
       "location": "42 Luxembourg",
       "company": null,
       "twitterUsername": null,
-      "followers": 133,
-      "totalContributions": 125,
+      "followers": 134,
+      "totalContributions": 127,
       "privateContributions": 99,
-      "publicContributions": 26
-    },
-    {
-      "login": "Deadlyelder",
-      "name": "Sankalp",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6140893?s=96&u=88005d6a1d9ff3f8d8ba5ec11a1b5bbd242bdd7b&v=4",
-      "location": "Luxembourg",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 132,
-      "totalContributions": 5,
-      "privateContributions": 5,
-      "publicContributions": 0
+      "publicContributions": 28
     },
     {
       "login": "ffraenz",
@@ -450,9 +438,33 @@
       "company": "@wierklu",
       "twitterUsername": null,
       "followers": 131,
-      "totalContributions": 399,
-      "privateContributions": 393,
+      "totalContributions": 381,
+      "privateContributions": 375,
       "publicContributions": 6
+    },
+    {
+      "login": "Deadlyelder",
+      "name": "Sankalp",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6140893?s=96&u=88005d6a1d9ff3f8d8ba5ec11a1b5bbd242bdd7b&v=4",
+      "location": "Luxembourg",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 130,
+      "totalContributions": 5,
+      "privateContributions": 5,
+      "publicContributions": 0
+    },
+    {
+      "login": "keepassium",
+      "name": "KeePassium",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/38399598?s=96&u=0e37c0a43c7765529176126e3099ae6474dcf176&v=4",
+      "location": "Luxembourg",
+      "company": "KeePassium Labs",
+      "twitterUsername": "keepassium",
+      "followers": 127,
+      "totalContributions": 453,
+      "privateContributions": 310,
+      "publicContributions": 143
     },
     {
       "login": "mstfldmr",
@@ -474,21 +486,9 @@
       "company": null,
       "twitterUsername": "umitkaanusta",
       "followers": 127,
-      "totalContributions": 1910,
-      "privateContributions": 1717,
-      "publicContributions": 193
-    },
-    {
-      "login": "keepassium",
-      "name": "KeePassium",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/38399598?s=96&u=0e37c0a43c7765529176126e3099ae6474dcf176&v=4",
-      "location": "Luxembourg",
-      "company": "KeePassium Labs",
-      "twitterUsername": "keepassium",
-      "followers": 125,
-      "totalContributions": 453,
-      "privateContributions": 310,
-      "publicContributions": 143
+      "totalContributions": 2204,
+      "privateContributions": 1869,
+      "publicContributions": 335
     },
     {
       "login": "KoStard",
@@ -498,9 +498,9 @@
       "company": "Amazon",
       "twitterUsername": null,
       "followers": 124,
-      "totalContributions": 17545,
-      "privateContributions": 16215,
-      "publicContributions": 1330
+      "totalContributions": 17743,
+      "privateContributions": 16429,
+      "publicContributions": 1314
     },
     {
       "login": "spacelatte",
@@ -534,21 +534,9 @@
       "company": null,
       "twitterUsername": "Rider_Host",
       "followers": 118,
-      "totalContributions": 2643,
-      "privateContributions": 2556,
-      "publicContributions": 87
-    },
-    {
-      "login": "Sitraka17",
-      "name": "Sitraka Forler",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/49253764?s=96&u=81f9bcaea79310822c484b15e22a3b5ac0ce55f0&v=4",
-      "location": "Luxembourg",
-      "company": "Software Engineering zu Letzebuerg",
-      "twitterUsername": "ForlerSitraka",
-      "followers": 118,
-      "totalContributions": 3953,
-      "privateContributions": 3176,
-      "publicContributions": 777
+      "totalContributions": 2709,
+      "privateContributions": 2623,
+      "publicContributions": 86
     },
     {
       "login": "jgaffuri",
@@ -558,9 +546,21 @@
       "company": "@eurostat",
       "twitterUsername": null,
       "followers": 116,
-      "totalContributions": 2351,
+      "totalContributions": 2317,
       "privateContributions": 9,
-      "publicContributions": 2342
+      "publicContributions": 2308
+    },
+    {
+      "login": "Sitraka17",
+      "name": "Sitraka Forler",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/49253764?s=96&u=81f9bcaea79310822c484b15e22a3b5ac0ce55f0&v=4",
+      "location": "Luxembourg",
+      "company": "Software Engineering zu Letzebuerg",
+      "twitterUsername": "ForlerSitraka",
+      "followers": 116,
+      "totalContributions": 4108,
+      "privateContributions": 3290,
+      "publicContributions": 818
     },
     {
       "login": "alitourani",
@@ -569,10 +569,22 @@
       "location": "Luxembourg",
       "company": "Former SnT Member - University of Luxembourg",
       "twitterUsername": "a_tourani",
-      "followers": 113,
-      "totalContributions": 470,
-      "privateContributions": 34,
+      "followers": 114,
+      "totalContributions": 505,
+      "privateContributions": 69,
       "publicContributions": 436
+    },
+    {
+      "login": "wizaral",
+      "name": "Oleksandr Afanasiev",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/25796897?s=96&u=bda806a902d6e9b773c91b70f701093f1f86ba39&v=4",
+      "location": "Luxembourg, Luxembourg, Luxembourg",
+      "company": "@dundonmotorsports",
+      "twitterUsername": null,
+      "followers": 108,
+      "totalContributions": 1346,
+      "privateContributions": 1330,
+      "publicContributions": 16
     },
     {
       "login": "Axeltheaxelotl",
@@ -581,22 +593,10 @@
       "location": "luxembourg",
       "company": "ft_42_luxembourg.c 🇱🇺",
       "twitterUsername": null,
-      "followers": 108,
+      "followers": 107,
       "totalContributions": 38,
       "privateContributions": 0,
       "publicContributions": 38
-    },
-    {
-      "login": "JulienPascal",
-      "name": "Julien Pascal",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/15772983?s=96&u=5417b1487aca007e59eba17ba284b275346d0314&v=4",
-      "location": "Luxembourg",
-      "company": "BCL",
-      "twitterUsername": "Juli3nPascal",
-      "followers": 108,
-      "totalContributions": 209,
-      "privateContributions": 172,
-      "publicContributions": 37
     },
     {
       "login": "Glitchbone",
@@ -611,16 +611,16 @@
       "publicContributions": 0
     },
     {
-      "login": "wizaral",
-      "name": "Oleksandr Afanasiev",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/25796897?s=96&u=bda806a902d6e9b773c91b70f701093f1f86ba39&v=4",
-      "location": "Luxembourg, Luxembourg, Luxembourg",
-      "company": "@dundonmotorsports",
-      "twitterUsername": null,
+      "login": "JulienPascal",
+      "name": "Julien Pascal",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/15772983?s=96&u=5417b1487aca007e59eba17ba284b275346d0314&v=4",
+      "location": "Luxembourg",
+      "company": "BCL",
+      "twitterUsername": "Juli3nPascal",
       "followers": 107,
-      "totalContributions": 1324,
-      "privateContributions": 1308,
-      "publicContributions": 16
+      "totalContributions": 212,
+      "privateContributions": 176,
+      "publicContributions": 36
     },
     {
       "login": "alaouy",
@@ -630,8 +630,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 104,
-      "totalContributions": 1669,
-      "privateContributions": 1664,
+      "totalContributions": 1709,
+      "privateContributions": 1704,
       "publicContributions": 5
     },
     {
@@ -654,9 +654,9 @@
       "company": "GAMMA-AR",
       "twitterUsername": null,
       "followers": 103,
-      "totalContributions": 5002,
-      "privateContributions": 4999,
-      "publicContributions": 3
+      "totalContributions": 4995,
+      "privateContributions": 4993,
+      "publicContributions": 2
     },
     {
       "login": "qjerome",
@@ -666,9 +666,9 @@
       "company": "@CIRCL & @0xrawsec",
       "twitterUsername": null,
       "followers": 103,
-      "totalContributions": 1001,
+      "totalContributions": 984,
       "privateContributions": 0,
-      "publicContributions": 1001
+      "publicContributions": 984
     },
     {
       "login": "yank555-lu",
@@ -678,9 +678,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 99,
-      "totalContributions": 296,
+      "totalContributions": 534,
       "privateContributions": 0,
-      "publicContributions": 296
+      "publicContributions": 534
     },
     {
       "login": "jcabot",
@@ -690,9 +690,9 @@
       "company": "Luxembourg Institute of Science and Technology",
       "twitterUsername": "JordiCabot",
       "followers": 95,
-      "totalContributions": 571,
-      "privateContributions": 326,
-      "publicContributions": 245
+      "totalContributions": 585,
+      "privateContributions": 295,
+      "publicContributions": 290
     },
     {
       "login": "chrisweb",
@@ -702,9 +702,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 90,
-      "totalContributions": 2057,
-      "privateContributions": 1973,
-      "publicContributions": 84
+      "totalContributions": 2119,
+      "privateContributions": 2047,
+      "publicContributions": 72
     },
     {
       "login": "hameerabbasi",
@@ -714,9 +714,9 @@
       "company": "@openteams-ai",
       "twitterUsername": null,
       "followers": 90,
-      "totalContributions": 571,
+      "totalContributions": 591,
       "privateContributions": 31,
-      "publicContributions": 540
+      "publicContributions": 560
     },
     {
       "login": "seyedamirshobeiri",
@@ -738,9 +738,9 @@
       "company": "University of Luxembourg",
       "twitterUsername": null,
       "followers": 86,
-      "totalContributions": 2218,
-      "privateContributions": 506,
-      "publicContributions": 1712
+      "totalContributions": 2241,
+      "privateContributions": 461,
+      "publicContributions": 1780
     },
     {
       "login": "garghub",
@@ -750,9 +750,21 @@
       "company": "Luxembourg Institute of Science and Technology (LIST)",
       "twitterUsername": "AayushGarg4real",
       "followers": 85,
-      "totalContributions": 440,
-      "privateContributions": 411,
+      "totalContributions": 436,
+      "privateContributions": 407,
       "publicContributions": 29
+    },
+    {
+      "login": "aouedions11",
+      "name": "Ons Aouedi",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/63695756?s=96&u=18997e4741ec49e912c6c997a202c72a6d86a47c&v=4",
+      "location": "Luxembourg",
+      "company": "University of Luxembourg",
+      "twitterUsername": "AouediO",
+      "followers": 83,
+      "totalContributions": 43,
+      "privateContributions": 0,
+      "publicContributions": 43
     },
     {
       "login": "zigzagg16",
@@ -762,21 +774,9 @@
       "company": "BO·NO·BO",
       "twitterUsername": null,
       "followers": 83,
-      "totalContributions": 698,
-      "privateContributions": 688,
+      "totalContributions": 699,
+      "privateContributions": 689,
       "publicContributions": 10
-    },
-    {
-      "login": "aouedions11",
-      "name": "Ons Aouedi",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/63695756?s=96&u=18997e4741ec49e912c6c997a202c72a6d86a47c&v=4",
-      "location": "Luxembourg",
-      "company": "University of Luxembourg",
-      "twitterUsername": "AouediO",
-      "followers": 82,
-      "totalContributions": 39,
-      "privateContributions": 0,
-      "publicContributions": 39
     },
     {
       "login": "delian",
@@ -786,9 +786,9 @@
       "company": "Consultant",
       "twitterUsername": "delian",
       "followers": 82,
-      "totalContributions": 18281,
-      "privateContributions": 102,
-      "publicContributions": 18179
+      "totalContributions": 20280,
+      "privateContributions": 101,
+      "publicContributions": 20179
     },
     {
       "login": "righel",
@@ -798,9 +798,9 @@
       "company": "CIRCL",
       "twitterUsername": "righelx",
       "followers": 82,
-      "totalContributions": 2128,
+      "totalContributions": 2109,
       "privateContributions": 4,
-      "publicContributions": 2124
+      "publicContributions": 2105
     },
     {
       "login": "clawfire",
@@ -809,10 +809,10 @@
       "location": "Luxembourg",
       "company": "@smileinnovation",
       "twitterUsername": "thibaultmilan",
-      "followers": 81,
-      "totalContributions": 735,
-      "privateContributions": 412,
-      "publicContributions": 323
+      "followers": 80,
+      "totalContributions": 752,
+      "privateContributions": 427,
+      "publicContributions": 325
     },
     {
       "login": "geoffreycrofte",
@@ -822,9 +822,9 @@
       "company": "@foyer-groupe",
       "twitterUsername": null,
       "followers": 79,
-      "totalContributions": 3180,
-      "privateContributions": 1935,
-      "publicContributions": 1245
+      "totalContributions": 3201,
+      "privateContributions": 1947,
+      "publicContributions": 1254
     },
     {
       "login": "guilhermetabordaribas",
@@ -834,8 +834,8 @@
       "company": "University of Luxembourg / LCSB",
       "twitterUsername": "guilhermeribas",
       "followers": 74,
-      "totalContributions": 104,
-      "privateContributions": 104,
+      "totalContributions": 103,
+      "privateContributions": 103,
       "publicContributions": 0
     },
     {
@@ -858,8 +858,8 @@
       "company": "Toujou Studios",
       "twitterUsername": null,
       "followers": 70,
-      "totalContributions": 1070,
-      "privateContributions": 902,
+      "totalContributions": 1047,
+      "privateContributions": 879,
       "publicContributions": 168
     },
     {
@@ -870,9 +870,9 @@
       "company": "University of Luxembourg",
       "twitterUsername": null,
       "followers": 70,
-      "totalContributions": 641,
-      "privateContributions": 194,
-      "publicContributions": 447
+      "totalContributions": 631,
+      "privateContributions": 192,
+      "publicContributions": 439
     },
     {
       "login": "amanarora9848",
@@ -894,8 +894,8 @@
       "company": "University of Luxembourg",
       "twitterUsername": null,
       "followers": 69,
-      "totalContributions": 197,
-      "privateContributions": 50,
+      "totalContributions": 202,
+      "privateContributions": 55,
       "publicContributions": 147
     },
     {
@@ -906,8 +906,8 @@
       "company": "@Pure-Lambda",
       "twitterUsername": null,
       "followers": 69,
-      "totalContributions": 18274,
-      "privateContributions": 18261,
+      "totalContributions": 18712,
+      "privateContributions": 18699,
       "publicContributions": 13
     },
     {
@@ -918,21 +918,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 69,
-      "totalContributions": 710,
-      "privateContributions": 254,
+      "totalContributions": 712,
+      "privateContributions": 256,
       "publicContributions": 456
-    },
-    {
-      "login": "BatuAksoy",
-      "name": "Batu",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/16226547?s=96&u=ecd562b1b2294d58ecae6fe92fdc2f64554c9511&v=4",
-      "location": "Luxembourg",
-      "company": "@spireglobal",
-      "twitterUsername": null,
-      "followers": 68,
-      "totalContributions": 192,
-      "privateContributions": 166,
-      "publicContributions": 26
     },
     {
       "login": "gabsens",
@@ -954,8 +942,8 @@
       "company": "42lux",
       "twitterUsername": null,
       "followers": 68,
-      "totalContributions": 258,
-      "privateContributions": 257,
+      "totalContributions": 373,
+      "privateContributions": 372,
       "publicContributions": 1
     },
     {
@@ -966,9 +954,21 @@
       "company": null,
       "twitterUsername": "ywelsch",
       "followers": 68,
-      "totalContributions": 2092,
-      "privateContributions": 1761,
-      "publicContributions": 331
+      "totalContributions": 2136,
+      "privateContributions": 1802,
+      "publicContributions": 334
+    },
+    {
+      "login": "BatuAksoy",
+      "name": "Batu",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/16226547?s=96&u=ecd562b1b2294d58ecae6fe92fdc2f64554c9511&v=4",
+      "location": "Luxembourg",
+      "company": "@spireglobal",
+      "twitterUsername": null,
+      "followers": 67,
+      "totalContributions": 207,
+      "privateContributions": 181,
+      "publicContributions": 26
     },
     {
       "login": "c-darwin",
@@ -1002,8 +1002,8 @@
       "company": "University of Luxembourg",
       "twitterUsername": "zhong_zhiqiang",
       "followers": 66,
-      "totalContributions": 4549,
-      "privateContributions": 4470,
+      "totalContributions": 4558,
+      "privateContributions": 4479,
       "publicContributions": 79
     },
     {
@@ -1026,8 +1026,8 @@
       "company": "@MakerXStudio",
       "twitterUsername": "mderriey",
       "followers": 65,
-      "totalContributions": 2651,
-      "privateContributions": 2582,
+      "totalContributions": 2636,
+      "privateContributions": 2567,
       "publicContributions": 69
     },
     {
@@ -1038,9 +1038,9 @@
       "company": null,
       "twitterUsername": "exhuma",
       "followers": 64,
-      "totalContributions": 4380,
-      "privateContributions": 2642,
-      "publicContributions": 1738
+      "totalContributions": 4728,
+      "privateContributions": 2877,
+      "publicContributions": 1851
     },
     {
       "login": "gmagannaDevelop",
@@ -1062,9 +1062,9 @@
       "company": "TU Delft",
       "twitterUsername": null,
       "followers": 62,
-      "totalContributions": 334,
-      "privateContributions": 324,
-      "publicContributions": 10
+      "totalContributions": 338,
+      "privateContributions": 326,
+      "publicContributions": 12
     },
     {
       "login": "jstoja",
@@ -1086,9 +1086,9 @@
       "company": "Thales",
       "twitterUsername": "JulienEhrhart",
       "followers": 62,
-      "totalContributions": 2015,
+      "totalContributions": 1994,
       "privateContributions": 1662,
-      "publicContributions": 353
+      "publicContributions": 332
     },
     {
       "login": "alexsoft",
@@ -1098,9 +1098,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 61,
-      "totalContributions": 563,
-      "privateContributions": 220,
-      "publicContributions": 343
+      "totalContributions": 559,
+      "privateContributions": 221,
+      "publicContributions": 338
     },
     {
       "login": "bredah",
@@ -1115,6 +1115,18 @@
       "publicContributions": 11
     },
     {
+      "login": "bennythejudge",
+      "name": "Benedetto Lo Giudice",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/7428118?s=96&v=4",
+      "location": "Luxembourg",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 60,
+      "totalContributions": 935,
+      "privateContributions": 820,
+      "publicContributions": 115
+    },
+    {
       "login": "travisfont",
       "name": "Travis Fontenko",
       "avatarUrl": "https://avatars.githubusercontent.com/u/2539998?s=96&u=20c76c072b24e71e49e8048b4a22e937d27c425b&v=4",
@@ -1122,21 +1134,9 @@
       "company": null,
       "twitterUsername": "travisfont",
       "followers": 60,
-      "totalContributions": 5163,
-      "privateContributions": 4794,
-      "publicContributions": 369
-    },
-    {
-      "login": "bennythejudge",
-      "name": "Benedetto Lo Giudice",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/7428118?s=96&v=4",
-      "location": "Luxembourg",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 59,
-      "totalContributions": 908,
-      "privateContributions": 798,
-      "publicContributions": 110
+      "totalContributions": 5558,
+      "privateContributions": 5220,
+      "publicContributions": 338
     },
     {
       "login": "kafka399",
@@ -1158,8 +1158,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 59,
-      "totalContributions": 2629,
-      "privateContributions": 2587,
+      "totalContributions": 2646,
+      "privateContributions": 2604,
       "publicContributions": 42
     },
     {
@@ -1170,9 +1170,9 @@
       "company": "Disruptive Minds",
       "twitterUsername": "AtaxyaNetwork",
       "followers": 58,
-      "totalContributions": 61,
+      "totalContributions": 62,
       "privateContributions": 0,
-      "publicContributions": 61
+      "publicContributions": 62
     },
     {
       "login": "dragos-constantin-stoica",
@@ -1218,9 +1218,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 58,
-      "totalContributions": 85,
-      "privateContributions": 54,
-      "publicContributions": 31
+      "totalContributions": 82,
+      "privateContributions": 52,
+      "publicContributions": 30
+    },
+    {
+      "login": "WeiYufei",
+      "name": "WEI Yufei",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/19211039?s=96&u=615800b6e156d7c56c15309e525fe72ce3b86784&v=4",
+      "location": "Cessange, Luxembourg",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 58,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
     },
     {
       "login": "geopanag",
@@ -1230,21 +1242,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 57,
-      "totalContributions": 59,
-      "privateContributions": 39,
+      "totalContributions": 74,
+      "privateContributions": 54,
       "publicContributions": 20
-    },
-    {
-      "login": "StEvUgnIn",
-      "name": "Steve Huguenin",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/7686916?s=96&u=dcd922167e6b050cc4c9a4f113b82eb3d9c14d86&v=4",
-      "location": "Esch-sur-Alzette",
-      "company": "Available for hiring!",
-      "twitterUsername": "stevehugue",
-      "followers": 57,
-      "totalContributions": 13,
-      "privateContributions": 1,
-      "publicContributions": 12
     },
     {
       "login": "emanhamed",
@@ -1259,16 +1259,16 @@
       "publicContributions": 0
     },
     {
-      "login": "francois352",
-      "name": "Francois Altwies",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/165702641?s=96&v=4",
-      "location": "Luxembourg",
-      "company": "Neurofeedback Luxembourg",
-      "twitterUsername": "francois352",
+      "login": "StEvUgnIn",
+      "name": "Steve Huguenin",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/7686916?s=96&u=dcd922167e6b050cc4c9a4f113b82eb3d9c14d86&v=4",
+      "location": "Esch-sur-Alzette",
+      "company": "Available for hiring!",
+      "twitterUsername": "stevehugue",
       "followers": 56,
-      "totalContributions": 7805,
-      "privateContributions": 7658,
-      "publicContributions": 147
+      "totalContributions": 12,
+      "privateContributions": 0,
+      "publicContributions": 12
     },
     {
       "login": "danieleguido",
@@ -1278,9 +1278,9 @@
       "company": "University of Luxembourg",
       "twitterUsername": null,
       "followers": 55,
-      "totalContributions": 745,
+      "totalContributions": 764,
       "privateContributions": 0,
-      "publicContributions": 745
+      "publicContributions": 764
     },
     {
       "login": "AhmedKhaledAK",
@@ -1290,9 +1290,21 @@
       "company": "Amazon",
       "twitterUsername": null,
       "followers": 54,
-      "totalContributions": 1861,
-      "privateContributions": 1848,
-      "publicContributions": 13
+      "totalContributions": 1884,
+      "privateContributions": 1869,
+      "publicContributions": 15
+    },
+    {
+      "login": "francois352",
+      "name": "Francois Altwies",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/165702641?s=96&v=4",
+      "location": "Luxembourg",
+      "company": "Neurofeedback Luxembourg",
+      "twitterUsername": "francois352",
+      "followers": 54,
+      "totalContributions": 7910,
+      "privateContributions": 7764,
+      "publicContributions": 146
     },
     {
       "login": "Kaweechelchen",
@@ -1307,6 +1319,18 @@
       "publicContributions": 11
     },
     {
+      "login": "kkasra12",
+      "name": "Kasra",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/24565544?s=96&u=5f8ac69eaf599b82c8ebdae829f9950fe5889ee4&v=4",
+      "location": "Luxembourg",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 54,
+      "totalContributions": 29,
+      "privateContributions": 0,
+      "publicContributions": 29
+    },
+    {
       "login": "lalabuy948",
       "name": "Daniil Popov",
       "avatarUrl": "https://avatars.githubusercontent.com/u/24271777?s=96&u=51c46b390d50983aee68ec81ae939704d84e66ee&v=4",
@@ -1314,9 +1338,9 @@
       "company": "1703 Group",
       "twitterUsername": "mrpopov_com",
       "followers": 54,
-      "totalContributions": 714,
-      "privateContributions": 597,
-      "publicContributions": 117
+      "totalContributions": 752,
+      "privateContributions": 634,
+      "publicContributions": 118
     },
     {
       "login": "upekkha",
@@ -1379,18 +1403,6 @@
       "publicContributions": 47
     },
     {
-      "login": "kkasra12",
-      "name": "Kasra",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/24565544?s=96&u=5f8ac69eaf599b82c8ebdae829f9950fe5889ee4&v=4",
-      "location": "Luxembourg",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 52,
-      "totalContributions": 29,
-      "privateContributions": 0,
-      "publicContributions": 29
-    },
-    {
       "login": "Mohammed-Ashour",
       "name": "Mohammed Ashour",
       "avatarUrl": "https://avatars.githubusercontent.com/u/7958954?s=96&u=93387bc1ef38fcb8de7a717fe9f860c9a2d395c1&v=4",
@@ -1398,9 +1410,9 @@
       "company": "@hydrosat",
       "twitterUsername": null,
       "followers": 52,
-      "totalContributions": 664,
-      "privateContributions": 65,
-      "publicContributions": 599
+      "totalContributions": 994,
+      "privateContributions": 34,
+      "publicContributions": 960
     },
     {
       "login": "nmrr",
@@ -1421,7 +1433,7 @@
       "location": "Luxembourg",
       "company": "Amazon",
       "twitterUsername": "carlosluis_g",
-      "followers": 51,
+      "followers": 50,
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
@@ -1434,9 +1446,9 @@
       "company": "@meaningfy-ws",
       "twitterUsername": null,
       "followers": 50,
-      "totalContributions": 7077,
-      "privateContributions": 1889,
-      "publicContributions": 5188
+      "totalContributions": 8520,
+      "privateContributions": 2210,
+      "publicContributions": 6310
     },
     {
       "login": "Metourni",
@@ -1446,9 +1458,9 @@
       "company": "Amazon",
       "twitterUsername": null,
       "followers": 50,
-      "totalContributions": 378,
-      "privateContributions": 362,
-      "publicContributions": 16
+      "totalContributions": 444,
+      "privateContributions": 431,
+      "publicContributions": 13
     },
     {
       "login": "sestegra",
@@ -1458,21 +1470,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 50,
-      "totalContributions": 56,
+      "totalContributions": 54,
       "privateContributions": 0,
-      "publicContributions": 56
-    },
-    {
-      "login": "iparsrc",
-      "name": "Parsa Akbari",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/31795824?s=96&u=1dcc25f2564c020393e9ef136d0115c22ffaa06d&v=4",
-      "location": "Luxembourg",
-      "company": "SnT - University of Luxembourg",
-      "twitterUsername": null,
-      "followers": 49,
-      "totalContributions": 248,
-      "privateContributions": 90,
-      "publicContributions": 158
+      "publicContributions": 54
     },
     {
       "login": "littleiffel",
@@ -1506,9 +1506,21 @@
       "company": "@SaaShup",
       "twitterUsername": null,
       "followers": 48,
-      "totalContributions": 28,
-      "privateContributions": 25,
-      "publicContributions": 3
+      "totalContributions": 27,
+      "privateContributions": 27,
+      "publicContributions": 0
+    },
+    {
+      "login": "iparsrc",
+      "name": "Parsa Akbari",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/31795824?s=96&u=1dcc25f2564c020393e9ef136d0115c22ffaa06d&v=4",
+      "location": "Luxembourg",
+      "company": "SnT - University of Luxembourg",
+      "twitterUsername": null,
+      "followers": 48,
+      "totalContributions": 257,
+      "privateContributions": 99,
+      "publicContributions": 158
     },
     {
       "login": "nassimaliou",
@@ -1518,9 +1530,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 48,
-      "totalContributions": 71,
-      "privateContributions": 66,
-      "publicContributions": 5
+      "totalContributions": 80,
+      "privateContributions": 74,
+      "publicContributions": 6
     },
     {
       "login": "Nowex214",
@@ -1528,18 +1540,6 @@
       "avatarUrl": "https://avatars.githubusercontent.com/u/95699618?s=96&u=0cfc73c12631b16218380f545b3153794c0598d1&v=4",
       "location": "Luxembourg",
       "company": "42 Luxembourg",
-      "twitterUsername": null,
-      "followers": 48,
-      "totalContributions": 6,
-      "privateContributions": 0,
-      "publicContributions": 6
-    },
-    {
-      "login": "WeiYufei",
-      "name": "WEI Yufei",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/19211039?s=96&u=615800b6e156d7c56c15309e525fe72ce3b86784&v=4",
-      "location": "Cessange, Luxembourg",
-      "company": null,
       "twitterUsername": null,
       "followers": 48,
       "totalContributions": 0,
@@ -1554,9 +1554,9 @@
       "company": "@tentwentyfour",
       "twitterUsername": null,
       "followers": 47,
-      "totalContributions": 162,
-      "privateContributions": 146,
-      "publicContributions": 16
+      "totalContributions": 165,
+      "privateContributions": 148,
+      "publicContributions": 17
     },
     {
       "login": "robertoentringer",
@@ -1571,16 +1571,16 @@
       "publicContributions": 0
     },
     {
-      "login": "Tastyep",
-      "name": "Luc Sinet",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/3267228?s=96&u=52ef3ab4691cb3c75483b531cbe40c838aed7b86&v=4",
-      "location": "Luxembourg, Luxembourg",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 47,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
+      "login": "kidiatoliny",
+      "name": "kidiatoliny",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/48266788?s=96&u=98535b7b1c48eafd34a7072003f7c6f473b63327&v=4",
+      "location": "23 Rue Théodore Gillen 1625 Howald Luxembourg",
+      "company": "Akira",
+      "twitterUsername": "kidiatoliny",
+      "followers": 46,
+      "totalContributions": 31215,
+      "privateContributions": 19207,
+      "publicContributions": 12008
     },
     {
       "login": "LucaHermann",
@@ -1590,8 +1590,8 @@
       "company": "Front-End @ Kolecto || Alumni @ 42",
       "twitterUsername": null,
       "followers": 46,
-      "totalContributions": 1100,
-      "privateContributions": 1100,
+      "totalContributions": 1095,
+      "privateContributions": 1095,
       "publicContributions": 0
     },
     {
@@ -1607,18 +1607,6 @@
       "publicContributions": 134
     },
     {
-      "login": "valmayaki",
-      "name": "Valentine Ubani Mayaki",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/8375520?s=96&u=dccd612582a4dea2adf7a004b9707dc6e30adf72&v=4",
-      "location": "Luxembourg",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 46,
-      "totalContributions": 1303,
-      "privateContributions": 1198,
-      "publicContributions": 105
-    },
-    {
       "login": "wintercounter",
       "name": "Viktor Vincze",
       "avatarUrl": "https://avatars.githubusercontent.com/u/963776?s=96&u=faf9aa64a883c1213ecf0af985ae98b8093e0bd1&v=4",
@@ -1626,8 +1614,8 @@
       "company": "@deso-protocol",
       "twitterUsername": "wintercounter1",
       "followers": 46,
-      "totalContributions": 1336,
-      "privateContributions": 1204,
+      "totalContributions": 1331,
+      "privateContributions": 1199,
       "publicContributions": 132
     },
     {
@@ -1641,18 +1629,6 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
-    },
-    {
-      "login": "kidiatoliny",
-      "name": "kidiatoliny",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/48266788?s=96&u=98535b7b1c48eafd34a7072003f7c6f473b63327&v=4",
-      "location": "23 Rue Théodore Gillen 1625 Howald Luxembourg",
-      "company": "Akira",
-      "twitterUsername": "kidiatoliny",
-      "followers": 45,
-      "totalContributions": 30110,
-      "privateContributions": 18491,
-      "publicContributions": 11619
     },
     {
       "login": "paillave",
@@ -1674,9 +1650,21 @@
       "company": "Meu Rastreio (Brazil)",
       "twitterUsername": null,
       "followers": 45,
-      "totalContributions": 4172,
-      "privateContributions": 4157,
-      "publicContributions": 15
+      "totalContributions": 4440,
+      "privateContributions": 4422,
+      "publicContributions": 18
+    },
+    {
+      "login": "Tastyep",
+      "name": "Luc Sinet",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/3267228?s=96&u=52ef3ab4691cb3c75483b531cbe40c838aed7b86&v=4",
+      "location": "Luxembourg, Luxembourg",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 45,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
     },
     {
       "login": "topce",
@@ -1691,6 +1679,18 @@
       "publicContributions": 47
     },
     {
+      "login": "valmayaki",
+      "name": "Valentine Ubani Mayaki",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/8375520?s=96&u=dccd612582a4dea2adf7a004b9707dc6e30adf72&v=4",
+      "location": "Luxembourg",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 45,
+      "totalContributions": 1341,
+      "privateContributions": 1235,
+      "publicContributions": 106
+    },
+    {
       "login": "gyulaweber",
       "name": "Wéber Gyula",
       "avatarUrl": "https://avatars.githubusercontent.com/u/1867903?s=96&u=fbea1227a4521858f425db395554d82c23126ed0&v=4",
@@ -1701,6 +1701,18 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
+    },
+    {
+      "login": "koosoli",
+      "name": "Deus-Ex",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/7816029?s=96&u=a85a32b38232c2b5cda38e52727b0b191f5c1a7c&v=4",
+      "location": "Luxembourg",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 44,
+      "totalContributions": 6696,
+      "privateContributions": 5615,
+      "publicContributions": 1081
     },
     {
       "login": "thomaswinckell",
@@ -1722,21 +1734,9 @@
       "company": "@GDTIC",
       "twitterUsername": null,
       "followers": 43,
-      "totalContributions": 511,
-      "privateContributions": 456,
+      "totalContributions": 517,
+      "privateContributions": 462,
       "publicContributions": 55
-    },
-    {
-      "login": "koosoli",
-      "name": "Deus-Ex",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/7816029?s=96&u=a85a32b38232c2b5cda38e52727b0b191f5c1a7c&v=4",
-      "location": "Luxembourg",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 43,
-      "totalContributions": 6710,
-      "privateContributions": 5615,
-      "publicContributions": 1095
     },
     {
       "login": "theorm",
@@ -1746,9 +1746,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 43,
-      "totalContributions": 2279,
-      "privateContributions": 1752,
-      "publicContributions": 527
+      "totalContributions": 2254,
+      "privateContributions": 1723,
+      "publicContributions": 531
+    },
+    {
+      "login": "ikysil",
+      "name": "Illya Kysil",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/572398?s=96&v=4",
+      "location": "Luxembourg",
+      "company": "@UmeLuxSaOrg",
+      "twitterUsername": "ikysil",
+      "followers": 42,
+      "totalContributions": 1190,
+      "privateContributions": 1169,
+      "publicContributions": 21
     },
     {
       "login": "joker2a",
@@ -1775,18 +1787,6 @@
       "publicContributions": 23
     },
     {
-      "login": "moustaphacheikh",
-      "name": "Moustapha Cheikh",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/20157465?s=96&u=b9ebf6e8ccbc3805b3dfa0dd0c31659480c248b2&v=4",
-      "location": "Luxembourg",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 42,
-      "totalContributions": 4351,
-      "privateContributions": 4203,
-      "publicContributions": 148
-    },
-    {
       "login": "ZSoumia",
       "name": "Soumia  Zohra El Mestari",
       "avatarUrl": "https://avatars.githubusercontent.com/u/42037101?s=96&v=4",
@@ -1794,9 +1794,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 42,
-      "totalContributions": 121,
+      "totalContributions": 16,
       "privateContributions": 0,
-      "publicContributions": 121
+      "publicContributions": 16
     },
     {
       "login": "cedricalfonsi",
@@ -1806,9 +1806,9 @@
       "company": "Passbolt",
       "twitterUsername": null,
       "followers": 41,
-      "totalContributions": 159,
+      "totalContributions": 145,
       "privateContributions": 0,
-      "publicContributions": 159
+      "publicContributions": 145
     },
     {
       "login": "gworkman",
@@ -1818,21 +1818,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 41,
-      "totalContributions": 2174,
-      "privateContributions": 1371,
-      "publicContributions": 803
+      "totalContributions": 2315,
+      "privateContributions": 1517,
+      "publicContributions": 798
     },
     {
-      "login": "ikysil",
-      "name": "Illya Kysil",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/572398?s=96&v=4",
+      "login": "moustaphacheikh",
+      "name": "Moustapha Cheikh",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/20157465?s=96&u=b9ebf6e8ccbc3805b3dfa0dd0c31659480c248b2&v=4",
       "location": "Luxembourg",
-      "company": "@UmeLuxSaOrg",
-      "twitterUsername": "ikysil",
+      "company": null,
+      "twitterUsername": null,
       "followers": 41,
-      "totalContributions": 1215,
-      "privateContributions": 1197,
-      "publicContributions": 18
+      "totalContributions": 4489,
+      "privateContributions": 4341,
+      "publicContributions": 148
     },
     {
       "login": "ppolyzos",
@@ -1842,8 +1842,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 41,
-      "totalContributions": 1295,
-      "privateContributions": 1292,
+      "totalContributions": 1293,
+      "privateContributions": 1290,
       "publicContributions": 3
     },
     {
@@ -1859,18 +1859,6 @@
       "publicContributions": 9
     },
     {
-      "login": "diptaraj23",
-      "name": "Sen",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/56465260?s=96&u=1ee8514cd2032a904e6ae8a1527b12b734c9e1e2&v=4",
-      "location": "Luxembourg",
-      "company": "Interdisciplinary Centre for Security, Reliability and Trust (SnT)",
-      "twitterUsername": null,
-      "followers": 40,
-      "totalContributions": 211,
-      "privateContributions": 125,
-      "publicContributions": 86
-    },
-    {
       "login": "llaera",
       "name": "Loris Laera",
       "avatarUrl": "https://avatars.githubusercontent.com/u/2250495?s=96&u=82c37b78039c3d587a73c59b6913f4b67a1a0cf3&v=4",
@@ -1878,8 +1866,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 40,
-      "totalContributions": 186,
-      "privateContributions": 186,
+      "totalContributions": 242,
+      "privateContributions": 242,
       "publicContributions": 0
     },
     {
@@ -1890,8 +1878,8 @@
       "company": "mathisi.io",
       "twitterUsername": "mathisi_io",
       "followers": 40,
-      "totalContributions": 254,
-      "privateContributions": 254,
+      "totalContributions": 250,
+      "privateContributions": 250,
       "publicContributions": 0
     },
     {
@@ -1902,8 +1890,8 @@
       "company": "@doclerholding",
       "twitterUsername": null,
       "followers": 40,
-      "totalContributions": 906,
-      "privateContributions": 906,
+      "totalContributions": 915,
+      "privateContributions": 915,
       "publicContributions": 0
     },
     {
@@ -1914,8 +1902,8 @@
       "company": "University of Luxembourg",
       "twitterUsername": null,
       "followers": 40,
-      "totalContributions": 253,
-      "privateContributions": 231,
+      "totalContributions": 236,
+      "privateContributions": 214,
       "publicContributions": 22
     },
     {
@@ -1962,9 +1950,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 39,
-      "totalContributions": 15,
+      "totalContributions": 14,
       "privateContributions": 0,
-      "publicContributions": 15
+      "publicContributions": 14
     },
     {
       "login": "gjacopo",
@@ -1986,8 +1974,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 39,
-      "totalContributions": 971,
-      "privateContributions": 970,
+      "totalContributions": 970,
+      "privateContributions": 969,
       "publicContributions": 1
     },
     {
@@ -1998,8 +1986,8 @@
       "company": "Microsoft",
       "twitterUsername": "mohmd_nofal",
       "followers": 39,
-      "totalContributions": 88,
-      "privateContributions": 87,
+      "totalContributions": 177,
+      "privateContributions": 176,
       "publicContributions": 1
     },
     {
@@ -2022,8 +2010,8 @@
       "company": "@neopixl",
       "twitterUsername": "theosementa",
       "followers": 39,
-      "totalContributions": 2346,
-      "privateContributions": 1928,
+      "totalContributions": 2712,
+      "privateContributions": 2294,
       "publicContributions": 418
     },
     {
@@ -2037,6 +2025,18 @@
       "totalContributions": 4,
       "privateContributions": 4,
       "publicContributions": 0
+    },
+    {
+      "login": "diptaraj23",
+      "name": "Sen",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/56465260?s=96&u=1ee8514cd2032a904e6ae8a1527b12b734c9e1e2&v=4",
+      "location": "Luxembourg",
+      "company": "Interdisciplinary Centre for Security, Reliability and Trust (SnT)",
+      "twitterUsername": null,
+      "followers": 38,
+      "totalContributions": 210,
+      "privateContributions": 124,
+      "publicContributions": 86
     },
     {
       "login": "dtonhofer",
@@ -2058,21 +2058,9 @@
       "company": "@SupernovaIC",
       "twitterUsername": "FedeStories",
       "followers": 38,
-      "totalContributions": 1376,
-      "privateContributions": 39,
-      "publicContributions": 1337
-    },
-    {
-      "login": "Gems",
-      "name": "Eduard Gomoliako",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/293259?s=96&u=1891aef203eabf71b807e639b522a761924e4f3b&v=4",
-      "location": "Luxembourg",
-      "company": null,
-      "twitterUsername": "edyg",
-      "followers": 38,
-      "totalContributions": 614,
-      "privateContributions": 495,
-      "publicContributions": 119
+      "totalContributions": 1490,
+      "privateContributions": 63,
+      "publicContributions": 1427
     },
     {
       "login": "jdel",
@@ -2087,16 +2075,28 @@
       "publicContributions": 356
     },
     {
+      "login": "Gems",
+      "name": "Eduard Gomoliako",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/293259?s=96&u=1891aef203eabf71b807e639b522a761924e4f3b&v=4",
+      "location": "Luxembourg",
+      "company": null,
+      "twitterUsername": "edyg",
+      "followers": 37,
+      "totalContributions": 673,
+      "privateContributions": 555,
+      "publicContributions": 118
+    },
+    {
       "login": "lukasjhan",
       "name": "Lukas.J.Han",
       "avatarUrl": "https://avatars.githubusercontent.com/u/86042901?s=96&u=fcade32cd8ba770a950e1ce1e80befa736e2300c&v=4",
       "location": "Luxembourg / Luxembourg",
       "company": "Hopae S.A.",
       "twitterUsername": null,
-      "followers": 38,
-      "totalContributions": 5214,
-      "privateContributions": 4315,
-      "publicContributions": 899
+      "followers": 37,
+      "totalContributions": 5241,
+      "privateContributions": 4345,
+      "publicContributions": 896
     },
     {
       "login": "OOkyanus",
@@ -2118,8 +2118,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 36,
-      "totalContributions": 669,
-      "privateContributions": 441,
+      "totalContributions": 667,
+      "privateContributions": 439,
       "publicContributions": 228
     },
     {
@@ -2130,9 +2130,9 @@
       "company": "Interdisciplinary Centre for Security, Reliability and Trust (SnT)",
       "twitterUsername": null,
       "followers": 36,
-      "totalContributions": 1036,
-      "privateContributions": 890,
-      "publicContributions": 146
+      "totalContributions": 1039,
+      "privateContributions": 891,
+      "publicContributions": 148
     },
     {
       "login": "othmane-mahfoud",
@@ -2154,9 +2154,9 @@
       "company": null,
       "twitterUsername": "typekev",
       "followers": 36,
-      "totalContributions": 4912,
-      "privateContributions": 4776,
-      "publicContributions": 136
+      "totalContributions": 5031,
+      "privateContributions": 4884,
+      "publicContributions": 147
     },
     {
       "login": "assaad",
@@ -2166,9 +2166,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 35,
-      "totalContributions": 16825,
-      "privateContributions": 16682,
-      "publicContributions": 143
+      "totalContributions": 17728,
+      "privateContributions": 17583,
+      "publicContributions": 145
     },
     {
       "login": "barisesmer",
@@ -2190,21 +2190,9 @@
       "company": "TEGI",
       "twitterUsername": "gillesheinesch",
       "followers": 35,
-      "totalContributions": 18003,
-      "privateContributions": 17935,
-      "publicContributions": 68
-    },
-    {
-      "login": "HesamKorki",
-      "name": "Hesam Korki",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/39953520?s=96&u=f0a2b1f6d6a8f26dc02f20d9648b4a3f649d31fd&v=4",
-      "location": "Luxembourg",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 35,
-      "totalContributions": 9,
-      "privateContributions": 0,
-      "publicContributions": 9
+      "totalContributions": 17927,
+      "privateContributions": 17853,
+      "publicContributions": 74
     },
     {
       "login": "jadermcs",
@@ -2214,9 +2202,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 35,
-      "totalContributions": 53,
-      "privateContributions": 12,
-      "publicContributions": 41
+      "totalContributions": 43,
+      "privateContributions": 9,
+      "publicContributions": 34
     },
     {
       "login": "kottmann",
@@ -2226,21 +2214,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 35,
-      "totalContributions": 12,
-      "privateContributions": 12,
+      "totalContributions": 9,
+      "privateContributions": 9,
       "publicContributions": 0
     },
     {
-      "login": "ony",
-      "name": "Mykola Orliuk",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/11265?s=96&v=4",
-      "location": "Luxembourg",
-      "company": null,
+      "login": "me-madness",
+      "name": "Rangel Petrov",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/58656549?s=96&u=842ab3b612e30b9b9226bd464679db5a0097c7ef&v=4",
+      "location": "Echternach, Luxembourg",
+      "company": "Vetrerie de Mersch",
       "twitterUsername": null,
       "followers": 35,
-      "totalContributions": 19,
+      "totalContributions": 4,
       "privateContributions": 0,
-      "publicContributions": 19
+      "publicContributions": 4
     },
     {
       "login": "quatauta",
@@ -2250,9 +2238,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 35,
-      "totalContributions": 1700,
-      "privateContributions": 1660,
-      "publicContributions": 40
+      "totalContributions": 1684,
+      "privateContributions": 1642,
+      "publicContributions": 42
     },
     {
       "login": "shaimaHamila",
@@ -2262,8 +2250,8 @@
       "company": "Self employed",
       "twitterUsername": null,
       "followers": 35,
-      "totalContributions": 252,
-      "privateContributions": 243,
+      "totalContributions": 241,
+      "privateContributions": 232,
       "publicContributions": 9
     },
     {
@@ -2298,9 +2286,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 34,
-      "totalContributions": 1116,
-      "privateContributions": 1012,
-      "publicContributions": 104
+      "totalContributions": 1093,
+      "privateContributions": 1006,
+      "publicContributions": 87
     },
     {
       "login": "Grima04",
@@ -2312,18 +2300,6 @@
       "followers": 34,
       "totalContributions": 0,
       "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
-      "login": "halil-erdogan",
-      "name": "Halil Erdoğan",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/34948815?s=96&u=5874a7cd407038d91756937c1cd64f9a3273a6e8&v=4",
-      "location": "Luxembourg",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 34,
-      "totalContributions": 298,
-      "privateContributions": 298,
       "publicContributions": 0
     },
     {
@@ -2351,18 +2327,6 @@
       "publicContributions": 0
     },
     {
-      "login": "me-madness",
-      "name": "Rangel Petrov",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/58656549?s=96&u=842ab3b612e30b9b9226bd464679db5a0097c7ef&v=4",
-      "location": "Echternach, Luxembourg",
-      "company": "Vetrerie de Mersch",
-      "twitterUsername": null,
-      "followers": 34,
-      "totalContributions": 8,
-      "privateContributions": 0,
-      "publicContributions": 8
-    },
-    {
       "login": "MichaelKarpe",
       "name": "Michaël Karpe",
       "avatarUrl": "https://avatars.githubusercontent.com/u/28049739?s=96&u=6cabb7c30046fdb33f7f29edaff3fc6ed4d76c57&v=4",
@@ -2370,8 +2334,8 @@
       "company": "Spuerkeess",
       "twitterUsername": null,
       "followers": 34,
-      "totalContributions": 20,
-      "privateContributions": 3,
+      "totalContributions": 17,
+      "privateContributions": 0,
       "publicContributions": 17
     },
     {
@@ -2382,33 +2346,21 @@
       "company": "European Investment Bank",
       "twitterUsername": "arn_aud",
       "followers": 34,
-      "totalContributions": 523,
-      "privateContributions": 412,
-      "publicContributions": 111
+      "totalContributions": 527,
+      "privateContributions": 414,
+      "publicContributions": 113
     },
     {
-      "login": "vvelikodny",
-      "name": "Vitalii Velikodnyi",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/582870?s=96&u=ec14fd063471e9e30ab1edff703f67190fd0a767&v=4",
+      "login": "ony",
+      "name": "Mykola Orliuk",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/11265?s=96&v=4",
       "location": "Luxembourg",
-      "company": "Software Engineer, Edge Network at @G-core",
+      "company": null,
       "twitterUsername": null,
       "followers": 34,
-      "totalContributions": 5069,
-      "privateContributions": 5002,
-      "publicContributions": 67
-    },
-    {
-      "login": "ayoubkochbati",
-      "name": "Ayoub",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/2265990?s=96&u=4683ddb3e8119b6846fc1e868e2a8c7010c4af06&v=4",
-      "location": "Luxembourg",
-      "company": "ENICAR",
-      "twitterUsername": null,
-      "followers": 33,
-      "totalContributions": 70,
+      "totalContributions": 19,
       "privateContributions": 0,
-      "publicContributions": 70
+      "publicContributions": 19
     },
     {
       "login": "gauthier",
@@ -2421,6 +2373,18 @@
       "totalContributions": 140,
       "privateContributions": 112,
       "publicContributions": 28
+    },
+    {
+      "login": "HesamKorki",
+      "name": "Hesam Korki",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/39953520?s=96&u=f0a2b1f6d6a8f26dc02f20d9648b4a3f649d31fd&v=4",
+      "location": "Luxembourg",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 33,
+      "totalContributions": 9,
+      "privateContributions": 0,
+      "publicContributions": 9
     },
     {
       "login": "kalpeshsingh",
@@ -2466,8 +2430,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 33,
-      "totalContributions": 83,
-      "privateContributions": 79,
+      "totalContributions": 76,
+      "privateContributions": 72,
       "publicContributions": 4
     },
     {
@@ -2490,9 +2454,21 @@
       "company": "42 School",
       "twitterUsername": "arakavision",
       "followers": 33,
-      "totalContributions": 92,
+      "totalContributions": 116,
       "privateContributions": 48,
-      "publicContributions": 44
+      "publicContributions": 68
+    },
+    {
+      "login": "vvelikodny",
+      "name": "Vitalii Velikodnyi",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/582870?s=96&u=ec14fd063471e9e30ab1edff703f67190fd0a767&v=4",
+      "location": "Luxembourg",
+      "company": "Software Engineer, Edge Network at @G-core",
+      "twitterUsername": null,
+      "followers": 33,
+      "totalContributions": 5104,
+      "privateContributions": 5037,
+      "publicContributions": 67
     },
     {
       "login": "Agrawal-31",
@@ -2514,8 +2490,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 32,
-      "totalContributions": 4555,
-      "privateContributions": 4314,
+      "totalContributions": 4809,
+      "privateContributions": 4568,
       "publicContributions": 241
     },
     {
@@ -2550,9 +2526,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 32,
-      "totalContributions": 1420,
-      "privateContributions": 1357,
+      "totalContributions": 1337,
+      "privateContributions": 1274,
       "publicContributions": 63
+    },
+    {
+      "login": "Fuenfgeld",
+      "name": "Maximilian Fünfgeld",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/32547123?s=96&v=4",
+      "location": "Luxembourg",
+      "company": "Luxembourg Institute of Health @lihhub",
+      "twitterUsername": "mfuenfgeld",
+      "followers": 32,
+      "totalContributions": 277,
+      "privateContributions": 246,
+      "publicContributions": 31
     },
     {
       "login": "geri4",
@@ -2562,9 +2550,21 @@
       "company": "Gcore",
       "twitterUsername": "Geri4x",
       "followers": 32,
-      "totalContributions": 1922,
+      "totalContributions": 1938,
       "privateContributions": 0,
-      "publicContributions": 1922
+      "publicContributions": 1938
+    },
+    {
+      "login": "halil-erdogan",
+      "name": "Halil Erdoğan",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/34948815?s=96&u=5874a7cd407038d91756937c1cd64f9a3273a6e8&v=4",
+      "location": "Luxembourg",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 32,
+      "totalContributions": 292,
+      "privateContributions": 292,
+      "publicContributions": 0
     },
     {
       "login": "IAMOdon",
@@ -2574,9 +2574,9 @@
       "company": null,
       "twitterUsername": "IAMOdon",
       "followers": 32,
-      "totalContributions": 6053,
-      "privateContributions": 5807,
-      "publicContributions": 246
+      "totalContributions": 6051,
+      "privateContributions": 5995,
+      "publicContributions": 56
     },
     {
       "login": "kevinmuller",
@@ -2591,18 +2591,6 @@
       "publicContributions": 0
     },
     {
-      "login": "SDKAAA",
-      "name": "Bernard Sadaka",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/13576574?s=96&u=a93c580dff4f3542aa6d87bfe8133605be2b1391&v=4",
-      "location": "Luxembourg",
-      "company": "ICRC",
-      "twitterUsername": null,
-      "followers": 32,
-      "totalContributions": 48,
-      "privateContributions": 0,
-      "publicContributions": 48
-    },
-    {
       "login": "FabianLauer",
       "name": "Fabian Lauer",
       "avatarUrl": "https://avatars.githubusercontent.com/u/2205595?s=96&u=0570d15e83955a146db8a0ea50c05faed2353394&v=4",
@@ -2613,18 +2601,6 @@
       "totalContributions": 480,
       "privateContributions": 0,
       "publicContributions": 480
-    },
-    {
-      "login": "Fuenfgeld",
-      "name": "Maximilian Fünfgeld",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/32547123?s=96&v=4",
-      "location": "Luxembourg",
-      "company": "Luxembourg Institute of Health @lihhub",
-      "twitterUsername": "mfuenfgeld",
-      "followers": 31,
-      "totalContributions": 280,
-      "privateContributions": 251,
-      "publicContributions": 29
     },
     {
       "login": "Hugome",
@@ -2647,8 +2623,8 @@
       "twitterUsername": null,
       "followers": 31,
       "totalContributions": 374,
-      "privateContributions": 134,
-      "publicContributions": 240
+      "privateContributions": 137,
+      "publicContributions": 237
     },
     {
       "login": "luileito",
@@ -2661,18 +2637,6 @@
       "totalContributions": 17,
       "privateContributions": 15,
       "publicContributions": 2
-    },
-    {
-      "login": "MrStrikes",
-      "name": "Yanis Bendahmane",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/32277619?s=96&u=226ee4ea6dbb1a07df8802dc88be0d2935a73aca&v=4",
-      "location": "Luxembourg",
-      "company": "Tech Mahindra",
-      "twitterUsername": null,
-      "followers": 31,
-      "totalContributions": 62,
-      "privateContributions": 57,
-      "publicContributions": 5
     },
     {
       "login": "Ozmoni8",
@@ -2697,6 +2661,18 @@
       "totalContributions": 41,
       "privateContributions": 23,
       "publicContributions": 18
+    },
+    {
+      "login": "SDKAAA",
+      "name": "Bernard Sadaka",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/13576574?s=96&u=a93c580dff4f3542aa6d87bfe8133605be2b1391&v=4",
+      "location": "Luxembourg",
+      "company": "ICRC",
+      "twitterUsername": null,
+      "followers": 31,
+      "totalContributions": 48,
+      "privateContributions": 0,
+      "publicContributions": 48
     },
     {
       "login": "VasilikiZarkadoula",
@@ -2730,9 +2706,21 @@
       "company": "@accessibility-luxembourg",
       "twitterUsername": null,
       "followers": 30,
-      "totalContributions": 329,
+      "totalContributions": 321,
       "privateContributions": 84,
-      "publicContributions": 245
+      "publicContributions": 237
+    },
+    {
+      "login": "ayoubkochbati",
+      "name": "Ayoub",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2265990?s=96&u=4683ddb3e8119b6846fc1e868e2a8c7010c4af06&v=4",
+      "location": "Luxembourg",
+      "company": "ENICAR",
+      "twitterUsername": null,
+      "followers": 30,
+      "totalContributions": 72,
+      "privateContributions": 0,
+      "publicContributions": 72
     },
     {
       "login": "btamas",
@@ -2742,21 +2730,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 30,
-      "totalContributions": 1524,
-      "privateContributions": 1523,
+      "totalContributions": 1546,
+      "privateContributions": 1545,
       "publicContributions": 1
-    },
-    {
-      "login": "choon",
-      "name": "Dan Choon",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/570329?s=96&u=4f3a63cad16b3573af09268e48cb500d719ff9c3&v=4",
-      "location": "Luxembourg",
-      "company": "Cycle Group",
-      "twitterUsername": null,
-      "followers": 30,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
     },
     {
       "login": "ktreharrison",
@@ -2766,21 +2742,33 @@
       "company": "@amzn",
       "twitterUsername": null,
       "followers": 30,
-      "totalContributions": 254,
-      "privateContributions": 115,
-      "publicContributions": 139
+      "totalContributions": 328,
+      "privateContributions": 137,
+      "publicContributions": 191
     },
     {
-      "login": "vitorarantes",
-      "name": "Vitor Arantes",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/2787948?s=96&u=07c484877ee1e44c06d3c0e33bef1461f8df400e&v=4",
+      "login": "MrStrikes",
+      "name": "Yanis Bendahmane",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/32277619?s=96&u=226ee4ea6dbb1a07df8802dc88be0d2935a73aca&v=4",
       "location": "Luxembourg",
-      "company": "Mpier S.A.",
+      "company": "Tech Mahindra",
       "twitterUsername": null,
       "followers": 30,
-      "totalContributions": 2762,
-      "privateContributions": 2761,
-      "publicContributions": 1
+      "totalContributions": 62,
+      "privateContributions": 57,
+      "publicContributions": 5
+    },
+    {
+      "login": "TamerKhraisha",
+      "name": "Tamer Khraisha",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/26134882?s=96&u=f7826ec62be9989edec674e589979a0707ba76f2&v=4",
+      "location": "Luxembourg",
+      "company": "Flash Payments",
+      "twitterUsername": null,
+      "followers": 30,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
     },
     {
       "login": "armanruet",
@@ -2790,9 +2778,9 @@
       "company": null,
       "twitterUsername": "arman_5227",
       "followers": 29,
-      "totalContributions": 860,
+      "totalContributions": 866,
       "privateContributions": 0,
-      "publicContributions": 860
+      "publicContributions": 866
     },
     {
       "login": "artgris",
@@ -2802,9 +2790,21 @@
       "company": "Plugandcom",
       "twitterUsername": null,
       "followers": 29,
-      "totalContributions": 5536,
-      "privateContributions": 5533,
+      "totalContributions": 5487,
+      "privateContributions": 5484,
       "publicContributions": 3
+    },
+    {
+      "login": "choon",
+      "name": "Dan Choon",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/570329?s=96&u=4f3a63cad16b3573af09268e48cb500d719ff9c3&v=4",
+      "location": "Luxembourg",
+      "company": "Cycle Group",
+      "twitterUsername": null,
+      "followers": 29,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
     },
     {
       "login": "defane",
@@ -2826,21 +2826,9 @@
       "company": "Open Assessment Technologies",
       "twitterUsername": null,
       "followers": 29,
-      "totalContributions": 120,
+      "totalContributions": 116,
       "privateContributions": 0,
-      "publicContributions": 120
-    },
-    {
-      "login": "gaetanboedec",
-      "name": "Gaetan Boedec",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/8026576?s=96&u=af0aab7dd0bb610c01d5398c41775d250096bfc8&v=4",
-      "location": "Luxembourg",
-      "company": "Pixlcraft",
-      "twitterUsername": "GaetanBoedec",
-      "followers": 29,
-      "totalContributions": 230,
-      "privateContributions": 230,
-      "publicContributions": 0
+      "publicContributions": 116
     },
     {
       "login": "MaximeWillinger",
@@ -2862,9 +2850,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 29,
-      "totalContributions": 332,
-      "privateContributions": 44,
-      "publicContributions": 288
+      "totalContributions": 333,
+      "privateContributions": 42,
+      "publicContributions": 291
     },
     {
       "login": "nedjo90",
@@ -2886,9 +2874,9 @@
       "company": "Hasselt University",
       "twitterUsername": "OswaldoGressani",
       "followers": 29,
-      "totalContributions": 33,
+      "totalContributions": 30,
       "privateContributions": 0,
-      "publicContributions": 33
+      "publicContributions": 30
     },
     {
       "login": "sasan-j",
@@ -2898,21 +2886,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 29,
-      "totalContributions": 4109,
-      "privateContributions": 4107,
+      "totalContributions": 5176,
+      "privateContributions": 5174,
       "publicContributions": 2
     },
     {
-      "login": "TamerKhraisha",
-      "name": "Tamer Khraisha",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/26134882?s=96&u=f7826ec62be9989edec674e589979a0707ba76f2&v=4",
+      "login": "vitorarantes",
+      "name": "Vitor Arantes",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2787948?s=96&u=07c484877ee1e44c06d3c0e33bef1461f8df400e&v=4",
       "location": "Luxembourg",
-      "company": "Flash Payments",
+      "company": "Mpier S.A.",
       "twitterUsername": null,
       "followers": 29,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
+      "totalContributions": 2792,
+      "privateContributions": 2791,
+      "publicContributions": 1
     },
     {
       "login": "AyoubOuarrak",
@@ -2934,9 +2922,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 28,
-      "totalContributions": 17955,
-      "privateContributions": 13523,
-      "publicContributions": 4432
+      "totalContributions": 19345,
+      "privateContributions": 14243,
+      "publicContributions": 5102
     },
     {
       "login": "DynamoRed",
@@ -2946,9 +2934,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 28,
-      "totalContributions": 21,
-      "privateContributions": 15,
+      "totalContributions": 19,
+      "privateContributions": 13,
       "publicContributions": 6
+    },
+    {
+      "login": "eercanayar",
+      "name": "Emir Ayar",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1220261?s=96&u=a958a1f81fb6bc6b55c5af0f9ebe7727505dcc3a&v=4",
+      "location": "Luxembourg",
+      "company": "Amazon Web Services",
+      "twitterUsername": "eercanayar",
+      "followers": 28,
+      "totalContributions": 15,
+      "privateContributions": 0,
+      "publicContributions": 15
     },
     {
       "login": "ErikPillon",
@@ -2963,6 +2963,30 @@
       "publicContributions": 256
     },
     {
+      "login": "gaetanboedec",
+      "name": "Gaetan Boedec",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/8026576?s=96&u=af0aab7dd0bb610c01d5398c41775d250096bfc8&v=4",
+      "location": "Luxembourg",
+      "company": "Pixlcraft",
+      "twitterUsername": "GaetanBoedec",
+      "followers": 28,
+      "totalContributions": 226,
+      "privateContributions": 226,
+      "publicContributions": 0
+    },
+    {
+      "login": "jeohalves",
+      "name": "Jeovane H. Alves",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6539255?s=96&u=078b0636ed346091d3f1d541dd35aea5b83ba8d8&v=4",
+      "location": "Luxembourg",
+      "company": "University of Luxembourg",
+      "twitterUsername": null,
+      "followers": 28,
+      "totalContributions": 2484,
+      "privateContributions": 2476,
+      "publicContributions": 8
+    },
+    {
       "login": "jesus-333",
       "name": "Alberto Zancanaro",
       "avatarUrl": "https://avatars.githubusercontent.com/u/56031029?s=96&u=a7808b79e5bb22a0ec05e6e4d01082eaa2a47f09&v=4",
@@ -2970,9 +2994,9 @@
       "company": "University of Luxembourg",
       "twitterUsername": "_jesus_az",
       "followers": 28,
-      "totalContributions": 692,
+      "totalContributions": 680,
       "privateContributions": 224,
-      "publicContributions": 468
+      "publicContributions": 456
     },
     {
       "login": "mirtanvirislam",
@@ -2987,6 +3011,18 @@
       "publicContributions": 0
     },
     {
+      "login": "philfunk",
+      "name": "Philippe Funk",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/82090780?s=96&u=00a64acbc76f515b9cabcc3d28a24e026461958c&v=4",
+      "location": "Luxembourg",
+      "company": "Polytechnic Cyber Institute",
+      "twitterUsername": null,
+      "followers": 28,
+      "totalContributions": 859,
+      "privateContributions": 790,
+      "publicContributions": 69
+    },
+    {
       "login": "Punctuality",
       "name": "Sergey Fedorov",
       "avatarUrl": "https://avatars.githubusercontent.com/u/31002143?s=96&u=acbf93d4ed9ad2eaa0a6bd13023111468ad1b24e&v=4",
@@ -2994,8 +3030,8 @@
       "company": "ING Belgium",
       "twitterUsername": null,
       "followers": 28,
-      "totalContributions": 34,
-      "privateContributions": 34,
+      "totalContributions": 26,
+      "privateContributions": 26,
       "publicContributions": 0
     },
     {
@@ -3018,9 +3054,9 @@
       "company": "University of Luxembourg",
       "twitterUsername": null,
       "followers": 28,
-      "totalContributions": 165,
+      "totalContributions": 164,
       "privateContributions": 0,
-      "publicContributions": 165
+      "publicContributions": 164
     },
     {
       "login": "xvrdm",
@@ -3054,8 +3090,8 @@
       "company": "Fluidify",
       "twitterUsername": "alexandrenesov",
       "followers": 27,
-      "totalContributions": 991,
-      "privateContributions": 987,
+      "totalContributions": 955,
+      "privateContributions": 951,
       "publicContributions": 4
     },
     {
@@ -3078,9 +3114,9 @@
       "company": "@nowina-solutions",
       "twitterUsername": null,
       "followers": 27,
-      "totalContributions": 566,
-      "privateContributions": 53,
-      "publicContributions": 513
+      "totalContributions": 753,
+      "privateContributions": 55,
+      "publicContributions": 698
     },
     {
       "login": "duranbe",
@@ -3090,21 +3126,9 @@
       "company": "Amazon",
       "twitterUsername": null,
       "followers": 27,
-      "totalContributions": 307,
+      "totalContributions": 304,
       "privateContributions": 9,
-      "publicContributions": 298
-    },
-    {
-      "login": "eercanayar",
-      "name": "Emir Ayar",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1220261?s=96&u=a958a1f81fb6bc6b55c5af0f9ebe7727505dcc3a&v=4",
-      "location": "Luxembourg",
-      "company": "Amazon Web Services",
-      "twitterUsername": "eercanayar",
-      "followers": 27,
-      "totalContributions": 15,
-      "privateContributions": 0,
-      "publicContributions": 15
+      "publicContributions": 295
     },
     {
       "login": "FedericoRaimondi",
@@ -3114,21 +3138,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 27,
-      "totalContributions": 824,
-      "privateContributions": 790,
+      "totalContributions": 828,
+      "privateContributions": 794,
       "publicContributions": 34
-    },
-    {
-      "login": "jeohalves",
-      "name": "Jeovane H. Alves",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6539255?s=96&u=078b0636ed346091d3f1d541dd35aea5b83ba8d8&v=4",
-      "location": "Luxembourg",
-      "company": "University of Luxembourg",
-      "twitterUsername": null,
-      "followers": 27,
-      "totalContributions": 2519,
-      "privateContributions": 2511,
-      "publicContributions": 8
     },
     {
       "login": "johanchouquet",
@@ -3143,30 +3155,6 @@
       "publicContributions": 0
     },
     {
-      "login": "milanzmitrovic",
-      "name": "Milan Mitrovic",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/58112365?s=96&u=2af6cfe78217d86f9a0c3aaa709b2785708c1f18&v=4",
-      "location": "Luxembourg/Belgrade",
-      "company": "infeurope S.A.",
-      "twitterUsername": "milanzmitrovic",
-      "followers": 27,
-      "totalContributions": 5,
-      "privateContributions": 0,
-      "publicContributions": 5
-    },
-    {
-      "login": "nitish-raj",
-      "name": "Nitish",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/22993803?s=96&u=5ddb08e9311eb21da341eb4ff492126c037e532f&v=4",
-      "location": "Luxembourg",
-      "company": null,
-      "twitterUsername": "thenitishraj",
-      "followers": 27,
-      "totalContributions": 1420,
-      "privateContributions": 544,
-      "publicContributions": 876
-    },
-    {
       "login": "PPACI",
       "name": "Pierre PACI",
       "avatarUrl": "https://avatars.githubusercontent.com/u/4659406?s=96&u=735513da612234f2222bfaf622756a3b4523d4ec&v=4",
@@ -3174,9 +3162,9 @@
       "company": "FundsDLT",
       "twitterUsername": "pierre_paci",
       "followers": 27,
-      "totalContributions": 429,
-      "privateContributions": 306,
-      "publicContributions": 123
+      "totalContributions": 521,
+      "privateContributions": 378,
+      "publicContributions": 143
     },
     {
       "login": "rodislav",
@@ -3210,9 +3198,9 @@
       "company": "Luxembourg National Data Service",
       "twitterUsername": null,
       "followers": 27,
-      "totalContributions": 90,
+      "totalContributions": 93,
       "privateContributions": 60,
-      "publicContributions": 30
+      "publicContributions": 33
     },
     {
       "login": "wshbair",
@@ -3234,9 +3222,9 @@
       "company": "University of Luxembourg",
       "twitterUsername": null,
       "followers": 26,
-      "totalContributions": 812,
+      "totalContributions": 810,
       "privateContributions": 802,
-      "publicContributions": 10
+      "publicContributions": 8
     },
     {
       "login": "bl8",
@@ -3258,9 +3246,9 @@
       "company": "Luxembourg House of Cybersecurity",
       "twitterUsername": null,
       "followers": 26,
-      "totalContributions": 66,
+      "totalContributions": 65,
       "privateContributions": 0,
-      "publicContributions": 66
+      "publicContributions": 65
     },
     {
       "login": "cyrilschumacher",
@@ -3282,9 +3270,9 @@
       "company": null,
       "twitterUsername": "dmoraisferreira",
       "followers": 26,
-      "totalContributions": 73,
+      "totalContributions": 72,
       "privateContributions": 0,
-      "publicContributions": 73
+      "publicContributions": 72
     },
     {
       "login": "gabriellecozart",
@@ -3299,6 +3287,18 @@
       "publicContributions": 0
     },
     {
+      "login": "kabylda",
+      "name": "Adil Kabylda",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/80825118?s=96&u=ea991f2c0b2dd4842ec003134f86c3e5b2719242&v=4",
+      "location": "Luxembourg",
+      "company": "University of Luxembourg",
+      "twitterUsername": null,
+      "followers": 26,
+      "totalContributions": 1169,
+      "privateContributions": 0,
+      "publicContributions": 1169
+    },
+    {
       "login": "mchekin",
       "name": "Michael Chekin",
       "avatarUrl": "https://avatars.githubusercontent.com/u/2437233?s=96&v=4",
@@ -3306,9 +3306,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 26,
-      "totalContributions": 16026,
-      "privateContributions": 16001,
+      "totalContributions": 16018,
+      "privateContributions": 15993,
       "publicContributions": 25
+    },
+    {
+      "login": "milanzmitrovic",
+      "name": "Milan Mitrovic",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/58112365?s=96&u=2af6cfe78217d86f9a0c3aaa709b2785708c1f18&v=4",
+      "location": "Luxembourg/Belgrade",
+      "company": "infeurope S.A.",
+      "twitterUsername": "milanzmitrovic",
+      "followers": 26,
+      "totalContributions": 5,
+      "privateContributions": 0,
+      "publicContributions": 5
     },
     {
       "login": "parsavares",
@@ -3342,9 +3354,9 @@
       "company": "Cisco",
       "twitterUsername": null,
       "followers": 26,
-      "totalContributions": 762,
+      "totalContributions": 763,
       "privateContributions": 0,
-      "publicContributions": 762
+      "publicContributions": 763
     },
     {
       "login": "adrienpeiffer",
@@ -3378,21 +3390,9 @@
       "company": "@Felix-Giorgetti-SARL",
       "twitterUsername": null,
       "followers": 25,
-      "totalContributions": 1701,
-      "privateContributions": 1698,
+      "totalContributions": 1704,
+      "privateContributions": 1701,
       "publicContributions": 3
-    },
-    {
-      "login": "igotinfected",
-      "name": "Jason Rebelo",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/15004223?s=96&u=b91957ee162f41a6c8dc3dab0057c8d184640603&v=4",
-      "location": "Luxembourg",
-      "company": null,
-      "twitterUsername": "igotinfected",
-      "followers": 25,
-      "totalContributions": 1328,
-      "privateContributions": 431,
-      "publicContributions": 897
     },
     {
       "login": "khaled99b",
@@ -3426,9 +3426,9 @@
       "company": "Alvernia",
       "twitterUsername": "fougere02",
       "followers": 25,
-      "totalContributions": 59,
+      "totalContributions": 63,
       "privateContributions": 0,
-      "publicContributions": 59
+      "publicContributions": 63
     },
     {
       "login": "samhmills",
@@ -3462,8 +3462,8 @@
       "company": "@enveritas",
       "twitterUsername": null,
       "followers": 24,
-      "totalContributions": 2841,
-      "privateContributions": 2517,
+      "totalContributions": 2824,
+      "privateContributions": 2500,
       "publicContributions": 324
     },
     {
@@ -3486,9 +3486,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 24,
-      "totalContributions": 104335,
-      "privateContributions": 101297,
-      "publicContributions": 3038
+      "totalContributions": 106017,
+      "privateContributions": 102946,
+      "publicContributions": 3071
     },
     {
       "login": "fixiple",
@@ -3515,18 +3515,6 @@
       "publicContributions": 0
     },
     {
-      "login": "kabylda",
-      "name": "Adil Kabylda",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/80825118?s=96&u=ea991f2c0b2dd4842ec003134f86c3e5b2719242&v=4",
-      "location": "Luxembourg",
-      "company": "University of Luxembourg",
-      "twitterUsername": null,
-      "followers": 24,
-      "totalContributions": 1028,
-      "privateContributions": 0,
-      "publicContributions": 1028
-    },
-    {
       "login": "MatteoMagnini",
       "name": "Matteo Magnini",
       "avatarUrl": "https://avatars.githubusercontent.com/u/50406941?s=96&u=60b37866ef69c3bc79233ba32b007bd16a023767&v=4",
@@ -3534,9 +3522,9 @@
       "company": "University of Luxembourg",
       "twitterUsername": null,
       "followers": 24,
-      "totalContributions": 1086,
-      "privateContributions": 444,
-      "publicContributions": 642
+      "totalContributions": 1092,
+      "privateContributions": 459,
+      "publicContributions": 633
     },
     {
       "login": "mbarnig",
@@ -3546,8 +3534,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 24,
-      "totalContributions": 120,
-      "privateContributions": 81,
+      "totalContributions": 87,
+      "privateContributions": 48,
       "publicContributions": 39
     },
     {
@@ -3558,21 +3546,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 24,
-      "totalContributions": 421,
+      "totalContributions": 409,
       "privateContributions": 0,
-      "publicContributions": 421
+      "publicContributions": 409
     },
     {
-      "login": "murthyteja",
-      "name": "Sri Murthy Upadhyayula",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1990197?s=96&v=4",
+      "login": "nitish-raj",
+      "name": "Nitish",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/22993803?s=96&u=5ddb08e9311eb21da341eb4ff492126c037e532f&v=4",
       "location": "Luxembourg",
-      "company": "KPMG",
-      "twitterUsername": null,
+      "company": null,
+      "twitterUsername": "thenitishraj",
       "followers": 24,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
+      "totalContributions": 1411,
+      "privateContributions": 541,
+      "publicContributions": 870
     },
     {
       "login": "suleymangunduzz",
@@ -3594,9 +3582,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 24,
-      "totalContributions": 6852,
-      "privateContributions": 6103,
-      "publicContributions": 749
+      "totalContributions": 6841,
+      "privateContributions": 6093,
+      "publicContributions": 748
+    },
+    {
+      "login": "ali-azary",
+      "name": "Ali AZARY",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/69943289?s=96&u=5659e5098088cce3d0ac1c2a05c3239dd53cca7b&v=4",
+      "location": "Luxembourg",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 23,
+      "totalContributions": 54,
+      "privateContributions": 0,
+      "publicContributions": 54
     },
     {
       "login": "CyraxSector",
@@ -3642,9 +3642,21 @@
       "company": "Luxembourg University",
       "twitterUsername": null,
       "followers": 23,
-      "totalContributions": 56,
+      "totalContributions": 54,
       "privateContributions": 0,
-      "publicContributions": 56
+      "publicContributions": 54
+    },
+    {
+      "login": "igotinfected",
+      "name": "Jason Rebelo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/15004223?s=96&u=b91957ee162f41a6c8dc3dab0057c8d184640603&v=4",
+      "location": "Luxembourg",
+      "company": null,
+      "twitterUsername": "igotinfected",
+      "followers": 23,
+      "totalContributions": 1411,
+      "privateContributions": 514,
+      "publicContributions": 897
     },
     {
       "login": "JohGroLux",
@@ -3654,9 +3666,9 @@
       "company": "University of Luxembourg",
       "twitterUsername": "JohGroLux",
       "followers": 23,
-      "totalContributions": 53,
+      "totalContributions": 54,
       "privateContributions": 0,
-      "publicContributions": 53
+      "publicContributions": 54
     },
     {
       "login": "machinationsio",
@@ -3683,6 +3695,18 @@
       "publicContributions": 16
     },
     {
+      "login": "murthyteja",
+      "name": "Sri Murthy Upadhyayula",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1990197?s=96&v=4",
+      "location": "Luxembourg",
+      "company": "KPMG",
+      "twitterUsername": null,
+      "followers": 23,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
       "login": "samafshari",
       "name": "Sam Afshari",
       "avatarUrl": "https://avatars.githubusercontent.com/u/6338563?s=96&u=7752f146bd5bb707623cd5acad50294082b85b14&v=4",
@@ -3690,8 +3714,8 @@
       "company": "NeatCapital OÜ",
       "twitterUsername": "samafshari",
       "followers": 23,
-      "totalContributions": 7058,
-      "privateContributions": 7052,
+      "totalContributions": 7367,
+      "privateContributions": 7361,
       "publicContributions": 6
     },
     {
@@ -3705,18 +3729,6 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
-    },
-    {
-      "login": "sumitkumar",
-      "name": "Sumit Kumar",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/389767?s=96&v=4",
-      "location": "Luxembourg",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 23,
-      "totalContributions": 1143,
-      "privateContributions": 1134,
-      "publicContributions": 9
     },
     {
       "login": "wickeddoc",
@@ -3750,9 +3762,9 @@
       "company": "Self employed",
       "twitterUsername": "just_ibh",
       "followers": 22,
-      "totalContributions": 1695,
-      "privateContributions": 1695,
-      "publicContributions": 0
+      "totalContributions": 1932,
+      "privateContributions": 1931,
+      "publicContributions": 1
     },
     {
       "login": "cgadski",
@@ -3765,18 +3777,6 @@
       "totalContributions": 2,
       "privateContributions": 0,
       "publicContributions": 2
-    },
-    {
-      "login": "dromescu",
-      "name": "Dan Romescu",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/200521?s=96&v=4",
-      "location": "Luxembourg/Berlin",
-      "company": "Augmented Citizen",
-      "twitterUsername": null,
-      "followers": 22,
-      "totalContributions": 3,
-      "privateContributions": 0,
-      "publicContributions": 3
     },
     {
       "login": "fdewinne",
@@ -3810,8 +3810,8 @@
       "company": "Jurisconsulto",
       "twitterUsername": "rgabrielbrand",
       "followers": 22,
-      "totalContributions": 1022,
-      "privateContributions": 1022,
+      "totalContributions": 1033,
+      "privateContributions": 1033,
       "publicContributions": 0
     },
     {
@@ -3827,18 +3827,6 @@
       "publicContributions": 653
     },
     {
-      "login": "HadrienBoyer",
-      "name": "Hadrien Boyer",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6382986?s=96&u=638f24e06c36807697ae717b8b195adb9a6104e7&v=4",
-      "location": "Paris & Metz, France — Luxembourg, Lux.",
-      "company": "Freelance // CEO of Byte Bakers",
-      "twitterUsername": "hadri3n",
-      "followers": 22,
-      "totalContributions": 380,
-      "privateContributions": 153,
-      "publicContributions": 227
-    },
-    {
       "login": "questoph",
       "name": "Christoph Purschke",
       "avatarUrl": "https://avatars.githubusercontent.com/u/16279336?s=96&v=4",
@@ -3849,6 +3837,18 @@
       "totalContributions": 14,
       "privateContributions": 0,
       "publicContributions": 14
+    },
+    {
+      "login": "sumitkumar",
+      "name": "Sumit Kumar",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/389767?s=96&v=4",
+      "location": "Luxembourg",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 22,
+      "totalContributions": 1396,
+      "privateContributions": 1391,
+      "publicContributions": 5
     },
     {
       "login": "theopendle",
@@ -3870,8 +3870,8 @@
       "company": "University of Luxembourg",
       "twitterUsername": null,
       "followers": 22,
-      "totalContributions": 48,
-      "privateContributions": 45,
+      "totalContributions": 49,
+      "privateContributions": 46,
       "publicContributions": 3
     },
     {
@@ -3882,8 +3882,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 22,
-      "totalContributions": 215,
-      "privateContributions": 215,
+      "totalContributions": 210,
+      "privateContributions": 210,
       "publicContributions": 0
     },
     {
@@ -3894,9 +3894,9 @@
       "company": "University of Luxembourg/Sorbonne Université",
       "twitterUsername": null,
       "followers": 21,
-      "totalContributions": 1068,
-      "privateContributions": 516,
-      "publicContributions": 552
+      "totalContributions": 1043,
+      "privateContributions": 522,
+      "publicContributions": 521
     },
     {
       "login": "akiannillo",
@@ -3911,16 +3911,16 @@
       "publicContributions": 0
     },
     {
-      "login": "alpby",
-      "name": "alper bayram",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/14110496?s=96&u=147870c3cacdc928f1640d21c35e1d051ce3408a&v=4",
+      "login": "Alexandre-io",
+      "name": "Alexandre",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/8135542?s=96&u=7b06679baeba414a9ba1c7f2d3d44465bebb5f3e&v=4",
       "location": "Luxembourg",
-      "company": "Apprel",
+      "company": null,
       "twitterUsername": null,
       "followers": 21,
-      "totalContributions": 292,
-      "privateContributions": 287,
-      "publicContributions": 5
+      "totalContributions": 1284,
+      "privateContributions": 1261,
+      "publicContributions": 23
     },
     {
       "login": "Amaroke",
@@ -3930,9 +3930,9 @@
       "company": "ITS4U",
       "twitterUsername": null,
       "followers": 21,
-      "totalContributions": 2580,
+      "totalContributions": 3253,
       "privateContributions": 24,
-      "publicContributions": 2556
+      "publicContributions": 3229
     },
     {
       "login": "Bekyilma",
@@ -3947,6 +3947,18 @@
       "publicContributions": 6
     },
     {
+      "login": "bouil",
+      "name": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/557434?s=96&u=2a3d6bd74bd57414a37ecfb98814c59deb4a7d86&v=4",
+      "location": "Luxembourg",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 21,
+      "totalContributions": 18,
+      "privateContributions": 0,
+      "publicContributions": 18
+    },
+    {
       "login": "dogoulis",
       "name": "Pantelis Dogoulis",
       "avatarUrl": "https://avatars.githubusercontent.com/u/49340327?s=96&u=815bf7b99bacc634225dd23b1ce57b1809eb6d13&v=4",
@@ -3957,6 +3969,18 @@
       "totalContributions": 8,
       "privateContributions": 8,
       "publicContributions": 0
+    },
+    {
+      "login": "dromescu",
+      "name": "Dan Romescu",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/200521?s=96&v=4",
+      "location": "Luxembourg/Berlin",
+      "company": "Augmented Citizen",
+      "twitterUsername": null,
+      "followers": 21,
+      "totalContributions": 3,
+      "privateContributions": 0,
+      "publicContributions": 3
     },
     {
       "login": "eamorgado",
@@ -3990,8 +4014,8 @@
       "company": "SnT|SpaceR",
       "twitterUsername": null,
       "followers": 21,
-      "totalContributions": 475,
-      "privateContributions": 289,
+      "totalContributions": 455,
+      "privateContributions": 269,
       "publicContributions": 186
     },
     {
@@ -4002,8 +4026,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 21,
-      "totalContributions": 407,
-      "privateContributions": 404,
+      "totalContributions": 425,
+      "privateContributions": 422,
       "publicContributions": 3
     },
     {
@@ -4014,9 +4038,9 @@
       "company": "University of Luxembourg",
       "twitterUsername": null,
       "followers": 21,
-      "totalContributions": 716,
-      "privateContributions": 594,
-      "publicContributions": 122
+      "totalContributions": 606,
+      "privateContributions": 485,
+      "publicContributions": 121
     },
     {
       "login": "LIFECorp",
@@ -4050,8 +4074,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 21,
-      "totalContributions": 2586,
-      "privateContributions": 2526,
+      "totalContributions": 2646,
+      "privateContributions": 2586,
       "publicContributions": 60
     },
     {
@@ -4074,20 +4098,8 @@
       "company": null,
       "twitterUsername": "noelguiavieira",
       "followers": 21,
-      "totalContributions": 625,
-      "privateContributions": 625,
-      "publicContributions": 0
-    },
-    {
-      "login": "panalbish",
-      "name": "Bishal Pantha",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/3084722?s=96&u=dc0f24fb4467f1a434df9a6965fdf0d206527fce&v=4",
-      "location": "Luxembourg",
-      "company": "European Investment Bank (EIB)",
-      "twitterUsername": "panalbish",
-      "followers": 21,
-      "totalContributions": 0,
-      "privateContributions": 0,
+      "totalContributions": 713,
+      "privateContributions": 713,
       "publicContributions": 0
     },
     {
@@ -4122,45 +4134,21 @@
       "company": null,
       "twitterUsername": "a_frittella",
       "followers": 20,
-      "totalContributions": 353,
+      "totalContributions": 351,
       "privateContributions": 2,
-      "publicContributions": 351
+      "publicContributions": 349
     },
     {
-      "login": "Alexandre-io",
-      "name": "Alexandre",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/8135542?s=96&u=7b06679baeba414a9ba1c7f2d3d44465bebb5f3e&v=4",
+      "login": "alpby",
+      "name": "alper bayram",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/14110496?s=96&u=147870c3cacdc928f1640d21c35e1d051ce3408a&v=4",
       "location": "Luxembourg",
-      "company": null,
+      "company": "Apprel",
       "twitterUsername": null,
       "followers": 20,
-      "totalContributions": 1269,
-      "privateContributions": 1246,
-      "publicContributions": 23
-    },
-    {
-      "login": "ali-azary",
-      "name": "Ali AZARY",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/69943289?s=96&u=5659e5098088cce3d0ac1c2a05c3239dd53cca7b&v=4",
-      "location": "Luxembourg",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 20,
-      "totalContributions": 48,
-      "privateContributions": 0,
-      "publicContributions": 48
-    },
-    {
-      "login": "bouil",
-      "name": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/557434?s=96&u=2a3d6bd74bd57414a37ecfb98814c59deb4a7d86&v=4",
-      "location": "Luxembourg",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 20,
-      "totalContributions": 18,
-      "privateContributions": 0,
-      "publicContributions": 18
+      "totalContributions": 295,
+      "privateContributions": 290,
+      "publicContributions": 5
     },
     {
       "login": "Cedric-Pigeon",
@@ -4206,9 +4194,9 @@
       "company": "University of Luxembourg",
       "twitterUsername": null,
       "followers": 20,
-      "totalContributions": 254,
+      "totalContributions": 296,
       "privateContributions": 49,
-      "publicContributions": 205
+      "publicContributions": 247
     },
     {
       "login": "DjihadBengati",
@@ -4221,6 +4209,18 @@
       "totalContributions": 5,
       "privateContributions": 0,
       "publicContributions": 5
+    },
+    {
+      "login": "falendary",
+      "name": "Sergei Zhitenev",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/9216067?s=96&u=860aedf9f3d7b888e0669aeabb5189632bb6722b&v=4",
+      "location": "Luxembourg",
+      "company": "Finmars SCSA",
+      "twitterUsername": null,
+      "followers": 20,
+      "totalContributions": 255,
+      "privateContributions": 0,
+      "publicContributions": 255
     },
     {
       "login": "kawan16",
@@ -4242,9 +4242,9 @@
       "company": "University of Luxembourg @c2dh ¦ @Tropy",
       "twitterUsername": "alucchesi",
       "followers": 20,
-      "totalContributions": 69,
+      "totalContributions": 67,
       "privateContributions": 0,
-      "publicContributions": 69
+      "publicContributions": 67
     },
     {
       "login": "newcanopies",
@@ -4259,16 +4259,16 @@
       "publicContributions": 12
     },
     {
-      "login": "philfunk",
-      "name": "Philippe Funk",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/82090780?s=96&u=00a64acbc76f515b9cabcc3d28a24e026461958c&v=4",
+      "login": "panalbish",
+      "name": "Bishal Pantha",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/3084722?s=96&u=dc0f24fb4467f1a434df9a6965fdf0d206527fce&v=4",
       "location": "Luxembourg",
-      "company": "Polytechnic Cyber Institute",
-      "twitterUsername": null,
+      "company": "European Investment Bank (EIB)",
+      "twitterUsername": "panalbish",
       "followers": 20,
-      "totalContributions": 739,
-      "privateContributions": 671,
-      "publicContributions": 68
+      "totalContributions": 1,
+      "privateContributions": 1,
+      "publicContributions": 0
     },
     {
       "login": "ThomasBinsfeld",
@@ -4290,9 +4290,9 @@
       "company": "Lux",
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 5105,
-      "privateContributions": 4920,
-      "publicContributions": 185
+      "totalContributions": 6032,
+      "privateContributions": 5849,
+      "publicContributions": 183
     },
     {
       "login": "apollocreed",
@@ -4302,9 +4302,9 @@
       "company": "Ariman",
       "twitterUsername": "marcabelbisch",
       "followers": 19,
-      "totalContributions": 1,
+      "totalContributions": 0,
       "privateContributions": 0,
-      "publicContributions": 1
+      "publicContributions": 0
     },
     {
       "login": "Babacooll",
@@ -4314,9 +4314,9 @@
       "company": "@hostaway",
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 6324,
-      "privateContributions": 6187,
-      "publicContributions": 137
+      "totalContributions": 6643,
+      "privateContributions": 6502,
+      "publicContributions": 141
     },
     {
       "login": "bboulahdid",
@@ -4338,8 +4338,8 @@
       "company": "@befreshlu",
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 5441,
-      "privateContributions": 5441,
+      "totalContributions": 5418,
+      "privateContributions": 5418,
       "publicContributions": 0
     },
     {
@@ -4379,18 +4379,6 @@
       "publicContributions": 24
     },
     {
-      "login": "falendary",
-      "name": "Sergei Zhitenev",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/9216067?s=96&u=860aedf9f3d7b888e0669aeabb5189632bb6722b&v=4",
-      "location": "Luxembourg",
-      "company": "Finmars SCSA",
-      "twitterUsername": null,
-      "followers": 19,
-      "totalContributions": 266,
-      "privateContributions": 0,
-      "publicContributions": 266
-    },
-    {
       "login": "fcroiseaux",
       "name": "Fabrice Croiseaux",
       "avatarUrl": "https://avatars.githubusercontent.com/u/780695?s=96&u=b6a47b8dc034a477e7a13884bcdd184bdd2da8a5&v=4",
@@ -4398,9 +4386,9 @@
       "company": "@intechgrp",
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 292,
+      "totalContributions": 329,
       "privateContributions": 0,
-      "publicContributions": 292
+      "publicContributions": 329
     },
     {
       "login": "gothicx",
@@ -4413,6 +4401,18 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
+    },
+    {
+      "login": "HadrienBoyer",
+      "name": "Hadrien Boyer",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6382986?s=96&u=638f24e06c36807697ae717b8b195adb9a6104e7&v=4",
+      "location": "Paris & Metz, France — Luxembourg, Lux.",
+      "company": "Freelance // CEO of Byte Bakers",
+      "twitterUsername": "hadri3n",
+      "followers": 19,
+      "totalContributions": 366,
+      "privateContributions": 143,
+      "publicContributions": 223
     },
     {
       "login": "hbilu",
@@ -4446,8 +4446,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 5515,
-      "privateContributions": 5511,
+      "totalContributions": 5513,
+      "privateContributions": 5509,
       "publicContributions": 4
     },
     {
@@ -4458,9 +4458,9 @@
       "company": "Centre for Contemporary and Digital History",
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 1889,
+      "totalContributions": 1884,
       "privateContributions": 0,
-      "publicContributions": 1889
+      "publicContributions": 1884
     },
     {
       "login": "JosephHalter",
@@ -4470,8 +4470,8 @@
       "company": "@openhood",
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 630,
-      "privateContributions": 629,
+      "totalContributions": 678,
+      "privateContributions": 677,
       "publicContributions": 1
     },
     {
@@ -4487,6 +4487,18 @@
       "publicContributions": 110
     },
     {
+      "login": "onizet",
+      "name": "Olivier Nizet",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6703260?s=96&u=3f2669b171e7cb347a6b6cff88944e1cf99ab153&v=4",
+      "location": "Luxembourg",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 19,
+      "totalContributions": 249,
+      "privateContributions": 0,
+      "publicContributions": 249
+    },
+    {
       "login": "PaulAroo",
       "name": "Paul Aromolaran",
       "avatarUrl": "https://avatars.githubusercontent.com/u/62626145?s=96&u=feacbaa9e4410d7d57e4ae331b3b2c1d446e8f08&v=4",
@@ -4494,9 +4506,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 39,
-      "privateContributions": 24,
-      "publicContributions": 15
+      "totalContributions": 30,
+      "privateContributions": 19,
+      "publicContributions": 11
     },
     {
       "login": "pvandenbroucke",
@@ -4530,9 +4542,9 @@
       "company": "@OP-TED",
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 2175,
+      "totalContributions": 2196,
       "privateContributions": 0,
-      "publicContributions": 2175
+      "publicContributions": 2196
     },
     {
       "login": "schopenhauer",
@@ -4566,9 +4578,9 @@
       "company": "DTO Partners",
       "twitterUsername": "StefanPenc05",
       "followers": 19,
-      "totalContributions": 1276,
+      "totalContributions": 1284,
       "privateContributions": 695,
-      "publicContributions": 581
+      "publicContributions": 589
     },
     {
       "login": "Sven-Skyth-Henriksen",
@@ -4578,33 +4590,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 19,
-      "totalContributions": 5,
+      "totalContributions": 12,
       "privateContributions": 0,
-      "publicContributions": 5
-    },
-    {
-      "login": "the-juju",
-      "name": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/520952?s=96&u=982985271ba0ca934447dcad35e71c3c4f14754e&v=4",
-      "location": "Luxembourg",
-      "company": "DNX Network",
-      "twitterUsername": null,
-      "followers": 19,
-      "totalContributions": 3,
-      "privateContributions": 3,
-      "publicContributions": 0
-    },
-    {
-      "login": "viceda-s",
-      "name": "Vicente Coelho",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/210414542?s=96&u=2ff819a407add4b4640f0be3f617e006441878b4&v=4",
-      "location": "Luxembourg",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 19,
-      "totalContributions": 826,
-      "privateContributions": 0,
-      "publicContributions": 826
+      "publicContributions": 12
     },
     {
       "login": "VulpesSARL",
@@ -4626,9 +4614,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 18,
-      "totalContributions": 58,
-      "privateContributions": 0,
-      "publicContributions": 58
+      "totalContributions": 59,
+      "privateContributions": 2,
+      "publicContributions": 57
+    },
+    {
+      "login": "amirdaraee",
+      "name": "Amirhossein Daraei",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/28844493?s=96&u=8a5b335147f9ad81d396302f8de091ba29fba9b7&v=4",
+      "location": "Luxembourg",
+      "company": "Dennemeyer",
+      "twitterUsername": "amirdaraee",
+      "followers": 18,
+      "totalContributions": 3711,
+      "privateContributions": 1906,
+      "publicContributions": 1805
     },
     {
       "login": "boucaron",
@@ -4638,9 +4638,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 18,
-      "totalContributions": 1800,
+      "totalContributions": 3323,
       "privateContributions": 0,
-      "publicContributions": 1800
+      "publicContributions": 3323
     },
     {
       "login": "chivanov",
@@ -4662,8 +4662,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 18,
-      "totalContributions": 604,
-      "privateContributions": 603,
+      "totalContributions": 598,
+      "privateContributions": 597,
       "publicContributions": 1
     },
     {
@@ -4674,9 +4674,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 18,
-      "totalContributions": 254,
-      "privateContributions": 12,
-      "publicContributions": 242
+      "totalContributions": 248,
+      "privateContributions": 7,
+      "publicContributions": 241
     },
     {
       "login": "guillaumebour",
@@ -4686,8 +4686,8 @@
       "company": "Deutsche Börse Group",
       "twitterUsername": null,
       "followers": 18,
-      "totalContributions": 1444,
-      "privateContributions": 1443,
+      "totalContributions": 1457,
+      "privateContributions": 1456,
       "publicContributions": 1
     },
     {
@@ -4698,9 +4698,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 18,
-      "totalContributions": 227,
+      "totalContributions": 224,
       "privateContributions": 95,
-      "publicContributions": 132
+      "publicContributions": 129
     },
     {
       "login": "jstuyck",
@@ -4710,21 +4710,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 18,
-      "totalContributions": 128,
-      "privateContributions": 111,
+      "totalContributions": 133,
+      "privateContributions": 116,
       "publicContributions": 17
-    },
-    {
-      "login": "krufab",
-      "name": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/10956489?s=96&v=4",
-      "location": "Luxembourg",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 18,
-      "totalContributions": 4,
-      "privateContributions": 0,
-      "publicContributions": 4
     },
     {
       "login": "MarcioPais",
@@ -4734,8 +4722,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 18,
-      "totalContributions": 69,
-      "privateContributions": 69,
+      "totalContributions": 99,
+      "privateContributions": 99,
       "publicContributions": 0
     },
     {
@@ -4758,8 +4746,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 18,
-      "totalContributions": 84,
-      "privateContributions": 83,
+      "totalContributions": 83,
+      "privateContributions": 82,
       "publicContributions": 1
     },
     {
@@ -4770,45 +4758,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 18,
-      "totalContributions": 561,
-      "privateContributions": 555,
+      "totalContributions": 576,
+      "privateContributions": 570,
       "publicContributions": 6
-    },
-    {
-      "login": "oHunewald",
-      "name": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1769579?s=96&u=ce49bd3175488dd0e1a6959acde644d6be0f7ea8&v=4",
-      "location": "Luxembourg",
-      "company": "Luxembourg Institute of Health",
-      "twitterUsername": null,
-      "followers": 18,
-      "totalContributions": 48,
-      "privateContributions": 17,
-      "publicContributions": 31
-    },
-    {
-      "login": "onizet",
-      "name": "Olivier Nizet",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6703260?s=96&u=3f2669b171e7cb347a6b6cff88944e1cf99ab153&v=4",
-      "location": "Luxembourg",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 18,
-      "totalContributions": 229,
-      "privateContributions": 0,
-      "publicContributions": 229
-    },
-    {
-      "login": "pnowak2",
-      "name": "Piotr Nowak",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6017?s=96&u=5fe07d39752603ef7ca7ca6e497043a5ce8c6598&v=4",
-      "location": "Luxembourg",
-      "company": "Domisoft",
-      "twitterUsername": null,
-      "followers": 18,
-      "totalContributions": 51,
-      "privateContributions": 0,
-      "publicContributions": 51
     },
     {
       "login": "Qwesaqwes",
@@ -4854,8 +4806,8 @@
       "company": "ClearSpace",
       "twitterUsername": "fedesalvio",
       "followers": 18,
-      "totalContributions": 878,
-      "privateContributions": 876,
+      "totalContributions": 880,
+      "privateContributions": 878,
       "publicContributions": 2
     },
     {
@@ -4866,21 +4818,21 @@
       "company": "@neofacto",
       "twitterUsername": "floriansey",
       "followers": 18,
-      "totalContributions": 1199,
-      "privateContributions": 1198,
+      "totalContributions": 1179,
+      "privateContributions": 1178,
       "publicContributions": 1
     },
     {
-      "login": "SignedAdam",
-      "name": "adam",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6258311?s=96&u=a2cb7283969f18f024ee5fd1d725594cbb8d77a5&v=4",
+      "login": "the-juju",
+      "name": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/520952?s=96&u=982985271ba0ca934447dcad35e71c3c4f14754e&v=4",
       "location": "Luxembourg",
-      "company": "Narkis.ai",
-      "twitterUsername": "signed_adam",
+      "company": "DNX Network",
+      "twitterUsername": null,
       "followers": 18,
-      "totalContributions": 14744,
-      "privateContributions": 14065,
-      "publicContributions": 679
+      "totalContributions": 3,
+      "privateContributions": 3,
+      "publicContributions": 0
     },
     {
       "login": "TYPW1",
@@ -4890,9 +4842,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 18,
-      "totalContributions": 8,
+      "totalContributions": 5,
       "privateContributions": 0,
-      "publicContributions": 8
+      "publicContributions": 5
     },
     {
       "login": "Vaibhavkkm",
@@ -4902,9 +4854,33 @@
       "company": "@LIST-LUXEMBOURG",
       "twitterUsername": null,
       "followers": 18,
-      "totalContributions": 7380,
-      "privateContributions": 6697,
-      "publicContributions": 683
+      "totalContributions": 7888,
+      "privateContributions": 7209,
+      "publicContributions": 679
+    },
+    {
+      "login": "viceda-s",
+      "name": "Vicente Coelho",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/210414542?s=96&u=2ff819a407add4b4640f0be3f617e006441878b4&v=4",
+      "location": "Luxembourg",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 18,
+      "totalContributions": 847,
+      "privateContributions": 0,
+      "publicContributions": 847
+    },
+    {
+      "login": "abdoulfataoh",
+      "name": "abdoul fataoh kabore",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/32961108?s=96&u=1e8d85ec5c1bb4f231fb263a367931c23c5fd64f&v=4",
+      "location": "France, Burkina Faso, Luxembourg",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 17,
+      "totalContributions": 573,
+      "privateContributions": 425,
+      "publicContributions": 148
     },
     {
       "login": "adrihacar",
@@ -4914,21 +4890,9 @@
       "company": "BreakTheScroll",
       "twitterUsername": "adrihacar",
       "followers": 17,
-      "totalContributions": 1867,
-      "privateContributions": 1867,
+      "totalContributions": 2213,
+      "privateContributions": 2213,
       "publicContributions": 0
-    },
-    {
-      "login": "amirdaraee",
-      "name": "Amirhossein Daraei",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/28844493?s=96&u=8a5b335147f9ad81d396302f8de091ba29fba9b7&v=4",
-      "location": "Luxembourg",
-      "company": "Dennemeyer",
-      "twitterUsername": "amirdaraee",
-      "followers": 17,
-      "totalContributions": 3664,
-      "privateContributions": 1871,
-      "publicContributions": 1793
     },
     {
       "login": "bchoubert",
@@ -4938,9 +4902,9 @@
       "company": "BnL - National Library of Luxembourg",
       "twitterUsername": null,
       "followers": 17,
-      "totalContributions": 28,
+      "totalContributions": 29,
       "privateContributions": 6,
-      "publicContributions": 22
+      "publicContributions": 23
     },
     {
       "login": "brunopacheco1",
@@ -4950,9 +4914,9 @@
       "company": "Luxembourg National Data Service",
       "twitterUsername": null,
       "followers": 17,
-      "totalContributions": 3066,
-      "privateContributions": 95,
-      "publicContributions": 2971
+      "totalContributions": 3253,
+      "privateContributions": 125,
+      "publicContributions": 3128
     },
     {
       "login": "EhsanRanjbari",
@@ -4962,9 +4926,9 @@
       "company": "R3robotics",
       "twitterUsername": null,
       "followers": 17,
-      "totalContributions": 1016,
-      "privateContributions": 894,
-      "publicContributions": 122
+      "totalContributions": 1027,
+      "privateContributions": 895,
+      "publicContributions": 132
     },
     {
       "login": "eliz-amst",
@@ -5010,8 +4974,8 @@
       "company": "@allsquare",
       "twitterUsername": null,
       "followers": 17,
-      "totalContributions": 2633,
-      "privateContributions": 2606,
+      "totalContributions": 2970,
+      "privateContributions": 2943,
       "publicContributions": 27
     },
     {
@@ -5022,9 +4986,9 @@
       "company": "1001 AI",
       "twitterUsername": null,
       "followers": 17,
-      "totalContributions": 5178,
-      "privateContributions": 5172,
-      "publicContributions": 6
+      "totalContributions": 5260,
+      "privateContributions": 5253,
+      "publicContributions": 7
     },
     {
       "login": "hugodipaolo",
@@ -5046,9 +5010,21 @@
       "company": "University of Luxembourg",
       "twitterUsername": null,
       "followers": 17,
-      "totalContributions": 233,
-      "privateContributions": 203,
-      "publicContributions": 30
+      "totalContributions": 226,
+      "privateContributions": 200,
+      "publicContributions": 26
+    },
+    {
+      "login": "krufab",
+      "name": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/10956489?s=96&v=4",
+      "location": "Luxembourg",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 17,
+      "totalContributions": 4,
+      "privateContributions": 0,
+      "publicContributions": 4
     },
     {
       "login": "Mael-Kehl",
@@ -5070,8 +5046,8 @@
       "company": "@Neon-Marketing-Technology",
       "twitterUsername": "mitch0z",
       "followers": 17,
-      "totalContributions": 6410,
-      "privateContributions": 6371,
+      "totalContributions": 6593,
+      "privateContributions": 6554,
       "publicContributions": 39
     },
     {
@@ -5082,8 +5058,8 @@
       "company": "@nuwacom",
       "twitterUsername": null,
       "followers": 17,
-      "totalContributions": 2287,
-      "privateContributions": 2176,
+      "totalContributions": 2369,
+      "privateContributions": 2258,
       "publicContributions": 111
     },
     {
@@ -5097,6 +5073,18 @@
       "totalContributions": 17,
       "privateContributions": 0,
       "publicContributions": 17
+    },
+    {
+      "login": "pnowak2",
+      "name": "Piotr Nowak",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6017?s=96&u=5fe07d39752603ef7ca7ca6e497043a5ce8c6598&v=4",
+      "location": "Luxembourg",
+      "company": "Domisoft",
+      "twitterUsername": null,
+      "followers": 17,
+      "totalContributions": 52,
+      "privateContributions": 0,
+      "publicContributions": 52
     },
     {
       "login": "qntn",
@@ -5123,6 +5111,18 @@
       "publicContributions": 0
     },
     {
+      "login": "SignedAdam",
+      "name": "adam",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6258311?s=96&u=a2cb7283969f18f024ee5fd1d725594cbb8d77a5&v=4",
+      "location": "Luxembourg",
+      "company": "Narkis.ai",
+      "twitterUsername": "signed_adam",
+      "followers": 17,
+      "totalContributions": 16589,
+      "privateContributions": 15908,
+      "publicContributions": 681
+    },
+    {
       "login": "ticruz38",
       "name": "Ticruz",
       "avatarUrl": "https://avatars.githubusercontent.com/u/5814378?s=96&v=4",
@@ -5133,18 +5133,6 @@
       "totalContributions": 14,
       "privateContributions": 0,
       "publicContributions": 14
-    },
-    {
-      "login": "tudorst",
-      "name": "Tudor",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/14405?s=96&v=4",
-      "location": "Luxembourg",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 17,
-      "totalContributions": 3,
-      "privateContributions": 0,
-      "publicContributions": 3
     },
     {
       "login": "TugceVG",
@@ -5159,18 +5147,6 @@
       "publicContributions": 4
     },
     {
-      "login": "abdoulfataoh",
-      "name": "abdoul fataoh kabore",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/32961108?s=96&u=1e8d85ec5c1bb4f231fb263a367931c23c5fd64f&v=4",
-      "location": "France, Burkina Faso, Luxembourg",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 16,
-      "totalContributions": 572,
-      "privateContributions": 424,
-      "publicContributions": 148
-    },
-    {
       "login": "Aran30",
       "name": "Aaron",
       "avatarUrl": "https://avatars.githubusercontent.com/u/50965489?s=96&u=2b985114ef80dbb54b1e6e37cab7a2175ba53724&v=4",
@@ -5178,9 +5154,9 @@
       "company": "Luxembourg Institute of Science and Technology",
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 539,
+      "totalContributions": 521,
       "privateContributions": 0,
-      "publicContributions": 539
+      "publicContributions": 521
     },
     {
       "login": "catalincodes",
@@ -5245,7 +5221,7 @@
     {
       "login": "igavelyuk",
       "name": "Igor Gavelyuk",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/21281697?s=96&u=afaea41ad8c7c9a773b68e7fedf5a08f1c36dc49&v=4",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/21281697?s=96&u=e2164a898b350e273c8f9e52170e91ecd04cefa9&v=4",
       "location": "Luxembourg, Mersch",
       "company": "@gavelWeb",
       "twitterUsername": "igavelyuk",
@@ -5327,6 +5303,18 @@
       "publicContributions": 12
     },
     {
+      "login": "oHunewald",
+      "name": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1769579?s=96&u=ce49bd3175488dd0e1a6959acde644d6be0f7ea8&v=4",
+      "location": "Luxembourg",
+      "company": "Luxembourg Institute of Health",
+      "twitterUsername": null,
+      "followers": 16,
+      "totalContributions": 48,
+      "privateContributions": 17,
+      "publicContributions": 31
+    },
+    {
       "login": "oxeron",
       "name": "Olivier PIERRE",
       "avatarUrl": "https://avatars.githubusercontent.com/u/587942?s=96&v=4",
@@ -5346,8 +5334,8 @@
       "company": "Sfeir - Luxembourg",
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 35,
-      "privateContributions": 35,
+      "totalContributions": 26,
+      "privateContributions": 26,
       "publicContributions": 0
     },
     {
@@ -5418,9 +5406,9 @@
       "company": "@hippocrate-sarl",
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 509,
-      "privateContributions": 462,
-      "publicContributions": 47
+      "totalContributions": 513,
+      "privateContributions": 460,
+      "publicContributions": 53
     },
     {
       "login": "akhadangi",
@@ -5466,9 +5454,9 @@
       "company": "uni.lu",
       "twitterUsername": "_blib",
       "followers": 15,
-      "totalContributions": 2202,
-      "privateContributions": 2148,
-      "publicContributions": 54
+      "totalContributions": 2245,
+      "privateContributions": 2196,
+      "publicContributions": 49
     },
     {
       "login": "davidecorradini",
@@ -5478,9 +5466,9 @@
       "company": "University of Luxembourg",
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 967,
-      "privateContributions": 788,
-      "publicContributions": 179
+      "totalContributions": 914,
+      "privateContributions": 750,
+      "publicContributions": 164
     },
     {
       "login": "fabiomurilo121",
@@ -5502,9 +5490,9 @@
       "company": "Saashup",
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 305,
+      "totalContributions": 218,
       "privateContributions": 0,
-      "publicContributions": 305
+      "publicContributions": 218
     },
     {
       "login": "filtoid",
@@ -5526,8 +5514,8 @@
       "company": "@jobtoday",
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 875,
-      "privateContributions": 875,
+      "totalContributions": 874,
+      "privateContributions": 874,
       "publicContributions": 0
     },
     {
@@ -5550,9 +5538,9 @@
       "company": "La Provençale Sàrl",
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 11413,
-      "privateContributions": 9086,
-      "publicContributions": 2327
+      "totalContributions": 11903,
+      "privateContributions": 9506,
+      "publicContributions": 2397
     },
     {
       "login": "kabileva",
@@ -5574,8 +5562,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 672,
-      "privateContributions": 670,
+      "totalContributions": 659,
+      "privateContributions": 657,
       "publicContributions": 2
     },
     {
@@ -5586,8 +5574,8 @@
       "company": "KPMG",
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 259,
-      "privateContributions": 232,
+      "totalContributions": 266,
+      "privateContributions": 239,
       "publicContributions": 27
     },
     {
@@ -5610,9 +5598,9 @@
       "company": "University of Luxembourg",
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 707,
-      "privateContributions": 653,
-      "publicContributions": 54
+      "totalContributions": 714,
+      "privateContributions": 657,
+      "publicContributions": 57
     },
     {
       "login": "michaelbremec",
@@ -5622,8 +5610,8 @@
       "company": "RTC4Water",
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 2,
-      "privateContributions": 2,
+      "totalContributions": 5,
+      "privateContributions": 5,
       "publicContributions": 0
     },
     {
@@ -5646,8 +5634,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 425,
-      "privateContributions": 418,
+      "totalContributions": 422,
+      "privateContributions": 415,
       "publicContributions": 7
     },
     {
@@ -5699,18 +5687,6 @@
       "publicContributions": 0
     },
     {
-      "login": "reinhardt1053",
-      "name": "reinhardt1053",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/272154?s=96&v=4",
-      "location": "Luxembourg",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 15,
-      "totalContributions": 27,
-      "privateContributions": 0,
-      "publicContributions": 27
-    },
-    {
       "login": "reisfe",
       "name": "Fernando Reis",
       "avatarUrl": "https://avatars.githubusercontent.com/u/7231226?s=96&u=a9e0497e305eed85a6009f892e83a733c539fc9e&v=4",
@@ -5730,9 +5706,9 @@
       "company": "@Sitetracker",
       "twitterUsername": "renanbrasilio",
       "followers": 15,
-      "totalContributions": 1178,
-      "privateContributions": 793,
-      "publicContributions": 385
+      "totalContributions": 1180,
+      "privateContributions": 794,
+      "publicContributions": 386
     },
     {
       "login": "ricard-inho",
@@ -5742,9 +5718,9 @@
       "company": "University of Luxembourg",
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 968,
-      "privateContributions": 743,
-      "publicContributions": 225
+      "totalContributions": 967,
+      "privateContributions": 752,
+      "publicContributions": 215
     },
     {
       "login": "ruslanbaidan",
@@ -5754,9 +5730,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 574,
+      "totalContributions": 573,
       "privateContributions": 0,
-      "publicContributions": 574
+      "publicContributions": 573
     },
     {
       "login": "sblausten",
@@ -5766,8 +5742,8 @@
       "company": "@RoadieHQ",
       "twitterUsername": null,
       "followers": 15,
-      "totalContributions": 1035,
-      "privateContributions": 1023,
+      "totalContributions": 1013,
+      "privateContributions": 1001,
       "publicContributions": 12
     },
     {
@@ -5795,6 +5771,18 @@
       "publicContributions": 870
     },
     {
+      "login": "tudorst",
+      "name": "Tudor",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/14405?s=96&v=4",
+      "location": "Luxembourg",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 15,
+      "totalContributions": 3,
+      "privateContributions": 0,
+      "publicContributions": 3
+    },
+    {
       "login": "bacemtayeb",
       "name": "Bacem Etteib",
       "avatarUrl": "https://avatars.githubusercontent.com/u/25087539?s=96&u=27b8e6e8d513919c3720918310c7ccbfba516d8e&v=4",
@@ -5814,8 +5802,8 @@
       "company": "@Sfeir",
       "twitterUsername": null,
       "followers": 14,
-      "totalContributions": 697,
-      "privateContributions": 645,
+      "totalContributions": 691,
+      "privateContributions": 639,
       "publicContributions": 52
     },
     {
@@ -5843,6 +5831,18 @@
       "publicContributions": 0
     },
     {
+      "login": "GuillermoRaez",
+      "name": "Guillermo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/83190194?s=96&u=9edc12ffdb7e6807a18218b5c7d4a4e7216d0a5c&v=4",
+      "location": "Valencia, Spain / Luxembourg, Luxembourg",
+      "company": "Freelance",
+      "twitterUsername": null,
+      "followers": 14,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
       "login": "jbout",
       "name": "Joel Bout",
       "avatarUrl": "https://avatars.githubusercontent.com/u/5815304?s=96&u=068b63f207f025f6704a3525dfe41a52127edb7a&v=4",
@@ -5862,9 +5862,9 @@
       "company": "Hydrosat",
       "twitterUsername": null,
       "followers": 14,
-      "totalContributions": 30,
+      "totalContributions": 28,
       "privateContributions": 0,
-      "publicContributions": 30
+      "publicContributions": 28
     },
     {
       "login": "kursataker",
@@ -5886,9 +5886,9 @@
       "company": "Looking for the next great project",
       "twitterUsername": null,
       "followers": 14,
-      "totalContributions": 809,
+      "totalContributions": 797,
       "privateContributions": 295,
-      "publicContributions": 514
+      "publicContributions": 502
     },
     {
       "login": "LuisFilipePires",
@@ -5910,9 +5910,9 @@
       "company": "Saashup",
       "twitterUsername": null,
       "followers": 14,
-      "totalContributions": 864,
-      "privateContributions": 486,
-      "publicContributions": 378
+      "totalContributions": 901,
+      "privateContributions": 703,
+      "publicContributions": 198
     },
     {
       "login": "mikemadisonweb",
@@ -5934,9 +5934,9 @@
       "company": "@Sfeir",
       "twitterUsername": "ogerardin",
       "followers": 14,
-      "totalContributions": 629,
-      "privateContributions": 2,
-      "publicContributions": 627
+      "totalContributions": 627,
+      "privateContributions": 1,
+      "publicContributions": 626
     },
     {
       "login": "phranq0",
@@ -5958,9 +5958,9 @@
       "company": "@AlterDomus",
       "twitterUsername": null,
       "followers": 14,
-      "totalContributions": 7577,
-      "privateContributions": 7258,
-      "publicContributions": 319
+      "totalContributions": 7722,
+      "privateContributions": 7289,
+      "publicContributions": 433
     },
     {
       "login": "ricardomiguez",
