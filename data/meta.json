@@ -1,6 +1,6 @@
 {
-  "checkpoint": 94,
-  "lastRunAt": "2026-12-27T07:40:52.125Z",
+  "checkpoint": 99,
+  "lastRunAt": "2026-12-27T14:57:29.352Z",
   "countries": {
     "afghanistan": {
       "lastCollectedAt": "2026-12-22T00:52:50.676Z"
@@ -282,19 +282,19 @@
       "lastCollectedAt": "2026-12-27T07:40:52.125Z"
     },
     "pakistan": {
-      "lastCollectedAt": "2026-12-20T01:17:02.999Z"
+      "lastCollectedAt": "2026-12-27T14:57:29.352Z"
     },
     "palestine": {
-      "lastCollectedAt": "2026-12-20T06:38:17.798Z"
+      "lastCollectedAt": "2026-12-27T14:57:29.352Z"
     },
     "panama": {
       "lastCollectedAt": "2025-10-18T00:43:00.000Z"
     },
     "paraguay": {
-      "lastCollectedAt": "2026-12-20T06:38:17.798Z"
+      "lastCollectedAt": "2026-12-27T14:57:29.352Z"
     },
     "peru": {
-      "lastCollectedAt": "2026-12-20T06:38:17.798Z"
+      "lastCollectedAt": "2026-12-27T14:57:29.352Z"
     },
     "philippines": {
       "lastCollectedAt": "2026-12-20T06:38:17.798Z"
@@ -321,7 +321,7 @@
       "lastCollectedAt": "2026-12-20T18:03:43.851Z"
     },
     "saudi arabia": {
-      "lastCollectedAt": "2026-12-09T06:02:50.632Z"
+      "lastCollectedAt": "2026-12-27T14:57:29.352Z"
     },
     "senegal": {
       "lastCollectedAt": "2026-12-20T18:03:43.851Z"
@@ -418,7 +418,6 @@
     }
   },
   "requeue": [
-    "saudi arabia",
     "singapore",
     "south korea",
     "spain",
@@ -450,12 +449,12 @@
     "jordan",
     "kazakhstan",
     "malaysia",
-    "panama",
     "portugal",
     "netherlands",
     "poland",
     "new zealand",
     "nigeria",
-    "norway"
+    "norway",
+    "panama"
   ]
 }
