@@ -8,7 +8,7 @@
     "serowe",
     "molepolole"
   ],
-  "collectedAt": "2026-12-23T02:23:34.046Z",
+  "collectedAt": "2026-12-30T21:44:16.757Z",
   "minimumFollowers": 1,
   "users": [
     {
@@ -18,7 +18,7 @@
       "location": "Botswana",
       "company": "@MODISAR",
       "twitterUsername": "FuzzFoo",
-      "followers": 242,
+      "followers": 243,
       "totalContributions": 1634,
       "privateContributions": 1629,
       "publicContributions": 5
@@ -30,7 +30,7 @@
       "location": "Gaborone, Botswana",
       "company": "Student at University of Botswana",
       "twitterUsername": "boitsholo_r",
-      "followers": 143,
+      "followers": 145,
       "totalContributions": 501,
       "privateContributions": 316,
       "publicContributions": 185
@@ -54,9 +54,9 @@
       "location": "Botswana",
       "company": "Botswana International University of Science and Technology",
       "twitterUsername": "GoitseoneThemba",
-      "followers": 98,
-      "totalContributions": 2100,
-      "privateContributions": 1903,
+      "followers": 99,
+      "totalContributions": 2270,
+      "privateContributions": 2073,
       "publicContributions": 197
     },
     {
@@ -67,9 +67,9 @@
       "company": "Gitwork",
       "twitterUsername": null,
       "followers": 86,
-      "totalContributions": 2745,
-      "privateContributions": 1638,
-      "publicContributions": 1107
+      "totalContributions": 2828,
+      "privateContributions": 1677,
+      "publicContributions": 1151
     },
     {
       "login": "Aobakwe25",
@@ -78,7 +78,7 @@
       "location": "Botswana",
       "company": null,
       "twitterUsername": null,
-      "followers": 83,
+      "followers": 73,
       "totalContributions": 1,
       "privateContributions": 0,
       "publicContributions": 1
@@ -90,9 +90,9 @@
       "location": "Botswana",
       "company": "Ryom",
       "twitterUsername": "Ryodevv",
-      "followers": 83,
-      "totalContributions": 974,
-      "privateContributions": 710,
+      "followers": 72,
+      "totalContributions": 992,
+      "privateContributions": 728,
       "publicContributions": 264
     },
     {
@@ -138,10 +138,10 @@
       "location": "Gaborone, Botswana",
       "company": null,
       "twitterUsername": null,
-      "followers": 60,
-      "totalContributions": 794,
-      "privateContributions": 536,
-      "publicContributions": 258
+      "followers": 59,
+      "totalContributions": 731,
+      "privateContributions": 474,
+      "publicContributions": 257
     },
     {
       "login": "Mathhews777",
@@ -163,9 +163,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 47,
-      "totalContributions": 2791,
-      "privateContributions": 1137,
-      "publicContributions": 1654
+      "totalContributions": 2775,
+      "privateContributions": 1126,
+      "publicContributions": 1649
     },
     {
       "login": "mitp0sh",
@@ -211,21 +211,9 @@
       "company": "Botswana International University of Science and Technology",
       "twitterUsername": null,
       "followers": 35,
-      "totalContributions": 2493,
-      "privateContributions": 2133,
+      "totalContributions": 2479,
+      "privateContributions": 2119,
       "publicContributions": 360
-    },
-    {
-      "login": "godwillmonthe",
-      "name": "Godwill Oletile Monthe",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/50472662?s=96&u=0836d48295e09a1c5be4923232991cedbe1d61db&v=4",
-      "location": "Gaborone, Botswana",
-      "company": null,
-      "twitterUsername": "godwil1monthe",
-      "followers": 34,
-      "totalContributions": 576,
-      "privateContributions": 573,
-      "publicContributions": 3
     },
     {
       "login": "BakangMonei",
@@ -235,9 +223,21 @@
       "company": "@SwiftIQ",
       "twitterUsername": "MoneiBakang",
       "followers": 33,
-      "totalContributions": 1709,
-      "privateContributions": 453,
-      "publicContributions": 1256
+      "totalContributions": 1686,
+      "privateContributions": 444,
+      "publicContributions": 1242
+    },
+    {
+      "login": "godwillmonthe",
+      "name": "Godwill Oletile Monthe",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/50472662?s=96&u=0836d48295e09a1c5be4923232991cedbe1d61db&v=4",
+      "location": "Gaborone, Botswana",
+      "company": null,
+      "twitterUsername": "godwil1monthe",
+      "followers": 33,
+      "totalContributions": 576,
+      "privateContributions": 573,
+      "publicContributions": 3
     },
     {
       "login": "the-dezeray",
@@ -248,8 +248,8 @@
       "twitterUsername": "TheDezeray",
       "followers": 33,
       "totalContributions": 695,
-      "privateContributions": 385,
-      "publicContributions": 310
+      "privateContributions": 382,
+      "publicContributions": 313
     },
     {
       "login": "kcee01",
@@ -276,18 +276,6 @@
       "publicContributions": 0
     },
     {
-      "login": "alakanani",
-      "name": "Alakanani Itireleng",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/22003428?s=96&u=81083ab3b9c1a27d234c33ad6257995e4da94f88&v=4",
-      "location": "Botswana",
-      "company": "Alistos Global",
-      "twitterUsername": null,
-      "followers": 30,
-      "totalContributions": 180,
-      "privateContributions": 0,
-      "publicContributions": 180
-    },
-    {
       "login": "Tebalo",
       "name": "Bopaki",
       "avatarUrl": "https://avatars.githubusercontent.com/u/20704041?s=96&u=989dc8eabdbe3ec59675171737c212b7bf850148&v=4",
@@ -295,14 +283,26 @@
       "company": "Digital FastForward",
       "twitterUsername": null,
       "followers": 30,
-      "totalContributions": 2357,
-      "privateContributions": 2356,
+      "totalContributions": 2364,
+      "privateContributions": 2363,
       "publicContributions": 1
+    },
+    {
+      "login": "alakanani",
+      "name": "Alakanani Itireleng",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/22003428?s=96&u=81083ab3b9c1a27d234c33ad6257995e4da94f88&v=4",
+      "location": "Botswana",
+      "company": "Alistos Global",
+      "twitterUsername": null,
+      "followers": 29,
+      "totalContributions": 189,
+      "privateContributions": 0,
+      "publicContributions": 189
     },
     {
       "login": "snglenote",
       "name": "Calvin Akoonyatse",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/77485946?s=96&u=3d3c162da671863e342559bdbd48fc5a6d8fc1b9&v=4",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/77485946?s=96&u=334d4bb644b81e0231fbf5ca9d4181919705e5c8&v=4",
       "location": "Gaborone, Botswana",
       "company": null,
       "twitterUsername": null,
@@ -331,9 +331,21 @@
       "company": "@Cybertec-Solutions @26-Digital",
       "twitterUsername": null,
       "followers": 25,
-      "totalContributions": 64,
-      "privateContributions": 61,
+      "totalContributions": 65,
+      "privateContributions": 62,
       "publicContributions": 3
+    },
+    {
+      "login": "mrdiin",
+      "name": "Botshelo Brandon Tidimalo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/57068426?s=96&u=020ac1d02e93f0fc8e00f152b2c23b7e7ab170ca&v=4",
+      "location": "Gaborone",
+      "company": "Innovateium (Pty) Ltd",
+      "twitterUsername": "mrdiin_dev",
+      "followers": 25,
+      "totalContributions": 2320,
+      "privateContributions": 2221,
+      "publicContributions": 99
     },
     {
       "login": "oarabilekoore",
@@ -343,9 +355,9 @@
       "company": "Botswana International University of Science and Technology",
       "twitterUsername": null,
       "followers": 25,
-      "totalContributions": 858,
+      "totalContributions": 859,
       "privateContributions": 8,
-      "publicContributions": 850
+      "publicContributions": 851
     },
     {
       "login": "Kayne103",
@@ -370,18 +382,6 @@
       "totalContributions": 1,
       "privateContributions": 0,
       "publicContributions": 1
-    },
-    {
-      "login": "mrdiin",
-      "name": "Botshelo Brandon Tidimalo",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/57068426?s=96&u=020ac1d02e93f0fc8e00f152b2c23b7e7ab170ca&v=4",
-      "location": "Gaborone",
-      "company": "Innovateium (Pty) Ltd",
-      "twitterUsername": "mrdiin_dev",
-      "followers": 24,
-      "totalContributions": 2321,
-      "privateContributions": 2222,
-      "publicContributions": 99
     },
     {
       "login": "mrmotsumi",
@@ -439,8 +439,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 22,
-      "totalContributions": 436,
-      "privateContributions": 426,
+      "totalContributions": 487,
+      "privateContributions": 477,
       "publicContributions": 10
     },
     {
@@ -454,6 +454,18 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
+    },
+    {
+      "login": "IzzyDevOps",
+      "name": "Kaone",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/147671694?s=96&u=5a920308128dcd0397cbeaaade701c0cda04106e&v=4",
+      "location": "Gaborone, Botswana",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 19,
+      "totalContributions": 57,
+      "privateContributions": 51,
+      "publicContributions": 6
     },
     {
       "login": "moithaopi",
@@ -478,18 +490,6 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
-    },
-    {
-      "login": "IzzyDevOps",
-      "name": "Kaone",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/147671694?s=96&u=5a920308128dcd0397cbeaaade701c0cda04106e&v=4",
-      "location": "Gaborone, Botswana",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 18,
-      "totalContributions": 57,
-      "privateContributions": 51,
-      "publicContributions": 6
     },
     {
       "login": "Kabo-Sedirwa",
@@ -523,8 +523,8 @@
       "company": null,
       "twitterUsername": "programergeek",
       "followers": 18,
-      "totalContributions": 1256,
-      "privateContributions": 1188,
+      "totalContributions": 1252,
+      "privateContributions": 1184,
       "publicContributions": 68
     },
     {
@@ -535,9 +535,9 @@
       "company": "Botswana International University of Science and Technology",
       "twitterUsername": null,
       "followers": 18,
-      "totalContributions": 784,
+      "totalContributions": 792,
       "privateContributions": 290,
-      "publicContributions": 494
+      "publicContributions": 502
     },
     {
       "login": "ditirodt",
@@ -559,9 +559,9 @@
       "company": "imbra",
       "twitterUsername": null,
       "followers": 17,
-      "totalContributions": 11231,
-      "privateContributions": 11176,
-      "publicContributions": 55
+      "totalContributions": 11229,
+      "privateContributions": 11170,
+      "publicContributions": 59
     },
     {
       "login": "lesotlhok",
@@ -619,8 +619,8 @@
       "company": "Alba Connect",
       "twitterUsername": "soundninja0401",
       "followers": 16,
-      "totalContributions": 1125,
-      "privateContributions": 1037,
+      "totalContributions": 1110,
+      "privateContributions": 1022,
       "publicContributions": 88
     },
     {
@@ -655,9 +655,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 16,
-      "totalContributions": 528,
+      "totalContributions": 509,
       "privateContributions": 0,
-      "publicContributions": 528
+      "publicContributions": 509
+    },
+    {
+      "login": "rahulPragji",
+      "name": "Rahul Pragji",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/136819849?s=96&v=4",
+      "location": "Palapye Botswana",
+      "company": "Botswana International University of Science and Technology",
+      "twitterUsername": null,
+      "followers": 16,
+      "totalContributions": 146,
+      "privateContributions": 123,
+      "publicContributions": 23
     },
     {
       "login": "Theosedirwa",
@@ -670,18 +682,6 @@
       "totalContributions": 803,
       "privateContributions": 803,
       "publicContributions": 0
-    },
-    {
-      "login": "rahulPragji",
-      "name": "Rahul Pragji",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/136819849?s=96&v=4",
-      "location": "Palapye Botswana",
-      "company": "Botswana International University of Science and Technology",
-      "twitterUsername": null,
-      "followers": 15,
-      "totalContributions": 146,
-      "privateContributions": 123,
-      "publicContributions": 23
     },
     {
       "login": "sndaba",
@@ -715,8 +715,8 @@
       "company": "@africacodeacademy @wholeapp",
       "twitterUsername": null,
       "followers": 13,
-      "totalContributions": 3119,
-      "privateContributions": 3116,
+      "totalContributions": 3099,
+      "privateContributions": 3096,
       "publicContributions": 3
     },
     {
@@ -753,18 +753,6 @@
       "followers": 13,
       "totalContributions": 0,
       "privateContributions": 0,
-      "publicContributions": 0
-    },
-    {
-      "login": "Koketso1999",
-      "name": "Koketso Morapedi",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/53305777?s=96&u=fbfbac71f27655cf845ef1556aadb7b8e132429c&v=4",
-      "location": "Gaborone, Botswana",
-      "company": "Botswana International University of Science and Technology",
-      "twitterUsername": null,
-      "followers": 13,
-      "totalContributions": 2419,
-      "privateContributions": 2419,
       "publicContributions": 0
     },
     {
@@ -847,9 +835,9 @@
       "company": "whoiskay404",
       "twitterUsername": "whoiskay404",
       "followers": 13,
-      "totalContributions": 88,
-      "privateContributions": 19,
-      "publicContributions": 69
+      "totalContributions": 103,
+      "privateContributions": 22,
+      "publicContributions": 81
     },
     {
       "login": "anothermorena",
@@ -871,9 +859,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 12,
-      "totalContributions": 6656,
-      "privateContributions": 6019,
-      "publicContributions": 637
+      "totalContributions": 7579,
+      "privateContributions": 6941,
+      "publicContributions": 638
     },
     {
       "login": "loraatoo",
@@ -972,6 +960,30 @@
       "publicContributions": 0
     },
     {
+      "login": "KABILA777",
+      "name": "Otsile Mokgethi",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/36075684?s=96&u=bb6afccd9a78eafd36b453ef1156657980ba257d&v=4",
+      "location": "Gaborone, Botswana",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 11,
+      "totalContributions": 0,
+      "privateContributions": 0,
+      "publicContributions": 0
+    },
+    {
+      "login": "Koketso1999",
+      "name": "Koketso Morapedi",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/53305777?s=96&u=fbfbac71f27655cf845ef1556aadb7b8e132429c&v=4",
+      "location": "Gaborone, Botswana",
+      "company": "Botswana International University of Science and Technology",
+      "twitterUsername": null,
+      "followers": 11,
+      "totalContributions": 2502,
+      "privateContributions": 2502,
+      "publicContributions": 0
+    },
+    {
       "login": "Legakwa",
       "name": "Legakwa",
       "avatarUrl": "https://avatars.githubusercontent.com/u/44933649?s=96&u=2863ee7ca8c9d84b2f3b699046eb21d3af560102&v=4",
@@ -982,6 +994,18 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
+    },
+    {
+      "login": "lesley-cyborg",
+      "name": "Kagiso Lesley Setilo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/122064840?s=96&u=4e186258c888e7cbe2c3769aa4dbce365038f5a5&v=4",
+      "location": "Francistown, Botswana",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 11,
+      "totalContributions": 527,
+      "privateContributions": 30,
+      "publicContributions": 497
     },
     {
       "login": "MasekoPaphiso",
@@ -1015,21 +1039,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 1155,
-      "privateContributions": 1150,
+      "totalContributions": 1130,
+      "privateContributions": 1125,
       "publicContributions": 5
-    },
-    {
-      "login": "KABILA777",
-      "name": "Otsile Mokgethi",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/36075684?s=96&u=bb6afccd9a78eafd36b453ef1156657980ba257d&v=4",
-      "location": "Gaborone, Botswana",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 10,
-      "totalContributions": 0,
-      "privateContributions": 0,
-      "publicContributions": 0
     },
     {
       "login": "kitsoNamane",
@@ -1039,9 +1051,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 10,
-      "totalContributions": 44,
+      "totalContributions": 41,
       "privateContributions": 1,
-      "publicContributions": 43
+      "publicContributions": 40
     },
     {
       "login": "loadedcypher",
@@ -1054,6 +1066,18 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
+    },
+    {
+      "login": "Modise-Kgosi",
+      "name": "Modise Kgosi Moremedi",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/159142681?s=96&u=d8a20cb18ffad8003b4ec5ce99e46fef1a1740e9&v=4",
+      "location": "GABORONE",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 10,
+      "totalContributions": 35,
+      "privateContributions": 0,
+      "publicContributions": 35
     },
     {
       "login": "TumeloKg",
@@ -1099,9 +1123,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 9,
-      "totalContributions": 842,
-      "privateContributions": 603,
-      "publicContributions": 239
+      "totalContributions": 843,
+      "privateContributions": 602,
+      "publicContributions": 241
     },
     {
       "login": "ethamage",
@@ -1219,8 +1243,8 @@
       "company": "@SmartBiz-Pty-Ltd",
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 192,
-      "privateContributions": 191,
+      "totalContributions": 186,
+      "privateContributions": 185,
       "publicContributions": 1
     },
     {
@@ -1243,9 +1267,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 859,
+      "totalContributions": 855,
       "privateContributions": 0,
-      "publicContributions": 859
+      "publicContributions": 855
     },
     {
       "login": "CLONEZYGA",
@@ -1291,9 +1315,9 @@
       "company": "University of Botswana",
       "twitterUsername": "justindotdev",
       "followers": 8,
-      "totalContributions": 506,
+      "totalContributions": 505,
       "privateContributions": 124,
-      "publicContributions": 382
+      "publicContributions": 381
     },
     {
       "login": "Kgosi-Motlogelwa",
@@ -1303,9 +1327,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 882,
-      "privateContributions": 784,
-      "publicContributions": 98
+      "totalContributions": 883,
+      "privateContributions": 775,
+      "publicContributions": 108
     },
     {
       "login": "kgosiruri",
@@ -1332,18 +1356,6 @@
       "publicContributions": 11
     },
     {
-      "login": "lesley-cyborg",
-      "name": "Kagiso Lesley Setilo",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/122064840?s=96&u=4e186258c888e7cbe2c3769aa4dbce365038f5a5&v=4",
-      "location": "Francistown, Botswana",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 8,
-      "totalContributions": 375,
-      "privateContributions": 63,
-      "publicContributions": 312
-    },
-    {
       "login": "mehdiacho",
       "name": "Mehdi Acho",
       "avatarUrl": "https://avatars.githubusercontent.com/u/92388332?s=96&u=4a2b31decbd896f26faa2bc8b8b2dff2b6e004c5&v=4",
@@ -1351,21 +1363,21 @@
       "company": null,
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 1786,
-      "privateContributions": 617,
-      "publicContributions": 1169
+      "totalContributions": 1807,
+      "privateContributions": 615,
+      "publicContributions": 1192
     },
     {
-      "login": "Modise-Kgosi",
-      "name": "Modise Kgosi Moremedi",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/159142681?s=96&u=d8a20cb18ffad8003b4ec5ce99e46fef1a1740e9&v=4",
-      "location": "GABORONE",
+      "login": "michaelThaboMahumba",
+      "name": "MichaelThabo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/138258199?s=96&u=b7fd9d8fd20aa2b8e8e6cafdc1dc68e9440a3b91&v=4",
+      "location": "Botswana",
       "company": null,
-      "twitterUsername": null,
+      "twitterUsername": "MichaelMah94769",
       "followers": 8,
-      "totalContributions": 35,
-      "privateContributions": 0,
-      "publicContributions": 35
+      "totalContributions": 1043,
+      "privateContributions": 977,
+      "publicContributions": 66
     },
     {
       "login": "PreciousGian",
@@ -1387,8 +1399,8 @@
       "company": "@Modisar",
       "twitterUsername": null,
       "followers": 8,
-      "totalContributions": 1592,
-      "privateContributions": 1591,
+      "totalContributions": 1612,
+      "privateContributions": 1611,
       "publicContributions": 1
     },
     {
@@ -1459,9 +1471,9 @@
       "company": "AfriLink",
       "twitterUsername": "TsotlheLetebele",
       "followers": 7,
-      "totalContributions": 17,
+      "totalContributions": 18,
       "privateContributions": 9,
-      "publicContributions": 8
+      "publicContributions": 9
     },
     {
       "login": "Ed1ezac",
@@ -1471,8 +1483,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 1646,
-      "privateContributions": 1608,
+      "totalContributions": 1665,
+      "privateContributions": 1627,
       "publicContributions": 38
     },
     {
@@ -1483,9 +1495,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 29,
+      "totalContributions": 32,
       "privateContributions": 0,
-      "publicContributions": 29
+      "publicContributions": 32
     },
     {
       "login": "JasonSeretse",
@@ -1507,21 +1519,9 @@
       "company": "Skymouse",
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 36,
+      "totalContributions": 46,
       "privateContributions": 0,
-      "publicContributions": 36
-    },
-    {
-      "login": "michaelThaboMahumba",
-      "name": "MichaelThabo",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/138258199?s=96&u=b7fd9d8fd20aa2b8e8e6cafdc1dc68e9440a3b91&v=4",
-      "location": "Botswana",
-      "company": null,
-      "twitterUsername": "MichaelMah94769",
-      "followers": 7,
-      "totalContributions": 1009,
-      "privateContributions": 973,
-      "publicContributions": 36
+      "publicContributions": 46
     },
     {
       "login": "Onkgopotse007",
@@ -1531,8 +1531,8 @@
       "company": "Botswana International University of Science and Technology",
       "twitterUsername": null,
       "followers": 7,
-      "totalContributions": 940,
-      "privateContributions": 915,
+      "totalContributions": 937,
+      "privateContributions": 912,
       "publicContributions": 25
     },
     {
@@ -1546,6 +1546,18 @@
       "totalContributions": 1,
       "privateContributions": 0,
       "publicContributions": 1
+    },
+    {
+      "login": "rasali535",
+      "name": "Alpheaus Chiwaze",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/222586583?s=96&u=421f39e7e25481c5861eae5cb9655824665bf417&v=4",
+      "location": "Botswana, Gaborone",
+      "company": "Ras Ali Labs",
+      "twitterUsername": "alichiwartze",
+      "followers": 7,
+      "totalContributions": 3018,
+      "privateContributions": 0,
+      "publicContributions": 3018
     },
     {
       "login": "Serumola",
@@ -1663,8 +1675,8 @@
       "company": "AfricaCodeAcademy",
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 1262,
-      "privateContributions": 1231,
+      "totalContributions": 1263,
+      "privateContributions": 1232,
       "publicContributions": 31
     },
     {
@@ -1735,9 +1747,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 3,
+      "totalContributions": 4,
       "privateContributions": 0,
-      "publicContributions": 3
+      "publicContributions": 4
     },
     {
       "login": "loratotsabeng-dev",
@@ -1819,9 +1831,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 449,
+      "totalContributions": 390,
       "privateContributions": 0,
-      "publicContributions": 449
+      "publicContributions": 390
     },
     {
       "login": "playermarker",
@@ -1843,21 +1855,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 925,
-      "privateContributions": 925,
+      "totalContributions": 940,
+      "privateContributions": 940,
       "publicContributions": 0
-    },
-    {
-      "login": "rasali535",
-      "name": "Alpheaus Chiwaze",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/222586583?s=96&u=421f39e7e25481c5861eae5cb9655824665bf417&v=4",
-      "location": "Botswana, Gaborone",
-      "company": "Ras Ali Labs",
-      "twitterUsername": "alichiwartze",
-      "followers": 6,
-      "totalContributions": 2964,
-      "privateContributions": 0,
-      "publicContributions": 2964
     },
     {
       "login": "ratladi",
@@ -1879,9 +1879,21 @@
       "company": "Skido Tools",
       "twitterUsername": "skido_nok",
       "followers": 6,
-      "totalContributions": 1712,
-      "privateContributions": 1700,
+      "totalContributions": 1726,
+      "privateContributions": 1714,
       "publicContributions": 12
+    },
+    {
+      "login": "Tawanda21",
+      "name": "Tawanda Mudonhi",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/161071449?s=96&u=3c3998d7b6a2ff8904570598ef5ed7c1908001ca&v=4",
+      "location": "Gaborone",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 6,
+      "totalContributions": 37,
+      "privateContributions": 0,
+      "publicContributions": 37
     },
     {
       "login": "tebbinho",
@@ -1904,8 +1916,8 @@
       "twitterUsername": null,
       "followers": 6,
       "totalContributions": 332,
-      "privateContributions": 68,
-      "publicContributions": 264
+      "privateContributions": 61,
+      "publicContributions": 271
     },
     {
       "login": "tiromodibedi",
@@ -1915,8 +1927,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 6,
-      "totalContributions": 3078,
-      "privateContributions": 3076,
+      "totalContributions": 3067,
+      "privateContributions": 3065,
       "publicContributions": 2
     },
     {
@@ -1987,9 +1999,9 @@
       "company": "Binc Lab",
       "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 105,
+      "totalContributions": 106,
       "privateContributions": 0,
-      "publicContributions": 105
+      "publicContributions": 106
     },
     {
       "login": "Cathymak",
@@ -2023,9 +2035,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 143,
+      "totalContributions": 145,
       "privateContributions": 36,
-      "publicContributions": 107
+      "publicContributions": 109
     },
     {
       "login": "Keabetswe-mambule",
@@ -2035,8 +2047,8 @@
       "company": "@prepaidplus",
       "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 597,
-      "privateContributions": 597,
+      "totalContributions": 598,
+      "privateContributions": 598,
       "publicContributions": 0
     },
     {
@@ -2071,9 +2083,9 @@
       "company": "@I-kenye",
       "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 2881,
-      "privateContributions": 2879,
-      "publicContributions": 2
+      "totalContributions": 3024,
+      "privateContributions": 3008,
+      "publicContributions": 16
     },
     {
       "login": "Lala0599",
@@ -2167,8 +2179,8 @@
       "company": "Data Chronicles & Ambient",
       "twitterUsername": "SimNqabe",
       "followers": 5,
-      "totalContributions": 830,
-      "privateContributions": 821,
+      "totalContributions": 837,
+      "privateContributions": 828,
       "publicContributions": 9
     },
     {
@@ -2191,8 +2203,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 387,
-      "privateContributions": 387,
+      "totalContributions": 388,
+      "privateContributions": 388,
       "publicContributions": 0
     },
     {
@@ -2208,18 +2220,6 @@
       "publicContributions": 11
     },
     {
-      "login": "Tawanda21",
-      "name": "Tawanda Mudonhi",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/161071449?s=96&u=3c3998d7b6a2ff8904570598ef5ed7c1908001ca&v=4",
-      "location": "Gaborone",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 5,
-      "totalContributions": 37,
-      "privateContributions": 0,
-      "publicContributions": 37
-    },
-    {
       "login": "Thutos",
       "name": "Thuto Gaotingwe",
       "avatarUrl": "https://avatars.githubusercontent.com/u/14836774?s=96&u=0edcc4ad7378cbc1f786292111b8d2319f160c3e&v=4",
@@ -2227,9 +2227,9 @@
       "company": "Modisar",
       "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 109,
+      "totalContributions": 112,
       "privateContributions": 58,
-      "publicContributions": 51
+      "publicContributions": 54
     },
     {
       "login": "tmosimanyana",
@@ -2248,12 +2248,12 @@
       "name": "BSTM Ecosystem",
       "avatarUrl": "https://avatars.githubusercontent.com/u/204419550?s=96&u=b4999d82e0d82f137fb704404b7c4dca11ae354e&v=4",
       "location": "Botswana 🇧🇼",
-      "company": "Bstm",
+      "company": "Bstm Investments (Pty) Ltd",
       "twitterUsername": null,
       "followers": 5,
-      "totalContributions": 1138,
-      "privateContributions": 0,
-      "publicContributions": 1138
+      "totalContributions": 3826,
+      "privateContributions": 1664,
+      "publicContributions": 2162
     },
     {
       "login": "Tsemester",
@@ -2263,8 +2263,8 @@
       "company": "Techno Fairy Pty Ltd",
       "twitterUsername": "TsemeBotlhe",
       "followers": 5,
-      "totalContributions": 1099,
-      "privateContributions": 1098,
+      "totalContributions": 1100,
+      "privateContributions": 1099,
       "publicContributions": 1
     },
     {
@@ -2287,8 +2287,8 @@
       "company": "Kaizenic AI",
       "twitterUsername": null,
       "followers": 4,
-      "totalContributions": 1540,
-      "privateContributions": 1358,
+      "totalContributions": 1661,
+      "privateContributions": 1479,
       "publicContributions": 182
     },
     {
@@ -2299,8 +2299,8 @@
       "company": "AlgoSyntax",
       "twitterUsername": null,
       "followers": 4,
-      "totalContributions": 1483,
-      "privateContributions": 1478,
+      "totalContributions": 1501,
+      "privateContributions": 1496,
       "publicContributions": 5
     },
     {
@@ -2311,8 +2311,8 @@
       "company": "RIght Here",
       "twitterUsername": null,
       "followers": 4,
-      "totalContributions": 1571,
-      "privateContributions": 1562,
+      "totalContributions": 1562,
+      "privateContributions": 1553,
       "publicContributions": 9
     },
     {
@@ -2419,9 +2419,9 @@
       "company": "imbra",
       "twitterUsername": null,
       "followers": 4,
-      "totalContributions": 1,
+      "totalContributions": 0,
       "privateContributions": 0,
-      "publicContributions": 1
+      "publicContributions": 0
     },
     {
       "login": "KeletsoJoyDitlhotlhole",
@@ -2479,9 +2479,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 4,
-      "totalContributions": 3,
+      "totalContributions": 4,
       "privateContributions": 0,
-      "publicContributions": 3
+      "publicContributions": 4
     },
     {
       "login": "loagoMov",
@@ -2494,6 +2494,18 @@
       "totalContributions": 37,
       "privateContributions": 0,
       "publicContributions": 37
+    },
+    {
+      "login": "Lonebaithei",
+      "name": "Lone Baithei",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/198259597?s=96&u=2e18ca5bbfaf7d2a704d3abdd58f1286b82e0547&v=4",
+      "location": "Botswana",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 4,
+      "totalContributions": 117,
+      "privateContributions": 0,
+      "publicContributions": 117
     },
     {
       "login": "modisek",
@@ -2539,9 +2551,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 4,
-      "totalContributions": 2233,
-      "privateContributions": 1223,
-      "publicContributions": 1010
+      "totalContributions": 2958,
+      "privateContributions": 1267,
+      "publicContributions": 1691
     },
     {
       "login": "obmaikano",
@@ -2635,9 +2647,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 4,
-      "totalContributions": 204,
+      "totalContributions": 259,
       "privateContributions": 0,
-      "publicContributions": 204
+      "publicContributions": 259
     },
     {
       "login": "sadccsc",
@@ -2731,8 +2743,8 @@
       "company": "@vulnar-systems",
       "twitterUsername": "timothymonyake",
       "followers": 4,
-      "totalContributions": 181,
-      "privateContributions": 176,
+      "totalContributions": 195,
+      "privateContributions": 190,
       "publicContributions": 5
     },
     {
@@ -2827,9 +2839,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 3,
-      "totalContributions": 32,
+      "totalContributions": 55,
       "privateContributions": 0,
-      "publicContributions": 32
+      "publicContributions": 55
     },
     {
       "login": "amogelang2000",
@@ -3055,9 +3067,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 3,
-      "totalContributions": 81,
+      "totalContributions": 71,
       "privateContributions": 0,
-      "publicContributions": 81
+      "publicContributions": 71
     },
     {
       "login": "HaroldNage",
@@ -3103,9 +3115,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 3,
-      "totalContributions": 40,
+      "totalContributions": 46,
       "privateContributions": 8,
-      "publicContributions": 32
+      "publicContributions": 38
     },
     {
       "login": "justiceatg",
@@ -3151,8 +3163,8 @@
       "company": "Oratory League",
       "twitterUsername": "kingbaaitse",
       "followers": 3,
-      "totalContributions": 1131,
-      "privateContributions": 1099,
+      "totalContributions": 1130,
+      "privateContributions": 1098,
       "publicContributions": 32
     },
     {
@@ -3178,18 +3190,6 @@
       "totalContributions": 0,
       "privateContributions": 0,
       "publicContributions": 0
-    },
-    {
-      "login": "Lonebaithei",
-      "name": "Lone Baithei",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/198259597?s=96&u=2e18ca5bbfaf7d2a704d3abdd58f1286b82e0547&v=4",
-      "location": "Botswana",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 3,
-      "totalContributions": 117,
-      "privateContributions": 0,
-      "publicContributions": 117
     },
     {
       "login": "lordenem",
@@ -3223,8 +3223,8 @@
       "company": null,
       "twitterUsername": "mtkrated",
       "followers": 3,
-      "totalContributions": 839,
-      "privateContributions": 839,
+      "totalContributions": 845,
+      "privateContributions": 845,
       "publicContributions": 0
     },
     {
@@ -3235,8 +3235,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 3,
-      "totalContributions": 50,
-      "privateContributions": 35,
+      "totalContributions": 52,
+      "privateContributions": 37,
       "publicContributions": 15
     },
     {
@@ -3271,9 +3271,9 @@
       "company": "POPO",
       "twitterUsername": "mystickago",
       "followers": 3,
-      "totalContributions": 35,
-      "privateContributions": 28,
-      "publicContributions": 7
+      "totalContributions": 19,
+      "privateContributions": 13,
+      "publicContributions": 6
     },
     {
       "login": "neelomimipilane",
@@ -3300,6 +3300,18 @@
       "publicContributions": 10
     },
     {
+      "login": "PEACEBINFLOW",
+      "name": "Peace Thabiwa",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/241306784?s=96&u=af71dfbfcf247996382d73c8f17b9a28dd83fdbd&v=4",
+      "location": "Maun",
+      "company": "sageworks AI",
+      "twitterUsername": "KagisoThabiwa",
+      "followers": 3,
+      "totalContributions": 1007,
+      "privateContributions": 0,
+      "publicContributions": 1007
+    },
+    {
       "login": "pelonomiken",
       "name": "Aobakwe Robyn P Kenosi",
       "avatarUrl": "https://avatars.githubusercontent.com/u/83786404?s=96&u=78eab7dd04f0d19e9f64949bdc026717c7b12700&v=4",
@@ -3319,8 +3331,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 3,
-      "totalContributions": 897,
-      "privateContributions": 897,
+      "totalContributions": 888,
+      "privateContributions": 888,
       "publicContributions": 0
     },
     {
@@ -3367,9 +3379,9 @@
       "company": "Sapphire Pillars",
       "twitterUsername": null,
       "followers": 3,
-      "totalContributions": 0,
+      "totalContributions": 4,
       "privateContributions": 0,
-      "publicContributions": 0
+      "publicContributions": 4
     },
     {
       "login": "Scheke",
@@ -3391,9 +3403,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 3,
-      "totalContributions": 10,
+      "totalContributions": 12,
       "privateContributions": 0,
-      "publicContributions": 10
+      "publicContributions": 12
     },
     {
       "login": "sharondee-py",
@@ -3403,9 +3415,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 3,
-      "totalContributions": 33,
+      "totalContributions": 17,
       "privateContributions": 0,
-      "publicContributions": 33
+      "publicContributions": 17
     },
     {
       "login": "taxmanyana",
@@ -3586,6 +3598,18 @@
       "totalContributions": 1,
       "privateContributions": 0,
       "publicContributions": 1
+    },
+    {
+      "login": "Abashwe-sub",
+      "name": "Ama-Design",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/90527335?s=96&u=5b4ed78295d06292d55164e03ffff2107086bff2&v=4",
+      "location": "Botswana, Gaborone",
+      "company": null,
+      "twitterUsername": null,
+      "followers": 2,
+      "totalContributions": 5,
+      "privateContributions": 0,
+      "publicContributions": 5
     },
     {
       "login": "AdonaiChaitezvi",
@@ -3829,7 +3853,7 @@
     },
     {
       "login": "CynthiaNage",
-      "name": "Cyn O. Nage",
+      "name": "Cynthia O Nage",
       "avatarUrl": "https://avatars.githubusercontent.com/u/91093331?s=96&v=4",
       "location": "Gaborone, Botswana",
       "company": null,
@@ -3895,9 +3919,9 @@
       "company": "SKYF",
       "twitterUsername": null,
       "followers": 2,
-      "totalContributions": 411,
+      "totalContributions": 389,
       "privateContributions": 0,
-      "publicContributions": 411
+      "publicContributions": 389
     },
     {
       "login": "ditiro1",
@@ -3907,9 +3931,9 @@
       "company": "lakeinnfeedlot.co.bw",
       "twitterUsername": null,
       "followers": 2,
-      "totalContributions": 34,
+      "totalContributions": 35,
       "privateContributions": 0,
-      "publicContributions": 34
+      "publicContributions": 35
     },
     {
       "login": "drizzyemtk54",
@@ -3943,9 +3967,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 2,
-      "totalContributions": 1064,
-      "privateContributions": 930,
-      "publicContributions": 134
+      "totalContributions": 1048,
+      "privateContributions": 915,
+      "publicContributions": 133
     },
     {
       "login": "EmekaOlaraonye",
@@ -4027,8 +4051,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 2,
-      "totalContributions": 1613,
-      "privateContributions": 1588,
+      "totalContributions": 1848,
+      "privateContributions": 1823,
       "publicContributions": 25
     },
     {
@@ -4423,9 +4447,9 @@
       "company": "The Social Connect",
       "twitterUsername": null,
       "followers": 2,
-      "totalContributions": 131,
+      "totalContributions": 103,
       "privateContributions": 0,
-      "publicContributions": 131
+      "publicContributions": 103
     },
     {
       "login": "Monthusioratile",
@@ -4507,9 +4531,9 @@
       "company": "xxxxxxxxxxxxxxxxxxxxxxx",
       "twitterUsername": "LegakwaSelemogo",
       "followers": 2,
-      "totalContributions": 254,
+      "totalContributions": 256,
       "privateContributions": 0,
-      "publicContributions": 254
+      "publicContributions": 256
     },
     {
       "login": "mubureterrance",
@@ -4531,9 +4555,9 @@
       "company": "Botswana Institute for Technology Research and Innovation",
       "twitterUsername": null,
       "followers": 2,
-      "totalContributions": 90,
+      "totalContributions": 92,
       "privateContributions": 0,
-      "publicContributions": 90
+      "publicContributions": 92
     },
     {
       "login": "ntebogang123",
@@ -4603,8 +4627,8 @@
       "company": null,
       "twitterUsername": null,
       "followers": 2,
-      "totalContributions": 1,
-      "privateContributions": 0,
+      "totalContributions": 161,
+      "privateContributions": 160,
       "publicContributions": 1
     },
     {
@@ -4620,18 +4644,6 @@
       "publicContributions": 0
     },
     {
-      "login": "PEACEBINFLOW",
-      "name": "Peace Thabiwa",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/241306784?s=96&u=af71dfbfcf247996382d73c8f17b9a28dd83fdbd&v=4",
-      "location": "Maun",
-      "company": "sageworks AI",
-      "twitterUsername": "KagisoThabiwa",
-      "followers": 2,
-      "totalContributions": 993,
-      "privateContributions": 0,
-      "publicContributions": 993
-    },
-    {
       "login": "PEARL-BW",
       "name": "Pearl John",
       "avatarUrl": "https://avatars.githubusercontent.com/u/173721281?s=96&u=03aec4c803f6f787b732887b7f2b29489e1482bb&v=4",
@@ -4639,9 +4651,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 2,
-      "totalContributions": 20,
+      "totalContributions": 5,
       "privateContributions": 0,
-      "publicContributions": 20
+      "publicContributions": 5
     },
     {
       "login": "Phemelo22",
@@ -4699,9 +4711,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 2,
-      "totalContributions": 26,
+      "totalContributions": 28,
       "privateContributions": 0,
-      "publicContributions": 26
+      "publicContributions": 28
     },
     {
       "login": "rebaone-m",
@@ -4824,18 +4836,6 @@
       "publicContributions": 2
     },
     {
-      "login": "Stormmzyy",
-      "name": "Jesutomiwo Ogundare",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/177009520?s=96&v=4",
-      "location": "Gaborone, Botswana",
-      "company": null,
-      "twitterUsername": null,
-      "followers": 2,
-      "totalContributions": 575,
-      "privateContributions": 0,
-      "publicContributions": 575
-    },
-    {
       "login": "tablemate-botswana",
       "name": "Table Mate",
       "avatarUrl": "https://avatars.githubusercontent.com/u/50679006?s=96&u=1a9b15380f15f2b2ff6a99a46afddeb445018e1a&v=4",
@@ -4939,9 +4939,9 @@
       "company": "Jurifica",
       "twitterUsername": "thabiso_mots",
       "followers": 2,
-      "totalContributions": 725,
+      "totalContributions": 724,
       "privateContributions": 516,
-      "publicContributions": 209
+      "publicContributions": 208
     },
     {
       "login": "tsaonehh",
@@ -5575,9 +5575,9 @@
       "company": "1share Pty Ltd T/A _byomni",
       "twitterUsername": "_byOMNI",
       "followers": 1,
-      "totalContributions": 54,
+      "totalContributions": 82,
       "privateContributions": 0,
-      "publicContributions": 54
+      "publicContributions": 82
     },
     {
       "login": "LordBOB72",
@@ -5647,9 +5647,9 @@
       "company": null,
       "twitterUsername": null,
       "followers": 1,
-      "totalContributions": 40,
+      "totalContributions": 16,
       "privateContributions": 0,
-      "publicContributions": 40
+      "publicContributions": 16
     },
     {
       "login": "mmusih",
@@ -5971,9 +5971,9 @@
       "company": "Virtue Creative [EduSpace]",
       "twitterUsername": null,
       "followers": 1,
-      "totalContributions": 38,
+      "totalContributions": 39,
       "privateContributions": 0,
-      "publicContributions": 38
+      "publicContributions": 39
     },
     {
       "login": "vazquej1",
@@ -6007,9 +6007,9 @@
       "company": "BIUST",
       "twitterUsername": null,
       "followers": 1,
-      "totalContributions": 117,
+      "totalContributions": 125,
       "privateContributions": 0,
-      "publicContributions": 117
+      "publicContributions": 125
     }
   ]
 }
