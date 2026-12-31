@@ -1,6 +1,6 @@
 {
-  "checkpoint": 24,
-  "lastRunAt": "2026-12-31T03:08:58.567Z",
+  "checkpoint": 29,
+  "lastRunAt": "2026-12-31T11:11:54.030Z",
   "countries": {
     "afghanistan": {
       "lastCollectedAt": "2026-12-29T23:56:46.468Z"
@@ -75,13 +75,13 @@
       "lastCollectedAt": "2026-12-31T03:08:58.567Z"
     },
     "cameroon": {
-      "lastCollectedAt": "2026-12-23T10:22:25.491Z"
+      "lastCollectedAt": "2026-12-31T11:11:54.030Z"
     },
     "canada": {
       "lastCollectedAt": "2026-11-09T01:23:51.775Z"
     },
     "chad": {
-      "lastCollectedAt": "2026-12-23T10:22:25.491Z"
+      "lastCollectedAt": "2026-12-31T11:11:54.030Z"
     },
     "chile": {
       "lastCollectedAt": "2026-12-31T03:08:58.567Z"
@@ -418,8 +418,6 @@
     }
   },
   "requeue": [
-    "taiwan",
-    "china",
     "hong kong",
     "cyprus",
     "czechia",
@@ -454,6 +452,9 @@
     "australia",
     "austria",
     "belgium",
-    "canada"
+    "taiwan",
+    "canada",
+    "chile",
+    "china"
   ]
 }
