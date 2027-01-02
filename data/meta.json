@@ -1,6 +1,6 @@
 {
-  "checkpoint": 41,
-  "lastRunAt": "2027-01-02T11:58:18.509Z",
+  "checkpoint": 47,
+  "lastRunAt": "2027-01-02T18:46:02.547Z",
   "countries": {
     "afghanistan": {
       "lastCollectedAt": "2026-12-29T23:56:46.468Z"
@@ -126,22 +126,22 @@
       "lastCollectedAt": "2027-01-02T11:58:18.509Z"
     },
     "el salvador": {
-      "lastCollectedAt": "2026-12-25T03:26:13.432Z"
+      "lastCollectedAt": "2027-01-02T18:46:02.547Z"
     },
     "estonia": {
       "lastCollectedAt": "2025-12-29T01:19:00.000Z"
     },
     "ethiopia": {
-      "lastCollectedAt": "2026-12-25T03:26:13.432Z"
+      "lastCollectedAt": "2027-01-02T18:46:02.547Z"
     },
     "finland": {
-      "lastCollectedAt": "2026-12-25T03:26:13.432Z"
+      "lastCollectedAt": "2027-01-02T18:46:02.547Z"
     },
     "france": {
       "lastCollectedAt": "2026-01-01T01:25:00.000Z"
     },
     "georgia": {
-      "lastCollectedAt": "2026-12-25T10:53:39.492Z"
+      "lastCollectedAt": "2027-01-02T18:46:02.547Z"
     },
     "germany": {
       "lastCollectedAt": "2026-01-04T01:27:00.000Z"
@@ -418,8 +418,6 @@
     }
   },
   "requeue": [
-    "estonia",
-    "france",
     "germany",
     "india",
     "israel",
@@ -454,6 +452,8 @@
     "china",
     "hong kong",
     "taiwan",
-    "cyprus"
+    "cyprus",
+    "estonia",
+    "france"
   ]
 }
